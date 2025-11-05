@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-JOP-1665",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "DE R CH CT Rule 19\n \n\nwhich\npractic\ndispos\ninteres\nmemb\nto the \nsubsta\nimped\nprotec\nor (2) \noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\na who\nCourt \nquesti\nfact co\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\nmatter\nthe fin\n(A) Th\nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nThe d\nundes\nconce\nlitigat\nin the \nforum\n\n would as a\nal matter be\nitive of the\nts of the other\ners not parties\nadjudications or\nntially impair or\ne their ability to\nt their interests;\nThe party\ning the class\nted or refused\non grounds\nlly applicable\nclass, thereby\ng appropriate\nnjunctive relief\nresponding\natory relief with\nt to the class as\nle; or (3) The\nfinds that the\nons of law or\nmmon to the\ners of the class\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 178
+  },
+  "extracted_date": "2025-11-05T02:38:30.517527",
+  "citations": [
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 11,
+      "offset_end": 18,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:49.438340",
+  "summary": "which practic dispos interes memb to the substa imped protec or (2) oppos has ac to act genera to the makin final i or cor declar respec a who Court questi fact co memb predom questi indivi and th is sup availa the fai adjudi contro matter the fin (A) Th memb indivi the pr defens action and na litigat the co comm agains of the The d undes conce litigat in the forum",
+  "summary_method": "sumy",
+  "summary_char_count": 367,
+  "original_char_count": 904,
+  "compression_ratio": 0.41
+}

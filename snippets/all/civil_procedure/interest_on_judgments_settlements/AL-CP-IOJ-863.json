@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-863",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "A judgment may\nbe for the principal\nand accrued interest;\nbut if rendered for\naccruing interest on a\nwritten obligation, it\nshall bear interest in\naccordance with the\ninstrument reporting\nsuch accruals, whether\nhigher or lower than\ntwelve percent (12%).",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:29.764900",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.194969",
+  "summary": "A judgment may be for the principal and accrued interest; but if rendered for accruing interest on a written obligation, it shall bear interest in accordance with the instrument reporting such accruals, whether higher or lower than twelve percent (12%).",
+  "summary_method": "sumy",
+  "summary_char_count": 253,
+  "original_char_count": 253,
+  "compression_ratio": 1.0
+}

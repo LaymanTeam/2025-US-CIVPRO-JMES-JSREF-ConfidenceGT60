@@ -1,0 +1,39 @@
+{
+  "snippet_id": "NY-V-LOT-10358",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Venue",
+  "subdomain": "Limitations on the Number of Venue Changes and Contractual Choices of Venue",
+  "text": "A written agreement fixing place of trial, made before an action is commenced, shall be enforced upon a motion for change of place of trial (NY CLS CPLR \u00a7 501)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:40.257628",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 153,
+      "offset_end": 154,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:23.773801",
+  "summary": "A written agreement fixing place of trial, made before an action is commenced, shall be enforced upon a motion for change of place of trial (NY CLS CPLR \u00a7 501)",
+  "summary_method": "sumy",
+  "summary_char_count": 159,
+  "original_char_count": 159,
+  "compression_ratio": 1.0
+}

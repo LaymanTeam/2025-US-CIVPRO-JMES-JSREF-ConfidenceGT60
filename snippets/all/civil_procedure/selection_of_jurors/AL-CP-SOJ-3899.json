@@ -1,0 +1,170 @@
+{
+  "snippet_id": "AL-CP-SOJ-3899",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "ME R RCP Rule 4\nSelecting Jurors\n \nMARYLAND\n \nMD R RCP CIR\nCT Rule 2-512 Jur\nSelection\n \nMASSACHUSET\n \nMA ST 234A \u00a7 23\nof juror questionna\nduring voir dire\n \nMA ST 234A \u00a7 67\nPeremptory challe\n \nMA ST 234A \u00a7 68\nAdditional jurors\nimpanelled; altern\njurors\n \nMA ST RCP Rule\nJurors\n \n\nthe examination of\n7prospective jurors\nunless in its discretion\nit permits the parties or\ntheir attorneys to do so\n \nME R RCP Rule 47\n \nThe court may permit\nthe parties to conduct\nan examination\nyof jurors or may\nitself conduct the\nexamination after\nconsidering questions\nproposed by the parties\n \nMD R RCP CIR CT\nRule 2-512\n \nTSThe judge conducts the\nexamination and may\n Usealso permit the parties\nireor their attorneys to\nmake further inquiry of\nthe jurors\nB \nngesMA ST RCP Rule 47\n \nate\n 47\n\nchallenges per side,\nbut, for multiple\nparties, the court\nmay allow additional\nperemptory challenges\nand permit them to be\nexercised separately or\njointly\n \nME R RCP Rule 47\n \n4 peremptory\nchallenges per party,\nbut if there are multiple\nparties with adverse\nor hostile interests\nthe court may allow\neach of them separate\nperemptory challenges\nnot exceeding 4\n \nMD R RCP CIR CT\nRule 2-512\n \nIn court other than\ndistrict court, each\nside gets 1 peremptory\nchallenge in addition\nto those otherwise\nallowed by law if 1\nor 2 additional jurors\nare to be impaneled,\nand 2 peremptory\nchallenges if 3 or 4\nadditional jurors are\nto be impanelled; in\ndistrict court, each\nside gets 1 peremptory\nchallenge in addition\nto those otherwise\nallowed by law if 1 or 2\nadditional jurors are to\nbe impanelled\n \nMA ST RCP Rule 47\n \nIn civil case, each side\ngets 4 peremptory\nchallenges\n \n\nshall be exercisedmay b\nalternatively, with the \nplaintiff going first; ifME R\nthe court allows several \nplaintiffs or several\ndefendants additional\nperemptory challenges,\nthe order of challenges\nshall be determined by\nthe court\n \nME R RCP Rule 47\n \nThe parties shallOne o\nsimultaneously exercisejurors\ntheir peremptoryimpan\nchallenges by striking \nfrom the listMD R\n Rule 2\nMD R RCP CIR CT \nRule 2-512\n \nPeremptory challengesIn cou\nshall be made beforedistric\nthe commencement oforder \nthe trialof not\n memb\nMA ST 234A \u00a7 67Bcourt,\n not m\njurors\n \nMA S\n \n\ne impaneled\n RCP Rule 47\nr more alternate\n may be\neled\n RCP CIR CT\n-512\nrts other than\nt court, court may\nimpaneled a jury\n more than 16\ners; for district\n judge may order\nore than eight\n impanelled\nT RCP Rule 47",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "jury",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 413
+  },
+  "extracted_date": "2025-11-05T02:38:32.892698",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 15,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 62,
+      "offset_end": 68,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 114,
+      "offset_end": 115,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 169,
+      "offset_end": 170,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 205,
+      "offset_end": 206,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 407,
+      "offset_end": 414,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 595,
+      "offset_end": 601,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 758,
+      "offset_end": 765,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 943,
+      "offset_end": 950,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 1154,
+      "offset_end": 1160,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1578,
+      "offset_end": 1585,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1885,
+      "offset_end": 1892,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 2013,
+      "offset_end": 2019,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 2037,
+      "offset_end": 2043,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2165,
+      "offset_end": 2166,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 2218,
+      "offset_end": 2225,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 2406,
+      "offset_end": 2413,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 17,
+  "last_updated": "2025-11-05T02:40:34.277998",
+  "summary": "Peremptory challengesIn cou shall be made beforedistric the commencement oforder the trialof not memb MA ST 234A \u00a7 67Bcourt, not m jurors",
+  "summary_method": "sumy",
+  "summary_char_count": 137,
+  "original_char_count": 2413,
+  "compression_ratio": 0.06
+}

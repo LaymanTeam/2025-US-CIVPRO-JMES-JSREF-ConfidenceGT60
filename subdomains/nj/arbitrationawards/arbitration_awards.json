@@ -1,0 +1,16 @@
+{
+  "state": "NJ",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nj/arbitrationawards/arbitration_awards/NJ-A-AA-7558.json"
+    },
+    {
+      "$ref": "../../snippets/nj/arbitrationawards/arbitration_awards/NJ-A-AA-7559.json"
+    }
+  ]
+}

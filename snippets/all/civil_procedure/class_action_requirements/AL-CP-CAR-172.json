@@ -1,0 +1,114 @@
+{
+  "snippet_id": "AL-CP-CAR-172",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "ILLINOIS\n \nIL ST CH 210 \u00a7\n45/3-604 Class act\n \nIL ST CH 735 \u00a7\n5/2-801 Prerequisi\nfor the maintenanc\na class action\n \nIL ST CH 735 \u00a7\n5/2-802 Order and\nfindings relative to\nclass\n \nIL ST CH 735 \u00a7\n5/2-803 Notice in \ncases\n \nIL ST CH 735 \u00a7\n5/2-804 Interventi\nand exclusion of c\nmembers\n \nIL ST CH 735 \u00a7\n5/2-805 Judgment\nclass cases\n \nIL ST CH 735 \u00a7\n5/2-806 Dismissal\ncompromise of cla\ncases\n \nIL ST CH 735 \u00a7\n5/2-807 Residual f\nin a common fund\ncreated in a class a\n \nIL ST CH 820 \u00a7 1\nAssistance in colle\nof wages or final\ncompensation; cla\nactions\n \nIL R 3 CIR Rule 4\nCircuit Court Rule\nRegarding Class A\nCases\n\nThe prerequisites for\na member or members\nto sue or be sued on\nionsbehalf of the class\nare: the class is so\nnumerous that joinder\ntesof all members is\ne ofimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\n therepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nclassparties will fairly and\nadequately protect the\ninterests of the class\n \non byIL ST CH 735 \u00a7\nlass5/2-801\n \ns in\n or\nss\nunds\nction\n15/6\nction\nss\n.01\nction\n\nin managing a class\naction.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 218
+  },
+  "extracted_date": "2025-11-05T02:38:29.194580",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 24,
+      "offset_end": 25,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 60,
+      "offset_end": 61,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 130,
+      "offset_end": 131,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 192,
+      "offset_end": 193,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 234,
+      "offset_end": 235,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 297,
+      "offset_end": 298,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 343,
+      "offset_end": 344,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 402,
+      "offset_end": 403,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 476,
+      "offset_end": 477,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 557,
+      "offset_end": 563,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1061,
+      "offset_end": 1062,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:41:37.454522",
+  "summary": "Assistance in colle of wages or final compensation; cla actions",
+  "summary_method": "sumy",
+  "summary_char_count": 63,
+  "original_char_count": 1152,
+  "compression_ratio": 0.05
+}

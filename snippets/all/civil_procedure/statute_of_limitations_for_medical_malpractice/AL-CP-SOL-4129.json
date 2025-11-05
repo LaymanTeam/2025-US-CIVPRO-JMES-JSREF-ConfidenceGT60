@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-SOL-4129",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "8:4\njury toAction for \naused bysustained a\nt, neglect orarising from\ny personmalpractice\n must bebrought pri\n within 213th birthd\nfter cause \ns accrued.NJ ST 2A:1\n \n4-2\n\ninjuries\nt birth\n medical\n may be\nor to minor\u2019s\nay.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:33.019860",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:43.428264",
+  "summary": "8:4 jury toAction for aused bysustained a t, neglect orarising from y personmalpractice must bebrought pri within 213th birthd fter cause s accrued.NJ ST 2A:1",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 221,
+  "compression_ratio": 0.71
+}

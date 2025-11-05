@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-T-TR-6899",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "requirements\n \nMO ST 407.1064\nApproval by court\nnotice\n \nMO ST 490.715\nCollateral source\nrule and payments\nrendered prior to\ntrial, admissibility\nof evidence--effec\non special damage\nevidence of actual\ncost of medical ca\ntreatment permitte\n \nMO ST 510.263\nBifurcated trial, w\nprocedure--post-tr\nmotion for credit o\npunitive damages,\nprocedure--credit\nnot allowed, when\ndoctrine of remitti\nand additur applie\nawards--discovery\n \nMO ST 510.265\nLimitations on pun\ndamages in certain\ncases\n \nMO ST 537.067 Jo\nand several liabilit\nof defendants in to\nactions, allocation\nof responsibility fo\njudgment--defenda\nseveral liability fo\npunitive damages\n \nMO ST 537.675 T\nvictims' compensa\nfund established--\ndefinitions--notific\nof punitive damag\naward to attorney\ngeneral, lien for\ndeposit into fund--\nlegal services for l\nincome people\n \n\n,\nt\ns--\nre or\nd\nhen,\nial\nn\n--\ntur\nd to\nitive\nint\ny\nrt\nr\nnts\nr\nort\ntion\nation\ne\now-",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 143
+  },
+  "extracted_date": "2025-11-05T02:38:36.625651",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:31.525512",
+  "summary": ", t s-- re or d hen, ial n -- tur d to itive int y rt r nts r ort tion ation e ow-",
+  "summary_method": "sumy",
+  "summary_char_count": 82,
+  "original_char_count": 913,
+  "compression_ratio": 0.09
+}

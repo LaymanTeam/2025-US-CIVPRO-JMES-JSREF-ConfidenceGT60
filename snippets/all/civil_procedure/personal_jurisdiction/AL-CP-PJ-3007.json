@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3007",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 84,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Any of thefor the\nfollowing acts in thisperson\nstate, effected by mailover s\nor otherwise, by anywith r\nsuch unauthorizedof acti\nforeign or alien insurer:death,\n(1) The issuance orproper\ndelivery of contracts ofinnoce\ninsurance to residentsproxim\nof this state; (2)by the\nthe solicitation ofmemb\napplications for suchpursui\ncontracts; (3) the \ncollection of premiums,NE ST\nmembership fees, \nassessments, or otherCusto\nconsiderations for suchdesign\ncontracts; or (4) anyunder \nother transaction ofUnifo\ninsurance business,to Min\nshall constitutesubjec\nsufficient contactjurisdi\nwith the state for thewith r\nexercise of personalmatter\njurisdiction overcustod\nsuch insurer in any \nproceeding instituted\n\nction over such\n, with respect\nuse of action\ning death, injury,\nperty damage\nnnocent third\nproximately\n by the actions\n member during\nursuit.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 116
+  },
+  "extracted_date": "2025-11-05T02:38:31.382119",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.480600",
+  "summary": "Any of thefor the following acts in thisperson state, effected by mailover s or otherwise, by anywith r such unauthorizedof acti foreign or alien insurer:death, (1) The issuance orproper delivery of contracts ofinnoce insurance to residentsproxim of this state; (2)by the the solicitation ofmemb applications for suchpursui contracts; (3) the collection of premiums,NE ST membership fees, assessments, or otherCusto considerations for suchdesign contracts; or (4) anyunder other transaction ofUnifo insurance business,to Min shall constitutesubjec sufficient contactjurisdi with the state for thewith r exercise of personalmatter jurisdiction overcustod such insurer in any proceeding instituted",
+  "summary_method": "sumy",
+  "summary_char_count": 695,
+  "original_char_count": 842,
+  "compression_ratio": 0.83
+}

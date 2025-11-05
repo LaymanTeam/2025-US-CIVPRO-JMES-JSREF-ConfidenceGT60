@@ -1,0 +1,33 @@
+{
+  "snippet_id": "IN-A-I-7039",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IN",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "Petitions to intervene must be submitted to the administrative law judge at least 3 days before the hearing\n(Burns Ind.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:36.745603",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.710220",
+  "summary": "Petitions to intervene must be submitted to the administrative law judge at least 3 days before the hearing (Burns Ind.",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 119,
+  "compression_ratio": 1.0
+}

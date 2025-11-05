@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-969",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The secretary of\nadministration and\nfinance shall maintain\na schedule of the rates\ndescribed herein for\ndistribution, upon\nrequest, to all clerks\nof courts and all board\nof officers upon whom\nauthority to take real\nestate by eminent\ndomain under this\nchapter on behalf of\nany body politic or\ncorporate that has been\nconferred by law.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:29.775677",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:31.742505",
+  "summary": "The secretary of administration and finance shall maintain a schedule of the rates described herein for distribution, upon request, to all clerks of courts and all board of officers upon whom authority to take real estate by eminent domain under this chapter on behalf of any body politic or corporate that has been conferred by law.",
+  "summary_method": "sumy",
+  "summary_char_count": 333,
+  "original_char_count": 333,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2549",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "If any suchdesign\ndefendant cannot beunder \npersonally servedsubjec\nwith summons injurisdi\nthat county, personalwith r\njurisdiction of thatmatter\ndefendant in such suitcustod\nmay be obtained by \nservice made uponFL ST\nhim or her or any \nemployee or agent of\nthat defendant at any\nplace in Florida and\nby the division, or the\nDepartment of Legal\n\ndians.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:31.295063",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:07.333165",
+  "summary": "If any suchdesign defendant cannot beunder personally servedsubjec with summons injurisdi that county, personalwith r jurisdiction of thatmatter defendant in such suitcustod may be obtained by service made uponFL ST him or her or any employee or agent of that defendant at any place in Florida and by the division, or the Department of Legal",
+  "summary_method": "sumy",
+  "summary_char_count": 341,
+  "original_char_count": 352,
+  "compression_ratio": 0.97
+}

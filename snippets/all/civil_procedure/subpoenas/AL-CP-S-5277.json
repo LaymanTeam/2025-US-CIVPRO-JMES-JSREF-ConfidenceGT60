@@ -1,0 +1,77 @@
+{
+  "snippet_id": "AL-CP-S-5277",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NEW HAMPSHIR\n \nNH ST \u00a7 516:1\nSummons\n \nNH ST \u00a7 516:2 Iss\nSummons by Cler\n \nNH ST \u00a7 516:3 Iss\nSummons by Justi\nor Judges\n \nNH ST \u00a7 516:6 Ne\nto Attend\n \nNH ST \u00a7 516:7 Pe\n \nNH ST \u00a7 516:18\nLimitation\n \nNEW JERSEY\n \nNJ ST 2A:10-5 Ci\ncontempt; punishm\n \nNJ ST 2A:81-15\nDisobedience; pen\n \nNJ ST 2A:81-17\nPrivilege of witnes\nfrom arrest during\nattendance\n \n\nESuch writ may be\nissued by the clerk of\nany court for witnesses\nin any case pending\ntherein.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 83
+  },
+  "extracted_date": "2025-11-05T02:38:34.123094",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 45,
+      "offset_end": 46,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 81,
+      "offset_end": 82,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 128,
+      "offset_end": 129,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 157,
+      "offset_end": 158,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 176,
+      "offset_end": 177,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:41:01.210190",
+  "summary": "ESuch writ may be issued by the clerk of any court for witnesses in any case pending therein.",
+  "summary_method": "sumy",
+  "summary_char_count": 93,
+  "original_char_count": 444,
+  "compression_ratio": 0.21
+}

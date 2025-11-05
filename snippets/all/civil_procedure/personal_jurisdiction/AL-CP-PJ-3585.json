@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-PJ-3585",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 156,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Actions by or agai\nnonresident person\nhaving certain con\nwith this state;\nauthorizing Secret\nof State to receive\nprocess; bond and\nservice of process;\ndefinitions; retroac\napplication\n \nWV ST \u00a7 61-3C-2\nPersonal jurisdicti\n \n\nnstmanner hereinafter\nsprovided, shall be of\ntactsthe same legal force\nand validity as though\narysuch nonresident were\npersonally served\n fees;with a summons and\ncomplaint within this\ntivestate: (1) Transacting\nany business in this\nstate; (2) Contracting\n0to supply services or\nonthings in this state;\n(3) Causing tortious\ninjury by an act or\nomission in this state;\n(4) Causing tortious\ninjury in this state by\nan act or omission\noutside this state if he\nor she regularly does\nor solicits business, or\nengages in any other\npersistent course of\nconduct, or derives\nsubstantial revenue\nfrom goods used or\nconsumed or services\nrendered in this state;\n(5) Causing injury\nin this state to any\nperson by breach of\nwarranty expressly or\nimpliedly made in the\nsale of goods outside\nthis state when he or\nshe might reasonably\nhave expected such\nperson to use, consume\nor be affected by the\ngoods in this state:\nProvided, That he or\nshe also regularly does\nor solicits business, or\nengages in any other\npersistent course of\nconduct, or derives\nsubstantial revenue\nfrom goods used or\nconsumed or services\nrendered in this state;\n(6) Having an interest\nin, using or possessing\nreal property in this\n\nchild may have been\nconceived by that act\nof intercourse; (7)\nThe individual has\ncommitted a tortious\nact by failing to support\na child resident in this\nstate; or (8) There\nis any other basis\nconsistent with the\nconstitutions of this\nstate and the United\nStates for the exercise\nof personal jurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "might",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 283
+  },
+  "extracted_date": "2025-11-05T02:38:31.497189",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 192,
+      "offset_end": 193,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:29.001489",
+  "summary": "Actions by or agai nonresident person having certain con with this state; authorizing Secret of State to receive process; bond and service of process; definitions; retroac application",
+  "summary_method": "sumy",
+  "summary_char_count": 183,
+  "original_char_count": 1718,
+  "compression_ratio": 0.11
+}

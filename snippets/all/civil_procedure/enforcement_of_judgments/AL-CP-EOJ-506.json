@@ -1,0 +1,132 @@
+{
+  "snippet_id": "AL-CP-EOJ-506",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "Personal judgmen\nwhen authorized\n \nIA ST \u00a7 624.23 Li\nof judgments--real\nestate--homestead\nsupport judgments\n \nIA ST \u00a7 624.24 W\njudgment lien atta\n \nIA ST \u00a7 624.24A \nof support judgme\ntitled personal pro\n \nIA ST \u00a7 624.25\nAppellate court\njudgments\n \nIA ST \u00a7 626.1\nEnforcement of\njudgments and ord\n \nIA ST \u00a7 626.2 Wit\nwhat time--to wha\ncounties\n \nIA ST \u00a7 626.3\nLimitation on num\n \nIA ST \u00a7 626.4 Los\nwrit\n \nIA ST \u00a7 626.5\nExpiration of lost \neffect\n \nIA ST \u00a7 626.6 Issu\non Sunday\n \nIA ST \u00a7 626.7 Issu\non demand\n \nIA ST \u00a7 626.8 Rec\nkept\n \nIA ST \u00a7 626.9 Ent\nin foreign county\n \nIA ST \u00a7 626.10\nDuplicate returns a\nrecord, Et seq.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 116
+  },
+  "extracted_date": "2025-11-05T02:38:29.516666",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 41,
+      "offset_end": 42,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 116,
+      "offset_end": 117,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 154,
+      "offset_end": 155,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 211,
+      "offset_end": 212,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 254,
+      "offset_end": 255,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 303,
+      "offset_end": 304,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 350,
+      "offset_end": 351,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 384,
+      "offset_end": 385,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 409,
+      "offset_end": 410,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 452,
+      "offset_end": 453,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 483,
+      "offset_end": 484,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 514,
+      "offset_end": 515,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 539,
+      "offset_end": 540,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 577,
+      "offset_end": 578,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:39:23.244439",
+  "summary": "IA ST \u00a7 626.2 Wit what time--to wha counties",
+  "summary_method": "sumy",
+  "summary_char_count": 44,
+  "original_char_count": 621,
+  "compression_ratio": 0.07
+}

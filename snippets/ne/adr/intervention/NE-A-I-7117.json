@@ -1,0 +1,33 @@
+{
+  "snippet_id": "NE-A-I-7117",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NE",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "Intervention petition must be submitted in writing to the hearing officer or designee, with copies mailed to all parties named in the hearing officer's notice of the hearing, at least 5 days before the hearing\n(R.R.S.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:36.753293",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:24.031993",
+  "summary": "Intervention petition must be submitted in writing to the hearing officer or designee, with copies mailed to all parties named in the hearing officer's notice of the hearing, at least 5 days before the hearing",
+  "summary_method": "sumy",
+  "summary_char_count": 209,
+  "original_char_count": 217,
+  "compression_ratio": 0.96
+}

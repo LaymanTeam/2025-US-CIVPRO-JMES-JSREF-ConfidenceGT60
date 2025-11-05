@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-JOC-1523",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "115\nSupplemental plea\n \n\nr of\ninder\nA party asserting a\nclaim may join as\nme;many claims as the\nparty has against the\nopposing party; KS\nnderST 61-2912 adopts\nentby reference KS ST\n60-218(a) and permits\njoinder of claims in\nlimited actions\nnce \nns ofKS ST 60-218\n 60 \nA party asserting a\nclaim may join as many\nclaims as the party has\n oragainst the opposing\nparty\n \nKY ST RCP Rule\n18.01\n \nA petitioner may\nallege two or more\n2causes of action in\n ofthe alternative, even\nif the legal or factual\nbases of the claims\n5are inconsistent or\ndingsmutually exclusive\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 100
+  },
+  "extracted_date": "2025-11-05T02:38:30.453031",
+  "citations": [
+    {
+      "text": "Rule\n18",
+      "type": "court_rule",
+      "offset_start": 377,
+      "offset_end": 384,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:35.192248",
+  "summary": "A petitioner may allege two or more 2causes of action in ofthe alternative, even if the legal or factual bases of the claims 5are inconsistent or dingsmutually exclusive",
+  "summary_method": "sumy",
+  "summary_char_count": 169,
+  "original_char_count": 572,
+  "compression_ratio": 0.3
+}

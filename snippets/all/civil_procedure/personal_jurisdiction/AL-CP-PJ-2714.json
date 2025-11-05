@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-2714",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "In addition to othersecuri\ngrounds for jurisdictioncovere\nprovided by the law ofwho m\nthis state, a court of thisfiling \nstate having jurisdictionunder \nof the subject mattershall f\nshall have jurisdictionexecu\nover a person servedthe fo\nin an action broughtby adm\nby the receiver of aregula\ndomestic insurer or anirrevo\nalien insurer domiciledappoin\nin this state: (a) Ifexecu\nthe person servedhis su\nis obligated to theto be h\ninsurer in any wayreceiv\nas an incident to anyany la\nagency or brokerageany no\narrangement that mayaction\nexist or has existedagains\nbetween the insurersucces\nand the agent oradmin\nbroker, in any actionunder \non or incident to theunder \nobligation; (b) If theunder \nperson served is athe co\nreinsurer who hasfiled, \nat any time issued aforce \ncontract of reinsuranceif serv\nto an insurer againston the\nwhich a rehabilitationthe co\nor liquidation orderwho h\nis in effect when thein con\naction is commenced,previo\nor is an agent orneed n\nbroker of or for theServic\nreinsurer, in any actionby lea\n\nr-Dealers.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 164
+  },
+  "extracted_date": "2025-11-05T02:38:31.323512",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:11.452148",
+  "summary": "In addition to othersecuri grounds for jurisdictioncovere provided by the law ofwho m this state, a court of thisfiling state having jurisdictionunder of the subject mattershall f shall have jurisdictionexecu over a person servedthe fo in an action broughtby adm by the receiver of aregula domestic insurer or anirrevo alien insurer domiciledappoin in this state: (a) Ifexecu the person servedhis su is obligated to theto be h insurer in any wayreceiv as an incident to anyany la agency or brokerageany no arrangement that mayaction exist or has existedagains between the insurersucces and the agent oradmin broker, in any actionunder on or incident to theunder obligation; (b) If theunder person served is athe co reinsurer who hasfiled, at any time issued aforce contract of reinsuranceif serv to an insurer againston the which a rehabilitationthe co or liquidation orderwho h is in effect when thein con action is commenced,previo or is an agent orneed n broker of or for theServic reinsurer, in any actionby lea",
+  "summary_method": "sumy",
+  "summary_char_count": 1015,
+  "original_char_count": 1034,
+  "compression_ratio": 0.98
+}

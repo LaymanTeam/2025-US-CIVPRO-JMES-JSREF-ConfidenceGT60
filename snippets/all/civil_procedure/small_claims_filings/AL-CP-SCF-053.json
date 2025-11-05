@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-SCF-053",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "INDIANA\n \nIN ST 33-37-4-6 S\nclaims fees; excep\n \nIN ST SM CL Rul\n2 Commencement\nAction\n \nIN ST SM CL Rul\nResponsive pleadi\n \nIN ST SM CL Rul\nCounterclaims\n \n\nFiling fee is $35, plus\n$10 for each named\nmalldefendant that is not\ntionsgarnishee defendant; if\nmore than 3 garnishee\nedefendants, $10 fee\n offor each garnishee in\nexcess of 3\n \ne 4IN ST 33-37-4-6\nngs \ne 5\n\nIL R S CT Rule 282\n \nAn action under\nthese rules shall be\ncommenced by the\nfiling of an unverified\nnotice of claim in a\ncourt of competent\njurisdiction and\nby payment of the\nprescribed filing fee\nor filing an order\nwaiving the filing fee.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 111
+  },
+  "extracted_date": "2025-11-05T02:38:29.025609",
+  "citations": [
+    {
+      "text": "Rule 282",
+      "type": "court_rule",
+      "offset_start": 377,
+      "offset_end": 385,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:10.390346",
+  "summary": "IN ST SM CL Rul Responsive pleadi",
+  "summary_method": "sumy",
+  "summary_char_count": 33,
+  "original_char_count": 605,
+  "compression_ratio": 0.05
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "VT-CA-CAA-8063",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "VT",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "At least 50% of the residual funds shall be disbursed to Vermont Legal Aid to support direct delivery of legal services to indigent persons (V.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:37.583410",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:40.152084",
+  "summary": "At least 50% of the residual funds shall be disbursed to Vermont Legal Aid to support direct delivery of legal services to indigent persons (V.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 149,
+  "original_char_count": 149,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-SCF-005",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "plaintiff waives the right to re\n no right to a jury trial in a sma\nermination may be limited onl\n should hear the appeal de novo\nhe small claims court.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "should"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:29.009577",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:10.162544",
+  "summary": "plaintiff waives the right to re no right to a jury trial in a sma ermination may be limited onl should hear the appeal de novo he small claims court.",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 152,
+  "compression_ratio": 0.99
+}

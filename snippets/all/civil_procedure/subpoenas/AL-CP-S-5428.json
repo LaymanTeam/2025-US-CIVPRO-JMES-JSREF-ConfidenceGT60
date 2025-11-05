@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-S-5428",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 78,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "T. 12 \u00a7 394\ne to obey\nena without\nate excuse may\nmed contempt of\n T. 12 \u00a7 2004.1\nedience to a\nena or a refusal\nworn or answer\nitness may be\ned as contempt\nourt before whom\ntion is pending or\n judge or justice\ng the subpoena.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:34.145558",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 72,
+      "offset_end": 73,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:04.025246",
+  "summary": "edience to a ena or a refusal worn or answer itness may be ed as contempt ourt before whom tion is pending or judge or justice g the subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 142,
+  "original_char_count": 224,
+  "compression_ratio": 0.63
+}

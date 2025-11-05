@@ -1,0 +1,36 @@
+{
+  "snippet_id": "WI-SOP-RFD-10172",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WI",
+  "domain": "Service of Process",
+  "subdomain": "Release Following Dismissal/Failure to Serve Complaint",
+  "text": "Lis pendens shall be void, and upon motion and proof the court may order it discharged if the party who presents for filing or recording the lis pendens fails for 1 year after the filing or recording thereof to serve and file proof of service of the summons or the counterclaim or cross-complaint on one or more of the adverse parties\nWis. Stat.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:40.122202",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:16.562019",
+  "summary": "Lis pendens shall be void, and upon motion and proof the court may order it discharged if the party who presents for filing or recording the lis pendens fails for 1 year after the filing or recording thereof to serve and file proof of service of the summons or the counterclaim or cross-complaint on one or more of the adverse parties Wis. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 345,
+  "original_char_count": 345,
+  "compression_ratio": 1.0
+}

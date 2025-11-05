@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1265",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "eriod described\nision (C)(1)(c)\nhis section shall\nonly if the party\nm the money\ne paid made a\nable attempt to\nine if the party\ned to pay had\nnce coverage for\nty for the tortious\nct and gave to\nrty required\n and to any\nied insurer, as\n simultaneously\ncticable, written\n in person or\ntified mail that\nuse of action\ncrued.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:29.812137",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.035840",
+  "summary": "eriod described ision (C)(1)(c) his section shall only if the party m the money e paid made a able attempt to ine if the party ed to pay had nce coverage for ty for the tortious ct and gave to rty required and to any ied insurer, as simultaneously cticable, written in person or tified mail that use of action crued.",
+  "summary_method": "sumy",
+  "summary_char_count": 316,
+  "original_char_count": 319,
+  "compression_ratio": 0.99
+}

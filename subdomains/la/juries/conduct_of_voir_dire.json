@@ -1,0 +1,13 @@
+{
+  "state": "LA",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/la/juries/conduct_of_voir_dire/LA-J-COV-8610.json"
+    }
+  ]
+}

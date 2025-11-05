@@ -1,0 +1,56 @@
+{
+  "snippet_id": "AL-CP-S-5485",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 84,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "court \nRI ST \u00a7 9-17-2\n \nEvery subpoena shall\nbybe issued by clerk\nof court or notary\npublic or other officer\nrviceauthorized by statute,\nstate name of court,\ntitle of action, and\ncivil action number,\nencommand person\nto attend and give\ntestimony or produce\nand permit inspection\nand copying, and set\nforth provisions in (c)\nnceand (d) of rule; details\non service and proof of\nnderservice\n \niredRI R RCP Rule 45\n \n\nEvery witness who\nshall be duly served\nwith a subpoena in\nbehalf of any party to\na suit or proceeding,\ncivil or criminal, and\nshall have his or her\nlawful fees tendered\nto him or her for his or\nher travel from his or\nher place of abode to\nthe place at which he or\nshe shall be summoned\nto attend, and for one\nday's attendance, shall\nbe obliged to attend\naccordingly.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 142
+  },
+  "extracted_date": "2025-11-05T02:38:34.152806",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 403,
+      "offset_end": 410,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:04.940138",
+  "summary": "Every subpoena shall bybe issued by clerk of court or notary public or other officer rviceauthorized by statute, state name of court, title of action, and civil action number, encommand person to attend and give testimony or produce and permit inspection and copying, and set forth provisions in (c) nceand (d) of rule; details on service and proof of nderservice",
+  "summary_method": "sumy",
+  "summary_char_count": 363,
+  "original_char_count": 780,
+  "compression_ratio": 0.47
+}

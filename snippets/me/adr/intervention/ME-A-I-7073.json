@@ -1,0 +1,33 @@
+{
+  "snippet_id": "ME-A-I-7073",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ME",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "An interested or affected party shall be permitted intervention where a timely application demonstrates that the party is sufficiently impacted/interested in the matter \n(5 M.R.S.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:36.749082",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.988939",
+  "summary": "An interested or affected party shall be permitted intervention where a timely application demonstrates that the party is sufficiently impacted/interested in the matter",
+  "summary_method": "sumy",
+  "summary_char_count": 168,
+  "original_char_count": 179,
+  "compression_ratio": 0.94
+}

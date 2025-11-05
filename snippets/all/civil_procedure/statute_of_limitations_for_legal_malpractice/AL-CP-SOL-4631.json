@@ -1,0 +1,72 @@
+{
+  "snippet_id": "AL-CP-SOL-4631",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "veterinarians\n \nNV ST 11.250\nDisabilities pr\nrunning of sta\n \nNV ST 11.280\ndisability prev\nrunning of sta\n \nNV ST 11.300\nfrom State sus\nrunning of sta\n \nNV ST 11.330\nby enemy alie\nsuspends limi\n \nNV ST 11.350\nstayed by inju\n \nNV ST 11.370\nCoexisting dis\nmust be remo\n \nNEW HAMP\n \nNH ST \u00a7 508:\nDisabilities\n \nNH ST \u00a7 508:\nPersonal Acti\n \nNH ST \u00a7 508:\nDisabilities\n \nNH ST \u00a7 508:\nDefendant's A\n \nNH ST \u00a7 508:\nProfessional\nMalpractice; E\n \nNEW JERSEY\n \nNJ ST 2A:14-\n\neventing\ntute\n Legal\nents\ntute\n Absence\npends\ntute\n Action\nn; war\ntation\n Action\nnction\nabilities\nved\nSHIRENone\n \n3\n4\nons\n8\n9\nbsence\n13\nvidence\nAffidavit of a\nlicensed pers\n1 6 yearsexpertise in g\n\nbe brought w\nyears after p\nis damaged \n2 years after\ndiscovers or\nshould have\nfacts suppor\nof action, w\noccurs first.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "should"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 141
+  },
+  "extracted_date": "2025-11-05T02:38:33.858630",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 286,
+      "offset_end": 287,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 314,
+      "offset_end": 315,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 343,
+      "offset_end": 344,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 371,
+      "offset_end": 372,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 400,
+      "offset_end": 401,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:49.140462",
+  "summary": "3 4 ons 8 9 bsence 13 vidence Affidavit of a licensed pers 1 6 yearsexpertise in g",
+  "summary_method": "sumy",
+  "summary_char_count": 82,
+  "original_char_count": 779,
+  "compression_ratio": 0.11
+}

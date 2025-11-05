@@ -1,0 +1,33 @@
+{
+  "snippet_id": "TN-JI-QOW-9343",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "P. 43A.01)\nWhen the court deems it helpful, jurors may be provided with notebooks to use in collecting and organizing appropriate materials (Tenn. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:39.191290",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:52.840434",
+  "summary": "When the court deems it helpful, jurors may be provided with notebooks to use in collecting and organizing appropriate materials (Tenn. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 143,
+  "original_char_count": 154,
+  "compression_ratio": 0.93
+}

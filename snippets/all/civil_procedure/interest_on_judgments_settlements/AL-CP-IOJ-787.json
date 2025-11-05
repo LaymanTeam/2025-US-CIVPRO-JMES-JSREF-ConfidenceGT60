@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-787",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The\nlegal rate of interest\nas announced by the\ntreasurer on July 1 of\neach year shall operate\nas the rate applying\nfor the succeeding\ntwelve (12) months to\nall judgments declared\nduring such succeeding\ntwelve (12) month\nperiod.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:29.755148",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.968571",
+  "summary": "The legal rate of interest as announced by the treasurer on July 1 of each year shall operate as the rate applying for the succeeding twelve (12) months to all judgments declared during such succeeding twelve (12) month period.",
+  "summary_method": "sumy",
+  "summary_char_count": 227,
+  "original_char_count": 227,
+  "compression_ratio": 1.0
+}

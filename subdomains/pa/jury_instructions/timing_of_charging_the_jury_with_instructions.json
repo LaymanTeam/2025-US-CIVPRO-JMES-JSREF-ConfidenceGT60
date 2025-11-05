@@ -1,0 +1,16 @@
+{
+  "state": "PA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/pa/jury_instructions/timing_of_charging_the_jury_with_instructions/PA-JI-TOC-9312.json"
+    },
+    {
+      "$ref": "../../snippets/pa/jury_instructions/timing_of_charging_the_jury_with_instructions/PA-JI-TOC-9314.json"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-DAC-PSI-5903",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Debtor and Creditor Relations/18 - Perfecting Security Interests.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Debtor and Creditor Relations",
+  "subdomain": "Perfecting Security Interests",
+  "text": "CH 810 \u00a7\n2(b)\ntion may be by\nsion for tangible\nable documents,",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:35.199843",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:12.844299",
+  "summary": "2(b) tion may be by sion for tangible able documents,",
+  "summary_method": "sumy",
+  "summary_char_count": 53,
+  "original_char_count": 62,
+  "compression_ratio": 0.85
+}

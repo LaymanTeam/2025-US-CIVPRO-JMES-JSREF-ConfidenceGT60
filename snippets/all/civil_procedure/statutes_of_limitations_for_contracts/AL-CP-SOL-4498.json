@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-SOL-4498",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "MO ST 516.120 W\nActions Within Fiv\nYears\n \nMO ST 516.130 W\nActions Within Th\nYears\n \nMO ST 516.140 W\nactions within two\nyears\n \nMO ST 516.350\nJudgments Presum\nto be Paid, when\u2014\nPresumption, How\nRebutted\u2014Inclusi\nthe Automated Ch\nSupport System\u2014\nJudgment for Unp\nRent, Revived by\nPublication\n \nMO ST 400.2\u2013725\nStatute of Limitati\nin Contracts for Sa\n \nMO ST 400.2a\u201350\nStatute of Limitati\n(Leases)\n \nMO ST 400.3\u2013\n118 Statute of\nLimitations (Nego\nInstruments)\n \nMO ST 400.4\u2013111\nStatute of Limitati\n(Bank Deposits an\nCollections)\n \nMO ST 400.5\u2013115\nStatute of Limitati\n(Letters of Credit)\n \n\nhat\ne\nhat\nree\nhat\ned\non in\nild\naid\nons\nle\n6\nons\ntiable\nons\nd\nons\n\n2)Note payable onby rea\ndemand: an action tononpa\nenforce the obligationminim\nof a party to payoverti\nthe note must beand fo\ncommenced withinof any\n10 years after theand by\ndemand.",
+  "confidence_scores": {
+    "actionable": 0.69,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 141
+  },
+  "extracted_date": "2025-11-05T02:38:33.618859",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:46.011490",
+  "summary": "2)Note payable onby rea demand: an action tononpa enforce the obligationminim of a party to payoverti the note must beand fo commenced withinof any 10 years after theand by demand.",
+  "summary_method": "sumy",
+  "summary_char_count": 180,
+  "original_char_count": 832,
+  "compression_ratio": 0.22
+}

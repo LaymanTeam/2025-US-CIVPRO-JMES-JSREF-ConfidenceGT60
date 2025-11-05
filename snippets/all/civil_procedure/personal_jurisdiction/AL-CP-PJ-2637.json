@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-PJ-2637",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "IL ST CH 725 \u00a7\n5/112A-9\n \nIL ST CH 750 \u00a7 60/208\n \n(a) In a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage,\na tribunal of this State\nmay exercise personal\njurisdiction over a\nnonresident individual\nor the individual's\nguardian or conservator\nif: (1) the individual\nis personally served\nwith notice within\nthis State; (2) the\nindividual submits\nto the jurisdiction of\nthis State by consent,\nby entering a general\nappearance, or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\npersonal jurisdiction;\n(3) the individual\nresided with the child\nin this State; (4) the\n\nmust file with thedesign\nDepartment at theunder \ntime of registration ansubjec\nirrevocable consentjurisdi\nto service of processwith r\nauthorizing thematter\nDepartment and anycustod\nof its successors to \nbe served any notice,IL ST\nprocess, or pleading \nin any action or\nproceeding against the\norganization arising\nout of or in connection\nwith any violation of\nthis Act.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 158
+  },
+  "extracted_date": "2025-11-05T02:38:31.310404",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 39,
+      "offset_end": 40,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:08.969429",
+  "summary": "must file with thedesign Department at theunder time of registration ansubjec irrevocable consentjurisdi to service of processwith r authorizing thematter Department and anycustod of its successors to be served any notice,IL ST process, or pleading in any action or proceeding against the organization arising out of or in connection with any violation of this Act.",
+  "summary_method": "sumy",
+  "summary_char_count": 365,
+  "original_char_count": 989,
+  "compression_ratio": 0.37
+}

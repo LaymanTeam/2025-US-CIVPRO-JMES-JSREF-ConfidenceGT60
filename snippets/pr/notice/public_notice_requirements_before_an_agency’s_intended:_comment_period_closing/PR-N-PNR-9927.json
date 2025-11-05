@@ -1,0 +1,40 @@
+{
+  "snippet_id": "PR-N-PNR-9927",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "PR",
+  "domain": "Notice",
+  "subdomain": "Public Notice Requirements before an agency\u2019s intended: Comment Period Closing",
+  "text": "\u00a7 2122)Notice must include days and hours that comments can be submitted (3 L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "can"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:39.800025",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:36.426703",
+  "summary": "\u00a7 2122)Notice must include days and hours that comments can be submitted (3 L.P.R.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 84,
+  "original_char_count": 84,
+  "compression_ratio": 1.0
+}

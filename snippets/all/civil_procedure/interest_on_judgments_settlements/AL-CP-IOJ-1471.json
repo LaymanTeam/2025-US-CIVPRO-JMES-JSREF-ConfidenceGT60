@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1471",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 117,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(c)(1) This section\nshall not apply in any\njudgment of any court\nwith respect to any\ninternal revenue tax\ncase.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:29.840774",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:45.695101",
+  "summary": "(c)(1) This section shall not apply in any judgment of any court with respect to any internal revenue tax case.",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 111,
+  "compression_ratio": 1.0
+}

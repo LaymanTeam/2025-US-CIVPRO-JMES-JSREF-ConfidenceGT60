@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3049",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Obtaining\na certificate of\nregistration shall\nconstitute sufficient\ncontact with this state\nfor the exercise of\npersonal jurisdiction\nover such applicant\nin any action arising\nout of the applicant's\nactivity in this state.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:31.388496",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:18.297334",
+  "summary": "Obtaining a certificate of registration shall constitute sufficient contact with this state for the exercise of personal jurisdiction over such applicant in any action arising out of the applicant's activity in this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 222,
+  "original_char_count": 222,
+  "compression_ratio": 1.0
+}

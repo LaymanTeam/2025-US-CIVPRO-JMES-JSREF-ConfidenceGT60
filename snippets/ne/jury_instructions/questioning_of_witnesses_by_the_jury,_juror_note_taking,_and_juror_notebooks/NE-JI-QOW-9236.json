@@ -1,0 +1,32 @@
+{
+  "snippet_id": "NE-JI-QOW-9236",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NE",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "Jurors shall be permitted, but not required, to take notes, which may be used during deliberations (R.R.S.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:39.180513",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:49.078923",
+  "summary": "Jurors shall be permitted, but not required, to take notes, which may be used during deliberations (R.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 106,
+  "compression_ratio": 1.0
+}

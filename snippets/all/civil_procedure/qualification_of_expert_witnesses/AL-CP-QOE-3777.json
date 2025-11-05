@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-QOE-3777",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "Yes, for at least three\nof the last five years\nimmediately preceding\nthe time the expert\nprovides his or her\nopinion; however, the\nexpert may qualify\nunder another provision\nof the statute\n \nSC ST \u00a7 15-36-100\n \nNone\n \nYes, active practice for\none year immediately\npreceding the alleged\noccurrence; court may\nwaive this requirement\nif no other appropriate\nwitness is available\n \nTN ST \u00a7 29-26-115\n \nSuits against physicians\n- expert testifying on\nthe standard of care:\nyes, but the court\nmay depart from this\n\nNoneNone\n  \nNoneNone\n  \nNoneNone\n  \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 87
+  },
+  "extracted_date": "2025-11-05T02:38:32.711422",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 197,
+      "offset_end": 198,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 384,
+      "offset_end": 385,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:31.970195",
+  "summary": "Yes, active practice for one year immediately preceding the alleged occurrence; court may waive this requirement if no other appropriate witness is available",
+  "summary_method": "sumy",
+  "summary_char_count": 157,
+  "original_char_count": 553,
+  "compression_ratio": 0.28
+}

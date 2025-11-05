@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-CP-SCF-087",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "NORTH DAKOTA\n \nND ST 27-01-07 C\naction fees--Waive\n \nND ST 27-05.2-03\nFees to be charged\n\nmallcourtroom and related\nedjudicial facilities\n \nNC ST \u00a7 7A-305\ns \nhanic\nstrate\ned or\n and\nnt\nime\nis set\nsmall\norm\nting\nt to\nnt,\n$10 to file small claims\naction in district court\nivil \nrND ST 27-05.2-03\n \nIf a case is dismissed\n byunder this section,\n\nmagistrate, clerk issues\nmagistrate summons,\nwhich commences\naction\n \nNC ST \u00a7 7A-213\n \nForm of complaint\n \nNC ST \u00a7 7A-216\n \nActions in the small\nclaims court are\ncommenced whenever\nany person executes\nand files with the court\na claim affidavit, and\ncauses the affidavit to\nbe served by a person\n\nNo formal pleadingsNone\nother than the claim \naffidavit and order for\nappearance shall be\nrequired; defendant\nmay file an answer, and\nfile a claim affidavit\nsetting forth any new",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 139
+  },
+  "extracted_date": "2025-11-05T02:38:29.048676",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 146,
+      "offset_end": 147,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 419,
+      "offset_end": 420,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 456,
+      "offset_end": 457,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:11.999921",
+  "summary": "s hanic strate ed or and nt ime is set small orm ting t to nt, $10 to file small claims action in district court ivil rND ST 27-05.2-03",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 817,
+  "compression_ratio": 0.17
+}

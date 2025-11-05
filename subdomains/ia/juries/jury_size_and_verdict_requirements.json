@@ -1,0 +1,16 @@
+{
+  "state": "IA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ia/juries/jury_size_and_verdict_requirements/IA-J-JS&-8578.json"
+    },
+    {
+      "$ref": "../../snippets/ia/juries/jury_size_and_verdict_requirements/IA-J-JS&-8579.json"
+    }
+  ]
+}

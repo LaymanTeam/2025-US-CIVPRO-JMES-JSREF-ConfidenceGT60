@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1382",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 104,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "This section shall\napply retroactively\nto the day the loss or\ndamage occurred in\nany pending action for\ninverse condemnation.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:29.828034",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:43.293194",
+  "summary": "This section shall apply retroactively to the day the loss or damage occurred in any pending action for inverse condemnation.",
+  "summary_method": "sumy",
+  "summary_char_count": 125,
+  "original_char_count": 125,
+  "compression_ratio": 1.0
+}

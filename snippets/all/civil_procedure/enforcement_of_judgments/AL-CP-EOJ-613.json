@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-EOJ-613",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "WA ST 6.01.030\nDirection of writ w\nsheriff a party\n \nWA ST 6.01.040\nExecution against\nseveral persons--\nContribution--\nRepayment\n \nWA ST 6.01.050\nWrit of attachmen\nor execution again\ndebtor in bankrupt\n \nWA ST 6.01.060\nDefinitions\n \nWA ST 6.17.010\nApplication of cha\nto district courts\n \nWA ST 6.17.020\nExecution authoriz\nwithin ten years--\nExceptions--Fee--\nRecoverable cost\n \nWA ST 6.17.030\nExecution in name\nassignee or person\nrepresentative\n \nWA ST 6.17.040 S\nof execution--Bon\nTime periods\n \nWA ST 6.17.050 S\nof execution--Judg\nagainst surety on b\nif not paid\n \nWA ST 6.17.060 K\nof execution\n \nWA ST 6.17.070\nExecution in partic\ncases\n \nWA ST 6.17.080\nEnforcement of\njudgment against l\ngovernmental enti\n \n\nentered on the date of\nhenthe entry in the docket\nof that department\n \nWA ST 6.01.020\n \nt\nst\ncy\npter\ned\n of\nal\ntay\nd--\ntay\nment\nond\ninds\nular\nocal\nty\n\nwhom it is given or\nthe person or officer\nwho is required by\nthe judgment or by\nlaw to obey the same,\nand a writ may be\nissued commanding\nthe person or officer\nto obey or enforce the\njudgment; refusal to\ndo so may be punished\nby the court as for\ncontempt\n \nWA ST 6.17.070",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 196
+  },
+  "extracted_date": "2025-11-05T02:38:29.554453",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:23.522146",
+  "summary": "Execution authoriz within ten years-- Exceptions--Fee-- Recoverable cost",
+  "summary_method": "sumy",
+  "summary_char_count": 72,
+  "original_char_count": 1134,
+  "compression_ratio": 0.06
+}

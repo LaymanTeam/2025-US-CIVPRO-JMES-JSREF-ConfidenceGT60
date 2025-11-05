@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1284",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 91,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "A\nseparate computation\nusing the interest rate in\neffect for judgments as\nprovided by subsection\nI of this section shall\nbe made for each\ncalendar year, or part of\na calendar year, during\n\nwas filed or until the\ndate judgment is filed,\nwhichever first occurs.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:29.815280",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:37.087090",
+  "summary": "separate computation using the interest rate in effect for judgments as provided by subsection I of this section shall be made for each calendar year, or part of a calendar year, during",
+  "summary_method": "sumy",
+  "summary_char_count": 185,
+  "original_char_count": 259,
+  "compression_ratio": 0.71
+}

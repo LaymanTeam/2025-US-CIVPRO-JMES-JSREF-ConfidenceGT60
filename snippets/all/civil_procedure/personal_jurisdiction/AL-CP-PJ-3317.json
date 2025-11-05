@@ -1,0 +1,98 @@
+{
+  "snippet_id": "AL-CP-PJ-3317",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 123,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "OREGON\n \nOR ST \u00a7 109.727\nAppearance and li\nimmunity\n \nOR ST \u00a7 109.741\nInitial child custod\njurisdiction\n \nOR ST \u00a7 110.518 \nfor jurisdiction ov\nnonresident\n \nOR ST \u00a7 110.520\nDuration of person\njurisdiction\n \nOR ST \u00a7 110.579\nLimited immunity\npetitioner\n \nOR ST \u00a7 125.215\nAcceptance of\nappointment as\nfiduciary; notice\nof proceedings to\nfiduciary\n \nOR ST \u00a7 126.809\nApplicability of O\n126.805 to 126.88\njurisdiction over\ncustodian\n \nOR ST \u00a7 130.355\nPetition to comme\nproceeding to\n\nA court of this state\nhaving jurisdiction\nof the subject matter\nmitedhas jurisdiction over\na party served in an\naction pursuant to\nRule 7 under any\nyof the following\ncircumstances: A\nLocal presence or\nBasesstatus.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 111
+  },
+  "extracted_date": "2025-11-05T02:38:31.438128",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 60,
+      "offset_end": 61,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 112,
+      "offset_end": 113,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 163,
+      "offset_end": 164,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 213,
+      "offset_end": 214,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 259,
+      "offset_end": 260,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 352,
+      "offset_end": 353,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 435,
+      "offset_end": 436,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 609,
+      "offset_end": 615,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:24.262658",
+  "summary": "A court of this state having jurisdiction of the subject matter mitedhas jurisdiction over a party served in an action pursuant to Rule 7 under any yof the following circumstances: A Local presence or Basesstatus.",
+  "summary_method": "sumy",
+  "summary_char_count": 213,
+  "original_char_count": 691,
+  "compression_ratio": 0.31
+}

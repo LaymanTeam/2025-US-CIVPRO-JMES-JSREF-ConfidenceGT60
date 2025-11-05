@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-JOC-1529",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "However, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nNV ST RCP RULE 18\n \nNone\n \n\n  \nNoneJoinde\n courts\npertain\nexerci\nof em\n \nNE ST\n \nNoneAction\n the he\nwith t\naction\nbroug\nby his\nrepres\narose \nwrong\n \nNV ST\n \nNoneNone\n  \n\nr in appellate\n of certain claims\ning to the\nse of the power\ninent domain\n \u00a7 76-721\ns brought by\nirs of a decedent\nhe cause of\n of that decedent\nht or maintained\n personal\nentatives which\nout of the same\nful act or neglect\n 41.085",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 94
+  },
+  "extracted_date": "2025-11-05T02:38:30.455954",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 369,
+      "offset_end": 370,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:35.386589",
+  "summary": "However, the court may grant relief in that action only in accordance with the relative substantive rights of the parties",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 524,
+  "compression_ratio": 0.23
+}

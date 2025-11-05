@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4819",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The\n upon proof\n service of the\nena or order, may\n warrant to the\n of the county\nch the witness\nson may be\nd and the sheriff\nupon payment\ns as provided\nSection 26744.5\n Government\n arrest the witness\nson and bring\nr her before the\n Before issuing\nant for a failure\near pursuant to a\nena pursuant to\nction, the court\nssue a \"failure\near\" notice\ning the person\nt to the subpoena\nfailure to appear\nonse to the\n may result in the\nce of a warrant.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 86
+  },
+  "extracted_date": "2025-11-05T02:38:34.052456",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.556859",
+  "summary": "The upon proof service of the ena or order, may warrant to the of the county ch the witness son may be d and the sheriff upon payment s as provided Section 26744.5 Government arrest the witness son and bring r her before the Before issuing ant for a failure ear pursuant to a ena pursuant to ction, the court ssue a \"failure ear\" notice ing the person t to the subpoena failure to appear onse to the may result in the ce of a warrant.",
+  "summary_method": "sumy",
+  "summary_char_count": 434,
+  "original_char_count": 442,
+  "compression_ratio": 0.98
+}

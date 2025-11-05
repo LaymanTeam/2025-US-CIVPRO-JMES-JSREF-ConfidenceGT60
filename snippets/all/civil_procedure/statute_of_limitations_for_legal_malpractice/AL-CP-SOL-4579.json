@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4579",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "-581\nst\n negligence\nct in\nof and\nd delivery\n title\nr opinion\nmenced\nears from\nvery of\ne injury\nhould have\nered except\nowed more\nrs from date\n-584b\no recoverNone\nsed by an \nompanied\nr resulting\nom the act\ndant shall\nfter the\nf 3 years\nruing of the\nh action.\u201d",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:33.845836",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:47.941976",
+  "summary": "-581 st negligence ct in of and d delivery title r opinion menced ears from very of e injury hould have ered except owed more rs from date -584b o recoverNone sed by an ompanied r resulting om the act dant shall fter the f 3 years ruing of the h action.\u201d",
+  "summary_method": "sumy",
+  "summary_char_count": 254,
+  "original_char_count": 257,
+  "compression_ratio": 0.99
+}

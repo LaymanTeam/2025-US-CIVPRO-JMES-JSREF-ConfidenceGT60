@@ -1,0 +1,33 @@
+{
+  "snippet_id": "GA-JI-WII-9093",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "GA",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "Upon motion by a party, request by the jury, or sua sponte, a judge is authorized to reduce the charge to the jury to writing and send it out with the jury during deliberation (O.C.G.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "judge",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:39.166769",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.343475",
+  "summary": "Upon motion by a party, request by the jury, or sua sponte, a judge is authorized to reduce the charge to the jury to writing and send it out with the jury during deliberation (O.C.G.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 185,
+  "original_char_count": 185,
+  "compression_ratio": 1.0
+}

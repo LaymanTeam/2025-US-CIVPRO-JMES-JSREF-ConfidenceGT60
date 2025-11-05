@@ -1,0 +1,15 @@
+{
+  "state": "ND",
+  "domain": "ADR",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nd/adr/alternative_dispute_resolution.json"
+    },
+    {
+      "$ref": "../../subdomains/nd/adr/intervention.json"
+    }
+  ]
+}

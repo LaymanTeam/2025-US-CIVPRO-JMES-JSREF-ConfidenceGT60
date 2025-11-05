@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5583",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 97,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "(2) A subpoena may\nissue from the court\nin any county.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:34.169409",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.988176",
+  "summary": "(2) A subpoena may issue from the court in any county.",
+  "summary_method": "sumy",
+  "summary_char_count": 54,
+  "original_char_count": 54,
+  "compression_ratio": 1.0
+}

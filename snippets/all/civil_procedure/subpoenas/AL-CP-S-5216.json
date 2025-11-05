@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5216",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MT ST 26-2-102\n \nIf a witness is\nconcealed in a building\nor vessel so as to\nprevent the service of\na subpoena upon him,\nany court or judge or\nany officer issuing a\nsubpoena may, upon\nproof by affidavit of\nthe concealment and\nof the materiality of\nthe witness, make an\norder that the sheriff\n\nenable the demanding\nparty to contest the\nclaim.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:34.113952",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.988307",
+  "summary": "If a witness is concealed in a building or vessel so as to prevent the service of a subpoena upon him, any court or judge or any officer issuing a subpoena may, upon proof by affidavit of the concealment and of the materiality of the witness, make an order that the sheriff",
+  "summary_method": "sumy",
+  "summary_char_count": 273,
+  "original_char_count": 340,
+  "compression_ratio": 0.8
+}

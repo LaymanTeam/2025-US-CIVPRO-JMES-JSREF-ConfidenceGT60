@@ -1,0 +1,38 @@
+{
+  "snippet_id": "CO-V-GFC-10206",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CO",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court may change the place of trial when the convenience of witnesses and the ends of justice would be promoted by the change or when all parties agree;\nIf either party fears that he will not receive a fair trial because the adverse party has an undue influence over the minds of the inhabitants, or that they are prejudiced against him so that he cannot expect a fair trial, he may file a motion for a change of venue\n(C.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would",
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:40.242578",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.571662",
+  "summary": "The court may change the place of trial when the convenience of witnesses and the ends of justice would be promoted by the change or when all parties agree; If either party fears that he will not receive a fair trial because the adverse party has an undue influence over the minds of the inhabitants, or that they are prejudiced against him so that he cannot expect a fair trial, he may file a motion for a change of venue",
+  "summary_method": "sumy",
+  "summary_char_count": 422,
+  "original_char_count": 432,
+  "compression_ratio": 0.98
+}

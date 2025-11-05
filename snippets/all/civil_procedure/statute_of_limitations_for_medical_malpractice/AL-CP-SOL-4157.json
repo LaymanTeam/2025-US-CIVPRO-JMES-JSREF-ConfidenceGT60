@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-SOL-4157",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "NORTH DAK\n \nND ST 28-01\nActions havin\nyear limitation\n \nND ST 28-01\nLimitations on\nfor relief fraud\nconcealed\n \nND ST 28-01\nDisabilities ex\nlimitations on\ngenerally--Ex\n \nND ST 28-01\nLimitation in \nwar\n \nND ST 28-01\nLimitation wh\ncommenceme\naction stayed\n \nND ST 28-01\nLimitation for\ncoexisting dis\n \nND ST 28-01\nAbsence from\nlimitations--E\n \nND ST 32-42\nAlternative di\nresolution\n \nOHIO\n \n\n120 days in o\ncomply with \nrequirements\nmay grant m\nupon good ca\ndeterminatio\n \nNC ST RCP \nRule 9\n \nOTAMalpractice a\nagainst health\n-18provider may\ng two-initiated unti\nsand health ca\nmake a good\n-24effort to reso\n claimsor at least pa\nulentlymalpractice c\nthrough alter\ndispute resol\n-25Pleadings for\ntendclaimant and\n actionscare provider\nceptionsstate that par\nhave complie\n-27alternative di\ncase ofresolution req\nCourt may sa\nattorney who\n-29comply with \nendispute resol\nnt ofrequirement \ncharge reason\nincluding atto\n-31fees to nonco\nparty.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 142
+  },
+  "extracted_date": "2025-11-05T02:38:33.024858",
+  "citations": [
+    {
+      "text": "Rule 9",
+      "type": "court_rule",
+      "offset_start": 482,
+      "offset_end": 488,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:39.736764",
+  "summary": "OTAMalpractice a against health -18provider may g two-initiated unti sand health ca make a good -24effort to reso claimsor at least pa ulentlymalpractice c through alter dispute resol -25Pleadings for tendclaimant and actionscare provider ceptionsstate that par have complie -27alternative di case ofresolution req Court may sa attorney who -29comply with endispute resol nt ofrequirement charge reason including atto -31fees to nonco party.",
+  "summary_method": "sumy",
+  "summary_char_count": 441,
+  "original_char_count": 936,
+  "compression_ratio": 0.47
+}

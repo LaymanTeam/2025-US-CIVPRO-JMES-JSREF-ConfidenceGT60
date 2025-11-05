@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-R-PD-6543",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "reasonablen\nan award o\ndamages th\nless than th\ntimes the a\nof compens\ndamages; (\nexcept as p\nparagraph (\ndamages m\nawarded ag\ndefendant i\naction if th\nestablishes\nthat punitiv\nhave previo\nawarded ag\nthat defend\nany state or\ncourt in any\nalleging ha\nthe same ac\ncourse of c\nwhich the c\nseeks comp\ndamages; f\nof a civil ac\nterm \"the s\nor single co\nconduct\" in\nresulting in\nmanufactur\nacts resultin\nsame defec\nor failure to\nthe same ha\nrespect to s\nof a produc\nsubsequent\ninvolving t\nact or singl\nof conduct \npunitive da\nhave alread\nawarded, if\ndetermines\nconvincing\nthat the am\nof prior pun\ndamages aw\nwas insuffi\npunish that\nbehavior, th\nmay permit\n\ness of\nf punitive\nat is\nree\nmount\natory\n2)(a)\nrovided in\nb), punitive\nay not be\nainst a\nn a civil\nat defendant\n, before trial,\ne damages\nusly been\nainst\nant in\n federal\n action\nrm from\nt or single\nonduct for\nlaimant\nensatory\nor purposes\ntion, the\name act\nurse of\ncludes acts\n the same\ning defects,\ng in the\nts in design,\n warn of\nzards, with\nimilar units\nt; (b) in\n civil actions\nhe same\ne course\nfor which\nmages\ny been\n the court\n by clear and\n evidence\nount\nitive\narded\ncient to\n defendant's\ne court\n a jury to",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 225
+  },
+  "extracted_date": "2025-11-05T02:38:36.082183",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:24.299041",
+  "summary": "ess of f punitive at is ree mount atory 2)(a) rovided in b), punitive ay not be ainst a n a civil at defendant , before trial, e damages usly been ainst ant in federal action rm from t or single onduct for laimant ensatory or purposes tion, the ame act urse of cludes acts the same ing defects, g in the ts in design, warn of zards, with imilar units t; (b) in civil actions he same e course for which mages y been the court by clear and evidence ount itive arded cient to defendant's e court a jury to",
+  "summary_method": "sumy",
+  "summary_char_count": 502,
+  "original_char_count": 1161,
+  "compression_ratio": 0.43
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1317",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 95,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The postjudgment\ninterest rate for each\ncalendar year or\npart of a calendar\nyear a judgment\nremains unpaid shall\nbe multiplied by the\noriginal amount of the\njudgment, including\nany prejudgment\ninterest, together with\npostjudgment interest\npreviously accrued.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:29.819730",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:42.027077",
+  "summary": "The postjudgment interest rate for each calendar year or part of a calendar year a judgment remains unpaid shall be multiplied by the original amount of the judgment, including any prejudgment interest, together with postjudgment interest previously accrued.",
+  "summary_method": "sumy",
+  "summary_char_count": 258,
+  "original_char_count": 258,
+  "compression_ratio": 1.0
+}

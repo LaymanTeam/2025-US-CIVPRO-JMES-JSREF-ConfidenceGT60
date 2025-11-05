@@ -1,0 +1,13 @@
+{
+  "state": "FL",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/fl/adr/intervention/FL-A-I-7004.json"
+    }
+  ]
+}

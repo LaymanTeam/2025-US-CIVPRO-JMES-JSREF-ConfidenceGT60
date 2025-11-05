@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2020",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 64,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "and tr\nas a cl\nconsid\ndeterm\nthe cla\nbe per\nfair an\nadjudi\nthe co\napprop\nunder \n(3), th\nconsid\napprop\nto, the\nother \n(A) w\ncomm\namong\nthe cla\nthe pr\nsepara\nor aga\nmemb\nwould\nincons\nadjudi\nrespec\nmemb\nthat w\nincom\nof con\nparty \nclass; \nadjudi\nrespec\nmemb\nas a pr\nwould\nof the\nmemb\nto the \nsubsta\nimped\nprotec\n(D) w\noppos\nhas ac\nto act \ngenera\nto the \nmakin\nrelief \ndeclar\n\neat each subclass\nass.",
+  "confidence_scores": {
+    "actionable": 0.66,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:30.576019",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:56.766308",
+  "summary": "and tr as a cl consid determ the cla be per fair an adjudi the co approp under (3), th consid approp to, the other (A) w comm among the cla the pr separa or aga memb would incons adjudi respec memb that w incom of con party class; adjudi respec memb as a pr would of the memb to the substa imped protec (D) w oppos has ac to act genera to the makin relief declar",
+  "summary_method": "sumy",
+  "summary_char_count": 362,
+  "original_char_count": 394,
+  "compression_ratio": 0.92
+}

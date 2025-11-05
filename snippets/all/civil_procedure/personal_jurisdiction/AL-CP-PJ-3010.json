@@ -1,0 +1,92 @@
+{
+  "snippet_id": "AL-CP-PJ-3010",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 85,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "NE ST \u00a7 59-1750\nSeller-assisted\nmarketing plan; se\nof process\n \nNE ST \u00a7 67-286\nTransaction of bus\nwithout registratio\neffect\n \nNE ST \u00a7 69-2119\nPersonal jurisdicti\nover lessor\n \nNE ST \u00a7 77-3002\nOperator; license;\napplication; limita\nrenewal; fees; serv\nof process\n \nNE ST \u00a7 77-4009\nLicense required;\nwhen; application;\ncontents\n \nNE ST \u00a7 81-885.1\nNonresident broke\nlicense; nonresiden\nsalesperson's licen\nissuance; requirem\nfingerprinting;\ncriminal history re\ninformation check\nreciprocal agreeme\n \nNE ST \u00a7 81-885.3\nSubdivision real e\ninvestigation; expe\ncertificate; conditi\n \nNE ST \u00a7 81-1930\nLicensee; service o\nprocess\n \n\nrvice\niness\nn;\non\ntions;\nice\n7\nr's\nt\nse;\nents;\ncord\n;\nnts\n5\nstate;\nnses;\nons\nf\n\nnot have jurisdiction\nunder subdivision (a)\n(1) of this section, or\na court of the home\nstate of the child has\ndeclined to exercise\njurisdiction on the\nground that this state\nis the more appropriate\nforum under section\n43-1244 or 43-1245,\nand: (A) the child and\nthe child's parents, or\nthe child and at least\none parent or a person\nacting as a parent, have\na significant connection\nwith this state other\nthan mere physical\npresence; and (B)\nsubstantial evidence\nis available in this\nstate concerning the\nchild's care, protection,\ntraining, and personal\nrelationships; (3)\nall courts having\njurisdiction under\nsubdivision (a)(1) or (a)\n(2) of this section have\ndeclined to exercise\njurisdiction on the\nground that a court of\nthis state is the more\nappropriate forum to\ndetermine the custody\nof the child under\nsection 43-1244 or\n43-1245; or (4) no\ncourt of any other state\nwould have jurisdiction\nunder the criteria\nspecified in subdivision\n(a)(1), (a)(2), or (a)\n(3) of this section.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 272
+  },
+  "extracted_date": "2025-11-05T02:38:31.383602",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 70,
+      "offset_end": 71,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 133,
+      "offset_end": 134,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 183,
+      "offset_end": 184,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 271,
+      "offset_end": 272,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 335,
+      "offset_end": 336,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 504,
+      "offset_end": 505,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 583,
+      "offset_end": 584,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:17.530941",
+  "summary": "Nonresident broke license; nonresiden salesperson's licen issuance; requirem fingerprinting; criminal history re information check reciprocal agreeme",
+  "summary_method": "sumy",
+  "summary_char_count": 149,
+  "original_char_count": 1687,
+  "compression_ratio": 0.09
+}

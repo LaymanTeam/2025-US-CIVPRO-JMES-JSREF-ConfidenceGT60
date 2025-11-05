@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-IOJ-723",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "COLORADO\n \nCO ST \u00a7 5-12-102\nStatutory interest\n \nCO ST \u00a7 5-12-106\nRate of interest on\njudgments which a\nappealed\n \nCO ST \u00a7 13-62.1-\nPre-judgment and\njudgment interest\n \n\nA judgment creditor\nshall be allowed to\nreceive interest on any\njudgment from the\ndate of entering the\njudgment and interest\nshall accrue until the\nrejudgment is satisfied.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:29.746473",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 55,
+      "offset_end": 56,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 121,
+      "offset_end": 122,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:25.993030",
+  "summary": "Rate of interest on judgments which a appealed",
+  "summary_method": "sumy",
+  "summary_char_count": 46,
+  "original_char_count": 342,
+  "compression_ratio": 0.13
+}

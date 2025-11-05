@@ -1,0 +1,89 @@
+{
+  "snippet_id": "AL-CP-DAI-267",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Within 15 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve re-\ncross questions upon all\nother parties\n \nCO ST RCP Rule 31\n \nNo provision is made\nfor depositions upon\nwritten questions\n \nCT R SUPER CT CIV\n\u00a7 13-26\n \nCT R SUPER CT CIV\n\u00a7 13-27\n \n\nForm of presentationNo mo\nof nonstenographicnumbe\ntestimony in courtall dis\nproceedings is notset for\nspecifiedManag\n  \nCO ST RCP Rule 32CO ST\n  \nForm of presentationNo lim\nof nonstenographicis pres\ntestimony in courtthat, in\nproceedings is notinjury\nspecifiedliabili\n operat\nCT R SUPER CT CIVof a m\n\u00a7 13-31allegin\n on the\nmainte\nof rea\ninterro\nbe lim\nforth i\nand/or\nof pra\n \nCT R \n\u00a7 13-6\n\nre than the\nr, including\ncrete subparts,\nth in the Case\nement Order\n RCP Rule 33\nit on number\ncribed except\n all personal\n actions alleging\nty based on the\nion or ownership\notor vehicle or\ng liability based\n ownership,\nnance or control\nl property, the\ngatories shall\nited to those set\nn Forms 201, 202\n 203 of the rules\nctice\nSUPER CT CIV",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 214
+  },
+  "extracted_date": "2025-11-05T02:38:29.298265",
+  "citations": [
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 373,
+      "offset_end": 380,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 463,
+      "offset_end": 464,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 491,
+      "offset_end": 492,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 32C",
+      "type": "court_rule",
+      "offset_start": 632,
+      "offset_end": 640,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 802,
+      "offset_end": 803,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 884,
+      "offset_end": 885,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 965,
+      "offset_end": 972,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:15.184611",
+  "summary": "re than the r, including crete subparts, th in the Case ement Order RCP Rule 33 it on number cribed except all personal actions alleging ty based on the ion or ownership otor vehicle or g liability based ownership, nance or control l property, the gatories shall ited to those set n Forms 201, 202 203 of the rules ctice",
+  "summary_method": "sumy",
+  "summary_char_count": 320,
+  "original_char_count": 1230,
+  "compression_ratio": 0.26
+}

@@ -1,0 +1,136 @@
+{
+  "snippet_id": "AL-CP-SOJ-3887",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "Alternate jurors in\ncases\n \nCT R SUPER CT \n\u00a7 16-2 Challenge t\nArray\n \nCT R SUPER CT \n\u00a7 16-3 Preliminary\nProceedings in Jur\nSelection\n \nCT R SUPER CT \n\u00a7 16-4 Disqualific\nof Jurors and Sele\nof Panel\n \nCT R SUPER CT \n\u00a7 16-5 Peremptory\nChallenges\n \nCT R SUPER CT\nCIV \u00a7 16-6 Voir D\nExamination\n \nDELAWARE\n \nDE ST TI 10 \u00a7 45\nJury selection plan\n \nDE R SUPER CT \nRule 47 Jurors\n \nDE ST SUPER\nCT JUROR USE\nStandard 9 Peremp\nChallenges\n \nDISTRICT OF\nCOLUMBIA\n \nDC R RCP Rule 4\nSelecting Jurors\n \n\n civil\nCIV\no\nCIV\ny\nCIV\nation\nction\nCIV\nire\nThe court alone\nexamines the jurors\n07unless it otherwise\ndirects; attorneys may\nrequest the court to\nRCPexamine as to certain\nmatters; such questions\nmust be submitted in\nwriting to the court\nprior to voir dire\ntory \nDE R SUPER CT RCP\nRule 47\n \nThe court may permit\nthe parties or their\nattorneys to conduct\n7the examination of\nprospective jurors or\nmay itself conduct the\nexamination\n \nDC R RCP Rule 47\n \n\n3 peremptory\nchallenges per side, but\nthe court may allow\nmore\n \nDE R SUPER CT RCP\nRule 47\n \nDE ST SUPER CT\nJUROR USE Standard\n9\n \n3 peremptory\nchallenges per party,\nbut where there are\nmultiple parties, the\ncourt may allow\nadditional peremptory\nchallenges and permit\nthem to be exercised\nseparately or jointly\n \nDC R RCP Rule 47\n \n\nCounsel exercise theirUp to \nperemptory challengesmay b\nby alternately striking \nnames from the list ofDE R \npanel members untilRule 4\neach side has exhausted \nor waived the permitted\nnumber of challenges\n \nDE R SUPER CT RCP\nRule 47\n \nNoneNone\n  \n\n6 alternate jurors\ne impaneled\nSUPER CT RCP\n7",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 278
+  },
+  "extracted_date": "2025-11-05T02:38:32.889157",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 43,
+      "offset_end": 44,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 85,
+      "offset_end": 86,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 150,
+      "offset_end": 151,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 214,
+      "offset_end": 215,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 263,
+      "offset_end": 264,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 314,
+      "offset_end": 315,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 356,
+      "offset_end": 363,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 461,
+      "offset_end": 467,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 767,
+      "offset_end": 774,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 928,
+      "offset_end": 935,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1022,
+      "offset_end": 1029,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1261,
+      "offset_end": 1268,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1497,
+      "offset_end": 1504,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:40:34.096365",
+  "summary": "Counsel exercise theirUp to peremptory challengesmay b by alternately striking names from the list ofDE R panel members untilRule 4 each side has exhausted or waived the permitted number of challenges",
+  "summary_method": "sumy",
+  "summary_char_count": 200,
+  "original_char_count": 1565,
+  "compression_ratio": 0.13
+}

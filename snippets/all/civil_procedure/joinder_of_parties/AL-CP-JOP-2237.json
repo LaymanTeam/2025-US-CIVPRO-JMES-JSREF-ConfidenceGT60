@@ -1,0 +1,80 @@
+{
+  "snippet_id": "AL-CP-JOP-2237",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 91,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "WEST VIRGINIA\n \nWV ST \u00a7 33-6-31\nMotor vehicle poli\nomnibus clause;\nuninsured and\nunderinsured moto\ncoverage; conditio\nfor recovery under\nendorsement; righ\nand liabilities of in\n \nWV ST \u00a7 36-2-3\nParties to such sui\n \nWV ST \u00a7 48-20-2\nNotice; opportunit\nbe heard; joinder\n \nWV ST \u00a7 55-8-8\nJoinder of persona\nrepresentative of\ndecedent as defend\nin action under \u00a7\n55-8-7; judgment \naffect only estate o\ndecedent\n \nWV R RCP Rule 1\nCounterclaim and\nCross-Claim\n \n\nA person who is\nsubject to service\nof process shall be\ncy;joined as a party in\nthe action if (1) in\nthe person's absence\nrists'complete relief cannot\nnsbe accorded among\nthose already parties,\ntsor (2) the person claims\nsureran interest relating to\nthe subject of the action\nand is so situated that\ntthe disposition of the\naction in the person's\n05absence may (i) as a\ny topractical matter impair\nor impede the person's\nability to protect that\ninterest, or (ii) leave\nlany of the persons\nalready parties subject\nantto a substantial risk\nof incurring double,\ntomultiple, or otherwise\nfinconsistent obligations\nby reason of the\nclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 180
+  },
+  "extracted_date": "2025-11-05T02:38:30.610008",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 22,
+      "offset_end": 23,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 185,
+      "offset_end": 186,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 222,
+      "offset_end": 223,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 277,
+      "offset_end": 278,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 358,
+      "offset_end": 359,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 419,
+      "offset_end": 425,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:01.282003",
+  "summary": "Motor vehicle poli omnibus clause; uninsured and underinsured moto coverage; conditio for recovery under endorsement; righ and liabilities of in",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 1101,
+  "compression_ratio": 0.13
+}

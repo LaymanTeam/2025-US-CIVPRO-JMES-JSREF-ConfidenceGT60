@@ -1,0 +1,140 @@
+{
+  "snippet_id": "AL-CP-DAI-271",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "HI R RCP Rule 30\nDepositions Upon\nExamination\n \nHI R RCP Rule 31\nDepositions Upon\nWritten Questions\n \nHI R RCP Rule 32\nof Depositions in C\nProceedings\n \nHI R RCP Rule 33\nInterrogatories to\nParties\n \nIDAHO\n \nID R RCP RULE \nDepositions by ora\nexamination\n \nID R RCP RULE \nAudio-visual reco\nof depositions\n \nID R RCP RULE \nDepositions by wr\nquestions\n \nID R RCP RULE \nUsing depositions\ncourt proceedings\n \nID R RCP RULE\n33 Interrogatories \nparties\n \nILLINOIS\n \nIL ST CH 735 \u00a7\n5/2-1003 Discover\nand depositions\n \nIL R S CT Rule 20\nPurposes for Whic\nDepositions May b\nTaken in a Pending\nAction\n \n\nbe obtained if the\nplaintiff seeks to take\n Orala deposition prior\nto the expiration of\n30 days after service\nof the summons and\ncomplaint\n \nHI R RCP Rule 30\n Use \nourt\nLeave of court must\nbe obtained only if\n30the plaintiff seeks to\nltake a deposition prior\nto the expiration of\n30 days after service\n30.1of summons and\nrdingcomplaint\n \nID R RCP RULE 30\n31 \nitten\n32\n in\nto\nIf the evidence\ndeposition of a witness\nis to be taken within\ny21 days of trial, a\ndiscovery deposition\nis not permitted unless\n2the parties stipulate\nhotherwise or the court\neorders otherwise upon\nnotice and motion\n \nIL R S CT Rule 202\n\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nHI R RCP Rule 31\n \nWithin 10 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 5 days\nafter being served with\ncross questions a party\nmay serve redirect\nquestions upon all other\nparties; within 3 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nID R RCP RULE 31\n \nWithin 14 days\nthereafter a party so\nserved may likewise\nserve cross-questions;\nwithin 7 days after\nbeing served with\ncross-questions a party\nmay likewise serve\nredirect questions;\nwithin 7 days after\nbeing served with\nredirect questions, a\n\nnonstenographic form,withou\na transcript of the \nportions offered mustHI R R\nbe provided \n \nHI R RCP Rule 32\n \nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in court \nproceedings is notID R R\nspecified \n \nID R RCP RULE 32\n \nThe videotape of aNo mo\ndeposition may bewithou\npresented at trial in \nlieu of reading fromIL R S\nthe stenographic \ntranscription of the\ndeposition\n \nIL R S CT Rule 206\n \n\nt leave of court\nCP Rule 33\nre than 40\nt leave of court\nCP RULE 33\nre than 30\nt leave of court\n CT Rule 213",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 469
+  },
+  "extracted_date": "2025-11-05T02:38:29.300908",
+  "citations": [
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 57,
+      "offset_end": 64,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 111,
+      "offset_end": 118,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 162,
+      "offset_end": 169,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 471,
+      "offset_end": 472,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 519,
+      "offset_end": 526,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 742,
+      "offset_end": 749,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 202",
+      "type": "court_rule",
+      "offset_start": 1195,
+      "offset_end": 1203,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1552,
+      "offset_end": 1559,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 2282,
+      "offset_end": 2289,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 206",
+      "type": "court_rule",
+      "offset_start": 2580,
+      "offset_end": 2588,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 2612,
+      "offset_end": 2619,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 213",
+      "type": "court_rule",
+      "offset_start": 2691,
+      "offset_end": 2699,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:15.308807",
+  "summary": "HI R RCP Rule 30 Use ourt Leave of court must be obtained only if 30the plaintiff seeks to ltake a deposition prior to the expiration of 30 days after service 30.1of summons and rdingcomplaint",
+  "summary_method": "sumy",
+  "summary_char_count": 192,
+  "original_char_count": 2699,
+  "compression_ratio": 0.07
+}

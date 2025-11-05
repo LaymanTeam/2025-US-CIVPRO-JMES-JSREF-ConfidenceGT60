@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-R-PD-6580",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "Action to enjo\nunauthorized \nof telecommu\nservice, use o\ntelecommunic\naccess device\nmaking unaut\nconnection; ci\nfor violation o\n750.219a, 750\n750.540g; pre\nto actions; cum\nnature of reme\nseparate cause\naction\n \nMI ST 600.29\nWebsites prov\ninstructions fo\nmanufacture o\nof methamphe\nor information\nobtaining sub\nused in manuf\nactions agains\npersons devel\nmaintaining w\nforms of relie\nexception; def\n \nMI ST 691.16\nRecoverable d\nattorney fees, \nthird party pay\nnot allowed\n \nMI ST 691.17\nRemedies; att\nfees and expe\narbitration\n \nMI ST 722.90\nViolations; pe\nand remedies\n \nMI ST 750.53\nremedies of p\nsubject to unla\neavesdropping\n \nMINNESOTA\n \n\nin\nreceipt\nnication\nf unlawful\nations\n, or\nhorized\nvil action\nf \u00a7\u00a7\n.540c, or\nrequisites\nulative\ndies;\ns of\n75\niding\nr\nr creation\ntamines\n on\nstances\nacture;\nt\noping or\nebsites;\nf;\ninitions\n10\namages,\nand costs;\nments\n01\norney\nnses of\n7\nnalties\n9h Civil\narties\nwful\nClear and co\nevidence\n \n\nnvincingWillful and \nmisappropri\ntrade secret\n\nmaliciousParty must \nation ofpermission\npleadings t\n\nmove for\n to amend\no claim",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 171
+  },
+  "extracted_date": "2025-11-05T02:38:36.093721",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 706,
+      "offset_end": 708,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:25.102406",
+  "summary": "in receipt nication f unlawful ations , or horized vil action f \u00a7\u00a7 .540c, or requisites ulative dies; s of 75 iding r r creation tamines on stances acture; t oping or ebsites; f; initions 10 amages, and costs; ments 01 orney nses of 7 nalties 9h Civil arties wful Clear and co evidence",
+  "summary_method": "sumy",
+  "summary_char_count": 285,
+  "original_char_count": 1058,
+  "compression_ratio": 0.27
+}

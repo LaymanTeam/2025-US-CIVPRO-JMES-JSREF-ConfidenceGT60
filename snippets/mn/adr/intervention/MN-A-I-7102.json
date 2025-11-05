@@ -1,0 +1,56 @@
+{
+  "snippet_id": "MN-A-I-7102",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MN",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "Any person not named in the notice of hearing who desires to intervene in a contested case as a party shall submit a timely written petition to intervene (Minn. R. 1400.6200; Minn. R. 1400.8570)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:36.751677",
+  "citations": [
+    {
+      "text": "FullLawCitation('Minn. R. 1400', groups={'reporter': 'Minn. R.', 'rule': '1400'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 155,
+      "offset_end": 168,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "Minn. R.",
+        "rule": "1400"
+      }
+    },
+    {
+      "text": "FullLawCitation('Minn. R. 1400', groups={'reporter': 'Minn. R.', 'rule': '1400'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 175,
+      "offset_end": 188,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "Minn. R.",
+        "rule": "1400"
+      }
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:03.247284",
+  "summary": "Any person not named in the notice of hearing who desires to intervene in a contested case as a party shall submit a timely written petition to intervene (Minn. R. 1400.6200; Minn. R. 1400.8570)",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 194,
+  "compression_ratio": 1.0
+}

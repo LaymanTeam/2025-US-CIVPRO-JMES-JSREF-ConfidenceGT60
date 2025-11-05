@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5718",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 113,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The\nperson who produced\nthe information\nmust preserve the\ninformation until the\nclaim is resolved.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:34.188815",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:09.229341",
+  "summary": "The person who produced the information must preserve the information until the claim is resolved.",
+  "summary_method": "sumy",
+  "summary_char_count": 98,
+  "original_char_count": 98,
+  "compression_ratio": 1.0
+}

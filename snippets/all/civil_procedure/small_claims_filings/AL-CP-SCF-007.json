@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SCF-007",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "This table excludes jur\nFiling Requirements\nto Commence Small\nClaims Actions\nand Limitations on\nNumber of Claims\nFiled\nA case shall be begun\nby filing with the clerk\nof the small claims\ncourt a short and plain\nwritten statement\nshowing what plaintiff\nclaims and why he\nclaims it\n \nAL R SM CL Rule C\n \n\ns: Civil Procedure\nstablished a small claims pro\nedily and at minimal cost to the\n remove the action to another c\nrts of general jurisdiction do \ncover an amount in excess of \nll claims proceeding.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 89
+  },
+  "extracted_date": "2025-11-05T02:38:29.009878",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:10.200227",
+  "summary": "s: Civil Procedure stablished a small claims pro edily and at minimal cost to the remove the action to another c rts of general jurisdiction do cover an amount in excess of ll claims proceeding.",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 499,
+  "compression_ratio": 0.39
+}

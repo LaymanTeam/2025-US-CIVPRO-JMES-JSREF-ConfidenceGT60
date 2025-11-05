@@ -1,0 +1,51 @@
+{
+  "snippet_id": "WV-A-IOM-7758",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "WV",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "T.C.R., Rule 25.13)\nAn arbitrator or an arbitration organization acting in that capacity is immune from civil liability to the same extent as a state court judge (W. Va. Code \u00a7 55-10-16)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:37.120682",
+  "citations": [
+    {
+      "text": "Rule 25",
+      "type": "court_rule",
+      "offset_start": 8,
+      "offset_end": 15,
+      "method": "regex"
+    },
+    {
+      "text": "FullLawCitation('W. Va. Code \u00a7 55-10-16', groups={'reporter': 'W. Va. Code', 'section': '55-10-16'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 163,
+      "offset_end": 185,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "W. Va. Code",
+        "section": "55-10-16"
+      }
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:16.752748",
+  "summary": "T.C.R., Rule 25.13) An arbitrator or an arbitration organization acting in that capacity is immune from civil liability to the same extent as a state court judge (W. Va. Code \u00a7 55-10-16)",
+  "summary_method": "sumy",
+  "summary_char_count": 186,
+  "original_char_count": 186,
+  "compression_ratio": 1.0
+}

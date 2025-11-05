@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2927",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 72,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "sService of summons\nherand process upon\nthe defendant shall\nbe had or made as\nis provided by the\non;Mississippi Rules of\nCivil Procedure.",
+  "confidence_scores": {
+    "actionable": 0.97,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:31.362877",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:16.525235",
+  "summary": "sService of summons herand process upon the defendant shall be had or made as is provided by the on;Mississippi Rules of Civil Procedure.",
+  "summary_method": "sumy",
+  "summary_char_count": 137,
+  "original_char_count": 137,
+  "compression_ratio": 1.0
+}

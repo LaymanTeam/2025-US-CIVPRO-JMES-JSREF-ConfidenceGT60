@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-SOL-4205",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "SOUTH DAK\n \nSD ST \u00a7 15-2\nTime for bring\nmedical malp\nactions--\nCounterclaim\nProspective ap\n \nSD ST \u00a7 15-2\nTime for bring\naction against\ncertain profes\ncorporations\nand profession\npractitioners f\nor omissions o\nprior to Janua\n \nSD ST \u00a7 15-2\nTolling of stat\nabsence of de\nfrom state--Re\n\nBefore medic\nmalpractice a\nbrought to tri\nmust particip\nmediation.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:33.032577",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 18,
+      "offset_end": 19,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 99,
+      "offset_end": 100,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 233,
+      "offset_end": 234,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:40.817768",
+  "summary": "Time for bring action against certain profes corporations and profession practitioners f or omissions o prior to Janua",
+  "summary_method": "sumy",
+  "summary_char_count": 118,
+  "original_char_count": 352,
+  "compression_ratio": 0.34
+}

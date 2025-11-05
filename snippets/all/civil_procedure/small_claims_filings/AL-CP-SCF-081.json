@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-CP-SCF-081",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "Claims Courtsectio\n 25-27\nNE ST \u00a7 25-2806 \n NE ST\n \nNoneA plai\n may a\njudgm\nor her\ncourt \narising\ncourts\n72 et s\nthe fil\nappea\nwithin\nentry \nrather\nperiod\nin Rul\nappea\nshall b\nRules \n \nNV ST\nRule 9\n \nThe defendantThe p\nshall file a courtwhom\ngenerated Responsebeen i\nto Small Claim formthe de\nelectronically, asHamp\nrequired under the NewCourt \nHampshire Circuitits Ru\nCourt Electronic Filingmust b\nPilot Rules.the Su\n within\nNH R DIST CT Ruleof the\n4.3judgm\n\nns 25-2728 to\n38\n \u00a7 25-2807\nntiff or defendant\nppeal from the\nent against him\n to the district\nas in other cases\n in the justice\n, pursuant to Rule\neq., except that\ning of a notice of\nl must be done\n 5 days from the\nof the judgment,\n than the 20-day\n provided for\ne 72B; form of\nl and appeal bond\ne pursuant to\n99 and 100\n J CTS RCP\n8\narty against\n a judgment has\nssued may appeal\ncision to the New\nshire Supreme\naccording to\nles.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 166
+  },
+  "extracted_date": "2025-11-05T02:38:29.045204",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 32,
+      "offset_end": 33,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 9",
+      "type": "court_rule",
+      "offset_start": 191,
+      "offset_end": 197,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 478,
+      "offset_end": 479,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:11.813296",
+  "summary": "The defendantThe p shall file a courtwhom generated Responsebeen i to Small Claim formthe de electronically, asHamp required under the NewCourt Hampshire Circuitits Ru Court Electronic Filingmust b Pilot Rules.the Su within NH R DIST CT Ruleof the 4.3judgm",
+  "summary_method": "sumy",
+  "summary_char_count": 256,
+  "original_char_count": 890,
+  "compression_ratio": 0.29
+}

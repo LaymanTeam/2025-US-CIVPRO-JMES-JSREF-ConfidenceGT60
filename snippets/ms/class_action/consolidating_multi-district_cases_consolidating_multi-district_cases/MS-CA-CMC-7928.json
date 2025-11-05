@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MS-CA-CMC-7928",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "MS",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "When actions involving a common question of law or fact are pending before the court in different counties, it may order a joint hearing or trial of any or all the matters in issue in the actions (M.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:37.569299",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:48.968909",
+  "summary": "When actions involving a common question of law or fact are pending before the court in different counties, it may order a joint hearing or trial of any or all the matters in issue in the actions (M.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 205,
+  "original_char_count": 205,
+  "compression_ratio": 1.0
+}

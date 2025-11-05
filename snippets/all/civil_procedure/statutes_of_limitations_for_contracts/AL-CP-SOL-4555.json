@@ -1,0 +1,91 @@
+{
+  "snippet_id": "AL-CP-SOL-4555",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "WI ST 405.115 St\nof Limitations (Le\nof Credit)\n \nWI ST 411.506 St\nof Limitations (Le\n \nWYOMING\n \nWY ST \u00a7 1-3-105\nActions other than\nrecovery of real\nproperty\n \nWY ST \u00a7 1-17-30\nWhen judgment\nbecomes dormant\n \nWY ST \u00a7 34.1\u20132\u2013\nStatute of Limitati\nin Contracts for Sa\n \nWY ST \u00a7 34.1\u20132.a\nStatute of Limitati\n(Leases)\n \nWY ST \u00a7 34.1\u2013\n3\u2013118 Statute of\nLimitations (Nego\nInstruments)\n \nWY ST \u00a7 34.1\u20134\u2013\nStatute of Limitati\n(Bank Deposits an\nCollections)\n \nWY ST \u00a7 34.1-5-1\nStatute of limitatio\n(Letters of Credit)\n \nUNITED STATES\n \n28 USCA \u00a7 2401 T\nfor commencing a\nagainst United Sta\n \nEnd of Document\n\natute\ntters\natute\nases)\n8 years\n \n7\n725\nons\nle\n\u2013506\nons\ntiable\n111\nons\nd\n15\nns\nEvery civil action\ncommenced against\nimethe United States shall\nctionbe barred unless the\ntescomplaint is filed\nwithin six years\n \n\n10 years\n \nEvery civil action\ncommenced against\nthe United States shall\nbe barred unless the\ncomplaint is filed\nwithin six years\n \n\u00a9 2023 Thoms\n\nNo differences to timeAfter \nperiods.establ\n in Wy\non a fo\njudgm\nexpres\ncontra\nand ac\nthe de\nreside\n5 year\n \nAction\n5 year\n \nN/AEvery\n comm\nthe Un\nbe bar\ncompl\nwithin\n \non Reuters.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 196
+  },
+  "extracted_date": "2025-11-05T02:38:33.639852",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 103,
+      "offset_end": 104,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 166,
+      "offset_end": 167,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 214,
+      "offset_end": 215,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 272,
+      "offset_end": 273,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 320,
+      "offset_end": 321,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 384,
+      "offset_end": 385,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 453,
+      "offset_end": 454,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 531,
+      "offset_end": 532,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:47.403710",
+  "summary": "No differences to timeAfter periods.establ in Wy on a fo judgm expres contra and ac the de reside 5 year",
+  "summary_method": "sumy",
+  "summary_char_count": 104,
+  "original_char_count": 1131,
+  "compression_ratio": 0.09
+}

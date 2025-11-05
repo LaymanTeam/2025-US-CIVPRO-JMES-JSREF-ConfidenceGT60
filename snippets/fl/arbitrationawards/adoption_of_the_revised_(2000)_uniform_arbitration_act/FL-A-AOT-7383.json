@@ -1,0 +1,31 @@
+{
+  "snippet_id": "FL-A-AOT-7383",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Adoption of the Revised (2000) Uniform Arbitration Act",
+  "text": "does not affect any action or proceeding commenced or right accrued before July 1, 2013; and (4) beginning on July 1, 2016 an agreement to arbitrate shall be subject to the R.F.A.C.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:37.083602",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:18.056113",
+  "summary": "does not affect any action or proceeding commenced or right accrued before July 1, 2013; and (4) beginning on July 1, 2016 an agreement to arbitrate shall be subject to the R.F.A.C.",
+  "summary_method": "sumy",
+  "summary_char_count": 181,
+  "original_char_count": 181,
+  "compression_ratio": 1.0
+}

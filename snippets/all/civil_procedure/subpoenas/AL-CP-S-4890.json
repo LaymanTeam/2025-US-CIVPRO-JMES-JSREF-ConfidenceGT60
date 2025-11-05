@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-4890",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Witnesses in all civilFailur\ncases, in all courts,withou\nshall receive for eachexcuse\nday's actual attendancesubpo\n$5 and also $0.06 perthat pe\nmile for actual distancedeeme\ntraveled to and from thethe co\ncourts.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:34.066267",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.680101",
+  "summary": "Witnesses in all civilFailur cases, in all courts,withou shall receive for eachexcuse day's actual attendancesubpo $5 and also $0.06 perthat pe mile for actual distancedeeme traveled to and from thethe co courts.",
+  "summary_method": "sumy",
+  "summary_char_count": 212,
+  "original_char_count": 212,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,40 @@
+{
+  "snippet_id": "NY-LOA-EOD-9541",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Action shall be brought within 3 years or the time allowed to bring action, after removal of disability, whichever is earlier; time shall not extend beyond 10 years after the cause of action accrues\nNY CLS CPLR \u00a7 208",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:39.605047",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 211,
+      "offset_end": 212,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:58.720764",
+  "summary": "Action shall be brought within 3 years or the time allowed to bring action, after removal of disability, whichever is earlier; time shall not extend beyond 10 years after the cause of action accrues",
+  "summary_method": "sumy",
+  "summary_char_count": 198,
+  "original_char_count": 216,
+  "compression_ratio": 0.92
+}

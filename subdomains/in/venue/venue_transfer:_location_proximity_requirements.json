@@ -1,0 +1,13 @@
+{
+  "state": "IN",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/in/venue/venue_transfer:_location_proximity_requirements/IN-V-VTL-10260.json"
+    }
+  ]
+}

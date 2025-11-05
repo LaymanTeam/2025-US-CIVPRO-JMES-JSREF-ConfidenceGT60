@@ -1,0 +1,34 @@
+{
+  "snippet_id": "MI-J-COV-8654",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MI",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The court may conduct the examination of prospective jurors or may permit the attorneys to do so (MCR 2.511)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:38.173643",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:44.176232",
+  "summary": "The court may conduct the examination of prospective jurors or may permit the attorneys to do so (MCR 2.511)",
+  "summary_method": "sumy",
+  "summary_char_count": 108,
+  "original_char_count": 108,
+  "compression_ratio": 1.0
+}

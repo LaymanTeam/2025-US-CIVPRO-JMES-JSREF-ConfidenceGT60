@@ -1,0 +1,202 @@
+{
+  "snippet_id": "AL-CP-DAI-296",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "MO R RCP Rule 5\nDepositions Upon\nExamination\n \nMO R RCP Rule 5\nDepositions Upon\nWritten Questions\n \nMO R RCP Rule 5\nPersons Before W\nDepositions May B\nTaken\n \nMO R RCP Rule 5\nPresiding Officer f\nDeposition\n \nMO R RCP Rule 5\nUse of Deposition\nCourt Proceedings\n \nMONTANA\n \nMT R RCP Rule 3\nDepositions by Or\nExamination\n \nMT R RCP Rule 3\nDepositions by Wr\nQuestions\n \nMT R RCP Rule 3\nUsing Depositions\nCourt Proceedings\n \nMT R RCP Rule 3\nInterrogatories to\nParties\n \nNEBRASKA\n \nNE R DISC \u00a7 6-33\nDepositions Upon\nExamination\n \nNE R DISC \u00a7 6-33\nDepositions Upon\nWritten Questions\n \n\n7.03summons and petition\n Oral \nMO R RCP Rule 57.01\n \n7.04\n7.05\nhom\ne\n7.06\nor\n7.07\ns in\nLeave of court must\nbe obtained only if\n0the plaintiff seeks to\naltake a deposition prior\nto the expiration of\n30 days after service\n1of the summons and\nittencomplaint\n \nMT R RCP Rule 30\n2 \n in\n3\nLeave of court must\nbe obtained only if the\n0plaintiff seeks to take\n Orala deposition prior to\nthe expiration of 30\ndays after service of\n1summons\n \nNE R DISC \u00a7 6-330\n \n\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nMO R RCP Rule 57.03\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nMT R RCP Rule 31\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\n\nMO R RCP Rule 57.04\n \nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in court \nproceedings is notMT R\nspecified \n \nMT R RCP Rule 30\n \nAudio-visual and tape\nrecorded depositions\n \nMT R RCP Rule 30\n \nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in court \nproceedings is notNE R \nspecified \n \nNE R DISC \u00a7 6-332\n \n\nre than 50\nt leave of court\n RCP Rule 33\nre than 50\nt leave of court\nDISC \u00a7 6-333",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 412
+  },
+  "extracted_date": "2025-11-05T02:38:29.308344",
+  "citations": [
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 15,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 56,
+      "offset_end": 62,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 109,
+      "offset_end": 115,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 168,
+      "offset_end": 174,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 217,
+      "offset_end": 223,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 281,
+      "offset_end": 287,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 329,
+      "offset_end": 335,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 375,
+      "offset_end": 381,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 429,
+      "offset_end": 435,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 486,
+      "offset_end": 487,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 534,
+      "offset_end": 535,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 57",
+      "type": "court_rule",
+      "offset_start": 620,
+      "offset_end": 627,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 846,
+      "offset_end": 853,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1023,
+      "offset_end": 1024,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 57",
+      "type": "court_rule",
+      "offset_start": 1265,
+      "offset_end": 1272,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1648,
+      "offset_end": 1655,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 57",
+      "type": "court_rule",
+      "offset_start": 1948,
+      "offset_end": 1955,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 2077,
+      "offset_end": 2084,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 2141,
+      "offset_end": 2148,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2269,
+      "offset_end": 2270,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 2313,
+      "offset_end": 2320,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2354,
+      "offset_end": 2355,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 22,
+  "last_updated": "2025-11-05T02:39:10.987873",
+  "summary": "7.04 7.05 hom e 7.06 or 7.07 s in Leave of court must be obtained only if 0the plaintiff seeks to altake a deposition prior to the expiration of 30 days after service 1of the summons and ittencomplaint",
+  "summary_method": "sumy",
+  "summary_char_count": 201,
+  "original_char_count": 2361,
+  "compression_ratio": 0.09
+}

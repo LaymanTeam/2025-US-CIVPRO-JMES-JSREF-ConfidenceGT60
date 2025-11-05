@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-IOJ-1421",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "WASHINGTON\n \nWA ST 4.56.110\nInterest on judgme\n \nWA ST 4.56.115\nInterest on judgme\nagainst state,\npolitical subdivisio\nor municipal\ncorporations--Tort\n \nWA ST 6.44.090\nPrejudgment and\njudgment interest\n \n\ninstrument, as defined\nby \u00a7 8.3A-104, shall\nprovide for interest\non the principal sum\nin accordance with\n\u00a7 8.3A-112 at the\nrate specified in the\ninstrument.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:29.833766",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 231,
+      "offset_end": 232,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 310,
+      "offset_end": 311,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:44.188481",
+  "summary": "Interest on judgme against state, political subdivisio or municipal corporations--Tort",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 361,
+  "compression_ratio": 0.24
+}

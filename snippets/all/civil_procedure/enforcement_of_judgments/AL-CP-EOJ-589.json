@@ -1,0 +1,64 @@
+{
+  "snippet_id": "AL-CP-EOJ-589",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "\u00a7 8103\nnt \nrre-\nas\ne-\nWhenever any court\nshall render final\n\nparties, number of case,\nand date and time of\nentry in judgment index\n \nPA ST RCP Rule 3021\n \nWhenever final\njudgment or decree\n\ninto ju\n \nPA ST\n \nPA ST\n \nPA ST\n3031.1\n \nSix yearsExecu\n alias, \n\ndgment index\n RCP Rule 3023\n RCP Rule 3025\n RCP Rule\ntions, original or\nmay be issued by",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 64
+  },
+  "extracted_date": "2025-11-05T02:38:29.545269",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 3021",
+      "type": "court_rule",
+      "offset_start": 143,
+      "offset_end": 152,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3023",
+      "type": "court_rule",
+      "offset_start": 274,
+      "offset_end": 283,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3025",
+      "type": "court_rule",
+      "offset_start": 289,
+      "offset_end": 298,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:22.543403",
+  "summary": "parties, number of case, and date and time of entry in judgment index",
+  "summary_method": "sumy",
+  "summary_char_count": 69,
+  "original_char_count": 344,
+  "compression_ratio": 0.2
+}

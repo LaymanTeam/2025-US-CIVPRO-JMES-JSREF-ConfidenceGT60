@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-792",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(b) If the adverse\nparty, at any time after\nservice of such offer of\nsettlement and prior to\nits revocation, serves\nwritten notice that the\noffer is accepted, either\nparty may then file\nthe offer and notice of\nacceptance, together\nwith proof of service\nthereof, and thereupon\njudgment shall be\nentered for the amount\nof the offer.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:29.755789",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:27.605923",
+  "summary": "(b) If the adverse party, at any time after service of such offer of settlement and prior to its revocation, serves written notice that the offer is accepted, either party may then file the offer and notice of acceptance, together with proof of service thereof, and thereupon judgment shall be entered for the amount of the offer.",
+  "summary_method": "sumy",
+  "summary_char_count": 330,
+  "original_char_count": 330,
+  "compression_ratio": 1.0
+}

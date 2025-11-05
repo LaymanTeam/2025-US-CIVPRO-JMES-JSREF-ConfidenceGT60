@@ -1,0 +1,51 @@
+{
+  "snippet_id": "UT-JI-WII-9354",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "UT",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "At least one written copy of the jury instructions shall be provided to the jury and a copy shall be provided to any juror who requests one (URCP Rule 51)\nUpon retiring for deliberation the jury may take with them the instructions of the court (URCP Rule 47)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:39.192886",
+  "citations": [
+    {
+      "text": "Rule 51",
+      "type": "court_rule",
+      "offset_start": 146,
+      "offset_end": 153,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 250,
+      "offset_end": 257,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:13.763012",
+  "summary": "At least one written copy of the jury instructions shall be provided to the jury and a copy shall be provided to any juror who requests one (URCP Rule 51) Upon retiring for deliberation the jury may take with them the instructions of the court (URCP Rule 47)",
+  "summary_method": "sumy",
+  "summary_char_count": 258,
+  "original_char_count": 258,
+  "compression_ratio": 1.0
+}

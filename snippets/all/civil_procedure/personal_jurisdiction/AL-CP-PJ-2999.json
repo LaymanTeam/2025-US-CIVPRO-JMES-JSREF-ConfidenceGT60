@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2999",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 83,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "member of a\nrganized state,\n, or municipal\nunit of another\nf the United\n who enters this\nn fresh pursuit\nauthority of the\nrm Act on Fresh\nt shall be jointly\nverally liable,\nwith the state,\n, or municipal\nunit employing\nmber, for death,\n, or property\ne to an innocent\narty proximately\n by the action\n member during\nursuit.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:31.379879",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.320755",
+  "summary": "member of a rganized state, , or municipal unit of another f the United who enters this n fresh pursuit authority of the rm Act on Fresh t shall be jointly verally liable, with the state, , or municipal unit employing mber, for death, , or property e to an innocent arty proximately by the action member during ursuit.",
+  "summary_method": "sumy",
+  "summary_char_count": 318,
+  "original_char_count": 321,
+  "compression_ratio": 0.99
+}

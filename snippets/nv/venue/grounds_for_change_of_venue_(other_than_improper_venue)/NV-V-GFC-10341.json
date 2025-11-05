@@ -1,0 +1,42 @@
+{
+  "snippet_id": "NV-V-GFC-10341",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NV",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "\u00a7 13.050)\nIn an action where the complaint or petition is uncontested, or where the parties so stipulate, the court may, upon application of the parties, transfer the action for trial (Nev. Rev.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:40.255710",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:19.522964",
+  "summary": "\u00a7 13.050) In an action where the complaint or petition is uncontested, or where the parties so stipulate, the court may, upon application of the parties, transfer the action for trial (Nev. Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 194,
+  "compression_ratio": 1.0
+}

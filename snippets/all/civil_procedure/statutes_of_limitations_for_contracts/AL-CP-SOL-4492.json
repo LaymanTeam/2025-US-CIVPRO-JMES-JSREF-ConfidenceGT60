@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4492",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "The re\nwages\nor dam\npenalt\nunder \nstate l\npayme\noverti\nfees, o\nexcep\nemplo\nsubmi\nby a s\nupon r\nDepar\nand In\nthe no\nwillfu\nresult \ninadve\nlimita\n \n\ntion shall be\nined upon a\nent or decree of\nt of the United\n, or of any state\nitory thereof,\n begun within 10\nafter the entry of\nudgment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:33.616013",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.883026",
+  "summary": "The re wages or dam penalt under state l payme overti fees, o excep emplo submi by a s upon r Depar and In the no willfu result inadve limita",
+  "summary_method": "sumy",
+  "summary_char_count": 141,
+  "original_char_count": 283,
+  "compression_ratio": 0.5
+}

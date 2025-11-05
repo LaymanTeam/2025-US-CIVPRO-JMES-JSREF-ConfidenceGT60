@@ -1,0 +1,108 @@
+{
+  "snippet_id": "AL-CP-JOP-1969",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "of complaint; seve\njudgment or decre\nlien recitals as prim\nfacie evidence; att\nfee\n \nNM ST \u00a7 39-3-16\nParties; joinder\n \nNM ST \u00a7 40-3-5\nDisposition of real\nproperty without\njoinder where spou\nprisoner of war/pe\nmissing-in-action\n \nNM ST \u00a7 40-10A-\nNotice; opportunit\nbe heard; joinder\n \nNM ST \u00a7 42-6-6\nJoinder of parties\nplaintiff\n \nNM ST \u00a7 44-3-13\nJoinder of defenda\n \nNM ST \u00a7 48-2-14\nJoinder of actions;\nattorney fees; cost\n \nNM ST \u00a7 56-9-43\nPetitions for relief\nagainst assignee;\ncitation; procedure\n \nNM ST \u00a7 67-4-24\nCounty lien;\nforeclosure; joinde\ndefendants; compl\nseveral judgment; \nrecitals as prima fa\nevidence; attorney\n \nNM ST \u00a7 70-4-9\nJoinder of actions;\nattorney's fees; cos\n \nNM ST \u00a7 72-12-2\nRelief from impair\nof existing water r\ndue to nonpotable\nwater; parties to ac\n \n\nralbe accorded among\ne;those already parties;\naor (2) he claims an\norneyinterest relating to the\nsubject of the action\nand is so situated\nthat the disposition\nof the action in his\nabsence may: (a) as a\npractical matter impair\nor impede his ability\nto protect that interest;\nse isor (b) leave any of the\nrsonpersons already parties\nsubject to a substantial\nrisk of incurring\n205double, multiple or\ny tootherwise inconsistent\nobligations by reason\nof his claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 204
+  },
+  "extracted_date": "2025-11-05T02:38:30.568853",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 91,
+      "offset_end": 92,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 126,
+      "offset_end": 127,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 236,
+      "offset_end": 237,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 291,
+      "offset_end": 292,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 337,
+      "offset_end": 338,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 374,
+      "offset_end": 375,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 432,
+      "offset_end": 433,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 509,
+      "offset_end": 510,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 637,
+      "offset_end": 638,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 695,
+      "offset_end": 696,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:39:55.513215",
+  "summary": "ralbe accorded among e;those already parties; aor (2) he claims an orneyinterest relating to the subject of the action and is so situated that the disposition of the action in his absence may: (a) as a practical matter impair or impede his ability to protect that interest; se isor (b) leave any of the rsonpersons already parties subject to a substantial risk of incurring 205double, multiple or y tootherwise inconsistent obligations by reason of his claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 470,
+  "original_char_count": 1256,
+  "compression_ratio": 0.37
+}

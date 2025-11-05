@@ -1,0 +1,35 @@
+{
+  "snippet_id": "WI-V-GFC-10466",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WI",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court may at any time, upon its own motion, the motion of a party or the stipulation of the parties, change the venue to any county in the interest of justice or for the convenience of the parties or witnesses (Wis. Stat.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:40.268219",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:16.588043",
+  "summary": "The court may at any time, upon its own motion, the motion of a party or the stipulation of the parties, change the venue to any county in the interest of justice or for the convenience of the parties or witnesses (Wis. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 225,
+  "original_char_count": 225,
+  "compression_ratio": 1.0
+}

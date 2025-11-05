@@ -1,0 +1,172 @@
+{
+  "snippet_id": "AL-CP-EOJ-590",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "\"Trustee\" defined\n \nRI ST \u00a7 9-25-2 Tim\nissue\n \nRI ST \u00a7 9-25-3\nLimitation on issu\n \nRI ST \u00a7 9-25-4 Sta\nexecution\n \nRI ST \u00a7 9-25-5 Fe\nprerequisite to issu\n \nRI ST \u00a7 9-25-6 Sty\nexecutions\n \nRI ST \u00a7 9-25-7 Fo\nsuperior court writ\nexecution\n \nRI ST \u00a7 9-25-8 Fo\nof district court wr\nexecution\n \nRI ST \u00a7 9-25-9 Fo\nsuperior court writ\npossession\n \nRI ST \u00a7 9-25-10 F\nof district court wr\npossession, Et seq\n \nSOUTH CAROLI\n \nSC ST \u00a7 15-35-18\nEnforcement of\njudgments\n \nSC ST \u00a7 15-35-37\nJudgment by\nconfession; entry o\njudgment\n \nSC ST \u00a7 15-35-38\nJudgment by\n\nor damages in two\n(2) or more personal\ne ofactions pending at the\nsame time, in which\nthe parties shall be\nreversed, and shall\nancesue and be sued in\nthe same right and\ny ofcapacity, the court\nshall set off the debts\nor damages recovered\nein the judgments and,\nanceprovided no execution\nhas already been issued\nle ofupon either judgment,\nshall issue execution\nfor the balance only,\nrm ofin favor of the party\n ofto whom it shall be\ndue, with costs, if\ncosts were recovered,\nrmand for costs only, if\nit ofno balance upon the\nsetoff is left; and a\nseparate execution\nrm ofshall be issued in favor\ns ofof the other party for\ncosts, if costs were\nrecovered by him or\normher; provided, that in\nits ofevery such case hereby\n.provided for, the court\nshall have power to\nmake such orders as\nmay be required to\ncarry out the intent of\nthis section\n \nRI ST \u00a7 9-25-18\n \nNAExecutions may be\nissued and enforced\n0thereon in the same\nmanner as upon\njudgments in other\ncases in such courts;\n0when the debt for\nwhich the judgment\nfis entered is not all\ndue or is payable in\ninstallments and the\n0installments are not\nall due the execution\n\nthe plaintiff in any\naction or suit in which\na writ was served\nattaching real estate, or\ngoods and chattels, or\nstock or shares in any\nincorporated company,\nthe execution issued on\nthe judgment or decree\nshall be levied on the\nproperty so attached, as\nsoon as may be\n \nRI ST \u00a7 9-25-23\n \nExecutions shall issue\nat the request of the\nmoving party, unless\nstayed by applicable\nprocedural rules or\nunless otherwise\nordered or provided\nby law; however, no\nexecution shall issue\nbefore forty-eight (48)\nhours have elapsed\nafter the entry of\njudgment\n \nRI ST \u00a7 9-25-2\n \nThe statement may be\nfiled with the clerk of\ncourt; clerk shall enter\na judgment endorsed\nupon the statement for\nthe amount confessed\nand the fee, together\nwith any necessary\ndisbursements of the\nplaintiff; the statement\nand affidavit, with the\njudgment endorsed,\n\n within\nrendit\norigin\nof last\n \nRI ST\n \n10 yearsNone\n  \nSC ST \u00a7 15-35-810\n \n\n six years from\nion of judgment\nally or return day\n execution\n \u00a7 9-25-3",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 470
+  },
+  "extracted_date": "2025-11-05T02:38:29.546279",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 26,
+      "offset_end": 27,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 53,
+      "offset_end": 54,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 89,
+      "offset_end": 90,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 120,
+      "offset_end": 121,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 193,
+      "offset_end": 194,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 243,
+      "offset_end": 244,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 294,
+      "offset_end": 295,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 345,
+      "offset_end": 346,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 420,
+      "offset_end": 421,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 464,
+      "offset_end": 465,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 524,
+      "offset_end": 525,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1395,
+      "offset_end": 1396,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1947,
+      "offset_end": 1948,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2224,
+      "offset_end": 2225,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2562,
+      "offset_end": 2563,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2640,
+      "offset_end": 2641,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 17,
+  "last_updated": "2025-11-05T02:39:22.585200",
+  "summary": "or damages in two (2) or more personal e ofactions pending at the same time, in which the parties shall be reversed, and shall ancesue and be sued in the same right and y ofcapacity, the court shall set off the debts or damages recovered ein the judgments and, anceprovided no execution has already been issued le ofupon either judgment, shall issue execution for the balance only, rm ofin favor of the party ofto whom it shall be due, with costs, if costs were recovered, rmand for costs only, if it ofno balance upon the setoff is left; and a separate execution rm ofshall be issued in favor s ofof the other party for costs, if costs were recovered by him or ormher; provided, that in its ofevery such case hereby .provided for, the court shall have power to make such orders as may be required to carry out the intent of this section",
+  "summary_method": "sumy",
+  "summary_char_count": 837,
+  "original_char_count": 2648,
+  "compression_ratio": 0.32
+}

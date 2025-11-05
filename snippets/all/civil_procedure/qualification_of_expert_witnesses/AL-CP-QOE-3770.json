@@ -1,0 +1,114 @@
+{
+  "snippet_id": "AL-CP-QOE-3770",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "ND ST 25-03.3-01\nDefinitions\n \nND ST 25-03.3-10\nNotice\n \nND ST 25-03.3-12\nSexually dangerou\nindividual--Evalua\n \nND R REV Rule 6\nInterpreter\n \nND R REV Rule 7\nTestimony by Exp\nWitnesses\n \nOHIO\n \nOH ST \u00a7 2743.43\nCompetency of me\nwitnesses\n \nOH ST REV Rule\n601 General rule o\ncompetency\n \nOH ST REV Rule\nInterpreters\n \nOH ST REV Rule\nTestimony by expe\n \nOKLAHOMA\n \nOK ST T. 12 \u00a7 260\nInterpreters\n \nOK ST T. 12 \u00a7 270\nTestimony by Exp\n \nOK ST T. 63 \u00a7\n1-1708.1C Definit\n \nOK ST T. 63 \u00a7\n1-1708.1I Expert\nwitnesses--\nQualifications\n \n\nqualified as expert\nby knowledge, skill,\nexperience, training, or\neducation may testify\nthereto in form of\nopinion or otherwise\n \nND R REV Rule 702\ns \ntion\n04\n02\nert\nNone\n \ndical\nf\n 604\n 702\nrts\nNone\n \n4\n2\nerts\nions\n\n \nYes, three-fourths of\nhis or her professional\ntime to clinical practice\nor teaching\n \nOH ST \u00a7 2743.43\n \nIn determining whether\na witness is qualified\nto testify as an expert,\nthe court shall consider,\ninter alia, whether the\nwitness is, or was at the\ntime the claim arose,\nactively engaged in\npractice\n \nOK ST T. 63 \u00a7\n1-1708.1I\n \n\n  \nNoneNone\n  \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 191
+  },
+  "extracted_date": "2025-11-05T02:38:32.709360",
+  "citations": [
+    {
+      "text": "Rule 6",
+      "type": "court_rule",
+      "offset_start": 122,
+      "offset_end": 128,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 152,
+      "offset_end": 158,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 201,
+      "offset_end": 202,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n601",
+      "type": "court_rule",
+      "offset_start": 250,
+      "offset_end": 258,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 375,
+      "offset_end": 376,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 408,
+      "offset_end": 409,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 445,
+      "offset_end": 446,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 479,
+      "offset_end": 480,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 702",
+      "type": "court_rule",
+      "offset_start": 667,
+      "offset_end": 675,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 839,
+      "offset_end": 840,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1063,
+      "offset_end": 1064,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:40:31.856891",
+  "summary": "qualified as expert by knowledge, skill, experience, training, or education may testify thereto in form of opinion or otherwise",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 1101,
+  "compression_ratio": 0.12
+}

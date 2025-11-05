@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AZ-JI-TFS-9030",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AZ",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "Before the trial and, if permitted by the court, during the trial, a party may file written requests that the court instruct the jury on the law as set forth in the requests (Ariz. R Civ.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:39.159257",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:43.280609",
+  "summary": "Before the trial and, if permitted by the court, during the trial, a party may file written requests that the court instruct the jury on the law as set forth in the requests (Ariz. R Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 187,
+  "original_char_count": 187,
+  "compression_ratio": 1.0
+}

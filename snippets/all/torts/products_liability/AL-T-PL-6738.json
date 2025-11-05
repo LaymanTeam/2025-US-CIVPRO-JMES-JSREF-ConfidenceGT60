@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-T-PL-6738",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "inadmissible if\nrecipient must rep\n \nAL ST \u00a7 6-5-525 P\nrights not affected\n \nAL ST \u00a7 6-5-641\nCertification of cla\n \nAL ST \u00a7 11-80-11\nAuthority reserved\nAttorney General \nbring or settle cert\nlawsuits concernin\nfirearms, ammunit\netc.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:36.357150",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 43,
+      "offset_end": 44,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 83,
+      "offset_end": 84,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 122,
+      "offset_end": 123,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:27.997538",
+  "summary": "Authority reserved Attorney General bring or settle cert lawsuits concernin firearms, ammunit etc.",
+  "summary_method": "sumy",
+  "summary_char_count": 98,
+  "original_char_count": 232,
+  "compression_ratio": 0.42
+}

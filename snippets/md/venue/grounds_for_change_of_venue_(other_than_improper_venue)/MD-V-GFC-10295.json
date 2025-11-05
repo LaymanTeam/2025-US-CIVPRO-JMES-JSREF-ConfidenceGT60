@@ -1,0 +1,36 @@
+{
+  "snippet_id": "MD-V-GFC-10295",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MD",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "On motion of any party, the circuit court may transfer any action to any other circuit court where the action might have been brought if the transfer is for the convenience of the parties and witnesses and serves the interests of justice (Md.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "might"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:40.251498",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.867571",
+  "summary": "On motion of any party, the circuit court may transfer any action to any other circuit court where the action might have been brought if the transfer is for the convenience of the parties and witnesses and serves the interests of justice (Md.",
+  "summary_method": "sumy",
+  "summary_char_count": 242,
+  "original_char_count": 242,
+  "compression_ratio": 1.0
+}

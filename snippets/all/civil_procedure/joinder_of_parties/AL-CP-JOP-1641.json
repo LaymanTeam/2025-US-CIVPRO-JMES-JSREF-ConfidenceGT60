@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-1641",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "New partiesall onl\nmay be added andis so n\nsummoned in, andjoinde\nparties misjoined mayis imp\nbe dropped, by orderthere a\nof the court, at anylaw or\nstage of the action,to the \nas the court deemsclaims\nthe interests of justiceof the\nrequire.parties\n\nons of law or\nmmon to the\ners of the class\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 78
+  },
+  "extracted_date": "2025-11-05T02:38:30.513720",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:49.025820",
+  "summary": "New partiesall onl may be added andis so n summoned in, andjoinde parties misjoined mayis imp be dropped, by orderthere a of the court, at anylaw or stage of the action,to the as the court deemsclaims the interests of justiceof the require.parties",
+  "summary_method": "sumy",
+  "summary_char_count": 247,
+  "original_char_count": 426,
+  "compression_ratio": 0.58
+}

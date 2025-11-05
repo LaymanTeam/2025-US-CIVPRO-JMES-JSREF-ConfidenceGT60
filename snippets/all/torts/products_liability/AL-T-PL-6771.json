@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-T-PL-6771",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "KY ST \u00a7 411.241\n \n\nProduct liabilityA pers\naction shall includein acc\nany action broughtKRS 3\nfor or on account of311.19\npersonal injury, deathapplic\nor property damagegift la\ncaused by or resultingstate, \nfrom the manufacture,good f\nconstruction,is not \ndesign, formulation,act in \ndevelopment ofcrimin\nstandards, preparation,or adm\nprocessing, assembly,procee\ntesting, listing, \ncertifying, warning,KY ST\ninstructing, marketing, \nadvertising, packaging\nor labeling of any\nproduct\n \nKY ST \u00a7 411.300\n \n\non that acts\nordance with\n11.1911 to\n59 or with the\nable anatomical\nw of another\nor attempts in\naith to do so,\nliable for the\na civil action,\nal prosecution,\ninistrative\nding\n \u00a7 311.1943",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 100
+  },
+  "extracted_date": "2025-11-05T02:38:36.370859",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 490,
+      "offset_end": 491,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 679,
+      "offset_end": 680,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:29.021704",
+  "summary": "Product liabilityA pers action shall includein acc any action broughtKRS 3 for or on account of311.19 personal injury, deathapplic or property damagegift la caused by or resultingstate, from the manufacture,good f construction,is not design, formulation,act in development ofcrimin standards, preparation,or adm processing, assembly,procee testing, listing, certifying, warning,KY ST instructing, marketing, advertising, packaging or labeling of any product",
+  "summary_method": "sumy",
+  "summary_char_count": 457,
+  "original_char_count": 689,
+  "compression_ratio": 0.66
+}

@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-SOJ-3903",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "21-06 Approved J\n\nthe examination of\nprospective jurors\nand shall permit\nors;such supplemental\nathexamination by counsel\nas it deems proper\n \nNV ST RCP RULE 47\nrs; \nnges\nE 47\nEThe trial judge\nshall examine the\n2-prospective jurors;\nupon completion of\nofthe judge's initial\nexamination, counsel\nfor each party shall\nhave the right to\nexamine, by oral and\ndirect questioning,\nany of the prospective\njurors\n \nNH ST \u00a7 500-A:12-a\n \nThe court shall\ninterrogate the\nprospective jurors;\nthe parties or their\nattorneys may\nsupplement the court's\ninterrogation\nrors \nNJ R GEN\nAPPLICATION R.\nnges1:8-3\n \nNJ ST 2B:23-10\n.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:32.894588",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 412,
+      "offset_end": 413,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:34.367607",
+  "summary": "the examination of prospective jurors and shall permit ors;such supplemental athexamination by counsel as it deems proper",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 609,
+  "compression_ratio": 0.2
+}

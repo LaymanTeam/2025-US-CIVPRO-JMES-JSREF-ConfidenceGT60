@@ -1,0 +1,83 @@
+{
+  "snippet_id": "AL-CP-SOJ-3885",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "Challenging of jur\n \nCT ST \u00a7 51-240\nExamination of ju\nin civil actions\n \nCT ST \u00a7 51-241\nPeremptory challe\nin civil actions\n \n\nof\nnge\ne,\nxual\nal\nr\nship\non\ncing\n and\nThe court conducts\nthe examination but\n2may allow the parties\nor their counsel to ask\nadditional questions\n47 \nCO ST RCP Rule 47\n \nParties or their counsel\nmay examine the jurors\n, \nCT ST \u00a7 51-240\nors \nrors\nnges\n\n4 peremptory\nchallenges per side\n \nCO ST RCP Rule 47\n \n3 peremptory\nchallenges per side, but\nfor multiple parties,\nthe court may allow\nadditional peremptory\nchallenges and permit\nthem to be exercised\nseparately or jointly\n \nCT ST \u00a7 51-241\n \n\nBeginning withAltern\nplaintiff, each sideimpan\nshall indicate on \nthe list of jurors itsCO ST\nperemptory challenge \nto one juror at a time\nin regular turn until all\nperemptory challenges\nare exhausted or\nwaived.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 143
+  },
+  "extracted_date": "2025-11-05T02:38:32.888450",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 27,
+      "offset_end": 28,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 79,
+      "offset_end": 80,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 285,
+      "offset_end": 292,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 352,
+      "offset_end": 353,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 422,
+      "offset_end": 429,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 607,
+      "offset_end": 608,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:34.061855",
+  "summary": "of nge e, xual al r ship on cing and The court conducts the examination but 2may allow the parties or their counsel to ask additional questions 47 CO ST RCP Rule 47",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 830,
+  "compression_ratio": 0.2
+}

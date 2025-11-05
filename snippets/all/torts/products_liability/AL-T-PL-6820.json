@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-T-PL-6820",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "\u00a7 6120\n \nNone\n \nns\nt\nfect\nduct\nbility\nnsfer\n-18\n0\nNAProduct liability action\nbrought against a\n30firearm or ammunition\nmanufacturer or retailer\nthat alleges a design\ndefect is allowed\nor \nSC ST \u00a7 15-73-40\n \n\nExcept for injury\nresulting from\ngross negligence or\nintentional misconduct\nin the preparation or\nhandling of donated\nfood, no person,\ngleaner, or food facility\nwho or that donates\nfood that is fit for\nhuman consumption\nat the time it was\ndonated to a nonprofit\ncharitable organization\nor food bank shall be\nliable for any damage\nor injury resulting from\nthe consumption of the\ndonated food\n \nRI ST \u00a7 21-34.1-3\n \nNone\n \n\nheld li\ndiseas\nresulti\ntransfu\nor from\ntransp\ntissue,\nexcep\nof neg\npart o\n \n42 Pa.\n \nNoneA pers\n accord\nchapte\napplic\ngift la\nstate, \ngood f\nis not \nact in \ncrimin\nor adm\nprocee\n \nRI ST\n \nNoneA pers\n good f\nwith t\narticle\nanatom\nof ano\nliable \nin any\nsubjec\nin any\nprocee\n \nSC ST\n \n\nable for death,\ne, or injury\nng from lawful\nsion of blood\n the lawful\nlantation of\n bones, or organs,\nt upon a showing\nligence on the\nf such person\nC.S.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 190
+  },
+  "extracted_date": "2025-11-05T02:38:36.389735",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 194,
+      "offset_end": 195,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 607,
+      "offset_end": 608,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:29.920501",
+  "summary": "ns t fect duct bility nsfer -18 0 NAProduct liability action brought against a 30firearm or ammunition manufacturer or retailer that alleges a design defect is allowed or",
+  "summary_method": "sumy",
+  "summary_char_count": 170,
+  "original_char_count": 1066,
+  "compression_ratio": 0.16
+}

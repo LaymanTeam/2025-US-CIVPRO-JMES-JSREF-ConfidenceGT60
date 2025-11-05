@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-SOL-3970",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "FL ST \u00a7 766\n \nComplaint or\npleading in a\nfor personal \nwrongful dea\non medical n\nmust contain\ncertificate of\ndemonstratin\nattorney for p\nhas made a re\ninvestigation\nand circumst\ncase and that\nhas good fait\nthat grounds \nclaim against\ndefendant.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "defendant",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:32.986473",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:35.635776",
+  "summary": "Complaint or pleading in a for personal wrongful dea on medical n must contain certificate of demonstratin attorney for p has made a re investigation and circumst case and that has good fait that grounds claim against defendant.",
+  "summary_method": "sumy",
+  "summary_char_count": 228,
+  "original_char_count": 244,
+  "compression_ratio": 0.93
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4759",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Release of medica\nrecords or paymen\nrecords to third pa\npursuant to subpoe\n \nAZ ST RCP Rule \nSubpoena\n \n\notherwise in blank, to a\nparty requesting it, who\nshall fill it in before\nservice.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:34.040971",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:51.598448",
+  "summary": "AZ ST RCP Rule Subpoena",
+  "summary_method": "sumy",
+  "summary_char_count": 23,
+  "original_char_count": 187,
+  "compression_ratio": 0.12
+}

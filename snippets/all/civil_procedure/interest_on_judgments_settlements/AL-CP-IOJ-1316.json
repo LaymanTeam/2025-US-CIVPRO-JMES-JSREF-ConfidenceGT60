@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1316",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 95,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "A\nseparate computation\nusing the interest rate in\neffect for judgments as\nprovided by subsection\nI of this section shall\nbe made for each\ncalendar year, or part of\na calendar year, during\nwhich the judgment\nremains unpaid in order\nto determine the total\namount of interest for\nwhich the judgment\ndebtor is liable.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:29.819621",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:42.013879",
+  "summary": "separate computation using the interest rate in effect for judgments as provided by subsection I of this section shall be made for each calendar year, or part of a calendar year, during which the judgment remains unpaid in order to determine the total amount of interest for which the judgment debtor is liable.",
+  "summary_method": "sumy",
+  "summary_char_count": 311,
+  "original_char_count": 313,
+  "compression_ratio": 0.99
+}

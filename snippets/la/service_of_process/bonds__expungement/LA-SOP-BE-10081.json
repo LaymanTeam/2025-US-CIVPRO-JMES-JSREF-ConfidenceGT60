@@ -1,0 +1,33 @@
+{
+  "snippet_id": "LA-SOP-BE-10081",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "LA",
+  "domain": "Service of Process",
+  "subdomain": "Bonds/ Expungement",
+  "text": "Interested parties may post bond in order to have the lis pendens cancelled during the pendency of the underlying claim\nLa.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:40.114148",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:08.519532",
+  "summary": "Interested parties may post bond in order to have the lis pendens cancelled during the pendency of the underlying claim La.",
+  "summary_method": "sumy",
+  "summary_char_count": 123,
+  "original_char_count": 123,
+  "compression_ratio": 1.0
+}

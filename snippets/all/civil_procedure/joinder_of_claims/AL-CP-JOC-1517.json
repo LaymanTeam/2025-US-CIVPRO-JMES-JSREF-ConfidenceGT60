@@ -1,0 +1,122 @@
+{
+  "snippet_id": "AL-CP-JOC-1517",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "Joinder of other ca\nof action by cross-\ncomplainant\n \nCOLORADO\n \nCO ST RCP Rule \nJoinder of Claims \nRemedies\n \nCO ST RCP Rule\n106 Forms of Writ\nAbolished\n \nCONNECTICUT\n \nCT R SUPER CT \n\u00a7 10-21 Joinder of\nCauses of Action\n \nCT R SUPER CT \n\u00a7 10-22 --Transact\nConnected With S\nSubject\n \nCT R SUPER CT \n\u00a7 10-23 --Joinder \nTorts\n \nCT R SUPER CT \n\u00a7 10-24 --Legal an\nEquitable Relief\n \nDELAWARE\n \nDE ST TI 3 \u00a7 854\nJoinder of claims i\nsuits by associatio\n\nusesA person filing a cross-\ncomplaint may join\nwith the cause of action\nasserted in the cross-\ncomplaint any other\ncauses of action the\nperson has against any\nof the cross-defendants\n \nCA CIV PRO \u00a7 428.30\n \nA party may join as\nmany claims as the\n18party may have against\nandan opposing party\n \nCO ST RCP Rule 18\n \ns\nRule allows joinder\nof claims, provided\nCIVthat all of the claims\nfall into one of seven\nenumerated types of\nclaims, affect all the\nCIVparties to the action,\nionsdo not require different\nameplaces of trial, and are\nseparately stated\n \nCIVCT R SUPER CT CIV\nof\u00a7 10-21\n \nCIV\nd\nIn Superior Court,\nparty asserting a\n5claim may join, either\nnas independent or\nnsalternate claims, as\n\nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nCO ST RCP Rule 18\n \nNone\n \nNone\n \n\nRule discusses how aNone\ncourt should handle \nproperly joined claims\nin cases where any\ngovernmental body or\nofficer or any lower\njudicial body exercising\njudicial or quasi-\njudicial functions\nhas exceeded its\njurisdiction or abused\nits discretion\n \nCO ST RCP Rule 106\n \nNoneNone\n  \nNoneIn Cha\n party \nclaim \nas ind\nalterna\n\nncery Court,\nasserting a\nmay join, either\nependent or\nte claims, as",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "should",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 318
+  },
+  "extracted_date": "2025-11-05T02:38:30.450184",
+  "citations": [
+    {
+      "text": "Rule\n106",
+      "type": "court_rule",
+      "offset_start": 121,
+      "offset_end": 129,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 185,
+      "offset_end": 186,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 238,
+      "offset_end": 239,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 299,
+      "offset_end": 300,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 341,
+      "offset_end": 342,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 401,
+      "offset_end": 402,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 645,
+      "offset_end": 646,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 753,
+      "offset_end": 760,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('of\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1021,
+      "offset_end": 1024,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1423,
+      "offset_end": 1430,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 106",
+      "type": "court_rule",
+      "offset_start": 1708,
+      "offset_end": 1716,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:35.010176",
+  "summary": "d In Superior Court, party asserting a 5claim may join, either nas independent or nsalternate claims, as",
+  "summary_method": "sumy",
+  "summary_char_count": 104,
+  "original_char_count": 1840,
+  "compression_ratio": 0.06
+}

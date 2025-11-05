@@ -1,0 +1,31 @@
+{
+  "snippet_id": "ND-N-PNR-9885",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "ND",
+  "domain": "Notice",
+  "subdomain": "Public Notice Requirements before an agency\u2019s intended: Hearing",
+  "text": "20 days must elapse between date of publication and hearing; public hearing mandatory for substantive rules(N.D.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:39.797350",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:11.404471",
+  "summary": "20 days must elapse between date of publication and hearing; public hearing mandatory for substantive rules(N.D.",
+  "summary_method": "sumy",
+  "summary_char_count": 112,
+  "original_char_count": 112,
+  "compression_ratio": 1.0
+}

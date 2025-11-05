@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-G-RFS-6516",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "No claim to original U.S. \n\none\nimeshare\nroperties: it shall\ne unlawful for\nny person to use\n sweepstakes\nith the intent\no offer vacation\nwnership rights\nor sale without\nisclosing in\n clear and\nnequivocal\nanner a\ntatement\nubstantially\nimilar to the\nollowing: 'THIS\nDVERTISEMENT\nS TO OFFER\nACATION\nWNERSHIP\nIGHTS FOR\nALE.\u2019\n1 L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:35.984590",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:23.949138",
+  "summary": "one imeshare roperties: it shall e unlawful for ny person to use sweepstakes ith the intent o offer vacation wnership rights or sale without isclosing in clear and nequivocal anner a tatement ubstantially imilar to the ollowing: 'THIS",
+  "summary_method": "sumy",
+  "summary_char_count": 234,
+  "original_char_count": 332,
+  "compression_ratio": 0.7
+}

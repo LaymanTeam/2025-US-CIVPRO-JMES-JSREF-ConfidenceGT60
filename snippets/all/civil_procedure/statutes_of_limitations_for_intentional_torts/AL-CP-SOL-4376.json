@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4376",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/14 - Statutes of Limitations for Intentional Torts.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Intentional Torts",
+  "text": "l\nns\ns;\nh\n3 years\n \nionSexual assault of\nga child: Before the\ntyinjured party reaches\nthe age of 35.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:33.505957",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:43.822602",
+  "summary": "ionSexual assault of ga child: Before the tyinjured party reaches the age of 35.",
+  "summary_method": "sumy",
+  "summary_char_count": 80,
+  "original_char_count": 100,
+  "compression_ratio": 0.8
+}

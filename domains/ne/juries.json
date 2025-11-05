@@ -1,0 +1,15 @@
+{
+  "state": "NE",
+  "domain": "Juries",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ne/juries/conduct_of_voir_dire.json"
+    },
+    {
+      "$ref": "../../subdomains/ne/juries/jury_size_and_verdict_requirements.json"
+    }
+  ]
+}

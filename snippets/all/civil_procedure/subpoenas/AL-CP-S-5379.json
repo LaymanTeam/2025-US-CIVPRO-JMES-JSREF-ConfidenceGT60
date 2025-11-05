@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-S-5379",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "ND ST 32-02-04\n \n5Clerk issues subpoena,\nin name of court\nfor county in which\naction is filed, to party\nrequesting it, and party\ncompletes form before\nservice; subpoena must\nstate title of action,\ncourt in which pending,\ncivil action number,\nand text of subsection\n(f); must also command\nsubpoenaed person\nto do following\nat specified time\nand place: produce\ndesignated documents,\nelectronically stored\ninformation, or tangible\nthings in possession,\ncustody or control,\nor permit inspection;\nsubpoena may\ncommand attendance at\ndeposition\n \nND R RCP Rule 45\n \nSubpoenas for\nwitnesses, if requested,\nshall be issued by the\nofclerk, or by order of the\ncourt or referee.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 105
+  },
+  "extracted_date": "2025-11-05T02:38:34.137575",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 549,
+      "offset_end": 556,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:03.232828",
+  "summary": "5Clerk issues subpoena, in name of court for county in which action is filed, to party requesting it, and party completes form before service; subpoena must state title of action, court in which pending, civil action number, and text of subsection (f); must also command subpoenaed person to do following at specified time and place: produce designated documents, electronically stored information, or tangible things in possession, custody or control, or permit inspection; subpoena may command attendance at deposition",
+  "summary_method": "sumy",
+  "summary_char_count": 520,
+  "original_char_count": 666,
+  "compression_ratio": 0.78
+}

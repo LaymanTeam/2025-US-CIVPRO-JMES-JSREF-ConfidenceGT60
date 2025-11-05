@@ -1,0 +1,88 @@
+{
+  "snippet_id": "AL-CP-JOP-1835",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "MARYLAND\n \nMD FAMILY \u00a7\n9.5-205 Notice;\nopportunity to be\nheard; joinder\n \nMD R RCP CIR C\nRule 2-201 Real P\nIn Interest\n \nMD R RCP CIR C\nRule 2-211 Requir\nJoinder Of Parties\n \nMD R RCP CIR C\nRule 2-212 Permis\nJoinder Of Parties\n \nMD R RCP CIR C\nRule 2-213 Misjoi\nAnd Nonjoinder O\nParties\n \nMD R RCP CIR C\nRule 2-231 Class\nActions\n \nMD R RCP CIR\nCT Rule 2-331\nCounterclaim And\nCross-Claim\n \n\nExcept as otherwise\nprovided by law, a\nperson who is subject\nto service of process\nshall be joined as a\nparty in the action if in\nthe person's absence (1)\nTcomplete relief cannot\nartybe accorded among\nthose already parties,\nor (2) disposition\nTof the action may\nedimpair or impede\nthe person's ability\nto protect a claimed\nTinterest relating to\nsivethe subject of the\naction or may leave\npersons already parties\nTsubject to a substantial\nnderrisk of incurring\nfmultiple or inconsistent\nobligations by reason\nof the person's claimed\nTinterest.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 163
+  },
+  "extracted_date": "2025-11-05T02:38:30.545782",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 89,
+      "offset_end": 95,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 136,
+      "offset_end": 142,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 190,
+      "offset_end": 196,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 244,
+      "offset_end": 250,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 304,
+      "offset_end": 310,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 347,
+      "offset_end": 353,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:52.407296",
+  "summary": "Except as otherwise provided by law, a person who is subject to service of process shall be joined as a party in the action if in the person's absence (1) Tcomplete relief cannot artybe accorded among those already parties, or (2) disposition Tof the action may edimpair or impede the person's ability to protect a claimed Tinterest relating to sivethe subject of the action or may leave persons already parties Tsubject to a substantial nderrisk of incurring fmultiple or inconsistent obligations by reason of the person's claimed Tinterest.",
+  "summary_method": "sumy",
+  "summary_char_count": 542,
+  "original_char_count": 932,
+  "compression_ratio": 0.58
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-SCF-120",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "799, the party\ndemanding the jury\ntrial shall pay a fee\nequal to the difference\nbetween the fee under\ns. 814.61(1)(a) and\nthe fee under par.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:29.065864",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:12.849413",
+  "summary": "799, the party demanding the jury trial shall pay a fee equal to the difference between the fee under s. 814.61(1)(a) and the fee under par.",
+  "summary_method": "sumy",
+  "summary_char_count": 140,
+  "original_char_count": 140,
+  "compression_ratio": 1.0
+}

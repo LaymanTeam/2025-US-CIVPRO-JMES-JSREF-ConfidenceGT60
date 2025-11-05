@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2297",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 98,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If the\ntiesperson has not been so\njoined, the court shall\nPorder that the person\nionsbe made a party.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:30.619035",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:02.512232",
+  "summary": "If the tiesperson has not been so joined, the court shall Porder that the person ionsbe made a party.",
+  "summary_method": "sumy",
+  "summary_char_count": 101,
+  "original_char_count": 101,
+  "compression_ratio": 1.0
+}

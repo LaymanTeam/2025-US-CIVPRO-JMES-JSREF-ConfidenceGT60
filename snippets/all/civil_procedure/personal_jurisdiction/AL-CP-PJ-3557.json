@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-3557",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 152,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(1) In a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage,\na tribunal of this\nstate may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator if: (a) The\nindividual is personally\nserved with a citation,\nsummons, or notice\nwithin this state; (b)\nThe individual submits\nto the jurisdiction of\nthis state by consent in\na record, by entering a\ngeneral appearance, or\nby filing a responsive\ndocument having the\neffect of waiving any\ncontest to personal\njurisdiction; (c) The\nindividual resided with\nthe child in this state;\n(d) The individual\nresided in this state\nand provided prenatal\nexpenses or support\nfor the child; (e) The\nchild resides in this\nstate as a result of the\nacts or directives of\nthe individual; (f) The\nindividual engaged\nin sexual intercourse\nin this state and the\nchild may have been\nconceived by that act\nof intercourse; (g) The\nindividual asserted\nparentage in the\nputative father registry\nmaintained in this state\nby the state registrar\nof vital statistics; or\n(h) There is any other\nbasis consistent with\nthe Constitutions\nof this state and the\n\nMatchmakingCrime\nOrganizations.person\nFor purposes ofpunish\nestablishing personalperson\njurisdiction underin the \nchapter 115, Laws ofin who\n2002, an internationalA pers\nmatchmakingout of\norganization is deemedwhich\nto be doing businesswithin\nin Washington andtheft a\ntherefore subject tofound\nspecific jurisdictionwith a\nif it contracts forproper\nmatchmaking serviceswho b\nwith a Washingtonstate, \nresident or if it isprocur\nconsidered to be doinganothe\nbusiness under anycrime \nother provision or ruleA pers\nof law.out of\n or kid\nWA ST 19.220.020or frau\n contra\nForeign Limitedof the\nLiability Companies.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 269
+  },
+  "extracted_date": "2025-11-05T02:38:31.492612",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:28.518939",
+  "summary": "MatchmakingCrime Organizations.person For purposes ofpunish establishing personalperson jurisdiction underin the chapter 115, Laws ofin who 2002, an internationalA pers matchmakingout of organization is deemedwhich to be doing businesswithin in Washington andtheft a therefore subject tofound specific jurisdictionwith a if it contracts forproper matchmaking serviceswho b with a Washingtonstate, resident or if it isprocur considered to be doinganothe business under anycrime other provision or ruleA pers of law.out of or kid WA ST 19.220.020or frau contra Foreign Limitedof the Liability Companies.",
+  "summary_method": "sumy",
+  "summary_char_count": 601,
+  "original_char_count": 1752,
+  "compression_ratio": 0.34
+}

@@ -1,0 +1,52 @@
+{
+  "snippet_id": "AL-CP-IOJ-1386",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 105,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "TN ST \u00a7 47-14-121\n \nA money judgment\nof a court in this\nstate must specify the\niredpostjudgment interest\n\nPrejudgment interest,\ni.e., interest as an\nelement of, or in the\nnature of, damages,\nas permitted by the\nstatutory and common\nlaws of the state as of\nApril 1, 1979, may be\nawarded by courts or\njuries in accordance\nwith the principles\nof equity at any rate\nnot in excess of a\nmaximum effective\nrate of ten percent\n(10%) per annum;\nprovided, that with\nrespect to contracts\nsubject to \u00a7 47-14-103,\nthe maximum effective\nrates of prejudgment\ninterest so awarded\nshall be the same as set\nby that section for the\nparticular category of\ntransaction involved.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 114
+  },
+  "extracted_date": "2025-11-05T02:38:29.828855",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 488,
+      "offset_end": 489,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:43.361648",
+  "summary": "Prejudgment interest, i.e., interest as an element of, or in the nature of, damages, as permitted by the statutory and common laws of the state as of April 1, 1979, may be awarded by courts or juries in accordance with the principles of equity at any rate not in excess of a maximum effective rate of ten percent (10%) per annum; provided, that with respect to contracts subject to \u00a7 47-14-103, the maximum effective rates of prejudgment interest so awarded shall be the same as set by that section for the particular category of transaction involved.",
+  "summary_method": "sumy",
+  "summary_char_count": 551,
+  "original_char_count": 657,
+  "compression_ratio": 0.84
+}

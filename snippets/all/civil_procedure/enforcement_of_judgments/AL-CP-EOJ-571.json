@@ -1,0 +1,160 @@
+{
+  "snippet_id": "AL-CP-EOJ-571",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "OKLAHOMA\n \nOK ST T. 12 \u00a7 95\nLimitation of othe\nactions\n \nOK ST T. 12 \u00a7\n101 Extension\nof limitation--\nPart payment,\nacknowledgment o\nnew promise\n \nOK ST T. 12 \u00a7 731\nExecutions--Defin\nHow issued--Diffe\ncounties\n \nOK ST T. 12 \u00a7 732\nKinds of execution\n \nOK ST T. 12 \u00a7 733\nProperty subject to\n \nOK ST T. 12 \u00a7 734\nProperty bound af\nseizure\n \nOK ST T. 12 \u00a7 735\nMust be issued\nwithin five years o\njudgment becomes\nunenforceable--\nInapplicable to\nmunicipalities or c\nsupport judgments\n \nOK ST T. 12 \u00a7 736\nExecution to comm\nlevy on personalty\nbefore levy on rea\nEndorsement of\namount of debt,\ndamages, and cost\nexecution\n \nOK ST T. 12 \u00a7 737\nPriority among\nexecutions\n \nOK ST T. 12 \u00a7 751\nLevy on goods and\nchattels, then on\n\nExecutions shall be\ndeemed process of\nthe court, and shall be\nrissued by the clerk, and\ndirected to the sheriff\nof the county; they may\nbe directed to different\ncounties at the same\ntime\n \nrOK ST T. 12 \u00a7 731\n \nExecutions are of three\nkinds: first, against\ned--the property of the\nrentjudgment debtor;\nsecond, for the delivery\nof possession of real\nor personal property,\nswith damages for\nwithholding the same,\nand costs; third,\n levyexecutions in special\ncases\n \nterOK ST T. 12 \u00a7 732\n \nr\nhild\nand\nlty--\ns on\n\nLands, tenements,\ngoods and chattels, not\nexempt by law shall be\nsubject to the payment\nof debts, and shall be\nliable to be taken on\nexecution and sold, as\nhereinafter provided\n \nOK ST T. 12 \u00a7 733\n \n\n5 yearsIn any\n on con\nOK ST T. 12 \u00a7 95part o\n or inte\nbeen p\nackno\nan exi\ndebt o\npromi\nsame \nmade,\nbe bro\ncase w\nprescr\nafter s\nackno\npromi\nackno\npromi\nwritin\nparty \nthereb\n \nOK ST\n \nJudgm\nrenew\nyears \nwith c\n \nOK ST\n \n\n case founded\ntract, when any\nf the principal\nrest shall have\naid, or an\nwledgment of\nsting liability,\nr claim, or any\nse to pay the\nshall have been\n an action may\nught in such\nithin the period\nibed for the same,\nuch payment,\nwledgment or\nse; but such\nwledgment or\nse must be in\ng, signed by the\nto be charged\ny\n T. 12 \u00a7 101\nent may be\ned within five\nby filing renewal\nourt clerk\n T. 12 \u00a7 735",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 389
+  },
+  "extracted_date": "2025-11-05T02:38:29.542354",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 23,
+      "offset_end": 24,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 69,
+      "offset_end": 70,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 158,
+      "offset_end": 159,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 223,
+      "offset_end": 224,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 262,
+      "offset_end": 263,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 302,
+      "offset_end": 303,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 348,
+      "offset_end": 349,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 490,
+      "offset_end": 491,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 625,
+      "offset_end": 626,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 671,
+      "offset_end": 672,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 916,
+      "offset_end": 917,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1192,
+      "offset_end": 1193,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1414,
+      "offset_end": 1415,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1457,
+      "offset_end": 1458,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1962,
+      "offset_end": 1963,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2030,
+      "offset_end": 2031,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:39:22.154896",
+  "summary": "Lands, tenements, goods and chattels, not exempt by law shall be subject to the payment of debts, and shall be liable to be taken on execution and sold, as hereinafter provided",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 2035,
+  "compression_ratio": 0.09
+}

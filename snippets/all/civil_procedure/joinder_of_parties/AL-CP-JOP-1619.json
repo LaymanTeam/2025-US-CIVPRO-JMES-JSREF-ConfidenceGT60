@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-JOP-1619",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "RCP Rule 23\nember of a\nn or domestic\nd liability\nny may bring a\nction on behalf\nor a class of\ners to enforce\naim common to\nmembers and any\nse actions shall\nerned by the law\ning class actions\nlly, provided that\ner to maintain\nss action there",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:30.509109",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 4,
+      "offset_end": 11,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:48.621573",
+  "summary": "RCP Rule 23 ember of a n or domestic d liability ny may bring a ction on behalf or a class of ers to enforce aim common to members and any se actions shall erned by the law ing class actions lly, provided that er to maintain ss action there",
+  "summary_method": "sumy",
+  "summary_char_count": 240,
+  "original_char_count": 240,
+  "compression_ratio": 1.0
+}

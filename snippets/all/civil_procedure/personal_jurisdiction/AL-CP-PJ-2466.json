@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-PJ-2466",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(b) Subdivision\n(a) is the exclusive\njurisdictional basis\nfor making a child\ncustody determination\n\nshall file with itsthis st\nreturn required underto mat\nsubdivision (a), in theacts an\nform required by theof the\nFranchise Tax Board,perfor\nthe agreement of eachor affe\nnonresident member toa prin\nfile a return pursuant \nto Section 18501, toCA PR\nmake timely payment \nof all taxes imposedHealth\non the member by thisWitho\nstate with respect to theSectio\nincome of the limitedwho a\nliability company,under \nand to be subject toattorn\npersonal jurisdiction incare o\nthis state for purposesunder \nof the collection ofsubjec\nincome taxes, togetherjurisdi\nwith related intereststate w\nand penalties, imposedmatter\non the member by thisand tr\nstate with respect to thethe ag\nincome of the limitedperfor\nliability company.or affe\n this st\nCA REV & TAX \u00a7 \n18633.5CA PR\n  \n\nate with respect\nters relating to\nd transactions\n attorney-in-fact\nmed in this state\ncting property or\ncipal in this state.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 153
+  },
+  "extracted_date": "2025-11-05T02:38:31.279126",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 845,
+      "offset_end": 846,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:05.991901",
+  "summary": "shall file with itsthis st return required underto mat subdivision (a), in theacts an form required by theof the Franchise Tax Board,perfor the agreement of eachor affe nonresident member toa prin file a return pursuant to Section 18501, toCA PR make timely payment of all taxes imposedHealth on the member by thisWitho state with respect to theSectio income of the limitedwho a liability company,under and to be subject toattorn personal jurisdiction incare o this state for purposesunder of the collection ofsubjec income taxes, togetherjurisdi with related intereststate w and penalties, imposedmatter on the member by thisand tr state with respect to thethe ag income of the limitedperfor liability company.or affe this st",
+  "summary_method": "sumy",
+  "summary_char_count": 726,
+  "original_char_count": 988,
+  "compression_ratio": 0.73
+}

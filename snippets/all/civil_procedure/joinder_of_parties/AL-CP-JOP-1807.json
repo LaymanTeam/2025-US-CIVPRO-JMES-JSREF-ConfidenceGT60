@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-1807",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "64\nAmendment of pe\nto join a party\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 10
+  },
+  "extracted_date": "2025-11-05T02:38:30.541197",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.909479",
+  "summary": "64 Amendment of pe to join a party",
+  "summary_method": "sumy",
+  "summary_char_count": 34,
+  "original_char_count": 46,
+  "compression_ratio": 0.74
+}

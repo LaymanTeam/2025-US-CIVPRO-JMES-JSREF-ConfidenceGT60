@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-JOP-1684",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "FL ST RCP Rule 1.210\n \n\nmanag\naction\n \nDC R\n \nMisjoinder of partiesPrereq\nis not a ground forRepre\ndismissal of an action.any cl\nAny claim against amay b\nparty may be severedon beh\nand proceeded withby one\nseparately.suing \n the rep\nFL ST RCP Rule 1.250all the\n class, \nfirst c\nthe me\nclass a\nthat se\nof eac\nimpra\nclaim \nrepres\nraises \nor fac\nquesti\nfact ra\nor def\nmemb\n(3) the\nof the\nparty \nthe cla\nof eac\nthe cla\nthe rep\nparty \nadequ\nrepres\nof eac\nclass.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 87
+  },
+  "extracted_date": "2025-11-05T02:38:30.520798",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 243,
+      "offset_end": 249,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:49.834470",
+  "summary": "Misjoinder of partiesPrereq is not a ground forRepre dismissal of an action.any cl Any claim against amay b party may be severedon beh and proceeded withby one separately.suing the rep FL ST RCP Rule 1.250all the class, first c the me class a that se of eac impra claim repres raises or fac questi fact ra or def memb (3) the of the party the cla of eac the cla the rep party adequ repres of eac class.",
+  "summary_method": "sumy",
+  "summary_char_count": 402,
+  "original_char_count": 456,
+  "compression_ratio": 0.88
+}

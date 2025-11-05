@@ -1,0 +1,36 @@
+{
+  "snippet_id": "NJ-V-GFC-10347",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "In actions in the superior court, a change of venue may be ordered if there is a substantial doubt that a fair and impartial trial can be had, for the convenience of parties and witnesses in the interest of justice, or if both parties reside outside the county of original venue and either party wants to change venue to a county where one of the parties now resides (N.J. Court Rules, R. 4:3-3)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "can"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:40.256411",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:20.153517",
+  "summary": "In actions in the superior court, a change of venue may be ordered if there is a substantial doubt that a fair and impartial trial can be had, for the convenience of parties and witnesses in the interest of justice, or if both parties reside outside the county of original venue and either party wants to change venue to a county where one of the parties now resides (N.J. Court Rules, R. 4:3-3)",
+  "summary_method": "sumy",
+  "summary_char_count": 395,
+  "original_char_count": 395,
+  "compression_ratio": 1.0
+}

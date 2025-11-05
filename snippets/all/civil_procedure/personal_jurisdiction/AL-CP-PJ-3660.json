@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3660",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 165,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "[Out of stateCusto\ndistributors shall]design\nBe deemed to haveunder \nconsented to thesubjec\npersonal jurisdictionjurisdi\nof the liquor divisionwith r\nor any other statematter\nagency and the courtscustod\nof this state concerning \nenforcement of thisWY S\nsection and any \nrelated laws, rules or\nregulations.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:31.507284",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:30.121150",
+  "summary": "[Out of stateCusto distributors shall]design Be deemed to haveunder consented to thesubjec personal jurisdictionjurisdi of the liquor divisionwith r or any other statematter agency and the courtscustod of this state concerning enforcement of thisWY S section and any related laws, rules or regulations.",
+  "summary_method": "sumy",
+  "summary_char_count": 302,
+  "original_char_count": 305,
+  "compression_ratio": 0.99
+}

@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-IOJ-1491",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 119,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "\u00a7 47106\n \nEvery order of an\nadministrative entity\nwhich orders the\ntpayment of money\nshall include interest\n8on the amount imposed\nncefrom the date on which\ndpayment was ordered\nerestuntil such order is\ncomplied with at the\nrate established by\nregulation by the\nFinance Board for\ncivil judgments, and\nas certified by the\nCommissioner of\nPuerto Rico Institutions\nand which is in effect at\nthe time of the decision\n \n\nIf judgment for\nmoney in civil case is\naffirmed, allowable\ninterest is payable\nfrom date of entry of\njudgment in Superior\nCourt\n \nGU ST APP PRO Rule\n28\n \nNone\n \n\nNoneNone\n  \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 100
+  },
+  "extracted_date": "2025-11-05T02:38:29.842967",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n28",
+      "type": "court_rule",
+      "offset_start": 560,
+      "offset_end": 567,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:46.210938",
+  "summary": "Every order of an administrative entity which orders the tpayment of money shall include interest 8on the amount imposed ncefrom the date on which dpayment was ordered erestuntil such order is complied with at the rate established by regulation by the Finance Board for civil judgments, and as certified by the Commissioner of Puerto Rico Institutions and which is in effect at the time of the decision",
+  "summary_method": "sumy",
+  "summary_char_count": 402,
+  "original_char_count": 598,
+  "compression_ratio": 0.67
+}

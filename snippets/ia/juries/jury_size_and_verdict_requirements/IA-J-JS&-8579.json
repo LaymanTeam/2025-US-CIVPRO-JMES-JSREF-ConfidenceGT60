@@ -1,0 +1,36 @@
+{
+  "snippet_id": "IA-J-JS&-8579",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "P. 1.915) \nThe parties may stipulate that the verdict may be rendered by a stated majority of the jurors, otherwise, it must be unanimous; however, a verdict may be rendered by all jurors except 1 if the jurors have deliberated for 6 hours or more (Iowa R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:38.166222",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:46.407857",
+  "summary": "The parties may stipulate that the verdict may be rendered by a stated majority of the jurors, otherwise, it must be unanimous; however, a verdict may be rendered by all jurors except 1 if the jurors have deliberated for 6 hours or more (Iowa R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 250,
+  "original_char_count": 261,
+  "compression_ratio": 0.96
+}

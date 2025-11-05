@@ -1,0 +1,33 @@
+{
+  "snippet_id": "ND-A-AA-7604",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "An award must be made within the time specified by the agreement to arbitrate or, if not specified therein, within the time ordered by the court (N.D.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:37.106262",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:11.222271",
+  "summary": "An award must be made within the time specified by the agreement to arbitrate or, if not specified therein, within the time ordered by the court (N.D.",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 150,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,96 @@
+{
+  "snippet_id": "AL-CP-DAI-293",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Depositions On O\nExamination of a P\n \nMI R RCP MCR 2\nDepositions On W\nQuestions\n \nMI R RCP MCR 2\nUse Of Deposition\nCourt Proceedings\n \nMI R RCP MCR 2\nInterrogatories To\nParties\n \nMINNESOTA\n \nMN ST RCP\nRule 30.01 When\nDepositions May B\nTaken\n \nMN ST RCP Rule\n30.02 Notice of\nExamination; Gen\nRequirements;\nSpecial Notice;\nNon-Stenographic\nMethod of Record\nProduction of\nDocuments and\nThings; Depositio\nof Organization;\nDepositions by\nTelephone\n \nMN ST RCP Rule\n30.03 Examination\nCross-Examinatio\nRecord of Examin\nOath; Objections\n \nMN ST RCP Rule\n30.04 Schedule an\nDuration; Motion \nTerminate or Limi\nExamination\n \n\nralthe defendant has had\nartya reasonable time to\nobtain an attorney;\n.307reasonable time is\nrittendeemed to have elapsed\nif the defendant has\nfiled an answer or\n.308an appearance, or\ns Inhas served notice\nof the taking of a\ndeposition or has taken\n.309other action seeking\ndiscovery, or has filed\na motion, or 28 days\nhave expired after\nservice of the summons\nand complaint\n \nMI R RCP MCR 2.306\n \nLeave of court must\nbe obtained if the\nplaintiff seeks to take\na deposition prior\neto the expiration of\n30 days after service\nof the summons and\ncomplaint\n \neralMN ST RCP Rule\n30.01\n \ning;\nn\n and\nn;\nation;\nd\nto\nt\n\nquestions on all other\nparties; within 7 days\nafter being served with\ncross-questions, a party\nmay serve redirect\nquestions on all other\nparties; within 7 days\nafter being served with\nredirect questions,\na party may serve\nrecross-questions on all\nother parties\n \nMI R RCP MCR 2.307\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nMN ST RCP Rule\n31.01\n \n\nspecified \n \nMI R RCP MCR 2.308\n \nIf testimony is inNo mo\nnonstenographic form,withou\na transcript of the \nportions offered mustMN S\nbe provided33.01\n  \nMN ST RCP Rule\n32.01\n \n\nre than 50\nt leave of court\nT RCP Rule",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 354
+  },
+  "extracted_date": "2025-11-05T02:38:29.306098",
+  "citations": [
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 201,
+      "offset_end": 208,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n30",
+      "type": "court_rule",
+      "offset_start": 253,
+      "offset_end": 260,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n30",
+      "type": "court_rule",
+      "offset_start": 455,
+      "offset_end": 462,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n30",
+      "type": "court_rule",
+      "offset_start": 541,
+      "offset_end": 548,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n30",
+      "type": "court_rule",
+      "offset_start": 1184,
+      "offset_end": 1191,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n31",
+      "type": "court_rule",
+      "offset_start": 1880,
+      "offset_end": 1887,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n32",
+      "type": "court_rule",
+      "offset_start": 2057,
+      "offset_end": 2064,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:15.806774",
+  "summary": "Leave of court must be obtained if the plaintiff seeks to take a deposition prior eto the expiration of 30 days after service of the summons and complaint",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 2109,
+  "compression_ratio": 0.07
+}

@@ -1,0 +1,67 @@
+{
+  "snippet_id": "CA-J-S&R-8444",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Juries",
+  "subdomain": "Statutes & Regulations",
+  "text": "I \u00a7 16\nCal Code Civ Proc \u00a7\u00a7 190 through 237\nCal Code Civ Proc \u00a7\u00a7 607 through 636\nCal Rules of Court, Rule 2.1002 through 2.1058\nCal Rules of Court, Rule 3.1540 through 3.1591",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:38.153505",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2,
+      "offset_end": 3,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 25,
+      "offset_end": 27,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 62,
+      "offset_end": 64,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 101,
+      "offset_end": 107,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 148,
+      "offset_end": 154,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:55.086734",
+  "summary": "Cal Code Civ Proc \u00a7\u00a7 190 through 237 Cal Code Civ Proc \u00a7\u00a7 607 through 636 Cal Rules of Court, Rule 2.1002 through 2.1058 Cal Rules of Court, Rule 3.1540 through 3.1591",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 174,
+  "compression_ratio": 0.96
+}

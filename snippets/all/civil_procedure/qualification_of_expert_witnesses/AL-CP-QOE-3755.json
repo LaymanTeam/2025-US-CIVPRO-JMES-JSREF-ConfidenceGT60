@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-QOE-3755",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "9:2794\n\n patern\ncondu\nqualif\nexami\nexpert\ntestify\n \nKS ST\n \nNoneIn pat\n procee\ncourt \nexpert\nexami\nmarke\ninterp\ngeneti\nexpert\ntestify\n \nKY ST\n \nNoneTests \n patern\nperfor\nexpert\nas an e\nof blo\nsampl\ncharac\n \nLA R.\n \n\nity must be\ncted by an expert\nied as a genetic\nner; such an\n may be called to\n 23-2212\nernity\ndings, the\nshall appoint an\n qualified as an\nner of genetic\nrs to analyze and\nret the results of\nc testing.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:32.702863",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:31.538028",
+  "summary": "ity must be cted by an expert ied as a genetic ner; such an may be called to 23-2212 ernity dings, the shall appoint an qualified as an ner of genetic rs to analyze and ret the results of c testing.",
+  "summary_method": "sumy",
+  "summary_char_count": 198,
+  "original_char_count": 417,
+  "compression_ratio": 0.47
+}

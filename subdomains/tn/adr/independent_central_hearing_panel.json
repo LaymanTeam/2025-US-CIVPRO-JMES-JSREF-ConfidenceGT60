@@ -1,0 +1,13 @@
+{
+  "state": "TN",
+  "domain": "ADR",
+  "subdomain": "Independent Central Hearing Panel",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tn/adr/independent_central_hearing_panel/TN-A-ICH-7230.json"
+    }
+  ]
+}

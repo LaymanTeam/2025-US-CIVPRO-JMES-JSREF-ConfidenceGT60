@@ -1,0 +1,61 @@
+{
+  "snippet_id": "AL-CP-JOP-2025",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 66,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "OHIO\n \nOH ST \u00a7 3127.19\nNotice and opport\nto be heard prior to\ncustody determina\n \nOH ST RCP Rule\n13 Counterclaim a\ncross-claim\n \nOH ST RCP Rule \nParties plaintiff an\ndefendant; capacit\n \nOH ST RCP Rule \nJoinder of persons\nneeded for just\nadjudication\n \nOH ST RCP Rule \nCompulsory joind\n \nOH ST RCP Rule \nPermissive joinder\nparties\n \nOH ST RCP Rule\n21 Misjoinder and\nnonjoinder of part\n \nOH ST RCP Rule \nClass actions\n \nOH ST RCP Rule \nDivorce, annulmen\nand legal separatio\nactions\n \n\nA person who is\nsubject to service of\nprocess shall be joined\nunityas a party in the action\nif (1) in his absence\ntioncomplete relief cannot\nbe accorded among\nthose already parties,\nndor (2) he claims an\ninterest relating to the\nsubject of the action\n17and is so situated\ndthat the disposition\nyof the action in his\nabsence may (a) as a\n19practical matter impair\nor impede his ability\nto protect that interest\nor (b) leave any of the\npersons already parties\n19.1subject to a substantial\nerrisk of incurring\ndouble, multiple, or\n20otherwise inconsistent\n ofobligations by reason\nof his claimed interest,\nor (3) he has an interest\nrelating to the subject\nof the action as an\niesassignor, assignee,\nsubroger, or subrogee.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 203
+  },
+  "extracted_date": "2025-11-05T02:38:30.577431",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n13",
+      "type": "court_rule",
+      "offset_start": 92,
+      "offset_end": 99,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 343,
+      "offset_end": 350,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:56.831598",
+  "summary": "A person who is subject to service of process shall be joined unityas a party in the action if (1) in his absence tioncomplete relief cannot be accorded among those already parties, ndor (2) he claims an interest relating to the subject of the action 17and is so situated dthat the disposition yof the action in his absence may (a) as a 19practical matter impair or impede his ability to protect that interest or (b) leave any of the persons already parties 19.1subject to a substantial errisk of incurring double, multiple, or 20otherwise inconsistent ofobligations by reason of his claimed interest, or (3) he has an interest relating to the subject of the action as an iesassignor, assignee, subroger, or subrogee.",
+  "summary_method": "sumy",
+  "summary_char_count": 717,
+  "original_char_count": 1202,
+  "compression_ratio": 0.6
+}

@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-LOA-EOD-9419",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AL",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Individual shall have 3 years after the termination of the disability, or the period allowed by law for the commencement of an action if less than 3 years, to commence an action; but action still must be brought within 20 years\nCode of Ala. \u00a7 6-2-8",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:39.596223",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 241,
+      "offset_end": 242,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:28.355643",
+  "summary": "Individual shall have 3 years after the termination of the disability, or the period allowed by law for the commencement of an action if less than 3 years, to commence an action; but action still must be brought within 20 years Code of Ala. \u00a7 6-2-8",
+  "summary_method": "sumy",
+  "summary_char_count": 248,
+  "original_char_count": 248,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,41 @@
+{
+  "snippet_id": "CA-J-JS&-8446",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "I \u00a7 16)\n3/4 of a jury may render a verdict (Cal Const, Art.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:38.153826",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2,
+      "offset_end": 3,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:55.002597",
+  "summary": "3/4 of a jury may render a verdict (Cal Const, Art.",
+  "summary_method": "sumy",
+  "summary_char_count": 51,
+  "original_char_count": 59,
+  "compression_ratio": 0.86
+}

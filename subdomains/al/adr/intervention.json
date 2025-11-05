@@ -1,0 +1,13 @@
+{
+  "state": "AL",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/al/adr/intervention/AL-A-I-6953.json"
+    }
+  ]
+}

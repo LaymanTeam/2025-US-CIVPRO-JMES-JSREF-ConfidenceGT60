@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5562",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The clerk shall issue a\nsubpoena, signed but\notherwise in blank, to\na party requesting it,\nwho shall complete\n\npapers required by the\nsubpoena, and answer\nall pertinent and legal\nquestions; and, unless\nsooner discharged,\nmust remain until the\ntestimony is closed.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "must"
+    ],
+    "subjects": [
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:34.165904",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.170279",
+  "summary": "papers required by the subpoena, and answer all pertinent and legal questions; and, unless sooner discharged, must remain until the testimony is closed.",
+  "summary_method": "sumy",
+  "summary_char_count": 152,
+  "original_char_count": 263,
+  "compression_ratio": 0.58
+}

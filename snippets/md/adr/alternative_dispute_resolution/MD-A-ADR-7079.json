@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MD-A-ADR-7079",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MD",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "If all parties agree, an alternative dispute resolution proceeding may be scheduled by the Office\n(COMAR 28.02.01.18)",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:36.749601",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:18.359416",
+  "summary": "If all parties agree, an alternative dispute resolution proceeding may be scheduled by the Office",
+  "summary_method": "sumy",
+  "summary_char_count": 97,
+  "original_char_count": 117,
+  "compression_ratio": 0.83
+}

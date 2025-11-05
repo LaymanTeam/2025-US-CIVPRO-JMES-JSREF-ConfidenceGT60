@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5642",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 106,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "WV R RCP Rule 45\n \nClaimants and State\nagencies desiring\nto have subpoenas\nfor witnesses shall\nfile with the Clerk\na memorandum in\nwriting giving the\nstyle and number\nof the claim and\nsetting forth the names\nof such witnesses,\nand thereupon such\nsubpoenas shall be\nissued and delivered to\nthe person requesting\nthe same.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.6,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:34.178897",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:07.889698",
+  "summary": "Claimants and State agencies desiring to have subpoenas for witnesses shall file with the Clerk a memorandum in writing giving the style and number of the claim and setting forth the names of such witnesses, and thereupon such subpoenas shall be issued and delivered to the person requesting the same.",
+  "summary_method": "sumy",
+  "summary_char_count": 301,
+  "original_char_count": 320,
+  "compression_ratio": 0.94
+}

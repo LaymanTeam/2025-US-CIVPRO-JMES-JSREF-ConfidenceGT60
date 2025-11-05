@@ -1,0 +1,105 @@
+{
+  "snippet_id": "AL-CP-JOP-2278",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 96,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "WYOMING\n \nWY ST \u00a7 11-11-10\nAction on bond fo\nbreach of obligatio\njoinder of parties\n \nWY ST \u00a7 20-5-30\nNotice; opportunit\nbe heard; joinder\n \nWY ST \u00a7 41-6-50\nForeclosure of tax\ndeeds; joinder of\ndefendants; pleadi\ndecree; rights of\nassignee of tax dee\n \nWY R RCP Rule 1\nCounterclaim and\nCrossclaim\n \nWY R RCP Rule\n17 Plaintiff and\nDefendant; Capaci\nPublic Officers\n \nWY R RCP Rule 1\nRequired Joinder o\nParties\n \nWY R RCP Rule 2\nPermissive Joinde\nParties\n \nWY R RCP Rule\n21 Misjoinder and\nNonjoinder of Par\n \nWY R RCP Rule 2\nClass Actions\n \n\nA person who is\nsubject to service of\n6process and whose\nrjoinder will not deprive\nns;the court of jurisdiction\nover the subject matter\nof the action shall be\n5joined as a party in\ny tothe action if: (1) in\nthe person's absence\ncomplete relief cannot\n4be accorded among\nthose already parties;\nor (2) the person claims\nng;an interest relating to\nthe subject of the action\ndand is so situated that\nthe disposition of the\n3action in the person's\nabsence may: (i) as a\npractical matter impair\nor impede the person's\nability to protect that\ninterest; or (ii) leave\nty;any of the persons\nalready parties subject\nto a substantial risk\n9of incurring double,\nfmultiple, or otherwise\ninconsistent obligations\nby reason of the\n0claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 219
+  },
+  "extracted_date": "2025-11-05T02:38:30.616335",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 92,
+      "offset_end": 93,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 147,
+      "offset_end": 148,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 262,
+      "offset_end": 268,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n17",
+      "type": "court_rule",
+      "offset_start": 308,
+      "offset_end": 315,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 375,
+      "offset_end": 381,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 420,
+      "offset_end": 426,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 464,
+      "offset_end": 471,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 516,
+      "offset_end": 522,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:04.499676",
+  "summary": "WY R RCP Rule 17 Plaintiff and Defendant; Capaci Public Officers",
+  "summary_method": "sumy",
+  "summary_char_count": 64,
+  "original_char_count": 1274,
+  "compression_ratio": 0.05
+}

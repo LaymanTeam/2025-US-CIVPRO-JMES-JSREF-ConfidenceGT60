@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-EOJ-610",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "On a judgment for\nmoney, it shall be the\nduty of the clerk of the\ncourt in which such\njudgment was rendered,\nupon request of the\njudgment creditor,\nhis assignee or his\nattorney, to issue a writ\nt forof fieri facias at the\nexpiration of twenty-\none days from the\ndate of the entry of the\n\nsame\n \nVT ST T. 12 \u00a7 2689\n \nThe writ of fieri facias\nmay be levied as well\non the current money\nand bank notes, as on\nthe goods and chattels\nof the judgment debtor,\nexcept such as are\nexempt from levy,\nand shall bind what is\ncapable of being levied\non only from the time\nit is actually levied by\nthe officer to whom it\n\n20 yearsAn ex\n grante\nVA ST \u00a7 8.01-251the jud\n or his \nnotice\ndebtor\nthe cir\njurisdi\nthe jud\nentere\nwhy th\nissuan\n\ntension may be\nd on motion of\ngment creditor\nassignee with\n to the judgment\n, and an order of\ncuit court of the\nction in which\ngment was\nd to show cause\ne period for\nce of execution",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 181
+  },
+  "extracted_date": "2025-11-05T02:38:29.553126",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 307,
+      "offset_end": 308,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 636,
+      "offset_end": 637,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:23.106969",
+  "summary": "tension may be d on motion of gment creditor assignee with to the judgment , and an order of cuit court of the ction in which gment was d to show cause e period for ce of execution",
+  "summary_method": "sumy",
+  "summary_char_count": 180,
+  "original_char_count": 904,
+  "compression_ratio": 0.2
+}

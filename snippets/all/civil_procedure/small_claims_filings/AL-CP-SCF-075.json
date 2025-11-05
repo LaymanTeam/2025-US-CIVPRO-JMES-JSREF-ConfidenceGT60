@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-SCF-075",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "The complaint\nshall state the evidence\nof the debt, statement\nof account, or other\nbasis for the civil action\nand make a specific\ndemand for damages\nand/or other relief\nallowed by law\n \nMS R UNIF JUSTICE\nCT Rule 12\n \n\nCounterclaims andCivil a\nsetoffs shall be liberallyjustice\nallowed by the court.govern\nFailure to assert5.01, 5\nany counterclaim or5.08 a\nsetoff shall not bar aUnifo\nsubsequent civil actionCircui\nof those claimsCourt.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 69
+  },
+  "extracted_date": "2025-11-05T02:38:29.040671",
+  "citations": [
+    {
+      "text": "Rule 12",
+      "type": "court_rule",
+      "offset_start": 207,
+      "offset_end": 214,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:11.627869",
+  "summary": "The complaint shall state the evidence of the debt, statement of account, or other basis for the civil action and make a specific demand for damages and/or other relief allowed by law",
+  "summary_method": "sumy",
+  "summary_char_count": 183,
+  "original_char_count": 435,
+  "compression_ratio": 0.42
+}

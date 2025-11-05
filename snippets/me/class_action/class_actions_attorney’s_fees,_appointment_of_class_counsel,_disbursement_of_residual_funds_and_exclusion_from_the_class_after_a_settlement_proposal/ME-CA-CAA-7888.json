@@ -1,0 +1,34 @@
+{
+  "snippet_id": "ME-CA-CAA-7888",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "ME",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Residual Funds: The parties may agree that residual funds be paid to an entity whose interests reasonably approximate those being pursued by the class; when such a recipient is not clear, unless otherwise required by law, the settlement agreement should provide that any residual fees be paid to the Maine Bar Foundation (Me.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "should"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:37.565504",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:23.155025",
+  "summary": "Residual Funds: The parties may agree that residual funds be paid to an entity whose interests reasonably approximate those being pursued by the class; when such a recipient is not clear, unless otherwise required by law, the settlement agreement should provide that any residual fees be paid to the Maine Bar Foundation (Me.",
+  "summary_method": "sumy",
+  "summary_char_count": 325,
+  "original_char_count": 325,
+  "compression_ratio": 1.0
+}

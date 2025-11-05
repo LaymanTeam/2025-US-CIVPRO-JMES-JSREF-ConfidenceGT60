@@ -1,0 +1,13 @@
+{
+  "state": "FL",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/fl/juries/conduct_of_voir_dire/FL-J-COV-8493.json"
+    }
+  ]
+}

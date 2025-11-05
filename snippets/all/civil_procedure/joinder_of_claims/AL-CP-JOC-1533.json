@@ -1,0 +1,117 @@
+{
+  "snippet_id": "AL-CP-JOC-1533",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "Joinder of Claims \nRemedies\n \nOHIO\n \nOH ST \u00a7 323.27\nJoinder of causes o\naction\n \nOH ST \u00a7 1923.081\nJoinder of causes o\naction\n \nOH ST RCP Rule \nJoinder of claims a\nremedies\n \nOKLAHOMA\n \nOK ST T. 12 \u00a7 158\nJoinder of cause o\naction for debt--St\njudgment\n \nOK ST T. 12 \u00a7 175\nSuits authorized u\nsmall claims proce\n \nOK ST T. 12 \u00a7 201\nJoinder of claims a\nremedies\n \nOREGON\n \nOR R RCP ORCP\nJurisdiction (Perso\n \nOR R RCP ORCP\nJoinder of claims\n \n\nand \nA party asserting a\nclaim may join as many\nclaims as the party has\nfagainst the opposing\nparty\n \nOH ST RCP Rule 18\nf \n18\nnd\nA party asserting a\nclaim may join as many\n5claims as the party has\nfagainst the opposing\nay ofparty\n \nOK ST T. 12 \u00a7 2018\n1 \nnder\ndure\n8\nnd\nA plaintiff may join\nas many claims as the\n 4plaintiff has against the\nnal)opposing party\n \n 24OR R RCP ORCP 24\n \n\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nND R RCP Rule 18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nOH ST RCP Rule 18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nOK ST T. 12 \u00a7 2018\n \nNone\n \n\nNoneCertai\n collec\nOH ST\nprovid\nan act\nentry \nreside\nfor a s\na self-\nfacilit\ninclud\nof the\ndue re\ndamag\nagreem\n \nOH ST\n \nNoneClaim\n court\n \nOK ST\n \nPreclusion of joinder ofNone\nclaims in the absence \nof personal jurisdiction\nover the defendant as to\nthe claim to be joined\n \nOR R RCP ORCP 4\n \n\nn claims for the\ntion of taxes.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 352
+  },
+  "extracted_date": "2025-11-05T02:38:30.458315",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 43,
+      "offset_end": 44,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 87,
+      "offset_end": 88,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 197,
+      "offset_end": 198,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 265,
+      "offset_end": 266,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 323,
+      "offset_end": 324,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 552,
+      "offset_end": 559,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 684,
+      "offset_end": 685,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 965,
+      "offset_end": 972,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1255,
+      "offset_end": 1262,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1547,
+      "offset_end": 1548,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:39:47.329130",
+  "summary": "provid an act entry reside for a s a self- facilit includ of the due re damag agreem",
+  "summary_method": "sumy",
+  "summary_char_count": 84,
+  "original_char_count": 1889,
+  "compression_ratio": 0.04
+}

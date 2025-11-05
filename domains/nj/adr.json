@@ -1,0 +1,18 @@
+{
+  "state": "NJ",
+  "domain": "ADR",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nj/adr/alternative_dispute_resolution.json"
+    },
+    {
+      "$ref": "../../subdomains/nj/adr/intervention.json"
+    },
+    {
+      "$ref": "../../subdomains/nj/adr/party_submission_of_exceptions_objections.json"
+    }
+  ]
+}

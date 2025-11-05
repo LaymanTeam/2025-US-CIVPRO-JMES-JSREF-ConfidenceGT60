@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5057",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "13:3662(A) shall also\nbe paid the appearance\nfee for one day if a\nday is necessarily\noccupied in going to\nand returning from the\nplace of attendance.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:34.090534",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.564203",
+  "summary": "13:3662(A) shall also be paid the appearance fee for one day if a day is necessarily occupied in going to and returning from the place of attendance.",
+  "summary_method": "sumy",
+  "summary_char_count": 149,
+  "original_char_count": 149,
+  "compression_ratio": 1.0
+}

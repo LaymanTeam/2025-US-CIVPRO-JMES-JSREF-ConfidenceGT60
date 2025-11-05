@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-S-5678",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nsubpoena must issue\nas for attendance at\na trial or hearing,\nfrom the court for\nthe district where\nthe trial or hearing\nis to be held or for\n\nA person commanded\nto produce and permit\ninspection, copying,\ntesting, or sampling\nmay, within 14 days\nafter service of the\nsubpoena or before\nthe time specified for\ncompliance if such\ntime is less than 14\ndays after service,\nserve upon the party\nor attorney designated\nin the subpoena\nwritten objection to\nproducing any or\nall of the designated\nmaterials or inspection\nof the premises --\nor to producing\nelectronically stored\ninformation in the form\nor forms requested.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 106
+  },
+  "extracted_date": "2025-11-05T02:38:34.184402",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.575458",
+  "summary": "A person commanded to produce and permit inspection, copying, testing, or sampling may, within 14 days after service of the subpoena or before the time specified for compliance if such time is less than 14 days after service, serve upon the party or attorney designated in the subpoena written objection to producing any or all of the designated materials or inspection of the premises -- or to producing electronically stored information in the form or forms requested.",
+  "summary_method": "sumy",
+  "summary_char_count": 470,
+  "original_char_count": 614,
+  "compression_ratio": 0.77
+}

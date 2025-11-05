@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-SOL-3982",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "GA ST \u00a7 9-3\n \nClaim for me\ntort must be f\n.3with medical\nconciliation p\nctions;before an act\nbased on clai\nbe brought in\n3state court.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:32.990723",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:35.839238",
+  "summary": "Claim for me tort must be f .3with medical conciliation p ctions;before an act based on clai be brought in 3state court.",
+  "summary_method": "sumy",
+  "summary_char_count": 120,
+  "original_char_count": 134,
+  "compression_ratio": 0.9
+}

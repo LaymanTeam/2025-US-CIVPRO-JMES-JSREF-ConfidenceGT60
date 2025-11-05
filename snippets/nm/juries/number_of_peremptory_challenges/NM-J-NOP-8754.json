@@ -1,0 +1,33 @@
+{
+  "snippet_id": "NM-J-NOP-8754",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NM",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "text": "Each party may challenge 5 jurors peremptorily (N.M. Stat.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 9
+  },
+  "extracted_date": "2025-11-05T02:38:38.182572",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:58.750682",
+  "summary": "Each party may challenge 5 jurors peremptorily (N.M. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 58,
+  "original_char_count": 58,
+  "compression_ratio": 1.0
+}

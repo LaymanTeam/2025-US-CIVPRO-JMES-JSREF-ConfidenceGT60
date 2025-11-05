@@ -1,0 +1,37 @@
+{
+  "state": "KY",
+  "state_code": "KY",
+  "domain_count": 9,
+  "subdomain_count": 21,
+  "total_snippets": 22,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/ky/adr.json"
+    },
+    {
+      "$ref": "../domains/ky/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/ky/class_action.json"
+    },
+    {
+      "$ref": "../domains/ky/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/ky/juries.json"
+    },
+    {
+      "$ref": "../domains/ky/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/ky/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/ky/notice.json"
+    },
+    {
+      "$ref": "../domains/ky/venue.json"
+    }
+  ]
+}

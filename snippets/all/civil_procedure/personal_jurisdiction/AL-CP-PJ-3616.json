@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3616",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 159,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(1) Except\nas provided in s.822.24,\na court of this state has\njurisdiction to make an\ninitial determination\nonly if any of the\nfollowing applies:\n(a) This state is the\nhome state of the child\non the date of the\ncommencement of the\nproceeding, or was the\nhome state of the child\nwithin 6 months before\nthe commencement of\nthe proceeding and the\nchild is absent from\nthis state but a parent\nor person acting as a\nparent continues to\nlive in this state.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:31.502020",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:29.479035",
+  "summary": "(1) Except as provided in s.822.24, a court of this state has jurisdiction to make an initial determination only if any of the following applies: (a) This state is the home state of the child on the date of the commencement of the proceeding, or was the home state of the child within 6 months before the commencement of the proceeding and the child is absent from this state but a parent or person acting as a parent continues to live in this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 450,
+  "original_char_count": 450,
+  "compression_ratio": 1.0
+}

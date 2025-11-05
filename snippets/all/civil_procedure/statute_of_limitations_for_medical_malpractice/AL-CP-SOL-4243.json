@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4243",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "If\n years of\nr on July 1,\nminor shall\ns than two\nthat date to\ntion.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:33.040629",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:41.697833",
+  "summary": "If years of r on July 1, minor shall s than two that date to tion.",
+  "summary_method": "sumy",
+  "summary_char_count": 66,
+  "original_char_count": 67,
+  "compression_ratio": 0.99
+}

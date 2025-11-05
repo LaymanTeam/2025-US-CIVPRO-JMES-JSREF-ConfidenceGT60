@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1000",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "A\nrejection under this\nsubsection or otherwise\ndoes not preclude a\nlater offer by either\nparty.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:29.779431",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:37.059052",
+  "summary": "rejection under this subsection or otherwise does not preclude a later offer by either party.",
+  "summary_method": "sumy",
+  "summary_char_count": 93,
+  "original_char_count": 95,
+  "compression_ratio": 0.98
+}

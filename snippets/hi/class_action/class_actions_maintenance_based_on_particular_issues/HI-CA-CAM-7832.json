@@ -1,0 +1,31 @@
+{
+  "snippet_id": "HI-CA-CAM-7832",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "HI",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "text": "When appropriate, an action may be brought or maintained as a class action with respect to particular issues (Haw.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:37.556630",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:38.945030",
+  "summary": "When appropriate, an action may be brought or maintained as a class action with respect to particular issues (Haw.",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 114,
+  "compression_ratio": 1.0
+}

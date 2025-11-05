@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-2055",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Inclaims\ndetermining whetherof the\nto add or drop partiesparties\nunder this section, thethe cla\ncourt shall consider ifof the\n\nrequisites to a\nction.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:30.581027",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:57.390486",
+  "summary": "Inclaims determining whetherof the to add or drop partiesparties under this section, thethe cla court shall consider ifof the",
+  "summary_method": "sumy",
+  "summary_char_count": 125,
+  "original_char_count": 149,
+  "compression_ratio": 0.84
+}

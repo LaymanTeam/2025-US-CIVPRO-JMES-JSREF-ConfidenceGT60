@@ -1,0 +1,35 @@
+{
+  "snippet_id": "MI-JI-TOC-9189",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MI",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "Any time during trial, the court may instruct the jury on a point of law; before and/or after arguments, as the court elects \n(MCR 2.512)\nAfter the jury is sworn and before evidence is taken, the court shall provide the jury with pretrial instructions (MCR 2.513)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:39.176307",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:44.353343",
+  "summary": "Any time during trial, the court may instruct the jury on a point of law; before and/or after arguments, as the court elects",
+  "summary_method": "sumy",
+  "summary_char_count": 124,
+  "original_char_count": 263,
+  "compression_ratio": 0.47
+}

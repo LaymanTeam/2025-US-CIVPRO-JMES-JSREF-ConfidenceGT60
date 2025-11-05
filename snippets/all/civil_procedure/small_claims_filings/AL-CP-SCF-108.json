@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-SCF-108",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "If the\nent in a small\n action is entered\ndge or judge pro\nre of the district\n the notice of\nl shall be filed\nhe district court\n \u00a7 78A-8-106\nm or\nrclaim filed in\nall claims docket\nperior court may\n transferred to\nil docket of a\nor court\nSM CL PROC",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:29.060183",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 128,
+      "offset_end": 129,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:37.464592",
+  "summary": "If the ent in a small action is entered dge or judge pro re of the district the notice of l shall be filed he district court",
+  "summary_method": "sumy",
+  "summary_char_count": 124,
+  "original_char_count": 246,
+  "compression_ratio": 0.5
+}

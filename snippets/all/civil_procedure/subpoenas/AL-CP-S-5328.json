@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5328",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If a\n so subpoenaed\ns or is brought\nurt, but refuses\nt reasonable\nto be examined,\nnswer a legal and\nent question, or to\nce a book, paper\ner thing which he\nirected to produce\n subpoena, or to\nibe deposition\nt has been\ntly reduced\nting, the court\northwith issue a\nt directed to the\n of the county\n the person is,\nitting him to jail,\no remain until\nmits to do the\nich he was so\ned to do or is\nrged according\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:34.130962",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.363389",
+  "summary": "If a so subpoenaed s or is brought urt, but refuses t reasonable to be examined, nswer a legal and ent question, or to ce a book, paper er thing which he irected to produce subpoena, or to ibe deposition t has been tly reduced ting, the court orthwith issue a t directed to the of the county the person is, itting him to jail, o remain until mits to do the ich he was so ed to do or is rged according .",
+  "summary_method": "sumy",
+  "summary_char_count": 402,
+  "original_char_count": 406,
+  "compression_ratio": 0.99
+}

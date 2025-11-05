@@ -1,0 +1,66 @@
+{
+  "snippet_id": "AL-CP-S-5600",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 99,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A subpoena\nduces tecum may\nalso be issued by an\nattorney-at-law who\nis an active member\nof the Virginia State\nBar at the time of\n\nObjections to subpoena\nduces tecum\n \nVA R S CT Rule 4:9A\n \nParty may object to\nsubpoena duces tecum\n \nVA ST \u00a7 16.1-89\n \n\nWitness receivesNone\ncompensation for \ntolls and mileage as\nset out in VA ST \u00a7\n2.2-2823; mileage\nfor witness from\noutside Commonwealth\nreceives no\nreimbursement unless\ncourt determines person\nis a material witness;\ncourt may allow such\nmileage and attendance\nfees as it determines to\nbe reasonable\n \nVA ST \u00a7 17.1-612",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 97
+  },
+  "extracted_date": "2025-11-05T02:38:34.171886",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 177,
+      "offset_end": 183,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 238,
+      "offset_end": 239,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 328,
+      "offset_end": 329,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 557,
+      "offset_end": 558,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:07.240787",
+  "summary": "A subpoena duces tecum may also be issued by an attorney-at-law who is an active member of the Virginia State Bar at the time of",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 567,
+  "compression_ratio": 0.23
+}

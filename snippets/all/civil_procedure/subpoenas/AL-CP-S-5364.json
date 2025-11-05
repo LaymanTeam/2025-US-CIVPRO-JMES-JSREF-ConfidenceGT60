@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5364",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 71,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The\nmotion shall be filed in\nthe court in the county\nin which the trial,\nhearing, deposition,\nor production of\nmaterials is to occur.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:34.135539",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.004896",
+  "summary": "The motion shall be filed in the court in the county in which the trial, hearing, deposition, or production of materials is to occur.",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 133,
+  "compression_ratio": 1.0
+}

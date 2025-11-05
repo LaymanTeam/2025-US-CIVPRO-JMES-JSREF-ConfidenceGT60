@@ -1,0 +1,39 @@
+{
+  "snippet_id": "TN-J-NOP-8894",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "text": "\u00a7 22-3-104)\nIf additional jurors are called, each party is entitled to 1 challenge for each additional juror, up to the maximum provided by law (Tenn. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:38.194056",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:36.859718",
+  "summary": "\u00a7 22-3-104) If additional jurors are called, each party is entitled to 1 challenge for each additional juror, up to the maximum provided by law (Tenn. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 158,
+  "compression_ratio": 1.0
+}

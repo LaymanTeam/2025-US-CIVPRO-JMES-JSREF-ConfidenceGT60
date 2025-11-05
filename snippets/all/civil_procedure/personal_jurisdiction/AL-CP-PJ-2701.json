@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-PJ-2701",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "as the insurer of any\nperson at the time of\nany act by the person\nwhich is the subject of\nan action in a court of\ncompetent jurisdiction\nwithin the state of\nKansas which results in\njudgment being taken\nagainst the person;\n(10) performing an act\nof sexual intercourse\nwithin the state, as\nto an action against\na person seeking to\nadjudge the person\nto be a parent of a\nchild and as to an\naction to require the\nperson to provide\nsupport for a child as\nprovided by law, if\n(A) the conception of\nthe child results from\nthe act and (B) the\nother party to the act\nor the child continues\nto reside in the state;\nor (11) entering into\nan express or implied\narrangement, whether\nby contract, tariff\nor otherwise, with\na corporation or\npartnership, either\ngeneral or limited,\nresiding or doing\nbusiness in this\nstate under which\nsuch corporation\nor partnership\nhas supplied\ntransportation services,\nor communication\nservices or equipment,\nincluding, without\nlimitation, telephonic\ncommunication\nservices, for a business\nor commercial user\nwhere the services\nsupplied to such\nuser are managed,\noperated or monitored\n\njurisdiction on the\nground that this state\nis the more appropriate\nforum under K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 202
+  },
+  "extracted_date": "2025-11-05T02:38:31.321256",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:11.098374",
+  "summary": "as the insurer of any person at the time of any act by the person which is the subject of an action in a court of competent jurisdiction within the state of Kansas which results in judgment being taken against the person; (10) performing an act of sexual intercourse within the state, as to an action against a person seeking to adjudge the person to be a parent of a child and as to an action to require the person to provide support for a child as provided by law, if (A) the conception of the child results from the act and (B) the other party to the act or the child continues to reside in the state; or (11) entering into an express or implied arrangement, whether by contract, tariff or otherwise, with a corporation or partnership, either general or limited, residing or doing business in this state under which such corporation or partnership has supplied transportation services, or communication services or equipment, including, without limitation, telephonic communication services, for a business or commercial user where the services supplied to such user are managed, operated or monitored",
+  "summary_method": "sumy",
+  "summary_char_count": 1104,
+  "original_char_count": 1191,
+  "compression_ratio": 0.93
+}

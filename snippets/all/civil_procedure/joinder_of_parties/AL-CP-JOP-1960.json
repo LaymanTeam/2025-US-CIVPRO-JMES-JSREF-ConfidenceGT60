@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-1960",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "The court\non its own motion may\norder the joinder of\nany person subject\nto service of process\nwhose existence was\ndisclosed by the notice\nrequired by R. 4:5-1(b)\n(2) or by any other\nmeans who may be\nliable to any party on\nthe basis of the same\ntransactional facts.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:30.566923",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.767124",
+  "summary": "The court on its own motion may order the joinder of any person subject to service of process whose existence was disclosed by the notice required by R. 4:5-1(b) (2) or by any other means who may be liable to any party on the basis of the same transactional facts.",
+  "summary_method": "sumy",
+  "summary_char_count": 264,
+  "original_char_count": 264,
+  "compression_ratio": 1.0
+}

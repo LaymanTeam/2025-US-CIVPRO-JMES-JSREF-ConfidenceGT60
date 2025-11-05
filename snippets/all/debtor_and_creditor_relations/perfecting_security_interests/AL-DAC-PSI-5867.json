@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-DAC-PSI-5867",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Debtor and Creditor Relations/18 - Perfecting Security Interests.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Debtor and Creditor Relations",
+  "subdomain": "Perfecting Security Interests",
+  "text": "FL ST\n \nPerfec\ncontro\nproper\naccou\ncredit \nchatte\nelectro\n \nFL ST\n \n\ntion must be by\nsion or control\nposit accounts,\nof-credit rights,\nney.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:35.192523",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:12.236003",
+  "summary": "tion must be by sion or control posit accounts, of-credit rights, ney.",
+  "summary_method": "sumy",
+  "summary_char_count": 70,
+  "original_char_count": 139,
+  "compression_ratio": 0.5
+}

@@ -1,0 +1,82 @@
+{
+  "snippet_id": "AL-CP-SOL-4170",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Extension--Ex\n \nOK ST T. 12 \nPersons under\nin actions othe\nto recover rea\nExceptions--P\ninjury to mino\narising from m\nmalpractice\n \nOK ST T. 12 \nAbsence or fli\ndefendant--Ef\nother laws\n \nOK ST T. 76 \nLimitation of \n \nOREGON\n \nOR ST \u00a7 12.1\nAssault, batte\nimprisonment\nto person or ri\narising on con\nfraud and dec\nforfeiture or p\novertime or pr\npay; medical o\nmalpractice; i\n\nemptionmeritorious a\non good caus\n\u00a7 96 \n disabilityOK ST T. 12\nr than \nlty--\nersonal\nr\nedical\n\u00a7 98\nght of\nfect of\n\u00a7 18\naction\nIn action for \nagainst health\n10practitioner o\nry, falsecare facility b\n, injurieson negligenc\nghts notunauthorized\ntract,of health care\neit;product liabi\nenalty;parties to act\nemiumtheir attorney\nr dentalparticipate in\nnjuriesresolution inc\narbitration, m\n\nnd basedbreach of co\neotherwise, a\nof patient ca\n \u00a7 19.1be brought w\n(2) years of \nthe plaintiff \nshould have\nthrough the \nreasonable d\nof the existe\nthe death, in\ncondition co\nof\n \nOK ST T. 76\n \ndamagesAction for in\n careto person ba\nr healthmedical, sur\nasedor dental tre\ne,omission or\n providingmust be com\n orwithin two y\nlity, allinjury is dis\nion andor reasonabl\ns musthave been d\n disputeexcept, notw\nludingsection 12.1\nediation,no action sh\n\nntract orwithin seve\nrising outof occurren\nre, shallMinor twel\nithin twoof age or ol\nthe datecommence\nknew orwithin one \n known,of attaining\nexercise ofbut in no ev\niligence,than two (2\nnce ofoccurrence\njury orAction for \nmplainedinjury to pe\nincompeten\nmedical ma\n \u00a7 18must be co\nincompeten\nguardian w\n(7) years of\nof injury.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [
+      "jury",
+      "plaintiff",
+      "defendant",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 252
+  },
+  "extracted_date": "2025-11-05T02:38:33.027629",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 232,
+      "offset_end": 233,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 408,
+      "offset_end": 409,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 468,
+      "offset_end": 469,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 488,
+      "offset_end": 489,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 808,
+      "offset_end": 809,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1474,
+      "offset_end": 1475,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:40.001483",
+  "summary": "damagesAction for in careto person ba r healthmedical, sur asedor dental tre e,omission or providingmust be com orwithin two y lity, allinjury is dis ion andor reasonabl s musthave been d disputeexcept, notw ludingsection 12.1 ediation,no action sh",
+  "summary_method": "sumy",
+  "summary_char_count": 248,
+  "original_char_count": 1534,
+  "compression_ratio": 0.16
+}

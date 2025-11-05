@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2008",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If the\n0person has not been so\nr ofjoined, the court shall\norder that the person\nbe made a party.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:30.574686",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:56.533219",
+  "summary": "If the 0person has not been so r ofjoined, the court shall order that the person be made a party.",
+  "summary_method": "sumy",
+  "summary_char_count": 97,
+  "original_char_count": 97,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "CT-J-JS&-8472",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CT",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "19)\nThe verdict must be unanimous (Conn.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 7
+  },
+  "extracted_date": "2025-11-05T02:38:38.157329",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:37.979051",
+  "summary": "19) The verdict must be unanimous (Conn.",
+  "summary_method": "sumy",
+  "summary_char_count": 40,
+  "original_char_count": 40,
+  "compression_ratio": 1.0
+}

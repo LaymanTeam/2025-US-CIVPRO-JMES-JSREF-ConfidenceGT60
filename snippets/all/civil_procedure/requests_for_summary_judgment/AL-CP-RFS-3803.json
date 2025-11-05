@@ -1,0 +1,152 @@
+{
+  "snippet_id": "AL-CP-RFS-3803",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Motion For Judgm\nOn Pleadings\n \nDE R CH CT Rule\nSummary Judgme\n \nDE R SUPER CT \nRule 12 Defenses \nObjections--When\nHow Presented--B\nPleading Or Motio\nMotion For Judgm\nOn Pleadings\n \nDE R SUPER CT \nRule 56 Summary\nJudgment\n \nDE R COM PL CT\nCIV Rule 12 Defe\nAnd Objections W\nAnd How Presente\nBy Pleading Or\nMotion--Motion F\nJudgment On Plea\n \nDE R COM PL CT\nCIV Rule 56 Sum\nJudgment\n \nDISTRICT OF\nCOLUMBIA\n \nDC R RCP Rule\n12 Defenses and\nObjections: When\nand How Presente\nMotion for Judgm\non the Pleadings;\nConsolidating Mo\nWaiving Defenses\nPretrial Hearing\n \nDC R RCP Rule 5\nSummary Judgme\n \nDC R DOM REL\nRule 12 Defenses \nObjections: When\nHow Presented; M\nfor Judgment on th\nPleadings\n \n\nentat any time prior to the\nmarking of the case for\ntrial\n 56 \nntDE R CH CT Rule 56\n \nRCPDE R SUPER CT RCP\nAndRule 56\n And \ny\nn--\nent\nRCP\nnses\nhen\nd--\nor\ndings\nmary\nAfter the expiration of\n20 days from service\nof a pleading on the\nadverse party or after\nservice of a motion for\nsummary judgment\nd;by the adverse party,\nentbut within the time\nprescribed by Court\ntions;order\n; \nDC R RCP Rule 56\n \n6Unless the court orders\nntotherwise, a party\nmay file a motion for\nsummary judgment at\nandany time until 30 days\n andafter the close of all\notiondiscovery\ne \nDC R DOM REL Rule\n56\n\nWithin the time\nprescribed by Court\norder\n \nDC R RCP Rule 56\n \nUnless the court orders\notherwise, a party\nmay file a motion for\nsummary judgment at\nany time until 30 days\nafter the close of all\ndiscovery\n \nDC R DOM REL Rule\n56\n \n\nopposing affidavitsRule 5\n  \nDE R CH CT Rule 56\n \nDE R SUPER CT RCP\nRule 56\n \nThe motion shall beNo req\nserved at least 10 daysdocum\nbefore the time fixedadditio\nfor the hearing; adverse \nparty prior to the dayDC R\nof hearing may serve \nopposing affidavitsDC R\n 56\nDC R RCP Rule 56 \n \n\n6\nuirement of\nentation in\nn to affidavits\n RCP Rule 56\n DOM REL Rule",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 345
+  },
+  "extracted_date": "2025-11-05T02:38:32.772936",
+  "citations": [
+    {
+      "text": "Rule 12",
+      "type": "court_rule",
+      "offset_start": 80,
+      "offset_end": 87,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 197,
+      "offset_end": 204,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 12",
+      "type": "court_rule",
+      "offset_start": 243,
+      "offset_end": 250,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 360,
+      "offset_end": 367,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 415,
+      "offset_end": 422,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 567,
+      "offset_end": 573,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 12",
+      "type": "court_rule",
+      "offset_start": 604,
+      "offset_end": 611,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 764,
+      "offset_end": 771,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1074,
+      "offset_end": 1081,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 1256,
+      "offset_end": 1263,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1318,
+      "offset_end": 1325,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 1484,
+      "offset_end": 1491,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1535,
+      "offset_end": 1542,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1563,
+      "offset_end": 1570,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1769,
+      "offset_end": 1776,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1828,
+      "offset_end": 1835,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:40:32.566414",
+  "summary": "6Unless the court orders ntotherwise, a party may file a motion for summary judgment at andany time until 30 days andafter the close of all otiondiscovery e DC R DOM REL Rule 56",
+  "summary_method": "sumy",
+  "summary_char_count": 177,
+  "original_char_count": 1849,
+  "compression_ratio": 0.1
+}

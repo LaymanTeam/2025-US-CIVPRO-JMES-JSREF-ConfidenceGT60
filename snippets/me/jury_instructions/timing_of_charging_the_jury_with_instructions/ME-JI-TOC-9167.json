@@ -1,0 +1,34 @@
+{
+  "snippet_id": "ME-JI-TOC-9167",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ME",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The court may instruct the jury before and/or after argument (Me.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:39.174589",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:08.775849",
+  "summary": "The court may instruct the jury before and/or after argument (Me.",
+  "summary_method": "sumy",
+  "summary_char_count": 65,
+  "original_char_count": 65,
+  "compression_ratio": 1.0
+}

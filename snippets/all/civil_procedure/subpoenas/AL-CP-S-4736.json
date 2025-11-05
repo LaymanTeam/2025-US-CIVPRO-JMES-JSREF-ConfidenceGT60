@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-S-4736",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Compelling books\nto be produced; pa\nlieu thereof\n \nAL ST \u00a7 12-21-18\nSubpoenas for\nwitnesses\n \nAL ST \u00a7 12-21-18\nCompelling of\nappearance and\ntestimony of exper\nwitnesses\n \nAL ST \u00a7 12-21-18\nProceedings upon\nfailure of subpoen\nwitness to attend a\nremain\n \nxx\n \nAL ST RCP Rule \nSubpoena\n \n\n, etc.,subpoena duces tecum\nrol indirected to the person\nhaving such book or\nother document in his\n0possession, requiring\nhim to appear and bring\nwith him into court\nthe paper desired to be\n1used as testimony.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 83
+  },
+  "extracted_date": "2025-11-05T02:38:34.036993",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 57,
+      "offset_end": 58,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 100,
+      "offset_end": 101,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 177,
+      "offset_end": 178,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:51.163900",
+  "summary": ", etc.,subpoena duces tecum rol indirected to the person having such book or other document in his 0possession, requiring him to appear and bring with him into court the paper desired to be 1used as testimony.",
+  "summary_method": "sumy",
+  "summary_char_count": 209,
+  "original_char_count": 495,
+  "compression_ratio": 0.42
+}

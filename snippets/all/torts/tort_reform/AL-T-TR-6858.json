@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-T-TR-6858",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "While t\ntort reform in tha\nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST \u00a7 6-5-522\nEvidence of medic\nexpense reimburse\nmitigates damages\ncost of obtaining\nreimbursement\nrecoverable\n \nAL ST \u00a7 6-5-543\nDamages against\nhealth care provid\nto be itemized; fut\ndamages over $15\nto be paid by perio\npayments over per\nof years; judgmen\nspecify payment te\nrequirement to pos\nsecurity or provide\nevidence of insura\nfuture damages no\nbe reduced to pres\nvalue; attorney's\nfees; termination o\nperiodic payments\ncontempt of court \ncontinuing pattern\nof failure to make\npayments; modific\n\n50 STATE ST\nerally refers to proposed legis\nhis table covers the most com\nneconomic and punitive dama\nre damages, and changes to la\nhis table includes references to\nt field can be found under the h\nFuture Damages/\nPeriodic Payments\nAs a condition to\nauthorizing periodic\npayments for future\naldamages, the court\nmentmust receive adequate\n;assurance that the\ndefendant can and\nwill make all required\npayments.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "can",
+      "can",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 158
+  },
+  "extracted_date": "2025-11-05T02:38:36.608661",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 73,
+      "offset_end": 74,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 189,
+      "offset_end": 190,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:30.736201",
+  "summary": "erally refers to proposed legis his table covers the most com neconomic and punitive dama re damages, and changes to la his table includes references to t field can be found under the h Future Damages/ Periodic Payments As a condition to authorizing periodic payments for future aldamages, the court mentmust receive adequate ;assurance that the defendant can and will make all required payments.",
+  "summary_method": "sumy",
+  "summary_char_count": 396,
+  "original_char_count": 981,
+  "compression_ratio": 0.4
+}

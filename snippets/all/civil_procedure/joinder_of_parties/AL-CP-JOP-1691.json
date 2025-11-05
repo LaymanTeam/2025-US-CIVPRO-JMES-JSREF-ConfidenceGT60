@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-1691",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "The\nsions shall\nived from\neration of\nevant facts\nrcumstances,\ning (A) the\ntive interests of\nember of the\nn individually\nlling the\nution of separate\n or defenses,\ne nature and\n of any pending\nion to which any\ner of the class is\n and in which\nestion of law\nt controverted\nsubject action\ne adjudicated,\ne desirability\nesirability\ncentrating\nigation in the\n where the\nt action is\nted, and (D) the\nlties likely to\nountered in the\nement of the\nor defense on\n of a class.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 86
+  },
+  "extracted_date": "2025-11-05T02:38:30.522486",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:49.962126",
+  "summary": "The sions shall ived from eration of evant facts rcumstances, ing (A) the tive interests of ember of the n individually lling the ution of separate or defenses, e nature and of any pending ion to which any er of the class is and in which estion of law t controverted subject action e adjudicated, e desirability esirability centrating igation in the where the t action is ted, and (D) the lties likely to ountered in the ement of the or defense on of a class.",
+  "summary_method": "sumy",
+  "summary_char_count": 459,
+  "original_char_count": 464,
+  "compression_ratio": 0.99
+}

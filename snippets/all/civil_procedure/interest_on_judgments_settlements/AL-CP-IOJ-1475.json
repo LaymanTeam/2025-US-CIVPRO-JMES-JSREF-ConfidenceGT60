@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1475",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 118,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(3) Interest shall be\nallowed, computed, and\npaid on judgments of\nthe United States Court\nof Federal Claims\nonly as provided in\nparagraph (1) of this\nsubsection or in any\nother provision of law.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:29.841341",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:45.848820",
+  "summary": "(3) Interest shall be allowed, computed, and paid on judgments of the United States Court of Federal Claims only as provided in paragraph (1) of this subsection or in any other provision of law.",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 194,
+  "compression_ratio": 1.0
+}

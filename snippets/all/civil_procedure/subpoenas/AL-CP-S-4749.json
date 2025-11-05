@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-4749",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The clerk\nshall issue a subpoena\nto a party requesting it\nexcept that a subpoena\nfor production or\ninspection, separate\nfrom a subpoena\ncommanding the\nattendance of a\nperson, shall issue\nfrom the court in\nwhich the action is\npending pursuant to the\nadditional requirements\nset forth in Rule 45.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:34.039259",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 286,
+      "offset_end": 293,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:32.647673",
+  "summary": "The clerk shall issue a subpoena to a party requesting it except that a subpoena for production or inspection, separate from a subpoena commanding the attendance of a person, shall issue from the court in which the action is pending pursuant to the additional requirements set forth in Rule 45.",
+  "summary_method": "sumy",
+  "summary_char_count": 294,
+  "original_char_count": 294,
+  "compression_ratio": 1.0
+}

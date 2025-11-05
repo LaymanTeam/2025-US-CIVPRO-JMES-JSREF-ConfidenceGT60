@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4070",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "912b\nerit must\n complaint\nging\nractice\nsigned\nfessional\n\u2019s\n\n or entityLimitation \n or agentstatute of re\niscovery oftolled at tim\nim involvesis given pu\noss of orsection 291\neproductivewould be b\ng thelimitation p\nrocreatestatute of re\nmaximumtolling may\nriod doeslonger than\nof days rem\nthe notice p\n838anotice has b\n \nMI ST 600\n \n\nperiod and\npose are\ne notice\nrsuant to\n2b if a claim\narred by\neriod or\npose, but\n not be\n the number\naining in\neriod after\neen given.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:33.008684",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.320751",
+  "summary": "or entityLimitation or agentstatute of re iscovery oftolled at tim im involvesis given pu oss of orsection 291 eproductivewould be b g thelimitation p rocreatestatute of re maximumtolling may riod doeslonger than of days rem the notice p 838anotice has b",
+  "summary_method": "sumy",
+  "summary_char_count": 254,
+  "original_char_count": 466,
+  "compression_ratio": 0.55
+}

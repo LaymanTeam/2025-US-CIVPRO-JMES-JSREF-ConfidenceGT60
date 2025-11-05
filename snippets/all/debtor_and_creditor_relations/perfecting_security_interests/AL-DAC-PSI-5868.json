@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-DAC-PSI-5868",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Debtor and Creditor Relations/18 - Perfecting Security Interests.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Debtor and Creditor Relations",
+  "subdomain": "Perfecting Security Interests",
+  "text": "\u00a7 679.3121 (b)\ntion may be by\nsion for tangible\nable documents,\n, instruments,\n, or tangible\nl paper, or taking\nry of certificated\nties under FL ST\n3011.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:35.192618",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:12.258613",
+  "summary": "\u00a7 679.3121 (b) tion may be by sion for tangible able documents, , instruments, , or tangible l paper, or taking ry of certificated ties under FL ST 3011.",
+  "summary_method": "sumy",
+  "summary_char_count": 153,
+  "original_char_count": 153,
+  "compression_ratio": 1.0
+}

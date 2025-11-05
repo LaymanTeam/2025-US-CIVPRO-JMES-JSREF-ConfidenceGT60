@@ -1,0 +1,39 @@
+{
+  "snippet_id": "NY-N-PNR-9869",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Notice",
+  "subdomain": "Public Notice Requirements before an agency\u2019s intended: Comment Period Closing",
+  "text": "60 days after the publication of notice or must remain open not less than 5 days after the date of the last public hearing(NY CLS St Admin P Act \u00a7 202)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:39.796207",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 145,
+      "offset_end": 146,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:23.616723",
+  "summary": "60 days after the publication of notice or must remain open not less than 5 days after the date of the last public hearing(NY CLS St Admin P Act \u00a7 202)",
+  "summary_method": "sumy",
+  "summary_char_count": 151,
+  "original_char_count": 151,
+  "compression_ratio": 1.0
+}

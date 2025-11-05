@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-EOJ-560",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "NJ ST 2A:17-5 On\nsale under executi\nissued out of supe\ncourt levied at sam\ntime; liability as\ntrespasser\n \nNJ ST 2A:17-6 Di\nas to application o\nproceeds of execu\nout of different co\n \nNJ ST 2A:17-7\nExecution on judg\nof Superior Court \nappeal from munic\ncourt\n \nNJ ST 2A:17-8 No\nexecution on judgm\nin action on judgm\nappealed from pen\ndetermination of a\n \nNJ ST 2A:17-9\nStatement of mone\ncollected, etc.,\nreturned and filed \nexecution\n \nNJ ST 2A:17-10\nTime when execut\neffective, Et seq.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:29.535940",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:23.315686",
+  "summary": "NJ ST 2A:17-5 On sale under executi issued out of supe court levied at sam time; liability as trespasser",
+  "summary_method": "sumy",
+  "summary_char_count": 104,
+  "original_char_count": 486,
+  "compression_ratio": 0.21
+}

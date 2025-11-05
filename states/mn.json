@@ -1,0 +1,37 @@
+{
+  "state": "MN",
+  "state_code": "MN",
+  "domain_count": 9,
+  "subdomain_count": 21,
+  "total_snippets": 27,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/mn/adr.json"
+    },
+    {
+      "$ref": "../domains/mn/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/mn/class_action.json"
+    },
+    {
+      "$ref": "../domains/mn/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/mn/juries.json"
+    },
+    {
+      "$ref": "../domains/mn/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/mn/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/mn/notice.json"
+    },
+    {
+      "$ref": "../domains/mn/venue.json"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-JOP-1565",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "All persons\nmay be joined in one\naction as defendants\nif there is asserted\nagainst them jointly,\nseverally, or in the\nalternative, any right to\nrelief in respect of or\narising out of the same\ntransaction, occurrence,\n\ns: Civil Procedure\npulsory), and Rule 20 for pe\nse joinder will not deprive the\nthe court cannot accord compl\nhe action and is so situated that\nhe person\u2019s ability to protect th\ne, or otherwise inconsistent obl\ne joined as defendants.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 79
+  },
+  "extracted_date": "2025-11-05T02:38:30.499465",
+  "citations": [
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 251,
+      "offset_end": 258,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:47.044341",
+  "summary": "s: Civil Procedure pulsory), and Rule 20 for pe se joinder will not deprive the the court cannot accord compl he action and is so situated that he person\u2019s ability to protect th e, or otherwise inconsistent obl e joined as defendants.",
+  "summary_method": "sumy",
+  "summary_char_count": 234,
+  "original_char_count": 452,
+  "compression_ratio": 0.52
+}

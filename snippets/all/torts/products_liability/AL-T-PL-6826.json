@@ -1,0 +1,120 @@
+{
+  "snippet_id": "AL-T-PL-6826",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 49,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "TN ST \u00a7 29-28-10\nAlteration or impr\nuse\n \nTN ST \u00a7 29-34-20\nCommonsense\nconsumption;\ndefinitions\n \nTN ST \u00a7 39-17-13\nLocal regulation o\nfirearms, ammunit\nor components\npreempted; except\nlegislative intent;\nprivate rights of ac\n \nTN ST \u00a7 55-9-602\nChild passenger\nrestraint systems; \nof safety belts\n \nTN ST \u00a7 63-10-50\nLiability for loss,\ninjury, or death fro\ndonated prescriptio\ndrugs\n \nTN ST \u00a7 68-30-11\nImmunity\n \nTN ST \u00a7 68-32-10\nHIV tests; damage\nactions; emergenc\n \nTEXAS\n \nTX CIV PRAC\n& REM \u00a7 16.012\nProducts Liability\n \nTX CIV PRAC\n& REM \u00a7 26.003\nAttorney's Fees\n \nTX CIV PRAC &\nREM \u00a7 77.002 Po\n \nTX CIV PRAC\n& REM \u00a7 77.003\nLimitation of Liab\n \n\n8\noper\n5\n14\nf\nion,\nions;\ntion\nuse\n4\nm\nn\n5\n2\nies\nExcept as provided by\nSubsections (c) and\n(f), a governmental\nunit may not bring\nsuit against a firearms\nor ammunition\nmanufacturer, trade\nassociation, or seller for\nrecovery of damages\nresulting from, or\ninjunctive relief\nlicyor abatement of a\nnuisance relating\nto, the lawful\ndesign, manufacture,\nilitymarketing, or sale of\nfirearms or ammunition\nto the public\n\nNone\n \n\nProduct liability actionA pers\nmeans any actionobtain\nagainst a manufacturerinjects\nor seller for recovery oftransfe\ndamages arising out ofparty \npersonal injury, death,activit\nor property damagea resu\nallegedly caused byexcep\na defective productgross \nwhether the actionintenti\nis based in strict tort \nliability, strict productsTX CI\nliability, negligence,REM \nmisrepresentation, \nbreach of express orA pers\nimplied warranty, orin goo\nany other theory oraccord\ncombination of theorieschapte\n\non who donates,\n, prepares,\n, transfuses, or\nrs a human body\nor assists in that\ny is not liable as\nlt of that activity\nt for negligence,\nnegligence, or an\nonal tort\nV PRAC &\n\u00a7 77.003\non who acts\nd faith in\nance with this\nr is not liable",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 295
+  },
+  "extracted_date": "2025-11-05T02:38:36.393600",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 48,
+      "offset_end": 49,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 104,
+      "offset_end": 105,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 233,
+      "offset_end": 234,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 304,
+      "offset_end": 305,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 390,
+      "offset_end": 391,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 418,
+      "offset_end": 419,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 493,
+      "offset_end": 494,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 541,
+      "offset_end": 542,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 586,
+      "offset_end": 587,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 618,
+      "offset_end": 619,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1737,
+      "offset_end": 1738,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:41:30.008714",
+  "summary": "8 oper 5 14 f ion, ions; tion use 4 m n 5 2 ies Except as provided by Subsections (c) and (f), a governmental unit may not bring suit against a firearms or ammunition manufacturer, trade association, or seller for recovery of damages resulting from, or injunctive relief licyor abatement of a nuisance relating to, the lawful design, manufacture, ilitymarketing, or sale of firearms or ammunition to the public",
+  "summary_method": "sumy",
+  "summary_char_count": 410,
+  "original_char_count": 1799,
+  "compression_ratio": 0.23
+}

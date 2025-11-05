@@ -1,0 +1,115 @@
+{
+  "snippet_id": "AL-CP-SOL-4580",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "Defendant's a\nfrom State\n \nDE ST TI 10 \nOther savings\n \nDISTRICT O\nCOLUMBIA\n \nDC CODE \u00a7 1\nLimitation of \nbringing actio\n \nDC CODE \u00a7 1\nDisability of p\n \nDC CODE \u00a7\n12-303 Absen\nor concealmen\ndefendant\n \nDC CODE \u00a7 1\nActions staye\nor statute\n \nFLORIDA\n \nFL ST \u00a7 95.03\nComputation \n \nFL ST \u00a7 95.05\nlimitations tol\n \nFL ST \u00a7 95.11\nLimitations ot\nfor the recove\nproperty\n \nGEORGIA\n \nGA ST \u00a7 9-3-\naccounts; brea\ncontract not u\n\nbsence\n\u00a7 8118\nFNone\n \n2-301\ntime for\nns\n2-302\nlaintiff\nce\nt of\n2-304\nd by court\nNone\n \n1\nof time\n1 When\nled\nher than\nry of real\nAffidavit of e\nqualified to t\n25 Openbe filed with\nch ofin action for \nnderalleging prof\n\n \nAn action fo\nanother limi\nnot specially\nmay not be \nafter the exp\nthree years f\naccrual of th\nmaintain the\n \nDC CODE \u00a7\n \nThe period o\nlimitations o\naction for pr\nmalpractice,\nincluding m\nmalpractice,\non contract \ntwo years w\nbegin to run\ntime of disc\nthe cause of\nor from the \ncause of act\nhave been d\nTwo-year lim\nperiod is lim\npersons in p\nprofessional\n \nFL ST \u00a7 95.\n \nxpertAction for b\nestify mustcontract not\n complaintof party \u201cso\ndamagesbe charged\u201d\nessionalbrought with\n\nr whichNone\ntation is \n prescribed\nbrought\niration of\nrom the\ne right to\n action.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 220
+  },
+  "extracted_date": "2025-11-05T02:38:33.846488",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 86,
+      "offset_end": 87,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 130,
+      "offset_end": 131,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 160,
+      "offset_end": 161,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 209,
+      "offset_end": 210,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 256,
+      "offset_end": 257,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 285,
+      "offset_end": 286,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 317,
+      "offset_end": 318,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 382,
+      "offset_end": 383,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 427,
+      "offset_end": 428,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 757,
+      "offset_end": 758,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1003,
+      "offset_end": 1004,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:40:47.967289",
+  "summary": "1 of time 1 When led her than ry of real Affidavit of e qualified to t 25 Openbe filed with ch ofin action for nderalleging prof",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 1198,
+  "compression_ratio": 0.11
+}

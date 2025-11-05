@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-2743",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "matrimonial actions\nmay exercise personal\njurisdiction over\nthe respondent\nor defendant\nnotwithstanding the\nfact that he or she no\nlonger is a resident\nor domiciliary of\nthis state, or over\nhis or her executor\nor administrator, if\nthe party seeking\nsupport is a resident\nof or domiciled in\nthis state at the time\nthe demand is made,\nif this state was the\nmatrimonial domicile\nof the parties before\ntheir separation; the\ndefendant abandoned\nthe plaintiff in\nthis state; or the\nclaim for support,\nalimony, maintenance,\ndistributive awards,\nor special relief in\nmatrimonial actions\naccrued under the laws\nof this state.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 100
+  },
+  "extracted_date": "2025-11-05T02:38:31.328138",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:12.191293",
+  "summary": "matrimonial actions may exercise personal jurisdiction over the respondent or defendant notwithstanding the fact that he or she no longer is a resident or domiciliary of this state, or over his or her executor or administrator, if the party seeking support is a resident of or domiciled in this state at the time the demand is made, if this state was the matrimonial domicile of the parties before their separation; the defendant abandoned the plaintiff in this state; or the claim for support, alimony, maintenance, distributive awards, or special relief in matrimonial actions accrued under the laws of this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 616,
+  "original_char_count": 616,
+  "compression_ratio": 1.0
+}

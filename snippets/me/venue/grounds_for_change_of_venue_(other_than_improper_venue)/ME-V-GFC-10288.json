@@ -1,0 +1,34 @@
+{
+  "snippet_id": "ME-V-GFC-10288",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ME",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The district court may, upon motion or its own initiative, transfer any case to another division for the convenience of parties or witnesses or in the interest of justice (4 M.R.S.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:40.250987",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:08.949728",
+  "summary": "The district court may, upon motion or its own initiative, transfer any case to another division for the convenience of parties or witnesses or in the interest of justice (4 M.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 180,
+  "original_char_count": 180,
+  "compression_ratio": 1.0
+}

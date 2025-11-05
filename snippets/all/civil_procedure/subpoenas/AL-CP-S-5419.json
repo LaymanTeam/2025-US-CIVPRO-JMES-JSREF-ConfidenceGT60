@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5419",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 77,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "T. 12 \u00a7 392\n a witness fails\nnd in obedience\nbpoena (except\ne of a demand\nilure to pay his\nthe court before\n his attendance\nired may issue\nchment to the\n commanding\n arrest and bring\nrson therein\n before the\nat a time and\nto be fixed in the\nment, to give his\nony and answer\n contempt.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:34.144125",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:03.861075",
+  "summary": "a witness fails nd in obedience bpoena (except e of a demand ilure to pay his the court before his attendance ired may issue chment to the commanding arrest and bring rson therein before the at a time and to be fixed in the ment, to give his ony and answer contempt.",
+  "summary_method": "sumy",
+  "summary_char_count": 266,
+  "original_char_count": 284,
+  "compression_ratio": 0.94
+}

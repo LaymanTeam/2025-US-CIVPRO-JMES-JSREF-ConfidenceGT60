@@ -1,0 +1,31 @@
+{
+  "state": "OR",
+  "state_code": "OR",
+  "domain_count": 7,
+  "subdomain_count": 17,
+  "total_snippets": 18,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/or/adr.json"
+    },
+    {
+      "$ref": "../domains/or/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/or/class_action.json"
+    },
+    {
+      "$ref": "../domains/or/juries.json"
+    },
+    {
+      "$ref": "../domains/or/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/or/notice.json"
+    },
+    {
+      "$ref": "../domains/or/venue.json"
+    }
+  ]
+}

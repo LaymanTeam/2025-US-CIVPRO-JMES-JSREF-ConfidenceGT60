@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-3411",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 132,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "SOUTH CAROLI\n \n\nNAA court may exercise\npersonal jurisdiction\n\ngeneral appearance, or\nby filing a responsive\ndocument having the\neffect of waiving any\ncontest to personal\njurisdiction; (3) The\nindividual resided with\nthe child in this state;\n(4) The individual\nresided in this state\nand provided prenatal\nexpenses or support\nfor the child; (5) The\nchild resides in this\nstate as a result of the\nacts or directives of\nthe individual; (6) The\nindividual engaged\nin sexual intercourse\nin this state and the\nchild may have been\nconceived by that\nact of intercourse;\n(7) The individual\nacknowledged paternity\nby completing an\naffidavit of paternity\nsigned by both parents;\nor (8) There is any\nother basis consistent\nwith the constitutions\nof this state, and the\nUnited States for the\nexercise of personal\njurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 131
+  },
+  "extracted_date": "2025-11-05T02:38:31.453342",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:25.977952",
+  "summary": "general appearance, or by filing a responsive document having the effect of waiving any contest to personal jurisdiction; (3) The individual resided with the child in this state; (4) The individual resided in this state and provided prenatal expenses or support for the child; (5) The child resides in this state as a result of the acts or directives of the individual; (6) The individual engaged in sexual intercourse in this state and the child may have been conceived by that act of intercourse; (7) The individual acknowledged paternity by completing an affidavit of paternity signed by both parents; or (8) There is any other basis consistent with the constitutions of this state, and the United States for the exercise of personal jurisdiction.",
+  "summary_method": "sumy",
+  "summary_char_count": 750,
+  "original_char_count": 812,
+  "compression_ratio": 0.92
+}

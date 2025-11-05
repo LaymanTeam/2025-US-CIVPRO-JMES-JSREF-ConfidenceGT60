@@ -1,0 +1,111 @@
+{
+  "snippet_id": "AL-G-RFS-6462",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "SOUTH\nDAKOTA\n \nSD ST \u00a7 37-32-1\nDefinition of\nterms\n \nSD ST \u00a7 37-32-2\nPayment not\nallowed as\nrequirement to\nreceive written\nprize notice\n \nSD ST \u00a7 37-32-3\nWritten prize\nnotice--Contents\n \nSD ST \u00a7 37-32-4\nRetail value and\nstatement of odds\n \nSD ST \u00a7 37-32-5\nStatement of\nshipping and\nhandling fees\n \nSD ST \u00a7 37-32-6\nLocation and size\nof information in\nnotice\n\nPayment may notNo\nbe required to \nreceive prize\n \nSD ST \u00a7 37-32-2\n \nContents of\nwritten prize\nnotice specified\n \nSD ST \u00a7 37-32-3\n \nThe verifiable\nretail value and\nthe statement of\nodds in a written\nprize notice\nshall be stated\nin immediate\nproximity to each\nlisting of the prize\nin each place the\nprize appears on\nthe written prize\nnotice, shall be\nin the same size\nand boldness of\ntype as the prize,\nand shall meet\nother criteria of\nthis section\n\nneNone\n \n\no\no\np\ns\nn\np\nf\np\n(\na\ng\nc\nt\no\nn\ne\nd\nf\np\n \nS\n \nAttorney generalN\nor a state's \nattorney may\nbring an action in\nthe name of the\nstate against such\nperson to restrain\nby temporary\nor permanent\ninjunction the\nuse of such act or\npractice\n \nSD ST \u00a7 37-32-11\n \nThe attorney\ngeneral or a\nstate's attorney\nmay recover\non behalf of\nthe state a civil\npenalty of at\nleast one hundred\ndollars and not\nmore than five\nthousand dollars\nper violation from\nany person who\nviolates the terms\nof an injunction\n\nf a supplier\nf consumer\nroducts or\nervices; (b)\no purchase\nayment, entry\nee, or proof of\nurchase is; and\nc) all materials\ndvertising the\name promotion\nlearly disclose\nhat no purchase\nr payment is\necessary to\nnter and provide\netails on the\nree method of\narticipation\nC ST \u00a7 61-4-580\none",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 293
+  },
+  "extracted_date": "2025-11-05T02:38:35.972727",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 59,
+      "offset_end": 60,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 144,
+      "offset_end": 145,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 193,
+      "offset_end": 194,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 246,
+      "offset_end": 247,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 304,
+      "offset_end": 305,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 414,
+      "offset_end": 415,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 477,
+      "offset_end": 478,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1055,
+      "offset_end": 1056,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1576,
+      "offset_end": 1577,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:41:22.866455",
+  "summary": "f a supplier f consumer roducts or ervices; (b) o purchase ayment, entry ee, or proof of urchase is; and c) all materials dvertising the ame promotion learly disclose hat no purchase r payment is ecessary to nter and provide etails on the ree method of articipation",
+  "summary_method": "sumy",
+  "summary_char_count": 265,
+  "original_char_count": 1590,
+  "compression_ratio": 0.17
+}

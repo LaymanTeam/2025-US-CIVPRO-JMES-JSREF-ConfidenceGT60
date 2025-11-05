@@ -1,0 +1,68 @@
+{
+  "snippet_id": "AL-CP-DAI-307",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "4004 Procedure on\nDepositions by Wr\nInterrogatories\n \nPA ST RCP Rule 4\nWritten Interrogat\nto a Party\n \nPA ST RCP Rule 4\nAnswers to Writte\nInterrogatories By\nParty\n \nPA ST RCP Rule\n4007.1 Procedure \nDeposition By Ora\nExamination\n \nPA ST RCP Rule\n4007.2 When Leav\nCourt Required\n \nPA ST RCP Rule 4\nOral Examination.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:29.314220",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 64,
+      "offset_end": 70,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 113,
+      "offset_end": 119,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n4007",
+      "type": "court_rule",
+      "offset_start": 175,
+      "offset_end": 184,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n4007",
+      "type": "court_rule",
+      "offset_start": 240,
+      "offset_end": 249,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 289,
+      "offset_end": 295,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:16.136398",
+  "summary": "PA ST RCP Rule 4007.1 Procedure Deposition By Ora Examination",
+  "summary_method": "sumy",
+  "summary_char_count": 61,
+  "original_char_count": 313,
+  "compression_ratio": 0.19
+}

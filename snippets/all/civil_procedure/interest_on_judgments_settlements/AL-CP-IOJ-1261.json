@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-IOJ-1261",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 87,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "OH ST \u00a7 2337.09\n \n\nNoneIf, upo\n any pa\naction\ntortiou\nhas no\nby agr\nparties\nthe co\na judg\norder \nof mo\ndeterm\nheld s\nverdic\nthe ac\nrequir\nmoney\na good\nsettle \nthe pa\nmoney\ndid no\na good\nsettle \non the\ndecree\nshall b\nas foll\nan act\nthe pa\npay th\nadmitt\na plea\ndate th\naccrue\non wh\njudgm\nwas re\nan act\nparty \nthe mo\nthe co\nin liab\ndelibe\ncausin\nparty \nmoney\nfrom t\nof acti\n\nn motion of\nrty to a civil\n that is based on\ns conduct, that\nt been settled\neement of the\n, and in which\nurt has rendered\nment, decree, or\nfor the payment\nney, the court\nines at a hearing\nubsequent to the\nt or decision in\ntion that the party\ned to pay the\n failed to make\n faith effort to\nthe case and that\nrty to whom the\n is to be paid\nt fail to make\n faith effort to\nthe case, interest\n judgment,\n, or order\ne computed\nows: (a) In\nion in which\nrty required to\ne money has\ned liability in\nding, from the\ne cause of action\nd to the date\nich the order,\nent, or decree\nndered; (b) In\nion in which the\nrequired to pay\nney engaged in\nnduct resulting\nility with the\nrate purpose of\ng harm to the\nto whom the\n is to be paid,\nhe date the cause\non accrued to",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 242
+  },
+  "extracted_date": "2025-11-05T02:38:29.810987",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:40.918646",
+  "summary": "n motion of rty to a civil that is based on s conduct, that t been settled eement of the , and in which urt has rendered ment, decree, or for the payment ney, the court ines at a hearing ubsequent to the t or decision in tion that the party ed to pay the failed to make faith effort to the case and that rty to whom the is to be paid t fail to make faith effort to the case, interest judgment, , or order e computed ows: (a) In ion in which rty required to e money has ed liability in ding, from the e cause of action d to the date ich the order, ent, or decree ndered; (b) In ion in which the required to pay ney engaged in nduct resulting ility with the rate purpose of g harm to the to whom the is to be paid, he date the cause on accrued to",
+  "summary_method": "sumy",
+  "summary_char_count": 744,
+  "original_char_count": 1123,
+  "compression_ratio": 0.66
+}

@@ -1,0 +1,13 @@
+{
+  "state": "MA",
+  "domain": "Service of Process",
+  "subdomain": "Release Following Dismissal/Failure to Serve Complaint",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ma/service_of_process/release_following_dismissal_failure_to_serve_complaint/MA-SOP-RFD-10087.json"
+    }
+  ]
+}

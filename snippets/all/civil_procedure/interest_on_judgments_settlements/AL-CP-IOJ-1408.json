@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1408",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 108,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(e) Interest paid on\nrevenue to a county\nor municipality shall\nbe paid to the general\nfund of the county or\nmunicipality.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:29.831629",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.784752",
+  "summary": "(e) Interest paid on revenue to a county or municipality shall be paid to the general fund of the county or municipality.",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 121,
+  "compression_ratio": 1.0
+}

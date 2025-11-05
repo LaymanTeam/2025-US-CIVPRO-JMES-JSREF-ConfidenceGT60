@@ -1,0 +1,13 @@
+{
+  "state": "FL",
+  "domain": "Service of Process",
+  "subdomain": "Automatic Expiration/Renewal",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/fl/service_of_process/automatic_expiration_renewal/FL-SOP-AE-10060.json"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "snippet_id": "AL-CP-EOJ-473",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "CA CIV PRO \u00a7\n488.315 Real prop\n \nCA CIV PRO \u00a7\n681.010 Judgment\nprovisions for\nenforcement\n \nCA CIV PRO \u00a7\n681.020 Enforcem\nby assignee\n \nCA CIV PRO \u00a7\n681.030 Rules; for\n \nCA CIV PRO \u00a7\n681.040 Filing wit\nlevying officer\n \nCA CIV PRO \u00a7\n681.050 Severabil\n \nCA CIV PRO \u00a7\n683.010 Entry of\njudgment\n \nCA CIV PRO \u00a7\n683.020 Period of\nenforceability\n \nCA CIV PRO \u00a7\n683.030 Period of\nenforceability; mo\njudgments payable\ninstallments\n \nCA CIV PRO \u00a7\n683.040 Applicati\nmore than 10 year\nafter entry or renew\naffidavit\n \nCA CIV PRO \u00a7\n683.050 Judgment\ncreditor's right to b\naction; limitations\n \nCA CIV PRO \u00a7\n683.110 Period\nof enforceability;\nextension; renewa\njudgment\n \n\nCA CIV PRO \u00a7\nerty488.010\n \nAt the time of levy, the\ns;levying officer shall\nserve a copy of the writ\nof attachment and a\nnotice of attachment on\nthe defendant\nent \nCA CIV PRO \u00a7\n488.305\n \nmsTo attach real property,\nthe levying officer\nshall comply with\nhSection 700.015 and\nthe recorder shall index\nthe copy of the writ\nof attachment and a\nitynotice of attachment as\nprovided in that section\n \nCA CIV PRO \u00a7\n488.315\n \nney\n in\non\ns\nal;\nring\nl of\n\nEquipment.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 196
+  },
+  "extracted_date": "2025-11-05T02:38:29.503519",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 11,
+      "offset_end": 12,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 44,
+      "offset_end": 45,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 103,
+      "offset_end": 104,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 147,
+      "offset_end": 148,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 181,
+      "offset_end": 182,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 231,
+      "offset_end": 232,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 264,
+      "offset_end": 265,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 305,
+      "offset_end": 306,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 353,
+      "offset_end": 354,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 436,
+      "offset_end": 437,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 518,
+      "offset_end": 519,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 592,
+      "offset_end": 593,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 669,
+      "offset_end": 670,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 833,
+      "offset_end": 834,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1062,
+      "offset_end": 1063,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 15,
+  "last_updated": "2025-11-05T02:39:19.846652",
+  "summary": "683.030 Period of enforceability; mo judgments payable installments",
+  "summary_method": "sumy",
+  "summary_char_count": 67,
+  "original_char_count": 1112,
+  "compression_ratio": 0.06
+}

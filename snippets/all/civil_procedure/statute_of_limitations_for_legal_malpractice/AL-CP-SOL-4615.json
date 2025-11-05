@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-SOL-4615",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "MI ST 600.58\nInjuries to per\nproperty\n \nMI ST 600.58\nMalpractice c\nexception for \nmalpractice; a\nlimitations\n \nMI ST 600.58\nmalpractice cl\nlimitations\n \nMI ST 600.58\nDisabilities of\nor insanity at \nof claim; year\ntacking; remo\ninfancy disabi\nmedical malp\nexception; app\nto imprisonme\ndisability\n \nMI ST 600.58\nAbsence from\n \nMI ST 600.58\n \nMI ST 600.58\nFraudulent co\nof claim or id\nperson liable, \n \nMI ST 600.58\nTolling of stat\nlimitations or \n \nMINNESOTA\n \nMN ST \u00a7 541\nVarious cases\n \nMN ST \u00a7 541\nAbsence from\n \nMN ST \u00a7 541\nPeriods of dis\ncounted\n \n\n \n05\nsons or\n38\nlaim;\nmedical\nccrual;\n38b Legal\naim;\n51\n infancy\naccrual\n of grace;\nval of\nlity;\nractice\nlication\nnt\n53\n state\n54 War\n55\nncealment\nentity of\ndiscovery\n56\nutes of\nrepose\nAffidavit of r\nmust be serv\n.05pleadings in \n, six yearsalleging prof\nnegligence o\n.13malpractice.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 142
+  },
+  "extracted_date": "2025-11-05T02:38:33.854591",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 465,
+      "offset_end": 466,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 493,
+      "offset_end": 494,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 520,
+      "offset_end": 521,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:48.725659",
+  "summary": "05 sons or 38 laim; medical ccrual; 38b Legal aim; 51 infancy accrual of grace; val of lity; ractice lication nt 53 state 54 War 55 ncealment entity of discovery 56 utes of repose Affidavit of r must be serv .05pleadings in , six yearsalleging prof negligence o .13malpractice.",
+  "summary_method": "sumy",
+  "summary_char_count": 277,
+  "original_char_count": 835,
+  "compression_ratio": 0.33
+}

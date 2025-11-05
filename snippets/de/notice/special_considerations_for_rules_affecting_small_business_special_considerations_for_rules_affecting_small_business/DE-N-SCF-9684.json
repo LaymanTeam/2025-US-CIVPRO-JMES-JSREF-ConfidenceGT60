@@ -1,0 +1,31 @@
+{
+  "snippet_id": "DE-N-SCF-9684",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "DE",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Must include a regulatory impact statement with the notice of rulemaking that identifies the individuals and small businesses likely to be affected, and a good faith estimate of the potential cost of compliance (29 Del.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:39.780747",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.794168",
+  "summary": "Must include a regulatory impact statement with the notice of rulemaking that identifies the individuals and small businesses likely to be affected, and a good faith estimate of the potential cost of compliance (29 Del.",
+  "summary_method": "sumy",
+  "summary_char_count": 219,
+  "original_char_count": 219,
+  "compression_ratio": 1.0
+}

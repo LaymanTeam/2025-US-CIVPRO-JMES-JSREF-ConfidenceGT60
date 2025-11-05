@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-PJ-2833",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MD CTS & JUD PRO\n\u00a7 6-103.1\n \nA court may exercise\npersonal jurisdiction\nover a nonresident\ndefendant alleged to be\nthe father in a paternity\nproceeding if: (1) The\nmother resides in this\nState at the time the\nsuit is filed; (2) The\nnonresident alleged\nfather personally has\nbeen served with\nprocess in accordance\nwith the Maryland\nRules; and (3) The act\nof conception is alleged\nto have occurred in this\nState.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:31.344520",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:14.018353",
+  "summary": "A court may exercise personal jurisdiction over a nonresident defendant alleged to be the father in a paternity proceeding if: (1) The mother resides in this State at the time the suit is filed; (2) The nonresident alleged father personally has been served with process in accordance with the Maryland Rules; and (3) The act of conception is alleged to have occurred in this State.",
+  "summary_method": "sumy",
+  "summary_char_count": 381,
+  "original_char_count": 410,
+  "compression_ratio": 0.93
+}

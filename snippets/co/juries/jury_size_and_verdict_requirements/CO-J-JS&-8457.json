@@ -1,0 +1,36 @@
+{
+  "snippet_id": "CO-J-JS&-8457",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CO",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "A jury shall consist of 6 persons, unless the parties agree to a smaller number, not less than 3; the parties may stipulate that a verdict of majority of the jurors shall be taken as the verdict of the jury (C.R.S.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:38.155993",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:34.436224",
+  "summary": "A jury shall consist of 6 persons, unless the parties agree to a smaller number, not less than 3; the parties may stipulate that a verdict of majority of the jurors shall be taken as the verdict of the jury (C.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 214,
+  "original_char_count": 214,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4586",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "3-25\n injuries\n shall be\nin two\nhe right of\nes.\u201d\n3-33\necoveryNone\nd on any \nligation,\nshall be\n within\nxt after the\nion accrued,\nr.\u201d\n-1",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:33.847872",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:48.101889",
+  "summary": "3-25 injuries shall be in two he right of es.\u201d 3-33 ecoveryNone d on any ligation, shall be within xt after the ion accrued, r.\u201d -1",
+  "summary_method": "sumy",
+  "summary_char_count": 131,
+  "original_char_count": 135,
+  "compression_ratio": 0.97
+}

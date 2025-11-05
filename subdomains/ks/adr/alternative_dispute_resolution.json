@@ -1,0 +1,13 @@
+{
+  "state": "KS",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ks/adr/alternative_dispute_resolution/KS-A-ADR-7053.json"
+    }
+  ]
+}

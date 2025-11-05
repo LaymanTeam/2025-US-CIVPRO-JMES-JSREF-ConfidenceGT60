@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-CAR-190",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "64\nParty plaintiff who\nrefuses or fails to s\n \nMAINE\n \nME R RCP Rule 1\nJoinder of Persons\nNeeded for Just\nAdjudication\n \n\nparties on behalf of\nall, only if: the class\nis so numerous that\njoinder of all members\n2is impracticable; there\ndure;are questions of law\nor fact common to\nthe class; the claims\nor defenses of the\n3representative parties\nare typical of the claims\nor defenses of the\n3.1class; the representative\nparties will fairly and\nadequately protect the\ninterests of the class; or\n3.2the class is or may be\nmdefined objectively in\nterms of ascertainable\ncriteria, such that the\ncourt may determine\nthe constituency of the\nclass for purposes of\nthe conclusiveness of\n5any judgment that may\n ofbe rendered in the case\n for \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 126
+  },
+  "extracted_date": "2025-11-05T02:38:29.199647",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 64,
+      "offset_end": 70,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:13.298148",
+  "summary": "parties on behalf of all, only if: the class is so numerous that joinder of all members 2is impracticable; there dure;are questions of law or fact common to the class; the claims or defenses of the 3representative parties are typical of the claims or defenses of the 3.1class; the representative parties will fairly and adequately protect the interests of the class; or 3.2the class is or may be mdefined objectively in terms of ascertainable criteria, such that the court may determine the constituency of the class for purposes of the conclusiveness of 5any judgment that may ofbe rendered in the case for",
+  "summary_method": "sumy",
+  "summary_char_count": 607,
+  "original_char_count": 742,
+  "compression_ratio": 0.82
+}

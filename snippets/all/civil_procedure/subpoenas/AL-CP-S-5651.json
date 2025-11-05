@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5651",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 107,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "in advance, but shallaction\nbe obliged to attendshall u\nupon the service of aor neg\nsubpoena as thereintestify\nlawfully required.within\n state, \nWI ST 885.06also, s\n party's\nWitnesses get $5 pergive ju\nday, or $16 per day inthe pa\ncircuit court, court ofdefaul\nappeals, or supremeproof.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:34.180439",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.066588",
+  "summary": "in advance, but shallaction be obliged to attendshall u upon the service of aor neg subpoena as thereintestify lawfully required.within state, WI ST 885.06also, s party's Witnesses get $5 pergive ju day, or $16 per day inthe pa circuit court, court ofdefaul appeals, or supremeproof.",
+  "summary_method": "sumy",
+  "summary_char_count": 283,
+  "original_char_count": 286,
+  "compression_ratio": 0.99
+}

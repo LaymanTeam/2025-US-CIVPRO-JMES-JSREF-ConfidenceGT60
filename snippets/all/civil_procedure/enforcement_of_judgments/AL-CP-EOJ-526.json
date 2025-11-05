@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-EOJ-526",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "2253\niff; \n91\nfieri\n92\nor\n;\ns\n93\nt\nnt of\n94\nin\n95\n in\n96\nssive\n\nThe sheriff shall\nproceed promptly to\nexecute the writ and\nmake a return to the\nclerk who issued it,\nstating the manner in\nwhich it was executed\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.6,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:29.520806",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:21.065593",
+  "summary": "The sheriff shall proceed promptly to execute the writ and make a return to the clerk who issued it, stating the manner in which it was executed",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 220,
+  "compression_ratio": 0.65
+}

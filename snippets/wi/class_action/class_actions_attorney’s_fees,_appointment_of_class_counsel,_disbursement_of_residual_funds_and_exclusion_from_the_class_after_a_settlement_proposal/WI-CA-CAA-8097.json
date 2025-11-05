@@ -1,0 +1,33 @@
+{
+  "snippet_id": "WI-CA-CAA-8097",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "WI",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "(2) (c), the court may refuse to approve a settlement unless it affords a new opportunity to request exclusion to individual class members who had an earlier opportunity to request exclusion but did not do so (Wis. Stat.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:37.587126",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:16.138088",
+  "summary": "(2) (c), the court may refuse to approve a settlement unless it affords a new opportunity to request exclusion to individual class members who had an earlier opportunity to request exclusion but did not do so (Wis. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 220,
+  "original_char_count": 220,
+  "compression_ratio": 1.0
+}

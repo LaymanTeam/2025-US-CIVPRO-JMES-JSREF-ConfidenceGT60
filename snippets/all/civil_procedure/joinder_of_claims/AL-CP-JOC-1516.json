@@ -1,0 +1,158 @@
+{
+  "snippet_id": "AL-CP-JOC-1516",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "ARIZONA\n \nAZ ST RCP Rule \nJoinder of claims\n \nARKANSAS\n \nAR ST \u00a7 16-63-30\nMisjoinder--Costs\nrecoverable\n \nAR ST \u00a7 23-4-705\nViolations--Damag\n \nAR ST \u00a7 23-10-43\nStatute of limitatio\n \nAR R RCP Rule 1\nJoinder of Claims \nRemedies\n \nAR R RCP Rule 2\nMisjoinder and No\nJoinder of Parties\n \nCALIFORNIA\n \nCA CIV PRO \u00a7 37\nJoinder with deced\ncause of action\n \nCA CIV PRO \u00a7 42\nJoinder of other ca\nof action by plaint\n \n\nA party asserting a\nclaim may join as many\n18claims as the party has\nagainst the opposing\nparty\n \nAZ ST RCP Rule 18(a)\n \nA party may join as\nmany claims as the\n2party may have against\nan opposing party\n \nAR R RCP Rule 18\n \nes\n1\nns\n8\nand\n1\nn-\nA plaintiff who in a\ncomplaint alleges a\n7.62cause of action against\nent'sone or more defendants\nmay join with such\ncause any other causes\n7.10which the plaintiff has\nusesagainst any of such\niffdefendants\n \nCA CIV PRO \u00a7 427.10\n\nrights of the parties\n \nAK R RCP Rule 18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nAZ ST RCP Rule 18(b)\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nAR R RCP Rule 18\n \nNone\n \n\nNoneNone\n  \nNoneClaim\n to vio\ngovern\n \nAR ST\n \nAR ST\n \nNoneWrong\n  \nCA C\n \n\ns pertaining\nlations of laws\ning railroads\n \u00a7 23-4-705\n \u00a7 23-10-431\nful death actions\nIV PRO \u00a7 377.62",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 303
+  },
+  "extracted_date": "2025-11-05T02:38:30.449445",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 63,
+      "offset_end": 64,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 112,
+      "offset_end": 113,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 149,
+      "offset_end": 150,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 192,
+      "offset_end": 198,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 238,
+      "offset_end": 244,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 308,
+      "offset_end": 309,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 361,
+      "offset_end": 362,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18(a)",
+      "type": "court_rule",
+      "offset_start": 517,
+      "offset_end": 527,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 622,
+      "offset_end": 629,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 869,
+      "offset_end": 870,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 912,
+      "offset_end": 919,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18(b)",
+      "type": "court_rule",
+      "offset_start": 1202,
+      "offset_end": 1212,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1494,
+      "offset_end": 1501,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1632,
+      "offset_end": 1633,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1644,
+      "offset_end": 1645,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1681,
+      "offset_end": 1682,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:39:34.974827",
+  "summary": "s pertaining lations of laws ing railroads \u00a7 23-4-705 \u00a7 23-10-431 ful death actions",
+  "summary_method": "sumy",
+  "summary_char_count": 83,
+  "original_char_count": 1689,
+  "compression_ratio": 0.05
+}

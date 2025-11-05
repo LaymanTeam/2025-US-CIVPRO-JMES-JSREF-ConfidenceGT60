@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-IOJ-1277",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "C.\nThe postjudgment\ninterest authorized\nby subsection A or\nsubsection B of this\nsection shall accrue\nfrom the earlier of the\ndate the judgment is\nrendered as expressly\nstated in the judgment,\nor the date the\njudgment is filed with\nthe court clerk, and\n\nattorney causing undue\ndelay or expense.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:29.814025",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.326199",
+  "summary": "The postjudgment interest authorized by subsection A or subsection B of this section shall accrue from the earlier of the date the judgment is rendered as expressly stated in the judgment, or the date the judgment is filed with the court clerk, and",
+  "summary_method": "sumy",
+  "summary_char_count": 248,
+  "original_char_count": 293,
+  "compression_ratio": 0.85
+}

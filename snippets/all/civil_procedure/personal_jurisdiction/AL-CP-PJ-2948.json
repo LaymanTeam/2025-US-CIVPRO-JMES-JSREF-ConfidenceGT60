@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2948",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 75,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MO ST 210.829\n \nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal of\nthis state may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator if: (1) the\nindividual is personally\nserved with notice\nwithin this state; (2)\nthe individual submits\nto the jurisdiction of\nthis state by consent,\nby entering a general\nappearance, or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\n\nPartnerships.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:31.366601",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:16.127167",
+  "summary": "In a proceeding to establish, enforce, or modify a support order or to determine parentage, a tribunal of this state may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if: (1) the individual is personally served with notice within this state; (2) the individual submits to the jurisdiction of this state by consent, by entering a general appearance, or by filing a responsive document having the effect of waiving any contest to",
+  "summary_method": "sumy",
+  "summary_char_count": 486,
+  "original_char_count": 517,
+  "compression_ratio": 0.94
+}

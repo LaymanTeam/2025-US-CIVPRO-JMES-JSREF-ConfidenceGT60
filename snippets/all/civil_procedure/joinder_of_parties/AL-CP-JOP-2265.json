@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-2265",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Any public\nassistance recipient\nor any estate of such\na recipient asserting\na claim against a 3rd\nparty for which the\npublic assistance\nprovider has a right\nof subrogation or\nassignment under s.\n49.89(2) or (3) or shall\njoin the provider as a\nparty to the claim.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:30.614263",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:01.844297",
+  "summary": "Any public assistance recipient or any estate of such a recipient asserting a claim against a 3rd party for which the public assistance provider has a right of subrogation or assignment under s. 49.89(2) or (3) or shall join the provider as a party to the claim.",
+  "summary_method": "sumy",
+  "summary_char_count": 262,
+  "original_char_count": 262,
+  "compression_ratio": 1.0
+}

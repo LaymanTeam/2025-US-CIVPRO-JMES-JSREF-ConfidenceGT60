@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5515",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Any attorney\nof record who has\nbeen duly admitted to\npractice in this state\nand is in good standing\nupon the active list\nof attorneys of the\nesState Bar of South\nentsDakota may issue a\nsubpoena for a witness\nor witnesses, and for\nproduction, inspection\n\nA witness shall not\nbe liable to be sued\nin a county in which\nhe does not reside,\nby being served with\na summons in such\ncounty while going,\nreturning, or attending\nin obedience to a\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 82
+  },
+  "extracted_date": "2025-11-05T02:38:34.158184",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:05.380649",
+  "summary": "Any attorney of record who has been duly admitted to practice in this state and is in good standing upon the active list of attorneys of the esState Bar of South entsDakota may issue a subpoena for a witness or witnesses, and for production, inspection",
+  "summary_method": "sumy",
+  "summary_char_count": 252,
+  "original_char_count": 446,
+  "compression_ratio": 0.57
+}

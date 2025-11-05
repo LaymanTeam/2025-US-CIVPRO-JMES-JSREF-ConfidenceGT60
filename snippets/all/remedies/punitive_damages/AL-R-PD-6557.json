@@ -1,0 +1,67 @@
+{
+  "snippet_id": "AL-R-PD-6557",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "Restrictions o\ninstructions\n \nIN ST 34-51-3\nMaximum aw\ndamages\n \nIN ST 34-51-3\nReduction of \ndamage award\n \nIN ST 34-51-3\nPayment and \nof damages\n \nIOWA\n \nIA ST \u00a7 668A\nPunitive or ex\ndamages\n \nKANSAS\n \nKS ST 60-209\nspecial matter\n \nKS ST 60-332\ndamages\n \nKS ST 60-370\nPunitive and e\ndamages; sepa\nproceeding fo\ndetermination\namount; consi\nlimitations; m\namount of aw\napplication lim\n \nKS ST 60-370\nSame; trier of\ndetermines wh\ndamages allow\nseparate proce\nfor determina\namount; consi\nlimitations; m\namount of aw\n \n\nn jury\n-4\nard of\n-5\nexcessive\n-6\nallocation\nBy a prepond\nclear, convin\n.1satisfactory e\nemplary \nIA ST \u00a7 668A\n \nClear and co\nevidence\n Pleading \nsKS ST 60-37\n \n2 Same;\n1\nxemplary\nrate\nr\n of\nderations;\naximum\nard;\nited\n2\n fact\nether\ned;\neding\ntion of\nderations;\naximum\nard\n\nerance ofConduct fro\ncing, andthe claim ar\nvidenceconstituted w\nwanton disr\n.1the rights or\nanother\n \nIA ST \u00a7 668\n \nnvincingWillful and \nmisappropri\ntrade secret\n01 \nKS ST 60-3\n \nWillful cond\nconduct, fra\nmalice\n \nKS ST 60-3\n \n\nm whichNot specifi\nose \nillful andIA ST \u00a7 66\negard for \n safety of\nA.1\nmaliciousShall not ex\nation oflesser of: (1\ngross incom\nby the defe\n322determined\ncourt based\nuct, wantondefendant's\nud orgross annua\nearned for \nof the five \n701immediatel\nthe act for w\ndamages ar\nor (2) $5 m\nlieu of the l\nprovided ab\ncourt finds \nprofitability\ndefendant's\nexceeds or \nto exceed t\nthe limitati\namount of \nor punitive\nwhich the c\naward shall\namount equ\n1/2 times th\n\ned\n8A.1\nceed the\n) the annual\ne earned\nndant, as\n by the\n upon the\n highest\nl income\nany one\nyears\ny before\nhich such\ne awarded;\nillion; in\nimitation\nove, if the\nthat the\n of the\n misconduct\nis expected\nhe limitation,\non on the\nexemplary\n damages\nourt may\n be an\nal to 1\ne amount",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 306
+  },
+  "extracted_date": "2025-11-05T02:38:36.086216",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 618,
+      "offset_end": 619,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 896,
+      "offset_end": 897,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1056,
+      "offset_end": 1057,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:24.602679",
+  "summary": "ceed the ) the annual e earned ndant, as by the upon the highest l income any one years y before hich such e awarded; illion; in imitation ove, if the that the of the misconduct is expected he limitation, on on the exemplary damages ourt may be an al to 1 e amount",
+  "summary_method": "sumy",
+  "summary_char_count": 264,
+  "original_char_count": 1750,
+  "compression_ratio": 0.15
+}

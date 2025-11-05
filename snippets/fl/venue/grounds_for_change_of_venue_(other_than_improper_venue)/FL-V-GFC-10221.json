@@ -1,0 +1,36 @@
+{
+  "snippet_id": "FL-V-GFC-10221",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "A party may move for a change of venue stating the belief that he/she will not receive a fair trial in the court where the action is pending because the adverse party has an undue influence over the minds of the inhabitants of the county and the movant is so odious to the inhabitants of the county that he/she could not receive a fair trial (Fla. Stat.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "will",
+      "could"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 67
+  },
+  "extracted_date": "2025-11-05T02:38:40.244150",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:00.216288",
+  "summary": "A party may move for a change of venue stating the belief that he/she will not receive a fair trial in the court where the action is pending because the adverse party has an undue influence over the minds of the inhabitants of the county and the movant is so odious to the inhabitants of the county that he/she could not receive a fair trial (Fla. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 353,
+  "original_char_count": 353,
+  "compression_ratio": 1.0
+}

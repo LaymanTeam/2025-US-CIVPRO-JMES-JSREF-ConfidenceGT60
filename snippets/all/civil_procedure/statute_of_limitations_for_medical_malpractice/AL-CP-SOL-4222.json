@@ -1,0 +1,74 @@
+{
+  "snippet_id": "AL-CP-SOL-4222",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 49,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "UTAH\n \nUT ST \u00a7 78B\nStatute of lim\nExceptions--\nApplication\n \nUT ST \u00a7 78B\nAd damnum c\nprohibited in c\n \nUT ST \u00a7 78B\nNotice of inte\ncommence ac\n \nUT ST \u00a7 78B\nDivision to pr\npanel--Exemp\nProcedures--S\nof limitations \nComposition \nExpenses--Di\nauthorized to \nfees\n \n\nComplaint fi\nmalpractice a\n-3-404against health\nitations--provider may\ncontain a spe\namount in th\nfor relief, but\n-3-409request reaso\nlausedamages und\nomplaintcircumstance\n \n-3-412UT ST \u00a7 78B\nnt to \ntionMalpractice a\nagainst health\n-3-416provider may\novidecommenced \ntion--plaintiff prov\ntatuteprospective d\ntolled--with notice o\nof panel--to bring actio\nvisionleast 90 days\nset licensecommencing\nNotice may b\nthe form of le\naffidavit sign\nplaintiff or h\nattorney and \ncontain: 1. ge\nstatement of \npersons invo\ndate, time an\nof occurrence\ncircumstance\n5. specific al\nof misconduc\nprospective d\nand 6. nature\nand other dam\nincurred.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 137
+  },
+  "extracted_date": "2025-11-05T02:38:33.036037",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 67,
+      "offset_end": 68,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 109,
+      "offset_end": 110,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 150,
+      "offset_end": 151,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 449,
+      "offset_end": 450,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:41.215494",
+  "summary": "nt to tionMalpractice a against health -3-416provider may ovidecommenced tion--plaintiff prov tatuteprospective d tolled--with notice o of panel--to bring actio visionleast 90 days set licensecommencing Notice may b the form of le affidavit sign plaintiff or h attorney and contain: 1. ge statement of persons invo date, time an of occurrence circumstance 5. specific al of misconduc prospective d and 6. nature and other dam incurred.",
+  "summary_method": "sumy",
+  "summary_char_count": 435,
+  "original_char_count": 894,
+  "compression_ratio": 0.49
+}

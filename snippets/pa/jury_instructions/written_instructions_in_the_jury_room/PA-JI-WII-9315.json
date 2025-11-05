@@ -1,0 +1,34 @@
+{
+  "snippet_id": "PA-JI-WII-9315",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "PA",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "The court may make a written copy of the charge or instructions, or a portion thereof, available to the jury following the oral charge or instructions for use during its deliberations (Pa. R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:39.188595",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:12.465484",
+  "summary": "The court may make a written copy of the charge or instructions, or a portion thereof, available to the jury following the oral charge or instructions for use during its deliberations (Pa. R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 195,
+  "original_char_count": 195,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,102 @@
+{
+  "snippet_id": "AL-T-PL-6819",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "\u00a7 45\nRestraint systems\n \nRHODE ISLAND\n \nRI ST \u00a7 9-1-13\nLimitation of actio\ngenerally--Produc\nliability\n \nRI ST \u00a7 9-1-32 Ef\nof alteration of pro\nafter sale\n \nRI ST \u00a7 21-34.1-3\nImmunity from lia\nfor food donors\n \nRI ST \u00a7 23-17-30\nBlood or tissue tra\nservices\n \nRI ST \u00a7 23-18.6.1\nImmunity\n \nRI ST \u00a7 23-24.5-1\nProduct sale or use\n \nSOUTH CAROLI\n \nSC ST \u00a7 11-35-43\nFrivolous protests\n \nSC ST \u00a7 15-73-10\nLiability of seller f\ndefective product\n \nSC ST \u00a7 15-73-20\nSituation in which\nrecovery shall be\nbarred\n \n\n81public\n \n18 Pa.C.S.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 90
+  },
+  "extracted_date": "2025-11-05T02:38:36.389191",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 46,
+      "offset_end": 47,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 111,
+      "offset_end": 112,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 163,
+      "offset_end": 164,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 217,
+      "offset_end": 218,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 265,
+      "offset_end": 266,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 294,
+      "offset_end": 295,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 349,
+      "offset_end": 350,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 387,
+      "offset_end": 388,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 446,
+      "offset_end": 447,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:41:29.903418",
+  "summary": "RI ST \u00a7 9-1-32 Ef of alteration of pro after sale",
+  "summary_method": "sumy",
+  "summary_char_count": 49,
+  "original_char_count": 527,
+  "compression_ratio": 0.09
+}

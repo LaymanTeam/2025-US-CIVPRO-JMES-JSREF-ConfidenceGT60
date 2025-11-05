@@ -1,0 +1,37 @@
+{
+  "state": "TN",
+  "state_code": "TN",
+  "domain_count": 9,
+  "subdomain_count": 23,
+  "total_snippets": 31,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/tn/adr.json"
+    },
+    {
+      "$ref": "../domains/tn/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/tn/class_action.json"
+    },
+    {
+      "$ref": "../domains/tn/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/tn/juries.json"
+    },
+    {
+      "$ref": "../domains/tn/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/tn/notice.json"
+    },
+    {
+      "$ref": "../domains/tn/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/tn/venue.json"
+    }
+  ]
+}

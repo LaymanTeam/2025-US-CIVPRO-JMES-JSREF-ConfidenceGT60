@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-T-TR-6875",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Punitive damages\n \n\nn\nte of\nions;\nsk\nams\nons;\nion\nof\nds\nage\nIn any medical\nmalpractice action, if\nClassan award for future\ndamages equaling or\nexceeding $350,000\nis made against any\nparty, the trial court\nilityshall issue an order\nproviding that such\ndamages be paid by\nperiodic payments\n \n1GA ST \u00a7 51-13-1\n \n\nPunitive damages may\nbe awarded only such\ntort actions in which it\nis proven by clear and\nconvincing evidence\nthat the defendant\u2019s\nactions showed willful\nmisconduct, malice,\nfraud, wantonness,\noppression, or that\nentire want of care\nwhich would raise\nthe presumption of\nconscious indifference\nto consequences\n\nNoneIn me\n action\ndamag\ndamag\nand em\npain, d\nanxiet\ndistres\ninconv\nimpair\nanguis\nloss o\nlife, lo\ncompa\nconso\n\ndical malpractice\ns noneconomic\nes means\nes for physical\notional\niscomfort,\ny, hardship,\ns, suffering,\nenience, physical\nment, mental\nh, disfigurement,\nf enjoyment of\nss of society and\nnionship, loss of\nrtium, injury to",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 153
+  },
+  "extracted_date": "2025-11-05T02:38:36.616888",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 297,
+      "offset_end": 298,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:31.122425",
+  "summary": "n te of ions; sk ams ons; ion of ds age In any medical malpractice action, if Classan award for future damages equaling or exceeding $350,000 is made against any party, the trial court ilityshall issue an order providing that such damages be paid by periodic payments",
+  "summary_method": "sumy",
+  "summary_char_count": 267,
+  "original_char_count": 949,
+  "compression_ratio": 0.28
+}

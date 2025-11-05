@@ -1,0 +1,76 @@
+{
+  "snippet_id": "AL-CP-ED-358",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "DE R SUPER CT RCP\nRule 34\n \nIn Bankruptcy Court, at\ndiscovery conference,\ndiscovery of electronic\ndocuments must be\ndiscussed and arranged\n \nDE R USBCT LR\n7026-3\n \nA party may subpoena\nelectronically stored\ninformation\n \nDC CODE \u00a7 13-445\n \nPretrial scheduling\norder may provide\nfor discovery or\npreservation of\nelectronically stored\ninformation\n \nDC R RCP Rule 16\n \nA party may\nobtain discovery\nof electronically\nstored information in\naccordance with these\nrules\n \nFL ST RCP Rule 1.280\n \n\nA party need notNone\nprovide discovery \nof electronically\nstored information\nfrom sources that the\nparty identifies as not\nreasonably accessible\nbecause of undue\nburden or cost\n \nDC R RCP Rule 26\n \nA person may objectIn U.S\nto discovery offor So\nelectronically storedof Flo\ninformation fromnot be\nsources that the personlocal r\nidentifies as notprovid\nreasonably accessiblestored\nbecause of burden oras resu\ncostgood-\n\n.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 138
+  },
+  "extracted_date": "2025-11-05T02:38:29.386180",
+  "citations": [
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 18,
+      "offset_end": 25,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 229,
+      "offset_end": 230,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 356,
+      "offset_end": 363,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 475,
+      "offset_end": 481,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 677,
+      "offset_end": 684,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:17.280876",
+  "summary": "A person may objectIn U.S to discovery offor So electronically storedof Flo information fromnot be sources that the personlocal r identifies as notprovid reasonably accessiblestored because of burden oras resu costgood-",
+  "summary_method": "sumy",
+  "summary_char_count": 219,
+  "original_char_count": 909,
+  "compression_ratio": 0.24
+}

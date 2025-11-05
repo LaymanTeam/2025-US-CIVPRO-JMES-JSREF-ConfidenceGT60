@@ -1,0 +1,99 @@
+{
+  "snippet_id": "AL-CP-SCF-038",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "24-31 --Open\nJudgment; Costs\n \nDELAWARE\n \nDE ST TI 10 \u00a7 98\nJustice of the Peac\nCourt costs\n \nDE R JP CTS CIV\nRule 3 Commence\nOf Action\n \nDE R JP CTS CIV\nRule 5 Service An\nFiling Of Pleading\nAnd Other Papers\n \nDE R JP CTS CIV\nRule 7 Pleadings\nAllowed; Motions\n \nDE R JP CTS CIV\nRule 8 General Ru\nOf Pleading\n \nDE R JP CTS CIV\nRule 72 Appeals T\nThe Court Of Com\nPleas\n \nDE R JP CTS CIV\nRule 77 Justice Of\n\nCIV\n of\nlaim\naim\nor\ntion\nCIV\nity\nCIV\ning\nAll costs in Justice\nof Peace Court\n01are established by\necourt rule, subject to\napproval by Chief\nJustice and Delaware\nSupreme Court\nment \nDE ST TI 10 \u00a7 9801\n \n$35 for civil action\nd \nsDE R JP CTS CIV\nRule 77\n \nles\no\nmon\n The\n\nand notice of suit\nshall be on a form\nprescribed by the\nOffice of the Chief\nCourt Administrator.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 159
+  },
+  "extracted_date": "2025-11-05T02:38:29.020437",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 54,
+      "offset_end": 55,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 109,
+      "offset_end": 115,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 153,
+      "offset_end": 159,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 225,
+      "offset_end": 231,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 8",
+      "type": "court_rule",
+      "offset_start": 277,
+      "offset_end": 283,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 72",
+      "type": "court_rule",
+      "offset_start": 325,
+      "offset_end": 332,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 77",
+      "type": "court_rule",
+      "offset_start": 384,
+      "offset_end": 391,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 597,
+      "offset_end": 598,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 77",
+      "type": "court_rule",
+      "offset_start": 647,
+      "offset_end": 654,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:09.892829",
+  "summary": "and notice of suit shall be on a form prescribed by the Office of the Chief Court Administrator.",
+  "summary_method": "sumy",
+  "summary_char_count": 96,
+  "original_char_count": 769,
+  "compression_ratio": 0.12
+}

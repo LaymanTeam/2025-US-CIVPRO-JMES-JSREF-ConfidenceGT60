@@ -1,0 +1,12 @@
+{
+  "state": "MA",
+  "domain": "Service of Process",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ma/service_of_process/release_following_dismissal_failure_to_serve_complaint.json"
+    }
+  ]
+}

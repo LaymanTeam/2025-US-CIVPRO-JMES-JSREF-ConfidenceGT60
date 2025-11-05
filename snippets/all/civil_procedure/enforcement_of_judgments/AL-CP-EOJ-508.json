@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-EOJ-508",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "KS ST 60-2401 W\nexecution\n \nKS ST 60-2402\nMultiple execution\n \nKS ST 60-2403\nJudgment, when\ndormant; release o\nrecord; child supp\njudgments after Ju\n2007, never dorma\ncourt costs, fees,\nfines and restitutio\njudgments after Ju\n2015, never dorma\n \nKS ST 60-2404\nRevivor of dorman\njudgment\n \nKS ST 60-2405\nSubstitution of\njudgment creditor\n \nKS ST 60-2406 Sa\nsubject to liens\n \nKS ST 60-2407 Le\non property claime\nthird person\n \nKS ST 60-2408\nForthcoming bond\n \nKS ST 60-2409 N\nof sale of personal\nproperty; resale\n \nKS ST 60-2410 Sa\nof real property un\nexecution, Et seq.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 95
+  },
+  "extracted_date": "2025-11-05T02:38:29.517197",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:20.682186",
+  "summary": "KS ST 60-2410 Sa of real property un execution, Et seq.",
+  "summary_method": "sumy",
+  "summary_char_count": 55,
+  "original_char_count": 569,
+  "compression_ratio": 0.1
+}

@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-R-PD-6674",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "RI ST \u00a7 34-36\nEffect of viola\non rights of ac\nAttorney's fee\n \nRI ST \u00a7 34-37\nPrevention of\nhousing pract\n \nRI ST \u00a7 40-9.",
+  "confidence_scores": {
+    "actionable": 0.61,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.7,
+    "modal_verbs": [],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:36.110436",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 69,
+      "offset_end": 70,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 113,
+      "offset_end": 114,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:26.886097",
+  "summary": "Effect of viola on rights of ac Attorney's fee",
+  "summary_method": "sumy",
+  "summary_char_count": 46,
+  "original_char_count": 120,
+  "compression_ratio": 0.38
+}

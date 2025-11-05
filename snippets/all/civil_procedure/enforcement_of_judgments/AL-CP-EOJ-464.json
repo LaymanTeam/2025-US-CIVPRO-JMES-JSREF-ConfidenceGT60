@@ -1,0 +1,93 @@
+{
+  "snippet_id": "AL-CP-EOJ-464",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "If the execution is\nagainst real or personal\nproperty in possession\nof heirs, devisees,\nlegatees, tenants or\ntrustees, to satisfy the\njudgment out of such\nLevyproperty\nn; \nonalAZ ST \u00a7 12-1553\n; \nts\nvice\nent,\nAn execution shall be a\nlien on the property in\n7any goods or chattels,\n realor the rights or shares\nin any stock, or on any\nreal estate, to which the\n1lien of the judgment,\norder, or decree extends\nor has been determined,\n2from the time the writ\nshall be delivered to\nthe officer in the proper\n3county to be executed\nor or \nAR ST \u00a7 16-66-112\n \nl\nirs\n\nsufficient to satisfy the\ndemand of plaintiff and\nthe probable costs of\nthe action\n \nAZ ST \u00a7 12-1526\n \nThe clerk shall keep\na well-bound book in\nwhich he or she shall\nenter an abstract of all\nexecutions issued by\nhim or her or out of his\nor her office, showing:\n(1) The date of the\nexecution; (2) The\nnames of the parties;\n(3) The amount of debt;\n(4) Damages; (5) Costs;\n(6) To what officer and\ncounty directed; (7)\nThe return, if any; and\n(8) A reference to the\nbook and page wherein\nthe judgment, order,\nor decree whereon the\nexecution issued is\nentered\n \n\nfive y\n \nAZ ST\n \nAn execution may bePlaint\nissued upon a judgmentrepres\nat any time until theat any\ncollection of it isexpira\nbarred by the statute ofjudgm\nlimitations, althoughscire f\nno execution may havejudgm\nbeen previously issued \nwithin a year and a dayAR ST\n  \nAR ST \u00a7 16-66-103Judgm\n estate \nand m\n \nAR ST\n \n\nears from entry\n \u00a7 12-1612\niff or\nentative may,\n time prior to\ntion of lien on\nent, sue out a\nacias to revive\nent\n \u00a7 16-65-501\nent lien on real\nlasts for ten years\nay be revived\n \u00a7 16-65-117",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 299
+  },
+  "extracted_date": "2025-11-05T02:38:29.501725",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 182,
+      "offset_end": 183,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 539,
+      "offset_end": 540,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 651,
+      "offset_end": 652,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1393,
+      "offset_end": 1394,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1453,
+      "offset_end": 1454,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1551,
+      "offset_end": 1552,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1615,
+      "offset_end": 1616,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:19.632536",
+  "summary": "If the execution is against real or personal property in possession of heirs, devisees, legatees, tenants or trustees, to satisfy the judgment out of such Levyproperty n; onalAZ ST \u00a7 12-1553 ; ts vice ent, An execution shall be a lien on the property in 7any goods or chattels, realor the rights or shares in any stock, or on any real estate, to which the 1lien of the judgment, order, or decree extends or has been determined, 2from the time the writ shall be delivered to the officer in the proper 3county to be executed or or",
+  "summary_method": "sumy",
+  "summary_char_count": 528,
+  "original_char_count": 1626,
+  "compression_ratio": 0.32
+}

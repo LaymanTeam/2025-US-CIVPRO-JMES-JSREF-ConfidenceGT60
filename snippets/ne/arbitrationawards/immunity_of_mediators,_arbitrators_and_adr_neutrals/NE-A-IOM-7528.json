@@ -1,0 +1,33 @@
+{
+  "snippet_id": "NE-A-IOM-7528",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "NE",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "No mediator, staff member, or member of a governing board of an approved center may be held liable for civil damages for any statement or decision made in the process of dispute resolution unless such person acted in a manner exhibiting willful or wanton misconduct (R.R.S.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.6,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "mediator"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:37.099618",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:24.082063",
+  "summary": "No mediator, staff member, or member of a governing board of an approved center may be held liable for civil damages for any statement or decision made in the process of dispute resolution unless such person acted in a manner exhibiting willful or wanton misconduct (R.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 273,
+  "original_char_count": 273,
+  "compression_ratio": 1.0
+}

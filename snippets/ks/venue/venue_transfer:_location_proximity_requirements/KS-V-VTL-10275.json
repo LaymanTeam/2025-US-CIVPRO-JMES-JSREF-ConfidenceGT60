@@ -1,0 +1,34 @@
+{
+  "snippet_id": "KS-V-VTL-10275",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "For a transfer based on convenience and the interests of justice, the action shall be transferred to any county where it might have been brought; for a transfer based on a fair and impartial trial, the action must be transferred to some county where the objection does not exist; and if the transfer was pursuant to an agreement, the action may be transferred to any county (K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "might",
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 67
+  },
+  "extracted_date": "2025-11-05T02:38:40.249470",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:02.507576",
+  "summary": "For a transfer based on convenience and the interests of justice, the action shall be transferred to any county where it might have been brought; for a transfer based on a fair and impartial trial, the action must be transferred to some county where the objection does not exist; and if the transfer was pursuant to an agreement, the action may be transferred to any county (K.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 381,
+  "original_char_count": 381,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,46 @@
+{
+  "snippet_id": "WV-J-JS&-8981",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WV",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "Unless otherwise directed by the court, a jury shall consist of 6 members (W. Va. Code \u00a7 56-6-11; W. Va.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:38.201838",
+  "citations": [
+    {
+      "text": "FullLawCitation('W. Va. Code \u00a7 56-6-11', groups={'reporter': 'W. Va. Code', 'section': '56-6-11'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 75,
+      "offset_end": 96,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "W. Va. Code",
+        "section": "56-6-11"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:42.668313",
+  "summary": "Unless otherwise directed by the court, a jury shall consist of 6 members (W. Va. Code \u00a7 56-6-11; W. Va.",
+  "summary_method": "sumy",
+  "summary_char_count": 104,
+  "original_char_count": 104,
+  "compression_ratio": 1.0
+}

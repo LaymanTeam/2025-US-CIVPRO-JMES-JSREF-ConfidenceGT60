@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-IOJ-776",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "If the plaintiff\nfails to give written\nnotice of the payment\nas aforesaid, interest\nshall be added on the\namount thereof at the\nrate of five per cent a\nyear until the written\nnotice is placed in\nthe mails or until the\ndefendant receives\nfrom the clerk of court\nthe amount to which\nthe defendant is entitled\nunder the terms of\nthe order of court,\nwhichever event shall\nfirst occur.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 70
+  },
+  "extracted_date": "2025-11-05T02:38:29.753834",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:27.281079",
+  "summary": "If the plaintiff fails to give written notice of the payment as aforesaid, interest shall be added on the amount thereof at the rate of five per cent a year until the written notice is placed in the mails or until the defendant receives from the clerk of court the amount to which the defendant is entitled under the terms of the order of court, whichever event shall first occur.",
+  "summary_method": "sumy",
+  "summary_char_count": 380,
+  "original_char_count": 380,
+  "compression_ratio": 1.0
+}

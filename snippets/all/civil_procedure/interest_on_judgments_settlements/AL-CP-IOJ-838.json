@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-838",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(c) Any judgment\nrendered by a court\nof this state on or\nafter July 1, 1982, and\nbefore July 1, 1986,\nshall bear interest\nas follows: (1) On\nand after the day on\nwhich the judgment is\nrendered and before\nJuly 1, 1986, at the rate\nof 15% per annum;\nand (2) on and after\nJuly 1, 1986, at the rate\nprovided by subsection\n(e).",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:29.762398",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.657091",
+  "summary": "(c) Any judgment rendered by a court of this state on or after July 1, 1982, and before July 1, 1986, shall bear interest as follows: (1) On and after the day on which the judgment is rendered and before July 1, 1986, at the rate of 15% per annum; and (2) on and after July 1, 1986, at the rate provided by subsection (e).",
+  "summary_method": "sumy",
+  "summary_char_count": 322,
+  "original_char_count": 322,
+  "compression_ratio": 1.0
+}

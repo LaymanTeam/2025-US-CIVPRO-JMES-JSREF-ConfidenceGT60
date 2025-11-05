@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1009",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "All judgments from the\ndate of the rendition\nof the judgment\nshall carry interest at\nthe rate of 12% per\nannum compounded\nannually, except that\njudgment upon a\ncontract expressly\nproviding for interest\nshall carry interest at\nthe rate provided by the\ncontract in which case\nprovision to that effect\nshall be incorporated in\nthe judgment entered.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:29.780257",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:25.621778",
+  "summary": "All judgments from the date of the rendition of the judgment shall carry interest at the rate of 12% per annum compounded annually, except that judgment upon a contract expressly providing for interest shall carry interest at the rate provided by the contract in which case provision to that effect shall be incorporated in the judgment entered.",
+  "summary_method": "sumy",
+  "summary_char_count": 345,
+  "original_char_count": 345,
+  "compression_ratio": 1.0
+}

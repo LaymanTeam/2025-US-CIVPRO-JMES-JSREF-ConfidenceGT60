@@ -1,0 +1,50 @@
+{
+  "snippet_id": "MI-A-IOM-7482",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "MI",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "A mediator of a community dispute resolution center shall not be held liable for civil damages for any act or omission in the scope of his/her employment or function as a mediator, unless he/she acted in bad faith or with malicious purpose or in a manner exhibiting wanton and willful disregard of the rights, safety, or property of another (MCLS \u00a7 691.1557a)\nAn arbitrator or an arbitration organization acting in that capacity is immune from civil liability to the same extent as a state court judge (MCLS \u00a7 691.1694)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "mediator"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 89
+  },
+  "extracted_date": "2025-11-05T02:38:37.094719",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 347,
+      "offset_end": 348,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 508,
+      "offset_end": 509,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:09.037914",
+  "summary": "A mediator of a community dispute resolution center shall not be held liable for civil damages for any act or omission in the scope of his/her employment or function as a mediator, unless he/she acted in bad faith or with malicious purpose or in a manner exhibiting wanton and willful disregard of the rights, safety, or property of another (MCLS \u00a7 691.1557a) An arbitrator or an arbitration organization acting in that capacity is immune from civil liability to the same extent as a state court judge (MCLS \u00a7 691.1694)",
+  "summary_method": "sumy",
+  "summary_char_count": 519,
+  "original_char_count": 519,
+  "compression_ratio": 1.0
+}

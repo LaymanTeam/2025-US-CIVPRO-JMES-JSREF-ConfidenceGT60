@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5282",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 516:6\n court, justice,\ntary, before\n a person has\nummoned to\nr and testify or\ne a deposition,\nring the person\nting or refusing\near or to testify\nive a deposition,\nchment,\n them, and\nexamination,\nerson has no\nable excuse, such\n shall be guilty\nolation, and may\nered to pay costs.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:34.124043",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:01.278219",
+  "summary": "\u00a7 516:6 court, justice, tary, before a person has ummoned to r and testify or e a deposition, ring the person ting or refusing ear or to testify ive a deposition, chment, them, and examination, erson has no able excuse, such shall be guilty olation, and may ered to pay costs.",
+  "summary_method": "sumy",
+  "summary_char_count": 276,
+  "original_char_count": 280,
+  "compression_ratio": 0.99
+}

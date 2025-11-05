@@ -1,0 +1,65 @@
+{
+  "snippet_id": "AL-CP-SCF-054",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "The notice of claim\nshall contain: (1) The\nname, street address,\nand telephone number\nof the court; (2) The\nname, address and\ntelephone number\nof the claimant and\ndefendant(s); (3) The\nplace, date and time\nwhen the parties are\nto appear for trial of\nthe claim, which date\nshall not be less than\nten (10) days nor more\nthan forty (40) days\nafter service of said\nnotice of claim; (4) A\nbrief statement of the\nnature and amount of\nthe claim; and (a) if\nthe claim arises out\nof written contract, a\ncopy shall be attached;\nhowever, the fact that\na copy of such contract\nis not in the custody\nof the plaintiff shall\nnot bar the filing of the\nclaim; and (b) if the\nclaim is on account,\nan itemized statement\nshall be attached; (5)\nA statement that the\nparties may appear\neither in person or\nby an attorney; (6)\nAn instruction to the\ndefendant that the\ndefendant should\n\nAll defenses shallNone\nbe deemed at issue \nwithout responsive\npleadings, but this\nprovision shall not alter\nthe burden of proof\n \nIN ST SM CL Rule 4\n \nIf the defendant has\nany claim against the\nplaintiff, the defendant\nmay bring or mail\na statement of such\nclaim to the small\nclaims court within\nsuch time as will allow\nthe court to mail a\ncopy to the plaintiff\nand be received by\nthe plaintiff at least\nseven (7) calendar days\nprior to the trial; if such\ncounterclaim is not\nreceived within this\ntime the plaintiff may\nrequest a continuance\npursuant to S.C. 9;\nthe counterclaim must\nconform with the\nrequirements of S.C.\n2(B)(4)\n \nIN ST SM CL Rule 5",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "should",
+      "shall",
+      "may",
+      "will",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 277
+  },
+  "extracted_date": "2025-11-05T02:38:29.026215",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 1005,
+      "offset_end": 1011,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 1507,
+      "offset_end": 1513,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:37.417590",
+  "summary": "All defenses shallNone be deemed at issue without responsive pleadings, but this provision shall not alter the burden of proof",
+  "summary_method": "sumy",
+  "summary_char_count": 126,
+  "original_char_count": 1513,
+  "compression_ratio": 0.08
+}

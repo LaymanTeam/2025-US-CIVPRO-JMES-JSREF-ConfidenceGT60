@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-R-PD-6678",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "(aggravated\n(5) Section\n(sexual ass\n(6) Section\n(aggravated\n\n-3-104\nceed\nequal to\nof: (1)\nes the\neconomic\nlus (B) an\nal to any\nic damages\ne jury, not\n750,000;\n,000;\non does\n a cause\nainst\nt from\nintiff seeks\n exemplary\nsed on\nscribed as a\ne following\nthe Penal\ncept for\n.07 and\nonduct was\nknowingly\nally:\n 19.02\n2) Section\ntal\n) Section\navated\n); (4)\n02\n assault);\n 22.011\nault);\n 22.021\n sexual",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:36.112229",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:26.965810",
+  "summary": "-3-104 ceed equal to of: (1) es the economic lus (B) an al to any ic damages e jury, not 750,000; ,000; on does a cause ainst t from intiff seeks exemplary sed on scribed as a e following the Penal cept for .07 and onduct was knowingly ally: 19.02 2) Section tal ) Section avated ); (4) 02 assault); 22.011 ault); 22.021 sexual",
+  "summary_method": "sumy",
+  "summary_char_count": 327,
+  "original_char_count": 395,
+  "compression_ratio": 0.83
+}

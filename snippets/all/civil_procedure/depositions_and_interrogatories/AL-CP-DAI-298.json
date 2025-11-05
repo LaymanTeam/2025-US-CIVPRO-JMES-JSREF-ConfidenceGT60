@@ -1,0 +1,72 @@
+{
+  "snippet_id": "AL-CP-DAI-298",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "ns \nNH R SUPER CT CIV\nRule 26\n \nLeave of court must\nbe obtained if the\nplaintiff seeks to take\na deposition prior\nto the expiration of\ne35 days after service\n\nparty may serve recross\nquestions upon all other\nparties\n \nNE R DISC \u00a7 6-331\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nNV ST RCP Rule 31\n \nNone\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\n\nIf testimony is inNo mo\nnonstenographic form,withou\na transcript of the \nportions offered mustNV ST\nbe provided \n \nNV ST RCP Rule 32\n \nNoneThe to\n interro\nnot ex\nthe co\norders\ncause \npropo\ninterro\nbeen f\ncourt.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 174
+  },
+  "extracted_date": "2025-11-05T02:38:29.309608",
+  "citations": [
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 22,
+      "offset_end": 29,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 228,
+      "offset_end": 229,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 607,
+      "offset_end": 614,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 913,
+      "offset_end": 920,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:15.917560",
+  "summary": "If testimony is inNo mo nonstenographic form,withou a transcript of the portions offered mustNV ST be provided",
+  "summary_method": "sumy",
+  "summary_char_count": 110,
+  "original_char_count": 998,
+  "compression_ratio": 0.11
+}

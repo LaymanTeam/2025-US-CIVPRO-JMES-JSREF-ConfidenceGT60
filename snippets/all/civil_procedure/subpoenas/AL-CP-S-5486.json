@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5486",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 84,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "RI ST \u00a7 9-17-5\n \nWhen a subpoena\nfor the production\nof books, papers,\ndocuments, or tangible\nthings is served on a\nfederal or state agency,\npublic utility, national\nbank, insurance\ncompany, financial\ninstitution, or a public\n\nunder this section may\nrequire that the witness\nfirst certify under 18\nPa.C.S.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:34.152946",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:04.955503",
+  "summary": "When a subpoena for the production of books, papers, documents, or tangible things is served on a federal or state agency, public utility, national bank, insurance company, financial institution, or a public",
+  "summary_method": "sumy",
+  "summary_char_count": 207,
+  "original_char_count": 304,
+  "compression_ratio": 0.68
+}

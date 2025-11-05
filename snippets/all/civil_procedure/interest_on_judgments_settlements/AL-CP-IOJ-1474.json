@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1474",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 118,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "allowed on all final\njudgments against the\nUnited States in the\nUnited States Court\nof Appeals for the\nFederal circuit, at\nthe rate provided in\nsubsection (a) and as\nprovided in subsection\n(b).",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:29.841217",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:45.803751",
+  "summary": "allowed on all final judgments against the United States in the United States Court of Appeals for the Federal circuit, at the rate provided in subsection (a) and as provided in subsection (b).",
+  "summary_method": "sumy",
+  "summary_char_count": 193,
+  "original_char_count": 193,
+  "compression_ratio": 1.0
+}

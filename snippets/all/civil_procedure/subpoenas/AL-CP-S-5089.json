@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5089",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "ME R RCP Rule 45\n \nOn the request of a\nperson entitled to the\nissuance of a subpoena,\nnselthe clerk shall issue a\ncompleted subpoena,\nor provide a blank form\nof subpoena which\nshall be filled in and\nreturned to the clerk to\nbe signed and sealed\nbefore service.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.6,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:34.094171",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:57.900302",
+  "summary": "On the request of a person entitled to the issuance of a subpoena, nselthe clerk shall issue a completed subpoena, or provide a blank form of subpoena which shall be filled in and returned to the clerk to be signed and sealed before service.",
+  "summary_method": "sumy",
+  "summary_char_count": 241,
+  "original_char_count": 260,
+  "compression_ratio": 0.93
+}

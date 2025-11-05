@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-2103",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(b)or fac\nJoinder of unnecessaryclass; \nparties is not groundor def\nfor dismissal of anrepres\naction.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:30.587357",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.952455",
+  "summary": "(b)or fac Joinder of unnecessaryclass; parties is not groundor def for dismissal of anrepres action.",
+  "summary_method": "sumy",
+  "summary_char_count": 100,
+  "original_char_count": 101,
+  "compression_ratio": 0.99
+}

@@ -1,0 +1,76 @@
+{
+  "snippet_id": "AL-CP-S-5472",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 82,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 5905\ne. \nce.Upon request of party,\nprothonotary shall issue\nsubpoena, signed and\n34.3under seal of court,\nbut otherwise blank, in\nform prescribed by PA\nST RCP Rule 234.6;\n34.4may be served on adult\nin manner per PA ST\noRCP Rule 402, by any\nomform of mail requesting\non toreturn receipt, postage\nprepaid, restricted\ndelivery, or by ordinary\n34.5mail\n with \ntoPA ST RCP Rule 234.2\no \n\nParty may excuse\ncompliance with\nsubpoena; party may\nfile motion to quash;\nafter hearing, court\nmay make order to\nprotect party, witness\nor other person\nfrom unreasonable\nannoyance,\nembarrassment,\noppression, burden or\nexpense\n \nPA ST RCP Rule 234.4\n \n\nopinion referred to\nin ORS 44.552 (2) or\nthe day upon which\nthe officer appeared\nunder ORS 44.562\n(2), unless the party\nat whose request the\nsubpoena was issued,\nor the party at whose\nrequest the officer\nis ordered to return,\nshall first tender to the\nofficer the same sum\nrequired to be tendered\nwith a subpoena in the\nfirst instance.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 165
+  },
+  "extracted_date": "2025-11-05T02:38:34.150938",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 234",
+      "type": "court_rule",
+      "offset_start": 161,
+      "offset_end": 169,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 402",
+      "type": "court_rule",
+      "offset_start": 225,
+      "offset_end": 233,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 234",
+      "type": "court_rule",
+      "offset_start": 370,
+      "offset_end": 378,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 234",
+      "type": "court_rule",
+      "offset_start": 624,
+      "offset_end": 632,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:04.694147",
+  "summary": "\u00a7 5905 e. ce.Upon request of party, prothonotary shall issue subpoena, signed and 34.3under seal of court, but otherwise blank, in form prescribed by PA ST RCP Rule 234.6; 34.4may be served on adult in manner per PA ST oRCP Rule 402, by any omform of mail requesting on toreturn receipt, postage prepaid, restricted delivery, or by ordinary 34.5mail with toPA ST RCP Rule 234.2 o",
+  "summary_method": "sumy",
+  "summary_char_count": 379,
+  "original_char_count": 973,
+  "compression_ratio": 0.39
+}

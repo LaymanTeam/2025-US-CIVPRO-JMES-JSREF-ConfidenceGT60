@@ -1,0 +1,43 @@
+{
+  "snippet_id": "CA-V-GFC-10203",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "Upon motion, the court may change the venue when: (1) there is reason to believe that an impartial trial cannot be had; (2) the convenience of witnesses and the ends of justice would be promoted by the change; or (3) from any cause there is no judge of the court qualified to act (Cal Code Civ Proc \u00a7 397)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:40.242245",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 299,
+      "offset_end": 300,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:21.738848",
+  "summary": "Upon motion, the court may change the venue when: (1) there is reason to believe that an impartial trial cannot be had; (2) the convenience of witnesses and the ends of justice would be promoted by the change; or (3) from any cause there is no judge of the court qualified to act (Cal Code Civ Proc \u00a7 397)",
+  "summary_method": "sumy",
+  "summary_char_count": 305,
+  "original_char_count": 305,
+  "compression_ratio": 1.0
+}

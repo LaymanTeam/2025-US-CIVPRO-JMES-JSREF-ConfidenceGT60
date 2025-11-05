@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1178",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "bonds of the authority,\nshall be the rate\nprescribed by section\nfive thousand four of\nthe civil practice law\nand rules.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:29.801256",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:38.100086",
+  "summary": "bonds of the authority, shall be the rate prescribed by section five thousand four of the civil practice law and rules.",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 119,
+  "compression_ratio": 1.0
+}

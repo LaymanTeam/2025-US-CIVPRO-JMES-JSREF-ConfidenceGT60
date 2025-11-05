@@ -1,0 +1,170 @@
+{
+  "snippet_id": "AL-CP-RFS-3835",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "on Pleadings\n \nSC R RCP Rule 56\nSummary Judgme\n \nSOUTH DAKOTA\n \nSD ST \u00a7 15-6-12(\nTime for presentin\ndefenses and objec\n \nSD ST \u00a7 15-6-12(\nManner of present\ndefenses and objec\n \nSD ST \u00a7 15-6-12(\nMotion for judgme\non the pleadings\n \nSD ST \u00a7 15-6-12(\nPreliminary hearin\n \nSD ST \u00a7 15-6-12(\nMotion for more\ndefinite statement\n \nSD ST \u00a7 15-6-12(\nMotion to strike\n \nSD ST \u00a7 15-6-12(\nConsolidation of\ndefenses in motion\n \nSD ST \u00a7 15-6-12(\nWaiver or preserva\nof certain defenses\n \nSD ST \u00a7 15-6-56(\nSummary judgmen\nclaimant\n \nSD ST \u00a7 15-6-56(\nSummary judgmen\ndefending party\n \nSD ST \u00a7 15-6-56(\nMotion for summa\njudgment and\nproceedings thereo\n \nSD ST \u00a7 15-6-56(\nCase not fully\n\nthe adverse party\n \nSC R RCP Rule 56\nnt \nAt any time after\nthe expiration of\na)30 days from the\ngcommencement of\ntionsthe action or after\nservice of a motion for\nb)summary judgment by\ningthe adverse party\ntions \nSD ST \u00a7 15-6-56(a)\nc) \nnt\nd)\ngs\ne)\nf)\ng)\nh)\ntion\na)\nt for\nb)\nt for\nc)\nry\nn\nd)\n\nAt any time\n \nSD ST \u00a7 15-6-56(b)\n \n\nthe hearing\n \nSC R RCP Rule 56\n \nThe motion shall beA sep\nserved at least ten daysconcis\nbefore the time fixedthe ma\nfor the hearing; adverseto whi\nparty prior to day ofparty \nhearing may serveno gen\nopposing affidavitstried\n  \nSD ST \u00a7 15-6-56(c)SD ST\n  \n\narate, short, and\ne statement of\nterial facts as\nch the moving\ncontends there is\nuine issue to be\n \u00a7 15-6-56(c)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 247
+  },
+  "extracted_date": "2025-11-05T02:38:32.791752",
+  "citations": [
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 24,
+      "offset_end": 31,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 70,
+      "offset_end": 71,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 127,
+      "offset_end": 128,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 183,
+      "offset_end": 184,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 237,
+      "offset_end": 238,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 275,
+      "offset_end": 276,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 329,
+      "offset_end": 330,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 365,
+      "offset_end": 366,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 420,
+      "offset_end": 421,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 478,
+      "offset_end": 479,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 522,
+      "offset_end": 523,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 573,
+      "offset_end": 574,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 641,
+      "offset_end": 642,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 697,
+      "offset_end": 704,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 886,
+      "offset_end": 887,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 979,
+      "offset_end": 980,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1018,
+      "offset_end": 1025,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1229,
+      "offset_end": 1230,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1350,
+      "offset_end": 1351,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 19,
+  "last_updated": "2025-11-05T02:40:33.204688",
+  "summary": "arate, short, and e statement of terial facts as ch the moving contends there is uine issue to be \u00a7 15-6-56(c)",
+  "summary_method": "sumy",
+  "summary_char_count": 110,
+  "original_char_count": 1362,
+  "compression_ratio": 0.08
+}

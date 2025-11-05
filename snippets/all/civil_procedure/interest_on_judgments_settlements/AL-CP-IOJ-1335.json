@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-1335",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 98,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "After\nthe computation of\nprejudgment interest\nhas been completed,\nthe amount shall be\nadded to the amount of\nthe judgment rendered\npursuant to the trial of\nthe action, and the total\namount of the resulting\njudgment shall become\nthe amount upon which\npostjudgment interest\nis computed pursuant\nto subsection B of this\nsection.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:29.821982",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:42.308876",
+  "summary": "After the computation of prejudgment interest has been completed, the amount shall be added to the amount of the judgment rendered pursuant to the trial of the action, and the total amount of the resulting judgment shall become the amount upon which postjudgment interest is computed pursuant to subsection B of this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 325,
+  "original_char_count": 325,
+  "compression_ratio": 1.0
+}

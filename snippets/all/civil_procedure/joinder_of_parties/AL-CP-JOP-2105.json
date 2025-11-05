@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-2105",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(c)action\nAt any stage of anand ef\naction, the court mayfor ad\norder the joinder ofcontro\nany additional personcriteri\nwho could have joined1708.",
+  "confidence_scores": {
+    "actionable": 0.82,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "could"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:30.587535",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.364005",
+  "summary": "(c)action At any stage of anand ef action, the court mayfor ad order the joinder ofcontro any additional personcriteri who could have joined1708.",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 145,
+  "compression_ratio": 1.0
+}

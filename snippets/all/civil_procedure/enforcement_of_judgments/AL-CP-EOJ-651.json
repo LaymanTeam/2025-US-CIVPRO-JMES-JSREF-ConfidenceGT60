@@ -1,0 +1,74 @@
+{
+  "snippet_id": "AL-CP-EOJ-651",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "\u00a7 320\nDischarge\n \n28 U.S.C.A., FRC\nRule 64 Seizing a\nPerson or Property\n \n28 U.S.C.A., FRC\nRule 65 Injunction\nRestraining Orders\n \n28 U.S.C.A., FRC\nRule 65.1 Proceed\nAgainst a Security\nProvider\n \n28 U.S.C.A., FRC\nRule 66 Receivers\n \n28 U.S.C.A., FRC\nRule 67 Deposit In\nCourt\n \n\n5\ns\n6\n7\ndebt\n1\n2\n3\n4\nnt\n5\n6\nP\nP\ns and\nP\nings\nP\nP\nto",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 66
+  },
+  "extracted_date": "2025-11-05T02:38:29.560699",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 64",
+      "type": "court_rule",
+      "offset_start": 35,
+      "offset_end": 42,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 65",
+      "type": "court_rule",
+      "offset_start": 91,
+      "offset_end": 98,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 65",
+      "type": "court_rule",
+      "offset_start": 148,
+      "offset_end": 155,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 66",
+      "type": "court_rule",
+      "offset_start": 213,
+      "offset_end": 220,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 67",
+      "type": "court_rule",
+      "offset_start": 250,
+      "offset_end": 257,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:24.378526",
+  "summary": "Rule 65 Injunction Restraining Orders",
+  "summary_method": "sumy",
+  "summary_char_count": 37,
+  "original_char_count": 329,
+  "compression_ratio": 0.11
+}

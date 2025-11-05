@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-1338",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 99,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "the interest on that\naward shall begin\nto accrue from the\nearlier of the date the\njudgment is rendered\nas expressly stated in\nthe judgment, or the\ndate the judgment is\nfiled with the court\nclerk.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:29.822487",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.723667",
+  "summary": "the interest on that award shall begin to accrue from the earlier of the date the judgment is rendered as expressly stated in the judgment, or the date the judgment is filed with the court clerk.",
+  "summary_method": "sumy",
+  "summary_char_count": 195,
+  "original_char_count": 195,
+  "compression_ratio": 1.0
+}

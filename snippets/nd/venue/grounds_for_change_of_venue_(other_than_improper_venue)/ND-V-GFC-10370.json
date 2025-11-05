@@ -1,0 +1,35 @@
+{
+  "snippet_id": "ND-V-GFC-10370",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court may change the place of trial when: (1) there is reason to believe that an impartial trial cannot be had; (2) the convenience of witnesses and the ends of justice would be promoted by the change; or (3) there appears to be an insufficient number of jury cases for trial to warrant the expense of a jury (N.D.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:40.258926",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:23.927066",
+  "summary": "The court may change the place of trial when: (1) there is reason to believe that an impartial trial cannot be had; (2) the convenience of witnesses and the ends of justice would be promoted by the change; or (3) there appears to be an insufficient number of jury cases for trial to warrant the expense of a jury (N.D.",
+  "summary_method": "sumy",
+  "summary_char_count": 318,
+  "original_char_count": 318,
+  "compression_ratio": 1.0
+}

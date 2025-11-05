@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-SOL-4609",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "605\nions mustIn action al\ned withinprofessiona\n cause ofin providin\nes and notestate title \nexcept aslimitation p\neciallydoes not be\nuntil date n\nis discovere\n4 \u00a7 752action may\ncommence\nction20 years af\nfessionalor omission\nmalpracticerise to injur\n contractalleging pro\nrenderednegligence\nattorney,last will an\nriod beginsoffered for \ndate ofthe limitati\n\nof limitations\nnfirm\nrsons under\nf any kind,\ng minors and\nn cases of\nmitations\nl not apply.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:33.852827",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:48.614184",
+  "summary": "605 ions mustIn action al ed withinprofessiona cause ofin providin es and notestate title except aslimitation p eciallydoes not be until date n is discovere 4 \u00a7 752action may commence ction20 years af fessionalor omission malpracticerise to injur contractalleging pro renderednegligence attorney,last will an riod beginsoffered for date ofthe limitati",
+  "summary_method": "sumy",
+  "summary_char_count": 351,
+  "original_char_count": 448,
+  "compression_ratio": 0.78
+}

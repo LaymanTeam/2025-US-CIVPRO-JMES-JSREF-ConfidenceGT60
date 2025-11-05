@@ -1,0 +1,118 @@
+{
+  "snippet_id": "AL-CP-SOL-4543",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Within six years--\nMesne profits of r\nproperty--Instrume\nin writing--Fire\nsuppression\n \nUT ST \u00a7 78B-2-31\nEight years\n \nUT ST \u00a7 70a\u20132\u20137\nStatute of Limitati\nin Contracts for Sa\n \nUT ST \u00a7 70a\u20132a\u20135\nStatute of Limitati\n(Leases)\n \nUT ST \u00a7 70a\u2013\n3\u2013118 Statute of\nLimitations (Nego\nInstruments)\n \nUT ST \u00a7 70a\u20134\u201311\nStatute of Limitati\n(Bank Deposits an\nCollections)\n \nUT ST \u00a7 70a\u20135\u201311\nStatute of Limitati\n(Letters of Credit)\n \nVERMONT\n \nVT ST T. 12 \u00a7 506\nJudgments\n \nVT ST T. 12 \u00a7 507\nSpecialties\n \nVT ST T. 12 \u00a7 511\nCivil action\n \nVT ST T. 12 \u00a7 520\nPayment of wages\n \nVT ST T. 9A \u00a7 2\u2013\nStatute of Limitati\nin Contracts for Sa\n \nVT ST T. 9A \u00a7 2a\nStatute of Limitati\n(Leases)\n \n\neal\nnt\n1\n25\nons\nle\n06\nons\ntiable\n1\nons\nd\n5\nons\n6 years\n \n725\nons\nle\n\u2013506\nons\n\nContracts under seal: 8\nyears\n \n6 years\n \n\nStates\n \nNo differences to timeAction\nperiods.and ac\n renew\njudgm\nbroug\nnew a\naction\nwithin\nthe ren\njudgm\n \nAction\nwages\n \n\n: 8 years\ns on judgments\ntions for the\nal or revival of\nents shall be\nht by filing a\nnd independent\n on the judgment\n eight years after\ndition of the\nent, and not after.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 204
+  },
+  "extracted_date": "2025-11-05T02:38:33.634486",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 94,
+      "offset_end": 95,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 125,
+      "offset_end": 126,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 183,
+      "offset_end": 184,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 231,
+      "offset_end": 232,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 294,
+      "offset_end": 295,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 364,
+      "offset_end": 365,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 439,
+      "offset_end": 440,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 469,
+      "offset_end": 470,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 501,
+      "offset_end": 502,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 534,
+      "offset_end": 535,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 571,
+      "offset_end": 572,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 630,
+      "offset_end": 631,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:40:47.116479",
+  "summary": "Within six years-- Mesne profits of r property--Instrume in writing--Fire suppression",
+  "summary_method": "sumy",
+  "summary_char_count": 85,
+  "original_char_count": 1081,
+  "compression_ratio": 0.08
+}

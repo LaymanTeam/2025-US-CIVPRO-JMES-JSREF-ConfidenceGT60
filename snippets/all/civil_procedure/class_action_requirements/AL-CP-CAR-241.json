@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-CAR-241",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "\u00a7 3222 \nActions\n \nGU ST SUPER CT\nRCP 19 Joinder of\nPersons Needed fo\nJust Adjudication\n \nGU ST SUPER CT\nRCP 23 Class Act\n \nGU ST SUPER\nCT RCP 23.1\nDerivative Actions\nShareholders\n \nGU ST SUPER\nCT RCP 23.2\nActions Relating\nto Unincorporated\nAssociations\n \nPUERTO RICO\n \n\ned on\nn\n5\nl and\nP\nP\nions\nP\nve\nThe prerequisites for\na member or members\nClassto sue or be sued on\nbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\nrimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nionsor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\n byand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nGU ST SUPER CT\nRCP 23\n \nThe prerequisites for\na member or members\n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nGU ST SUPER CT\nRCP 23\n \nA class action is\nmaintainable if the\n\nThe court shall directA clas\nto the members of thenot be\nclass the best noticecompr\npracticable underthe ap\nthe circumstances,court,\nconsistent with thepropo\ndue process of law,compr\nincluding individualgiven \nnotice to all membersof the\nwho can be identifiedmanne\nthrough reasonabledirects\neffort \n GU ST\nGU ST SUPER CTRCP 2\nRCP 23 \n \nThe court shall directA clas\nto the members of thenot be\n\ns action shall\n dismissed or\nomised without\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such\nr as the court\n SUPER CT\n3\ns action shall\n dismissed or",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "can",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 306
+  },
+  "extracted_date": "2025-11-05T02:38:29.227040",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:14.565162",
+  "summary": "The court shall directA clas to the members of thenot be class the best noticecompr practicable underthe ap the circumstances,court, consistent with thepropo due process of law,compr including individualgiven notice to all membersof the who can be identifiedmanne through reasonabledirects effort",
+  "summary_method": "sumy",
+  "summary_char_count": 296,
+  "original_char_count": 1755,
+  "compression_ratio": 0.17
+}

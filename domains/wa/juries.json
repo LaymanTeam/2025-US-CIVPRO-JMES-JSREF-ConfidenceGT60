@@ -1,0 +1,15 @@
+{
+  "state": "WA",
+  "domain": "Juries",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/wa/juries/conduct_of_voir_dire.json"
+    },
+    {
+      "$ref": "../../subdomains/wa/juries/jury_size_and_verdict_requirements.json"
+    }
+  ]
+}

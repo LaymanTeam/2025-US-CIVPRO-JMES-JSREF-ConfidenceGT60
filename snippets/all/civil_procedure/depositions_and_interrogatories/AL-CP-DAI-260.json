@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-DAI-260",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Use of Depositions -Interr\nForm of PresentationPartie\non Nu\nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in court \nproceedings is notAL ST\nspecified \n \nAL ST RCP Rule 32\n \nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in courtor wri\nproceedings is not \nspecifiedAK R\n\n, and by written\ny most states are\nination, Rule 31\ntories to Parties.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:29.295608",
+  "citations": [
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 178,
+      "offset_end": 185,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 343,
+      "offset_end": 350,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:15.002815",
+  "summary": "Form of presentationNo mo of nonstenographicwithou testimony in courtor wri proceedings is not specifiedAK R",
+  "summary_method": "sumy",
+  "summary_char_count": 108,
+  "original_char_count": 369,
+  "compression_ratio": 0.29
+}

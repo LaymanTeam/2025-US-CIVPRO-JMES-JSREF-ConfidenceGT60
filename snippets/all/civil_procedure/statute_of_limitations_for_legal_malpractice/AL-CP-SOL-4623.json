@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4623",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": ".42\nAll actions n\ngoverned by\nspecific lim\nperiod must\ncommenced\nthree (3) yea\nafter cause o\naccrues and\n \nMS ST \u00a7 15\n \nAll actions b\ncontracts, ob\nor liabilities\nor implied m\nbrought with\n\notNone\n any other \nitation\n be\n within\nrs next\nf action\n not after.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:33.856320",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 113,
+      "offset_end": 114,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:48.923780",
+  "summary": ".42 All actions n governed by specific lim period must commenced three (3) yea after cause o accrues and",
+  "summary_method": "sumy",
+  "summary_char_count": 104,
+  "original_char_count": 257,
+  "compression_ratio": 0.4
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "NJ-JI-QOW-9247",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "The court may permit jurors to propose questions to be asked of witnesses; prior to opening statements, a party may request that the jury be permitted to take notes during the trial\n (N.J. Court Rules, R. 1:8-8)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:39.181806",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:49.421460",
+  "summary": "The court may permit jurors to propose questions to be asked of witnesses; prior to opening statements, a party may request that the jury be permitted to take notes during the trial (N.J. Court Rules, R. 1:8-8)",
+  "summary_method": "sumy",
+  "summary_char_count": 210,
+  "original_char_count": 211,
+  "compression_ratio": 1.0
+}

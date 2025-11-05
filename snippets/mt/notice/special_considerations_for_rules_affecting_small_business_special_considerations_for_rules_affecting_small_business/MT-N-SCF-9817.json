@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MT-N-SCF-9817",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "MT",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Upon request by administrative review committee, must prepare an economic impact statement using specified methods(2-4-405, MCA)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:39.791989",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:09.957152",
+  "summary": "Upon request by administrative review committee, must prepare an economic impact statement using specified methods(2-4-405, MCA)",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 128,
+  "compression_ratio": 1.0
+}

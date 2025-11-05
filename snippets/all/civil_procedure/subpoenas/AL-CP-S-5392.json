@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-S-5392",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When information\nsubject to a subpoena\nis withheld on a claim\n\nunnecessary.refuse\n attend\nOH ST \u00a7 1907.39with t\n the jud\nIn all cases ora warr\nproceedings notthe wi\nspecified in sectionspurpo\n2335.06 and 2335.08 ofhis att\nthe Revised Code, eachand pu\nperson subpoenaeddisobe\nas a witness shall be \nallowed $1 for eachOH ST\nday's attendance and \nthe mileage allowed inWhen\ncourts of record.arreste\n 1907.3\nOH ST \u00a7 2335.05Code \n the jud\nEach witness in civilcourt,\ncases shall receivein atte\nthe following fees:to test\n$12 for each full day'sand no\nattendance and $6shown\nfor each half day'spunish\nattendance at a court offor co\nrecord.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 102
+  },
+  "extracted_date": "2025-11-05T02:38:34.139952",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 96,
+      "offset_end": 97,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 411,
+      "offset_end": 412,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:03.440837",
+  "summary": "unnecessary.refuse attend OH ST \u00a7 1907.39with t the jud In all cases ora warr proceedings notthe wi specified in sectionspurpo 2335.06 and 2335.08 ofhis att the Revised Code, eachand pu person subpoenaeddisobe as a witness shall be allowed $1 for eachOH ST day's attendance and the mileage allowed inWhen courts of record.arreste 1907.3 OH ST \u00a7 2335.05Code the jud Each witness in civilcourt, cases shall receivein atte the following fees:to test $12 for each full day'sand no attendance and $6shown for each half day'spunish attendance at a court offor co record.",
+  "summary_method": "sumy",
+  "summary_char_count": 564,
+  "original_char_count": 634,
+  "compression_ratio": 0.89
+}

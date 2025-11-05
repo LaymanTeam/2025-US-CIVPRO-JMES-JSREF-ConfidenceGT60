@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2784",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "13:1813\n \nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal of\nthis state may exercise\npersonal jurisdiction\nover a nonresident\nindividual, or his tutor,\nin any of the following\nsituations: (1) The\nindividual is personally\nserved with citation,\nsummons, or notice\nwithin this state.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:31.332991",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:13.134802",
+  "summary": "In a proceeding to establish, enforce, or modify a support order or to determine parentage, a tribunal of this state may exercise personal jurisdiction over a nonresident individual, or his tutor, in any of the following situations: (1) The individual is personally served with citation, summons, or notice within this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 325,
+  "original_char_count": 335,
+  "compression_ratio": 0.97
+}

@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-JOP-1660",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Any claim againstthere a\na party may be severedlaw or\nand proceeded withto the \nseparately.claims\n of the\nDE R CH CT Rule 21parties\n the cla\nof the\nthe rep\nparties\nadequ\nthe int\nclass.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:30.516696",
+  "citations": [
+    {
+      "text": "Rule 21p",
+      "type": "court_rule",
+      "offset_start": 117,
+      "offset_end": 125,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:49.377232",
+  "summary": "Any claim againstthere a a party may be severedlaw or and proceeded withto the separately.claims of the DE R CH CT Rule 21parties the cla of the the rep parties adequ the int class.",
+  "summary_method": "sumy",
+  "summary_char_count": 181,
+  "original_char_count": 184,
+  "compression_ratio": 0.98
+}

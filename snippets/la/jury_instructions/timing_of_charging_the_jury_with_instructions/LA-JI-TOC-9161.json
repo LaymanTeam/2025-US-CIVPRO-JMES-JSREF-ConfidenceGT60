@@ -1,0 +1,35 @@
+{
+  "snippet_id": "LA-JI-TOC-9161",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "LA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "At any time during the trial, the court may instruct the jury on the law applicable to any issue in the case; after the trial of the case and the presentation of all the evidence and arguments, the court shall instruct the jurors on the law applicable to the cause submitted to them\n(La.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:39.173699",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:08.400985",
+  "summary": "At any time during the trial, the court may instruct the jury on the law applicable to any issue in the case; after the trial of the case and the presentation of all the evidence and arguments, the court shall instruct the jurors on the law applicable to the cause submitted to them (La.",
+  "summary_method": "sumy",
+  "summary_char_count": 287,
+  "original_char_count": 287,
+  "compression_ratio": 1.0
+}

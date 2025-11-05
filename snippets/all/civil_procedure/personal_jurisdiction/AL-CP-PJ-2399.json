@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2399",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(b) The provisions\nof (a) of this section\nare the exclusive\njurisdictional bases\nfor making a child\ncustody determination\nby a court of this\nstate.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:31.266697",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:04.405895",
+  "summary": "(b) The provisions of (a) of this section are the exclusive jurisdictional bases for making a child custody determination by a court of this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 147,
+  "original_char_count": 147,
+  "compression_ratio": 1.0
+}

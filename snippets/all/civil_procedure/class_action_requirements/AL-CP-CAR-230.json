@@ -1,0 +1,103 @@
+{
+  "snippet_id": "AL-CP-CAR-230",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "Class Actions\n \nVERMONT\n \nVT R RCP Rule 1\nJoinder Of Person\nNeeded For Just\nAdjudication\n \nVT R RCP Rule 2\nClass Actions\n \nVIRGINIA\n \nVA ST \u00a7 55.1-223\nClass actions\n \nWASHINGTON\n \nWA R SUPER CT\nCIV CR 19 Joinde\nPersons Needed F\nJust Adjudication\n \nWA R SUPER CT\nCR 23 Class Actio\n \n\nThe prerequisites for\na member or members\n9to sue or be sued on\nsbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\n3impracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nVT R RCP Rule 23\n \nNo time-share owner\ncan bring action\n2on behalf of others\nunless he has received\nwritten authorization\nfrom other owners;\nassociation may bring\naction on behalf of\ntime-share owners with\nauthorization upon\ntwo-thirds majority\nvote of board of\ndirectors\n \nVA ST \u00a7 55.1-2232\n \nThe prerequisites for\na member or members\nto sue or be sued on\nr Ofbehalf of the class\norare: the class is so\nnumerous that joinder\nof all members is\n CIVimpracticable; there\nnsare questions of law\nor fact common to\nthe class; the claims\n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nVT R RCP Rule 23\n \nNone\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\n\nThe court shall directA clas\nto the members of thenot be\nclass the best noticecompr\npracticable underthe ap\nthe circumstances,court,\nconsistent with thepropo\ndue process of law,compr\nincluding individualgiven \nnotice to all membersof the\nwho can be identifiedmanne\nthrough reasonabledirects\neffort \n VT R \nVT R RCP Rule 23 \n \nNoneNone\n  \nThe court shall directA clas\nto the members of thenot be\nclass the best noticecompr\npracticable underthe ap\nthe circumstances,court,\nconsistent with thepropo\ndue process of law,compr\nincluding individualgiven \nnotice to all membersof the\nwho can be identifiedmanne\ndirects\n\ns action shall\n dismissed or\nomised without\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such\nr as the court\nRCP Rule 23\ns action shall\n dismissed or\nomised without\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such\nr as the court",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "can",
+      "may",
+      "shall",
+      "can",
+      "shall",
+      "can",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 463
+  },
+  "extracted_date": "2025-11-05T02:38:29.222478",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 35,
+      "offset_end": 41,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 100,
+      "offset_end": 106,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 140,
+      "offset_end": 141,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 710,
+      "offset_end": 717,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 981,
+      "offset_end": 982,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1552,
+      "offset_end": 1559,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2115,
+      "offset_end": 2122,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2570,
+      "offset_end": 2577,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:14.241322",
+  "summary": "The court shall directA clas to the members of thenot be class the best noticecompr practicable underthe ap the circumstances,court, consistent with thepropo due process of law,compr including individualgiven notice to all membersof the who can be identifiedmanne through reasonabledirects effort",
+  "summary_method": "sumy",
+  "summary_char_count": 296,
+  "original_char_count": 2731,
+  "compression_ratio": 0.11
+}

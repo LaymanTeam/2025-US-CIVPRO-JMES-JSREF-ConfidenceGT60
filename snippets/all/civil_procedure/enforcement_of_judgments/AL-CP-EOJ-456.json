@@ -1,0 +1,91 @@
+{
+  "snippet_id": "AL-CP-EOJ-456",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "AL ST \u00a7 6-6-261\nExecution upon\njudgment\n \nAL ST \u00a7 6-9-1\nExecution on\njudgments; forms\nthereof\n \nAL ST \u00a7 6-9-2 Rig\nsurety paying judg\nor execution\n \nAL ST \u00a7 6-9-20 W\nmay issue\n \nAL ST \u00a7 6-9-21 W\nexecution to issue \nGenerally\n \n\ntwhom the judgment\nis entered and shall\ncommand that he so\nmake the damages\nassessed and costs of\nthe action\n \naleAL ST \u00a7 6-6-261\non \nr\nrder\niff\nn\ng\nd\nto\nst\ns for\n sale\n, Et\nht of\nment\nho\nhen\n--\n\nthe property into his\npossession\n \nAL ST \u00a7 6-6-70\n \n\nProced\n \nAL ST\n \n\nure\n \u00a7 6-9-192",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 101
+  },
+  "extracted_date": "2025-11-05T02:38:29.498448",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 48,
+      "offset_end": 49,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 102,
+      "offset_end": 103,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 154,
+      "offset_end": 155,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 183,
+      "offset_end": 184,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 347,
+      "offset_end": 348,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 464,
+      "offset_end": 465,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 499,
+      "offset_end": 500,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:19.412629",
+  "summary": "twhom the judgment is entered and shall command that he so make the damages assessed and costs of the action",
+  "summary_method": "sumy",
+  "summary_char_count": 108,
+  "original_char_count": 508,
+  "compression_ratio": 0.21
+}

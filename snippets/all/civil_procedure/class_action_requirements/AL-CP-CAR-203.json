@@ -1,0 +1,132 @@
+{
+  "snippet_id": "AL-CP-CAR-203",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "19.01 Persons to b\nJoined if Feasible\n \nMN ST RCP Rule\n19.02 Determinati\nby Court Wheneve\nJoinder Not Feasib\n \nMN ST RCP Rule\n19.04 Exception o\nClass Actions\n \nMN ST RCP Rule\n23.01 Prerequisite\nClass Action\n \nMN ST RCP Rule\n23.02 Class Action\nMaintainable\n \nMN ST RCP Rule\n23.03 Determining\nby Order Whether\nCertify a Class Ac\nAppointing Class\nCounsel; Notice an\nMembership in Cl\nJudgment; Multipl\nClasses and Subcl\n \nMN ST RCP Rule\n23.04 Orders in\nConduct of Action\n \nMN ST RCP Rule\n23.05 Settlement,\nVoluntary Dismiss\nCompromise\n \nMN ST RCP Rule\n23.06 Appeals\n \nMN ST RCP Rule\n23.07 Class Couns\n \nMN ST RCP Rule\n23.08 Attorney Fe\nAward\n \nMN ST RCP Rule\n23.09 Derivative\nActions by\nShareholders or\nMembers\n\neare: the class is so\nnumerous that joinder\nof all members is\nimpracticable; there\nonare questions of law\nror fact common to\nlethe class; the claims\nor defenses of the\nrepresentative parties\nfare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\ns to aadequately protect the\ninterests of the class\n \nMN ST RCP Rule\ns23.01\n \n to\ntion;\nd\nass;\ne\nasses\nal, or\nel\nes\n\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nMN ST RCP Rule\n23.02\n \n\nthe circumstances,court;\nconsistent with therequir\ndue process of law,propo\nincluding individualor com\nnotice to all membersgiven \nwho can be identifiedas the\nthrough reasonable \neffortMN S\n 23.05\nMN ST RCP Rule \n23.03\n \n\n court may\ne notice of such\nsed dismissal\npromise to be\nin such manner\n court directs\nT RCP Rule",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "can",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "attorney",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 285
+  },
+  "extracted_date": "2025-11-05T02:38:29.203942",
+  "citations": [
+    {
+      "text": "Rule\n19",
+      "type": "court_rule",
+      "offset_start": 50,
+      "offset_end": 57,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n19",
+      "type": "court_rule",
+      "offset_start": 121,
+      "offset_end": 128,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 170,
+      "offset_end": 177,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 219,
+      "offset_end": 226,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 268,
+      "offset_end": 275,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 428,
+      "offset_end": 435,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 479,
+      "offset_end": 486,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 543,
+      "offset_end": 550,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 574,
+      "offset_end": 581,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 609,
+      "offset_end": 616,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 650,
+      "offset_end": 657,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 1356,
+      "offset_end": 1363,
+      "method": "regex"
+    },
+    {
+      "text": "Rule \n23",
+      "type": "court_rule",
+      "offset_start": 1577,
+      "offset_end": 1585,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:13.621694",
+  "summary": "the circumstances,court; consistent with therequir due process of law,propo including individualor com notice to all membersgiven who can be identifiedas the through reasonable effortMN S 23.05 MN ST RCP Rule 23.03",
+  "summary_method": "sumy",
+  "summary_char_count": 214,
+  "original_char_count": 1688,
+  "compression_ratio": 0.13
+}

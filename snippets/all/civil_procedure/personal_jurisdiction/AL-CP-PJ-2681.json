@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-PJ-2681",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 48,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The making of\nthe contract or the\ncommitting of the tort\nshall be deemed to\nbe the agreement of\nsuch corporation or\nsuch person that any\nprocess or original\nnotice so served shall\nbe of the same legal\nforce and effect as if\nserved personally upon\nsuch defendant within\nthe state of Iowa.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:31.317319",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:10.249808",
+  "summary": "The making of the contract or the committing of the tort shall be deemed to be the agreement of such corporation or such person that any process or original notice so served shall be of the same legal force and effect as if served personally upon such defendant within the state of Iowa.",
+  "summary_method": "sumy",
+  "summary_char_count": 287,
+  "original_char_count": 287,
+  "compression_ratio": 1.0
+}

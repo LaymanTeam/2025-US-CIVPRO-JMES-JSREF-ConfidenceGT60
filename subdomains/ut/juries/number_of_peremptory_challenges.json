@@ -1,0 +1,13 @@
+{
+  "state": "UT",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ut/juries/number_of_peremptory_challenges/UT-J-NOP-8921.json"
+    }
+  ]
+}

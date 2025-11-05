@@ -1,0 +1,34 @@
+{
+  "snippet_id": "NE-J-JS&-8715",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NE",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "A verdict shall be rendered if 5/6 or more of the jury concur, provided, that a less than all members of the verdict shall not be rendered until the jury has deliberated for not less than 6 hours (R.R.S.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:38.179442",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:19.258403",
+  "summary": "A verdict shall be rendered if 5/6 or more of the jury concur, provided, that a less than all members of the verdict shall not be rendered until the jury has deliberated for not less than 6 hours (R.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 203,
+  "original_char_count": 203,
+  "compression_ratio": 1.0
+}

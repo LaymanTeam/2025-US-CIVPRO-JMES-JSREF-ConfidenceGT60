@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-SCF-068",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "13:5205\n \nEntry of small claims\naction is $70\n84-A \nME R ADMIN\nORDERS Order\nJB-05-26\n \nle\nNone\n \nRO\nn\nRO\nf\n fees\nners\n\n \nNone\n \nProcedures on\ncommencement, fee,\nnotice, and other\nmatters are set forth\nin rules of procedure\nadopted by Supreme\nJudicial Court\n \nME ST T. 14 \u00a7 7484-A\n \nForms for\ncommencement and\ndefense of small claim\naction are prescribed by\nChief Judge of District\nCourt\n \nMD R RCP DIST CT\nRule 3-701\n \n\nThe pleadings, citation,A plai\nand procedure providedcompl\nby Articles 4901claims\nthrough 4904 of thedeeme\nLouisiana Code ofhis rig\nCivil Procedure shallunless\nbe applicable to a smallremov\nclaims division createdin Sub\nunder authority of thisor is tr\nPartprovid\n 13:520\nLA R.S.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 114
+  },
+  "extracted_date": "2025-11-05T02:38:29.034006",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 271,
+      "offset_end": 272,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 406,
+      "offset_end": 412,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:11.482725",
+  "summary": "Forms for commencement and defense of small claim action are prescribed by Chief Judge of District Court",
+  "summary_method": "sumy",
+  "summary_char_count": 104,
+  "original_char_count": 698,
+  "compression_ratio": 0.15
+}

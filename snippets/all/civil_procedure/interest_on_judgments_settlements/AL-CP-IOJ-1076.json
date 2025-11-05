@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1076",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "MT ST 25-9-205\n \nFor decrees and\njudgments rendered\nbefore July 20, 2002,\ns;interest on decrees\nand judgments for the\npayment of money\nshall be fixed at a\n1rate equal to one\nrest;percentage point above\nthe bond equivalent\nyield, as published by\n2the Secretary of the\nst;Treasury of the United\nStates, of the average\naccepted auction price\nfor the last auction of\n3fifty-two-week United\nputedStates Treasury bills\nin effect on the date of\n4entry of the judgment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:29.788765",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.137424",
+  "summary": "For decrees and judgments rendered before July 20, 2002, s;interest on decrees and judgments for the payment of money shall be fixed at a 1rate equal to one rest;percentage point above the bond equivalent yield, as published by 2the Secretary of the st;Treasury of the United States, of the average accepted auction price for the last auction of 3fifty-two-week United putedStates Treasury bills in effect on the date of 4entry of the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 444,
+  "original_char_count": 461,
+  "compression_ratio": 0.96
+}

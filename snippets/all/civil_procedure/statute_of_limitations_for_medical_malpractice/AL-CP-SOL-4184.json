@@ -1,0 +1,83 @@
+{
+  "snippet_id": "AL-CP-SOL-4184",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "NIACertificate of\nmust be filed\n \u00a7complaint or\nute of60 days after\ncomplaint sta\n(1) that an ap\n\u00a7 5524licensed prof\ntationhas supplied \nopinion that \n\u00a7exists a reaso\n orprobability th\ncare, skill or \nexercised or \n\u00a7 5533in the treatm\nity orpractice or w\nis the subject\ncomplaint, fe\n\u00a7 5534acceptable pr\nstandards and\nsuch conduct\n\u00a7 5535cause in brin\nr actionsthe harm\u201d, or\ngsclaim against\nis based sole\nuleactions of oth\nsionallicensed prof\n\nithin 270five years af\ning ofof treatment\n actionor operation\ntherwiseaction not co\nin thedue to fraud\nd or allor misleadin\n in writingrepresentatio\ndisputethat case, ac\nocess.be brought w\nust betwo years fr\n70 daysdiscovery of\nf actiondeceit or mi\ntheirrepresentatio\ning thattwo years fr\nttorneysdiscovery re\nd withshould have\nution \n SanctionsOR ST \u00a7 12\nsed by \n any\nney for\nic failures\npute\nuirement.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 135
+  },
+  "extracted_date": "2025-11-05T02:38:33.029182",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7complaint', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 33,
+      "offset_end": 43,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 96,
+      "offset_end": 97,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7exists', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 150,
+      "offset_end": 157,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 214,
+      "offset_end": 215,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 283,
+      "offset_end": 284,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 330,
+      "offset_end": 331,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 793,
+      "offset_end": 794,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:40.289286",
+  "summary": "NIACertificate of must be filed \u00a7complaint or ute of60 days after complaint sta (1) that an ap \u00a7 5524licensed prof tationhas supplied opinion that \u00a7exists a reaso orprobability th care, skill or exercised or \u00a7 5533in the treatm ity orpractice or w is the subject complaint, fe \u00a7 5534acceptable pr standards and such conduct \u00a7 5535cause in brin r actionsthe harm\u201d, or gsclaim against is based sole uleactions of oth sionallicensed prof",
+  "summary_method": "sumy",
+  "summary_char_count": 434,
+  "original_char_count": 845,
+  "compression_ratio": 0.51
+}

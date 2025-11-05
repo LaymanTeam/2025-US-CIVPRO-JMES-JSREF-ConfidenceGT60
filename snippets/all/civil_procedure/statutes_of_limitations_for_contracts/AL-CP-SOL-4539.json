@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4539",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Upon \ndecree\nthe Un\nof any\n\nencement of the\n in this state\n on a debt: 4\ntion to recognize\nign-country\nent must be\nht within the\n of: (1) the\nuring which\nreign-country\nent is effective\nforeign country;\n5 years from the\nat the foreign-\ny judgment\ne effective in the\nn country.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:33.632931",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:47.032913",
+  "summary": "encement of the in this state on a debt: 4 tion to recognize ign-country ent must be ht within the of: (1) the uring which reign-country ent is effective foreign country; 5 years from the at the foreign- y judgment e effective in the n country.",
+  "summary_method": "sumy",
+  "summary_char_count": 244,
+  "original_char_count": 275,
+  "compression_ratio": 0.89
+}

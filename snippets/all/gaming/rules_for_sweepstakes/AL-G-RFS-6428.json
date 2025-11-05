@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-G-RFS-6428",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "51:1732\n \nNoneNo\n  \nWritten disclosureNo\nmust be made \nas set forth in\nsection, and\ndepending\non whether\nsweepstakes\nawards or does\n\nneNone\n \nneNone\n \n\nNoneW\n t\nb\na\no\nh\nl\nl\no\ni\no\nb\nt\nc\nt\no\nb\nc\na\nw\nl\nr\ns\ni\na\np\ns\np\ns\no\no\no\np\nb\nt\ng\n \nM\n7\n \nEnforcementC\nand penaltiess\nunder Consumers\nProtection Act,p\ngenerallyd\n r\nMD COML \u00a7m\n13-401w\n\nith respect\no alcoholic\neverages,\n certificate\nf approval\nolder, wholesale\nicensee or retail\nicensee may\nffer sweepstakes\nnside packages\nf alcoholic\neverages, if\nhat offer is not\nontingent on\nhe purchase\nf an alcoholic\neverage; a\nertificate of\npproval holder,\nholesale\nicensee or\netail licensee\nhall provide\nnformation\nbout access to\narticipate in a\nweepstakes by\nroviding either a\nign in the retail\nutlet or a notice\nn the primary\nr secondary\nackaging of the\nrand offering\nhe sweepstakes,\name or contest\nE ST T. 28-A \u00a7\n08-A\nharitable\nolicitations:\nweepstakes\nermitted;\nisclosures\nequired and\nust appear in\nriting on the",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 174
+  },
+  "extracted_date": "2025-11-05T02:38:35.962370",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7m', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 320,
+      "offset_end": 322,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 850,
+      "offset_end": 851,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:22.234733",
+  "summary": "ith respect o alcoholic everages, certificate f approval older, wholesale icensee or retail icensee may ffer sweepstakes nside packages f alcoholic everages, if hat offer is not ontingent on he purchase f an alcoholic everage; a ertificate of pproval holder, holesale icensee or etail licensee hall provide nformation bout access to articipate in a weepstakes by roviding either a ign in the retail utlet or a notice n the primary r secondary ackaging of the rand offering he sweepstakes, ame or contest",
+  "summary_method": "sumy",
+  "summary_char_count": 503,
+  "original_char_count": 952,
+  "compression_ratio": 0.53
+}

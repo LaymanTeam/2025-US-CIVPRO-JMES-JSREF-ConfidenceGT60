@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-1814",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "is or m\nobject\nascert\nsuch t\nmay d\nconsti\nclass f\nthe co\nany ju\nbe ren\nB.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:30.541585",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:52.013746",
+  "summary": "is or m object ascert such t may d consti class f the co any ju be ren",
+  "summary_method": "sumy",
+  "summary_char_count": 70,
+  "original_char_count": 73,
+  "compression_ratio": 0.96
+}

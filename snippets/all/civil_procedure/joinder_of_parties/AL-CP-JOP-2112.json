@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-JOP-2112",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "PA ST RCP Rule 2229\n \nExcept as provided\nby Rule 1706.1, any\ndefendant or additional\ndefendant may join as\nan additional defendant\nany person, whether\nor not a party to the\naction, who may be\n(1) solely liable on\nthe plaintiff's cause\nof action, or (2) liable\nover to the joining\nparty on the plaintiff's\ncause of action, or (3)\njointly or severally\nliable with the joining\nparty on the plaintiff's\ncause of action, or (4)\nliable to the joining\nparty on any cause\nof action arising out\nof the transaction or\noccurrence or series\nof transactions or\noccurrences upon\nwhich the plaintiff's\ncause of action is\nbased.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 108
+  },
+  "extracted_date": "2025-11-05T02:38:30.588684",
+  "citations": [
+    {
+      "text": "Rule 2229",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 19,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1706",
+      "type": "court_rule",
+      "offset_start": 44,
+      "offset_end": 53,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:58.583965",
+  "summary": "Except as provided by Rule 1706.1, any defendant or additional defendant may join as an additional defendant any person, whether or not a party to the action, who may be (1) solely liable on the plaintiff's cause of action, or (2) liable over to the joining party on the plaintiff's cause of action, or (3) jointly or severally liable with the joining party on the plaintiff's cause of action, or (4) liable to the joining party on any cause of action arising out of the transaction or occurrence or series of transactions or occurrences upon which the plaintiff's cause of action is based.",
+  "summary_method": "sumy",
+  "summary_char_count": 590,
+  "original_char_count": 612,
+  "compression_ratio": 0.96
+}

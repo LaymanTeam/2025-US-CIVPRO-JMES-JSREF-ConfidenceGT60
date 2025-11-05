@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4685",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "written\ned by\nr agent\nal must\ned within\ner cause\nrues.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:33.870140",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:50.554337",
+  "summary": "written ed by r agent al must ed within er cause rues.",
+  "summary_method": "sumy",
+  "summary_char_count": 54,
+  "original_char_count": 54,
+  "compression_ratio": 1.0
+}

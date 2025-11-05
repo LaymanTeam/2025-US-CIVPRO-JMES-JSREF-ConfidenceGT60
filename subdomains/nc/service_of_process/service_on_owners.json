@@ -1,0 +1,13 @@
+{
+  "state": "NC",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nc/service_of_process/service_on_owners/NC-SOP-SOO-10120.json"
+    }
+  ]
+}

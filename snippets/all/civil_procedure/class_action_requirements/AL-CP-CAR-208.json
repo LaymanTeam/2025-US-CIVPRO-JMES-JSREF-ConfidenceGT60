@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-CAR-208",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "NE R USDCT NECivR\n23.1\n \nThe court should directA clas\nto the members of thenot be\nclass the best noticecompr\npracticable underthe ap\nthe circumstances,court;\nconsistent with thepropo\ndue process of law,compr\nincluding individualgiven \nnotice to all membersof the\nwho can be identifiedmanne\nthrough reasonabledirects\neffort \n NV ST\nNV ST RCP RULE 23 \n \n\ns action must\n dismissed or\nomised without\nproval of the\n notice of the\nsed dismissal or\nomise must be\nto all members\n class in such\nr as the court\n RCP RULE 23",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "should",
+      "can",
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:29.207251",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:13.748267",
+  "summary": "The court should directA clas to the members of thenot be class the best noticecompr practicable underthe ap the circumstances,court; consistent with thepropo due process of law,compr including individualgiven notice to all membersof the who can be identifiedmanne through reasonabledirects effort",
+  "summary_method": "sumy",
+  "summary_char_count": 297,
+  "original_char_count": 514,
+  "compression_ratio": 0.58
+}

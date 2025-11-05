@@ -1,0 +1,21 @@
+{
+  "state": "KY",
+  "domain": "Juries",
+  "subdomain_count": 4,
+  "total_snippets": 5,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ky/juries/conduct_of_voir_dire.json"
+    },
+    {
+      "$ref": "../../subdomains/ky/juries/jury_size_and_verdict_requirements.json"
+    },
+    {
+      "$ref": "../../subdomains/ky/juries/number_of_peremptory_challenges.json"
+    },
+    {
+      "$ref": "../../subdomains/ky/juries/time_to_demand_a_jury_trial_or_consent_to_waive_the_right_to_a_jury_trial.json"
+    }
+  ]
+}

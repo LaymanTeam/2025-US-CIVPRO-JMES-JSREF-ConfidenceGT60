@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1098",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The plaintiff is\nnot required to pay\ninterest on any amount\ndeposited pursuant to\nthe provisions of NRS\n37.100 or 37.170.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:29.791629",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.212997",
+  "summary": "The plaintiff is not required to pay interest on any amount deposited pursuant to the provisions of NRS 37.100 or 37.170.",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 121,
+  "compression_ratio": 1.0
+}

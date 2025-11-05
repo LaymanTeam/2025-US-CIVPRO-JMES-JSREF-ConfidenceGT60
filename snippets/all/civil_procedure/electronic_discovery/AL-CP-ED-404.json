@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-ED-404",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "In Business Court,\ncounsel should prepare\nan ESI protocol--an\nagreement between\nthe parties for the\nidentification,\npreservation,\ncollection, and\nproduction of ESI.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:29.398545",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:18.267964",
+  "summary": "In Business Court, counsel should prepare an ESI protocol--an agreement between the parties for the identification, preservation, collection, and production of ESI.",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 164,
+  "compression_ratio": 1.0
+}

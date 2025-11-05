@@ -1,0 +1,35 @@
+{
+  "snippet_id": "PA-CA-CMC-8017",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "PA",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "In actions pending in different counties that involve a common question of law or fact or that arise from the same transaction or occurrence, any party, with notice to all other parties, may file a motion requesting the court in which a complaint was first filed to order coordination of the actions (Pa. R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:37.578280",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:42.022306",
+  "summary": "In actions pending in different counties that involve a common question of law or fact or that arise from the same transaction or occurrence, any party, with notice to all other parties, may file a motion requesting the court in which a complaint was first filed to order coordination of the actions (Pa. R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 311,
+  "original_char_count": 311,
+  "compression_ratio": 1.0
+}

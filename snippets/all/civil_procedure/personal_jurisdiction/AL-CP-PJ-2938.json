@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-2938",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MS ST \u00a7 93-25-201\n \n(1) Except as otherwise\nprovided in Section\n93-27-204, a court\nof this state has\njurisdiction to make\nan initial child custody\ndetermination only\nif: (a) This state is\nthe home state of the\nchild on the date of\nthe commencement\nof the proceeding, or\nwas the home state of\nthe child within six\n(6) months before the\ncommencement of the\nproceeding and the\nchild is absent from\nthis state but a parent\nor person acting as a\nparent continues to live\nin this state; (b) A court\nof another state does\nnot have jurisdiction\n\nover any nonresident\ntelephone solicitor, its\nexecutor, administrator,\nreceiver, trustee or\nany other appointed\nrepresentative of\nsuch nonresident\nas to an action or\nproceeding authorized\nby this article or any\nrules and regulations\npromulgated pursuant\nto this article as\nauthorized by Section\n13-3-57, and also\nupon any nonresident,\nhis or her executor,\nadministrator,\nreceiver, trustee or\nany other appointed\nrepresentative of such\nnonresident who has\nqualified under the\nlaws of this state to\ndo business herein.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 174
+  },
+  "extracted_date": "2025-11-05T02:38:31.364644",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:16.001476",
+  "summary": "over any nonresident telephone solicitor, its executor, administrator, receiver, trustee or any other appointed representative of such nonresident as to an action or proceeding authorized by this article or any rules and regulations promulgated pursuant to this article as authorized by Section 13-3-57, and also upon any nonresident, his or her executor, administrator, receiver, trustee or any other appointed representative of such nonresident who has qualified under the laws of this state to do business herein.",
+  "summary_method": "sumy",
+  "summary_char_count": 516,
+  "original_char_count": 1054,
+  "compression_ratio": 0.49
+}

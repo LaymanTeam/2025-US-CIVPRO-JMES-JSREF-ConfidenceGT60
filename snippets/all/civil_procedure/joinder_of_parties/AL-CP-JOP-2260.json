@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-JOP-2260",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "A plaintiff\nor defendant need\nnot be interested in\n\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nthe de\nundes\nconce\nlitigat\nin the \nforum\ndifficu\nbe enc\nmanag\naction\n \nWV R\n \nMisjoinder of partiesWhen\nis not ground forbefore\ndismissal of an action.one of\nParties may be droppedgenera\nor added by order ofmany \nthe court on motion ofthe pa\nany party or on its ownnumer\ninitiative at any stagebe imp\nof the action and onbring \nsuch terms as are just.the co\nAny claim against amay s\nparty may be severedfor the\nand proceeded withwhole\nseparately.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 97
+  },
+  "extracted_date": "2025-11-05T02:38:30.613403",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:04.464781",
+  "summary": "Misjoinder of partiesWhen is not ground forbefore dismissal of an action.one of Parties may be droppedgenera or added by order ofmany the court on motion ofthe pa any party or on its ownnumer initiative at any stagebe imp of the action and onbring such terms as are just.the co Any claim against amay s party may be severedfor the and proceeded withwhole separately.",
+  "summary_method": "sumy",
+  "summary_char_count": 366,
+  "original_char_count": 546,
+  "compression_ratio": 0.67
+}

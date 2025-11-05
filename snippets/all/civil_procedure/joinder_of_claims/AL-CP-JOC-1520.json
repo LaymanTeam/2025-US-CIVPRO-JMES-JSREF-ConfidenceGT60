@@ -1,0 +1,148 @@
+{
+  "snippet_id": "AL-CP-JOC-1520",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "ILLINOIS\n \nIL ST CH 735 \u00a7\n5/2-614 Joinder of\ncauses of action an\nuse of counterclaim\n \nIL ST CH 735 \u00a7\n5/9-106 Pleadings\nevidence\n \nINDIANA\n \nIN ST TRIAL P R\n18 Joinder of claim\nand remedies\n \nIN ST TRIAL P R\n21 Misjoinder and\nnon-joinder of par\nvenue and jurisdic\nover the subject-m\n \nIOWA\n \nIA ST \u00a7 598.3 Kin\naction--joinder\n \nIA ST \u00a7 643.2 Ord\nproceedings--joind\ncounterclaim\n \nIA ST \u00a7 661.12\nInjunction may iss\njoinder\n \nIA R 1.231 Action\njoined\n \nIA R 1.236 Remed\nmisjoinder\n \n\nAny plaintiff may join\nany causes of action,\nagainst any defendant\nor defendants; and the\nddefendant may set forth\nsin his or her answer any\ncross claims\n \n andIL ST CH 735 \u00a7\n5/2-614\n \nA party asserting a\nclaim may join as many\nuleclaims as the party has\nsagainst the opposing\nparty\n \nuleIN ST TRIAL P Rule\n18\nties; \ntion\natter\nA plaintiff may join\nall causes of action the\nd ofplaintiff has against a\nsingle defendant\n \ninaryIA R 1.231\ner or \nA party pleading a\ncounterclaim may join\nadditional claims\nue-- \nIA R 1.243\n \ns\ny for\n\nrights of the parties\n \nID R RCP Rule 18\n \nNone\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nIN ST TRIAL P Rule\n18\n \nA claim cognizable\nonly after another has\nbeen prosecuted to\nconclusion may be\njoined with the latter;\nand the court must\ngrant relief according\nto the substantive rights\nof the parties; however,\na party may not join\nan action against an\nindemnitor or insurer\nwith one against the\nindemnified party,\nunless a statute allows\nsuch joinder\n \nIA R 1.237\n \n\nNoneCertai\n landlo\n \nIL ST\n5/9-10\n \nA court has venueNone\nand authority over all \nclaims joined if it has\nvenue or is authorized\nto determine any claim\nasserted between any of\nthe parties, regardless\nof any requirement of\nvenue or of jurisdiction\nover the subject-matter\napplicable to other\nclaims\n \nIN ST TRIAL P Rule\n21\n \nNoneRestri\n dissol\n \nIA ST\n \nRestri\n \nIA ST\n \nRestri\nmanda\n \nIA ST\n \n\nn claims in\nrd tenant actions\n CH 735 \u00a7\n6\nctions in\nution of marriage\n \u00a7 598.3\nctions in replevin\n \u00a7 643.2\nctions in\nmus\n \u00a7 661.12",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 395
+  },
+  "extracted_date": "2025-11-05T02:38:30.452487",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 24,
+      "offset_end": 25,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 100,
+      "offset_end": 101,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 298,
+      "offset_end": 299,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 334,
+      "offset_end": 335,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 386,
+      "offset_end": 387,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 655,
+      "offset_end": 656,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n18",
+      "type": "court_rule",
+      "offset_start": 784,
+      "offset_end": 791,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1046,
+      "offset_end": 1053,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n18",
+      "type": "court_rule",
+      "offset_start": 1347,
+      "offset_end": 1354,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 2024,
+      "offset_end": 2031,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2142,
+      "offset_end": 2143,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2175,
+      "offset_end": 2176,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2203,
+      "offset_end": 2204,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2226,
+      "offset_end": 2227,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:39:35.096852",
+  "summary": "uleIN ST TRIAL P Rule 18 ties; tion atter A plaintiff may join all causes of action the d ofplaintiff has against a single defendant",
+  "summary_method": "sumy",
+  "summary_char_count": 132,
+  "original_char_count": 2234,
+  "compression_ratio": 0.06
+}

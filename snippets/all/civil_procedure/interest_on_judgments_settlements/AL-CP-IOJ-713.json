@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-713",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The written\nation must be\nture that would\n prudent person\neve that a claim\ne made against\nrson receiving\ntification, for\nal injury, death,\nage to property.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "would"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:29.745208",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:46.908351",
+  "summary": "The written ation must be ture that would prudent person eve that a claim e made against rson receiving tification, for al injury, death, age to property.",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 155,
+  "compression_ratio": 0.99
+}

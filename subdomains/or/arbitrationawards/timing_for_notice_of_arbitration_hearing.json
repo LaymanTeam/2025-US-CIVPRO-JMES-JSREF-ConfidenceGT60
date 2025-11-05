@@ -1,0 +1,13 @@
+{
+  "state": "OR",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/or/arbitrationawards/timing_for_notice_of_arbitration_hearing/OR-A-TFN-7626.json"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-R-PD-6596",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "Five\nhousand\n00,000.00);\n amount\nmages\nr c. the\ninancial\nved by the\nr insurer\nesult of the\nsing the\ne plaintiff\nersons or\nl court\ne any award\n damages\nrsuant\nisions of\nph c of\nph by the\ninds the\nr insurer\nsly paid as\nll punitive\ndicts\nny court\n for the\nct by the\nr insurer;\nof punitive\nder this\nawarded\nner other\nuired in this\nshall be void\nble error;\ndant has",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:36.102757",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:25.479890",
+  "summary": "Five housand 00,000.00); amount mages r c. the inancial ved by the r insurer esult of the sing the e plaintiff ersons or l court e any award damages rsuant isions of ph c of ph by the inds the r insurer sly paid as ll punitive dicts ny court for the ct by the r insurer; of punitive der this awarded ner other uired in this shall be void ble error; dant has",
+  "summary_method": "sumy",
+  "summary_char_count": 357,
+  "original_char_count": 360,
+  "compression_ratio": 0.99
+}

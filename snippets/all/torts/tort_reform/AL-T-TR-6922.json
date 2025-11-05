@@ -1,0 +1,61 @@
+{
+  "snippet_id": "AL-T-TR-6922",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "All such\ncalculations of future\n03losses shall be adjusted\nredto reflect net present\ntvalue\n \nTN ST \u00a7 29-39-103\n \nIn any action for\nmedical liability, the\ncourt shall make a\nspecific finding of\nthe dollar amount of\nagesperiodic payments that\nwill compensate the\nclaimant for the future\ndamages\n \nTX CIV PRAC &\nREM \u00a7 74.503\n \nount\nount\nvery\nages\n\nExemplary damages\nmay be awarded only\nif the claimant proves\nby clear and convincing\nevidence that the harm\nwith respect to which\nthe claimant seeks\nrecovery results from\nfraud, malice, or gross\nnegligence\n \nTX CIV PRAC &\nREM \u00a7 41.003\n \n\nNoneNonec\n damag\ndamag\nfor the\nof com\nclaima\npain a\nmenta\npain o\nloss o\ndisfigu\nimpair\nof soc\nenjoym\naction\nliabili\nof civ\nnonec\nof the\nhealth\nshall b\namoun\n$250,0\nclaima\n \nTX CI\nREM \n \nTX CI\nREM \n \n\nonomic\nes means\nes awarded\n purpose\npensating\nnt for physical\nnd suffering,\nl or emotional\nr anguish,\nf consortium,\nrement, physical\nment, loss\niety, loss of\nent of life.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "will",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 166
+  },
+  "extracted_date": "2025-11-05T02:38:36.636320",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 100,
+      "offset_end": 101,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 314,
+      "offset_end": 315,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 572,
+      "offset_end": 573,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:32.044643",
+  "summary": "In any action for medical liability, the court shall make a specific finding of the dollar amount of agesperiodic payments that will compensate the claimant for the future damages",
+  "summary_method": "sumy",
+  "summary_char_count": 179,
+  "original_char_count": 954,
+  "compression_ratio": 0.19
+}

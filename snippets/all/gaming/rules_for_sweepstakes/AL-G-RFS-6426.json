@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-G-RFS-6426",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "51:1732\nRegistration\nrequirements\nfor prizes,\nsweepstakes,\ngames of chance,\n\nsame prize\n \nIA ST 714B.3\n \nNoneNo\n  \nns\nNoneNo\n  \nRegistrationNo\nrequirement: Any \nsponsor which\nsolicits calls for\na sweepstakes\nshall provide\ninformation about\nthe content of the\n\nneNone\n \nneNone\n \nneNone\n \n\nNoneN\n e\nc\nt\nf\nc\nd\ng\no\no\nt\na\nb\nt\nc\nt\nc\ne\nt\no\no\nc\na\ns\nt\ns\n \nK\n \nNoneS\n i\np\nm\np\ne\n \nK\n \nNoneN\n  \n\no supplier shall\nmploy a box or\nontainer used\no collect entries\nor sweepstakes,\nontests or\nrawings to\nather letters\nf agency or\nther documents\nhat constitute\nuthorizations\ny consumers\no change the\nonsumers'\nelecommunications\narrier or local\nxchange carrier\no another carrier\nr to change\nr add to the\nonsumers'\nccounts any\nupplemental\nelecommunications\nervices\nS ST 50-6,103\nweepstakes\nnvolving the\nromotion of\nalt beverages,\nrohibitions and\nxceptions\nY ST \u00a7 244.500\none",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 147
+  },
+  "extracted_date": "2025-11-05T02:38:35.961775",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 840,
+      "offset_end": 841,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:22.198595",
+  "summary": "o supplier shall mploy a box or ontainer used o collect entries or sweepstakes, ontests or rawings to ather letters f agency or ther documents hat constitute uthorizations y consumers o change the onsumers' elecommunications arrier or local xchange carrier o another carrier r to change r add to the onsumers' ccounts any upplemental elecommunications ervices",
+  "summary_method": "sumy",
+  "summary_char_count": 359,
+  "original_char_count": 853,
+  "compression_ratio": 0.42
+}

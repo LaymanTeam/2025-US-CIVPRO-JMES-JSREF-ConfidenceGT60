@@ -1,0 +1,106 @@
+{
+  "snippet_id": "AL-CP-S-5150",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Witness disobedie\nof subpoena\n \nMS ST \u00a7 13-3-93\nSummoning witne\nby subpoena\n \nMS ST \u00a7 13-3-103\nAttachment for fai\nto appear by witne\n \nMS ST \u00a7 13-3-105\nAttendance of\nsubpoenaed witne\n \nMS ST \u00a7 13-3-107\nNotice of settleme\nwitnesses\n \nMS ST \u00a7 25-7-47\nWitnesses\n \nMS ST \u00a7 25-7-51 \ncase witnesses\n \nMS ST \u00a7 25-7-53\nWitnesses; excepti\nto prohibited fees\n \nMS ST \u00a7 25-7-55\nWitnesses; limitati\n \nMS ST \u00a7 25-7-59\nWitness certificate\nreports\n \nMS R RCP Rule 4\nSubpoena\n \n\nnceshall direct the clerk\nof the justice court to\nissue all subpoenas\nfor witnesses which\nsseseither of the parties\nmay require.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 99
+  },
+  "extracted_date": "2025-11-05T02:38:34.103758",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 38,
+      "offset_end": 39,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 84,
+      "offset_end": 85,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 141,
+      "offset_end": 142,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 191,
+      "offset_end": 192,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 267,
+      "offset_end": 268,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 301,
+      "offset_end": 302,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 357,
+      "offset_end": 358,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 395,
+      "offset_end": 396,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 444,
+      "offset_end": 450,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:59.053749",
+  "summary": "nceshall direct the clerk of the justice court to issue all subpoenas for witnesses which sseseither of the parties may require.",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 591,
+  "compression_ratio": 0.22
+}

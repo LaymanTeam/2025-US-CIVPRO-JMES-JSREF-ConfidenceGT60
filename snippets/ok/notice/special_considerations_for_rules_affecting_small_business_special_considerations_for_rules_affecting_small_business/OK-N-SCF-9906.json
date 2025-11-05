@@ -1,0 +1,31 @@
+{
+  "snippet_id": "OK-N-SCF-9906",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "OK",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Must determine whether the proposed rules adversely affect small business, issue a rule impact statement, and consider less restrictive alternatives (75 Okl.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:39.798671",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:43.031644",
+  "summary": "Must determine whether the proposed rules adversely affect small business, issue a rule impact statement, and consider less restrictive alternatives (75 Okl.",
+  "summary_method": "sumy",
+  "summary_char_count": 157,
+  "original_char_count": 157,
+  "compression_ratio": 1.0
+}

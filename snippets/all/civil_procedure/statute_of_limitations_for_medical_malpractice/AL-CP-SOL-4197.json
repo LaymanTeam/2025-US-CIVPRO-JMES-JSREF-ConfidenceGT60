@@ -1,0 +1,99 @@
+{
+  "snippet_id": "AL-CP-SOL-4197",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "SC ST \u00a7 15-3\nExceptions w\ndefendant is o\nState\n \nSC ST \u00a7 15-3\nExceptions as\npersons under\n \nSC ST \u00a7 15-3\nEffect of two \ndisabilities\n \nSC ST \u00a7 15-3\nby and agains\naliens\n \nSC ST \u00a7 15-3\nEffect of stay \naction by inju\nstatutory proh\n \nSC ST \u00a7 15-3\nActions for m\nmalpractice\n \nSC ST \u00a7 15-3\nComplaint in\nactions for da\nalleging profe\nnegligence;\ncontemporane\naffidavit of ex\nspecifying neg\nor omission\n \nSC ST \u00a7 15-7\nMediation and\narbitration\n \nSC ST \u00a7 15-7\nNotice of Inte\nSuit as prereq\nfiling action; s\nof medical of \ndepositions; m\nprelitigation m\ninitiating actio\nparticipation\n \n\nFile Suit mus\n-30contemporan\nherewith affidavi\nut ofwitness, purs\nrequirements\n15-36-100, b\n-40medical malp\n toaction for inj\n disabilityor death may\nfiled.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 125
+  },
+  "extracted_date": "2025-11-05T02:38:33.031037",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 55,
+      "offset_end": 56,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 98,
+      "offset_end": 99,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 141,
+      "offset_end": 142,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 177,
+      "offset_end": 178,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 238,
+      "offset_end": 239,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 279,
+      "offset_end": 280,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 405,
+      "offset_end": 406,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 446,
+      "offset_end": 447,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:40.645476",
+  "summary": "Notice of Inte Suit as prereq filing action; s of medical of depositions; m prelitigation m initiating actio participation",
+  "summary_method": "sumy",
+  "summary_char_count": 122,
+  "original_char_count": 736,
+  "compression_ratio": 0.17
+}

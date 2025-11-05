@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-EOJ-629",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "(1) in the judgment and\nlien docket under the\nname of each person\nagainst whom the\njudgment was rendered\n \nWI ST 806.10\n \nThe lands and\ntenements within\nthe county in which\njudgment is entered\nare bound for the\nsatisfaction thereof\nfrom the day the\njudgment is filed\nwith the county clerk;\nwhenever a judgment\nis required to be filed\nwith the county clerk,\nit shall be recorded in\nthe real estate records;\n\n5 yearsOther \n be issu\nWY ST \u00a7 1-17-307five y\n last ex\n \nWY S\n \n\nexecutions may\ned if done within\nears of date of\necution\nT \u00a7 1-17-307",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.6,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 99
+  },
+  "extracted_date": "2025-11-05T02:38:29.557924",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 436,
+      "offset_end": 437,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 531,
+      "offset_end": 532,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:23.870717",
+  "summary": "The lands and tenements within the county in which judgment is entered are bound for the satisfaction thereof from the day the judgment is filed with the county clerk; whenever a judgment is required to be filed with the county clerk, it shall be recorded in the real estate records;",
+  "summary_method": "sumy",
+  "summary_char_count": 283,
+  "original_char_count": 541,
+  "compression_ratio": 0.52
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "OK-CA-CAI-8005",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "OK",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Interlocutory Appeals of Class Certification",
+  "text": "When an order certifies or refuses to certify an action to be maintained as a class action, the aggrieved party may appeal the order to the Supreme Court without awaiting the final determination, by filing the petition with the supreme court within 30 days after the order (12 Okl.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:37.577001",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:11.880348",
+  "summary": "When an order certifies or refuses to certify an action to be maintained as a class action, the aggrieved party may appeal the order to the Supreme Court without awaiting the final determination, by filing the petition with the supreme court within 30 days after the order (12 Okl.",
+  "summary_method": "sumy",
+  "summary_char_count": 281,
+  "original_char_count": 281,
+  "compression_ratio": 1.0
+}

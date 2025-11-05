@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-S-5528",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The p\nSD ST \u00a7 15-6-45(g)the co\n in \u00a7 19\nEach witness shallas foll\nreceive, for each day'switnes\nattendance before anyin obe\ncourt, board, or tribunalsubpo\nin any civil or criminalcase o\ncase $20 and mileagefailure\nat such rate as may bethe co\nestablished pursuant tomay f\n\u00a7 3-9-1.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:34.160043",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 35,
+      "offset_end": 36,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 272,
+      "offset_end": 273,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:05.570412",
+  "summary": "The p SD ST \u00a7 15-6-45(g)the co in \u00a7 19 Each witness shallas foll receive, for each day'switnes attendance before anyin obe court, board, or tribunalsubpo in any civil or criminalcase o case $20 and mileagefailure at such rate as may bethe co established pursuant tomay f \u00a7 3-9-1.",
+  "summary_method": "sumy",
+  "summary_char_count": 279,
+  "original_char_count": 280,
+  "compression_ratio": 1.0
+}

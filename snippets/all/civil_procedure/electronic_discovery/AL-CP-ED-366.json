@@ -1,0 +1,93 @@
+{
+  "snippet_id": "AL-CP-ED-366",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "INDIANA\n \nIN ST 34-44.5-1-5\n\"Subpoena\" define\n \nIN ST 34-44.5-1-8\nApplicability of In\nLaw\n \nIN ST TRIAL P R\n26 General Provis\nGoverning Discov\n \nIN ST TRIAL P\nRule 34 Productio\nof Documents,\nElectronically Stor\nInformation, and\nThings and Entry \nLand for Inspectio\nOther Purposes\n \nIN ST TRIAL P\nRule 37 Failure to\nMake or Cooperat\nDiscovery: Sanctio\n \nIOWA\n \nIA R 1.500 Duty t\ndisclose; required\ndisclosures\n \nIA R 1.501 Discov\nmethods\n \nIA R 1.502 Discov\nmaterials not filed\n\nA subpoena requires\na person to produce\nand allow inspection\ndof, among other things,\nelectronically stored\ninformation\ndiana \nIN ST 34-44.5-1-5\n \nuleElectronically stored\nionsinformation includes\nerywritings, drawings,\ngraphs, charts,\nphotographs, sound\nnrecordings, images, and\nother data from which\nedinformation can be\nobtained or translated\nUponinto reasonably usable\nn andform\n \nIN ST TRIAL P Rule\n34\n \ne in\nns\nRequest for production\nof documents\noencompasses\nelectronically stored\ninformation\n \neryIA R 1.503\n \nery\n\nnot specify a form\nfor producing\nelectronically stored\ninformation, a party\nmust produce it in\na form or forms in\nwhich it is ordinarily\nmaintained or in a\nreasonably usable form\nor forms\n \nIL R S CT Rule 214\n \nParty may request\nelectronically stored\ninformation and may\nspecify form in which\nit is to be produced\n \nIN ST TRIAL P Rule\n34\n \nConference may be\nordered if a motion\nincludes issues relating\nto discovery of\nelectronically stored\ninformation\n \nIA R 1.507\n \nCourt may order\nprovisions for\n\nCourt may make anyAbsen\norder which justicecircum\nrequires to protectmay n\na party or personsancti\nfrom annoyance,provid\nembarrassment,stored\noppression, oras resu\nundue burden orgood f\nexpense, including \nthat a party need notIN ST\nprovide discovery37\nof electronically \nstored information\nfrom sources that the\nparty identifies as not\nreasonably accessible\nbecause of undue\nburden or cost\n \nIN ST TRIAL P Rule\n26\n \nParty may object to\nrequest for production\n \nIN ST TRIAL P Rule\n34\n \nParty need not provideNone\nelectronically stored \ninformation from\nsources party identifies\nas not reasonably\naccessible due to undue\nburden or cost\n \nIA R 1.504\n \n\nt exceptional\nstances, court\not impose\nons for failing to\ne electronically\n information lost\nlt of routine,\naith operation\n TRIAL P Rule",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "can",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 355
+  },
+  "extracted_date": "2025-11-05T02:38:29.389554",
+  "citations": [
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 159,
+      "offset_end": 166,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 296,
+      "offset_end": 303,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n34",
+      "type": "court_rule",
+      "offset_start": 877,
+      "offset_end": 884,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 214",
+      "type": "court_rule",
+      "offset_start": 1201,
+      "offset_end": 1209,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n34",
+      "type": "court_rule",
+      "offset_start": 1331,
+      "offset_end": 1338,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n26",
+      "type": "court_rule",
+      "offset_start": 1908,
+      "offset_end": 1915,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n34",
+      "type": "court_rule",
+      "offset_start": 1977,
+      "offset_end": 1984,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:17.470349",
+  "summary": "uleElectronically stored ionsinformation includes erywritings, drawings, graphs, charts, photographs, sound nrecordings, images, and other data from which edinformation can be obtained or translated Uponinto reasonably usable n andform",
+  "summary_method": "sumy",
+  "summary_char_count": 235,
+  "original_char_count": 2288,
+  "compression_ratio": 0.1
+}

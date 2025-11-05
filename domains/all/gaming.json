@@ -1,0 +1,12 @@
+{
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain_count": 1,
+  "total_snippets": 41,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/all/gaming/rules_for_sweepstakes.json"
+    }
+  ]
+}

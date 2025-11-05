@@ -1,0 +1,88 @@
+{
+  "snippet_id": "AL-T-PL-6759",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "tort\n \nGA ST \u00a7 51-1-47\nLiability of install\nof switch to turn o\nbag\n \nGA ST \u00a7 51-14-5\nLimitations period\n \nGA ST \u00a7 51-15-3\nLimitations; applic\n \nGA ST \u00a7 51-15-4\nLiability; limitatio\n \nHAWAII\n \nHI ST \u00a7 327-18\nImmunity\n \nHI ST \u00a7 327-51\nExemption from s\nliability\n \nHI ST \u00a7 328C-2\nExceptions to liab\n \nHI R CIV JURY I\n11.1 Strict Produc\nLiability\n \nIDAHO\n \nID ST \u00a7 5-247\nLimitation on suits\nagainst a firearms\nor ammunition\nmanufacturer, trad\nassociation or selle\n\ners\nff air\nation\nns\nNone\n \ntrict\nility\nnstr.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 89
+  },
+  "extracted_date": "2025-11-05T02:38:36.365789",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 76,
+      "offset_end": 77,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 113,
+      "offset_end": 114,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 151,
+      "offset_end": 152,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 199,
+      "offset_end": 200,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 225,
+      "offset_end": 226,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 269,
+      "offset_end": 270,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 360,
+      "offset_end": 361,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:41:28.728658",
+  "summary": "Limitation on suits against a firearms or ammunition manufacturer, trad association or selle",
+  "summary_method": "sumy",
+  "summary_char_count": 92,
+  "original_char_count": 506,
+  "compression_ratio": 0.18
+}

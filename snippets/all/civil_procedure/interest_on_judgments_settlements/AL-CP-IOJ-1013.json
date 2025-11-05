@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1013",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(2) Except\nas otherwise provided\nin this subsection, for\ncomplaints filed on or\nafter January 1, 1987,\ninterest on a money\njudgment recovered\nin a civil action shall\nbe calculated from\nthe date of filing the\ncomplaint at a rate of\ninterest which is equal\nto 1% plus the average\ninterest rate paid at\nauctions of 5-year\nUnited States treasury\nnotes during the 6\nmonths immediately\npreceding July 1 and\nJanuary 1, as certified\nby the state treasurer,\nand compounded\nannually, pursuant to\nthis section.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:29.780770",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:25.733578",
+  "summary": "(2) Except as otherwise provided in this subsection, for complaints filed on or after January 1, 1987, interest on a money judgment recovered in a civil action shall be calculated from the date of filing the complaint at a rate of interest which is equal to 1% plus the average interest rate paid at auctions of 5-year United States treasury notes during the 6 months immediately preceding July 1 and January 1, as certified by the state treasurer, and compounded annually, pursuant to this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 499,
+  "original_char_count": 499,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-861",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "13:4202 R\nof judicial interest\n\nto the defaulted loan,\nand the rate of interest\nshall run and shall\nbe payable until the\njudgment is satisfied in\nfull.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:29.764723",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.153366",
+  "summary": "to the defaulted loan, and the rate of interest shall run and shall be payable until the judgment is satisfied in full.",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 151,
+  "compression_ratio": 0.79
+}

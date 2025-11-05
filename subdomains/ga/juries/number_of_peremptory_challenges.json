@@ -1,0 +1,16 @@
+{
+  "state": "GA",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ga/juries/number_of_peremptory_challenges/GA-J-NOP-8511.json"
+    },
+    {
+      "$ref": "../../snippets/ga/juries/number_of_peremptory_challenges/GA-J-NOP-8512.json"
+    }
+  ]
+}

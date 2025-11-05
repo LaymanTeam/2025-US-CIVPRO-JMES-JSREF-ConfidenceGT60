@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4867",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "At the\nnas]request of any party,\nsubpenas [subpoenas]\n4for attendance at a\nhearing or trial in the\nSuperior Court shall be\n14issued by the clerk of\ncourt.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:34.061771",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.280990",
+  "summary": "At the nas]request of any party, subpenas [subpoenas] 4for attendance at a hearing or trial in the Superior Court shall be 14issued by the clerk of court.",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 154,
+  "compression_ratio": 1.0
+}

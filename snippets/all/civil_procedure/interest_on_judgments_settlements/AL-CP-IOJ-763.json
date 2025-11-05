@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-IOJ-763",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "With r\ntaking\nfor tra\npurpo\nfor the\nshall b\nthe da\nthe da\npursua\njudgm\n7% pe\namoun\nfinal j\nvalue \nof the\n \nGA ST\n \nUpon \nfinal a\ncompe\nby the\ncompe\nshall b\nlegal r\naccrue\non all \nprior t\n \nGA ST\n \nThe D\nComm\nshall n\nto obt\nliable \norders\nliquid\nunliqu\nunless\n1) Req\nlaw or\nIntere\nrequir\n49-4-1\nas req\nST \u00a7 4\nIncurr\npay th\nmay b\nthe In\nFund \n31-8-1\ndays a\n\negard to a\n of property\nnsportation\nses, a judgment\n condemnee\near interest from\nte of taking to\nte of payment\nnt to final\nent at the rate of\nr annum on the\nt awarded by\nudgment as the\nof the property as\n date of taking.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 124
+  },
+  "extracted_date": "2025-11-05T02:38:29.752089",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 304,
+      "offset_end": 305,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:26.996028",
+  "summary": "egard to a of property nsportation ses, a judgment condemnee ear interest from te of taking to te of payment nt to final ent at the rate of r annum on the t awarded by udgment as the of the property as date of taking.",
+  "summary_method": "sumy",
+  "summary_char_count": 217,
+  "original_char_count": 576,
+  "compression_ratio": 0.38
+}

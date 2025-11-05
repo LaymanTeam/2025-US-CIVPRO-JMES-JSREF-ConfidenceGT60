@@ -1,0 +1,34 @@
+{
+  "snippet_id": "CO-J-COV-8459",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CO",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The judge shall ask questions concerning prospective jurors\u2019 qualifications and the parties are permitted to ask additional questions (C.R.C.P.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:38.156241",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:33.243319",
+  "summary": "The judge shall ask questions concerning prospective jurors\u2019 qualifications and the parties are permitted to ask additional questions (C.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 143,
+  "original_char_count": 143,
+  "compression_ratio": 1.0
+}

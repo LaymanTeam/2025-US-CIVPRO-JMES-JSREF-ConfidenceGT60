@@ -1,0 +1,34 @@
+{
+  "snippet_id": "KS-J-TTD-8594",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded not later than 14 days after service of the last pleading; party waives a jury trial unless its demand is properly served and filed \n(K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:38.167720",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:46.726750",
+  "summary": "A jury trial must be demanded not later than 14 days after service of the last pleading; party waives a jury trial unless its demand is properly served and filed",
+  "summary_method": "sumy",
+  "summary_char_count": 161,
+  "original_char_count": 170,
+  "compression_ratio": 0.95
+}

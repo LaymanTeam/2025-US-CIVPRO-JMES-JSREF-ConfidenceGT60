@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-CP-EOJ-612",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "WASHINGTON\n \nWA ST 6.01.010\nApplication of cha\nin Title 6 RCW to\nsuperior courts and\ndistrict courts--\nDefinitions\n \nWA ST 6.01.020 E\nof judgment--Supe\ncourt--District cou\nSmall claims\n\ntsame in the hands of\na proper person to be\nexecuted and take his\nreceipt; writ shall be\ntissued together with\nthe form for requesting\na hearing on a claim\nof exemption from\ntlevy; for good cause\nthe court may order an\nexecution to issue on\njudgments and decrees\ns forat an earlier period\n \nVA ST \u00a7 8.01-466\n \nsuing\ns for\nfit\nn\n of\nfacias\ntions,\nA judgment of a\nsuperior court is\nentered when it is\nptersdelivered to the clerk's\noffice for filing;\njudgment of a district\ncourt of this state is\nentered on the date\nof the entry of the\nntryjudgment in the docket\nriorof the court; judgment\nrt--of a small claims\ndepartment of a district\n\nbe executed\n \nVA ST \u00a7 8.01-478\n \nWhen any judgment\nof a court of this state\nrequires the payment of\nmoney or the delivery\nof real or personal\nproperty, it may be\nenforced by execution;\nwhen a judgment of a\ncourt of record requires\nthe performance of any\nother act, a certified\ncopy of the judgment\nmay be served on\n\nshould\n \nVA ST\n \n10 yearsMay r\n days o\nWA ST 6.17.020origin\n  \nWA S\n \n\n not be extended\n \u00a7 8.01-251\nenew within 90\nf expiration of\nal 10-year period\nT 6.17.020",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may",
+      "may",
+      "should"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 234
+  },
+  "extracted_date": "2025-11-05T02:38:29.553960",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 483,
+      "offset_end": 484,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 842,
+      "offset_end": 843,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1227,
+      "offset_end": 1228,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:23.505120",
+  "summary": "tsame in the hands of a proper person to be executed and take his receipt; writ shall be tissued together with the form for requesting a hearing on a claim of exemption from tlevy; for good cause the court may order an execution to issue on judgments and decrees s forat an earlier period",
+  "summary_method": "sumy",
+  "summary_char_count": 288,
+  "original_char_count": 1297,
+  "compression_ratio": 0.22
+}

@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-4764",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "That the\ninformation sought is\nrelevant and material\nto the affiant's cause\nof action or defense; 5.\n\nfees for production;\nsubpoenaed person\nmay object within 10\ndays after service or\nbefore time specified\nfor compliance\n \nAK R RCP Rule 45\n \nA witness summoned\nin an action shall attend\nthe court from day to\nday until discharged by\nthe court or, with the\ncourt's permission, by\nthe party summoning\nhim.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 69
+  },
+  "extracted_date": "2025-11-05T02:38:34.041672",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 232,
+      "offset_end": 239,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:51.696717",
+  "summary": "fees for production; subpoenaed person may object within 10 days after service or before time specified for compliance",
+  "summary_method": "sumy",
+  "summary_char_count": 118,
+  "original_char_count": 403,
+  "compression_ratio": 0.29
+}

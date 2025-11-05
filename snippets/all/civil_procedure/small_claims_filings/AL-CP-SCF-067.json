@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SCF-067",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "49:225, no\nadditional cost or fee\nshall be required when\nservice of process is\nrequired to be made\nupon the secretary of\nstate so long as the\naction remains in a\nsmall claims division\n \nLA R.S.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:29.033477",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:11.451845",
+  "summary": "49:225, no additional cost or fee shall be required when service of process is required to be made upon the secretary of state so long as the action remains in a small claims division",
+  "summary_method": "sumy",
+  "summary_char_count": 183,
+  "original_char_count": 193,
+  "compression_ratio": 0.95
+}

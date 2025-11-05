@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5228",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NE ST \u00a7 25-1235\n \n\nA district court orDisob\ncounty court judge,subpo\nfor good cause shown,to be s\nmay, upon deposit withanswe\nthe clerk of the courtwhen \nof sufficient money tomay b\npay the legal fees andcontem\nmileage and reasonableor offi\nexpenses for hotel andattend\nmeals of such a witnessis requ\nwho attends at points \nso far removed fromNE ST\nhis or her residence as \nto make it reasonablyWhen\nnecessary that suchto atte\nexpenses be incurred,to a su\norder a subpoena toin cas\nissue requiring the trialand fa\nattendance.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 88
+  },
+  "extracted_date": "2025-11-05T02:38:34.115841",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:00.191090",
+  "summary": "A district court orDisob county court judge,subpo for good cause shown,to be s may, upon deposit withanswe the clerk of the courtwhen of sufficient money tomay b pay the legal fees andcontem mileage and reasonableor offi expenses for hotel andattend meals of such a witnessis requ who attends at points so far removed fromNE ST his or her residence as to make it reasonablyWhen necessary that suchto atte expenses be incurred,to a su order a subpoena toin cas issue requiring the trialand fa attendance.",
+  "summary_method": "sumy",
+  "summary_char_count": 503,
+  "original_char_count": 525,
+  "compression_ratio": 0.96
+}

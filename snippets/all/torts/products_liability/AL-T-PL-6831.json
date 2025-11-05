@@ -1,0 +1,86 @@
+{
+  "snippet_id": "AL-T-PL-6831",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "Pointing, holding,\nbrandishing firearm\nor gas operated we\nor object similar in\nappearance; penalt\n \nVA ST \u00a7 32.1-291\nImmunity\n \nVA ST \u00a7 32.1-297\nAction for implied\nwarranty in conne\nwith transfer of bl\nor human tissue\n \nVA ST \u00a7 35.1-14.2\nDonations of food\ncharitable organiza\n \nVA ST \u00a7 46.2-342\nWhat license to\ncontain; organ don\ninformation; Unifo\nDonor Document\n \nVA ST \u00a7 46.2-915\nAll-terrain vehicle\noff-road motorcyc\npenalty\n \nWASHINGTON\n \nWA ST 7.70.160\nFrivolous claims\n \nWA ST 7.72.010\nDefinitions\n \nWA ST 7.72.020 S\n \nWA ST 7.72.030\nLiability of\nmanufacturer\n \nWA ST 7.72.040\nLiability of produc\nseller other than\nmanufacturer--\nException\n \nWA ST 7.72.050\nRelevance of indu\ncustom, technolog\n\n or\n, air\napon\ny\n.18\nction\nood\n to\ntions\nor\nrm\n.1\ns and\nles;\nA firearm or\nammunition shall not\nbe deemed defective\nin design on the basis\nthat the benefits\nof the product do\nnot outweigh the\nrisk of injury posed\ncopeby its potential to\ncause serious injury,\ndamage, or death when\ndischarged\n \nWA ST 7.72.030\n \nt\nstry\nical\n\nof food may donate\nun-served excess\nfood to any charity\norganization and shall\nand such organization\nshall be exempt from\ncivil liability for the\ndonors of food\n \nVA ST \u00a7 35.1-14.2\n \nNone\n \n\napplic\ngift la\nstate, \ngood f\nis not \nact in \ncrimin\nor adm\nprocee\n \nVA ST\n \nProduct liability claimA pers\nincludes any claimaccord\nor actions broughtchapte\nfor harm caused byapplic\nthe manufacture,gift la\nproduction, making,state, \nconstruction,good f\nfabrication, design,is not \npreparation, assembly,act in \ninstallation, testing,crimin\nwarnings, instructions,or adm\nmarketing, packagingprocee\nlabeling of the relevant \nproductWA S\n  \nWA ST 7.72.010The p\n proces\ndistrib\nadmin\nuse of\npurpo\ntransfu\ntissues\n\nable anatomical\nw of another\nor attempts in\naith to do so,\nliable for the\na civil action,\nal prosecution,\ninistrative\nding\n \u00a7 32.1-291.18\non who acts in\nance with this\nr or with the\nable anatomical\nw of another\nor attempts in\naith to do so,\nliable for the\na civil action,\nal prosecution,\ninistrative\nding\nT 68.64.170\nrocurement,\nsing, storage,\nution,\nistration, or\n blood for the\nse of injecting,\nsing or of\n, organs, bones",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 346
+  },
+  "extracted_date": "2025-11-05T02:38:36.396963",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 106,
+      "offset_end": 107,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 134,
+      "offset_end": 135,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 226,
+      "offset_end": 227,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 284,
+      "offset_end": 285,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 372,
+      "offset_end": 373,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1193,
+      "offset_end": 1194,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1849,
+      "offset_end": 1850,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:30.150498",
+  "summary": "Product liability claimA pers includes any claimaccord or actions broughtchapte for harm caused byapplic the manufacture,gift la production, making,state, construction,good f fabrication, design,is not preparation, assembly,act in installation, testing,crimin warnings, instructions,or adm marketing, packagingprocee labeling of the relevant productWA S",
+  "summary_method": "sumy",
+  "summary_char_count": 353,
+  "original_char_count": 2148,
+  "compression_ratio": 0.16
+}

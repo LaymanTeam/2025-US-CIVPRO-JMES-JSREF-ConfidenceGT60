@@ -1,0 +1,33 @@
+{
+  "snippet_id": "VI-JI-TFS-9375",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VI",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "At the close of evidence or at such earlier reasonable time that the court orders; after close of evidence if there is an issue that could not reasonably have been anticipated by an earlier time (V.I.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "could"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:39.194641",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:59.342951",
+  "summary": "At the close of evidence or at such earlier reasonable time that the court orders; after close of evidence if there is an issue that could not reasonably have been anticipated by an earlier time (V.I.",
+  "summary_method": "sumy",
+  "summary_char_count": 200,
+  "original_char_count": 200,
+  "compression_ratio": 1.0
+}

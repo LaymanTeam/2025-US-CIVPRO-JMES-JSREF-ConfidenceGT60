@@ -1,0 +1,16 @@
+{
+  "state": "MT",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/mt/juries/number_of_peremptory_challenges/MT-J-NOP-8704.json"
+    },
+    {
+      "$ref": "../../snippets/mt/juries/number_of_peremptory_challenges/MT-J-NOP-8705.json"
+    }
+  ]
+}

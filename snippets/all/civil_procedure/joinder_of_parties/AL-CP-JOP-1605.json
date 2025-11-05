@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-1605",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If he\n3has not been joined,\nthe court shall order\n\nAll persons may join in\none action as plaintiffs\nif they assert any\nright to relief jointly,\nseverally or in the\nalternative in respect\nof or arising out of\nthe same transaction,\noccurrence, or series\nof transactions or\noccurrences and if any\nquestion of law or fact\ncommon to all these\npersons will arise in\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 67
+  },
+  "extracted_date": "2025-11-05T02:38:30.507056",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:48.367802",
+  "summary": "All persons may join in one action as plaintiffs if they assert any right to relief jointly, severally or in the alternative in respect of or arising out of the same transaction, occurrence, or series of transactions or occurrences and if any question of law or fact common to all these persons will arise in the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 320,
+  "original_char_count": 371,
+  "compression_ratio": 0.86
+}

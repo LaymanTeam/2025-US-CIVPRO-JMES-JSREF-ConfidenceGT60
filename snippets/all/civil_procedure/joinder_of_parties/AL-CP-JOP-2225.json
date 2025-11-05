@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2225",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Nothing in\nthis section shall be\nconstrued to permit\nthe joinder of any\ninsurance company\non account of the\nissuance to any party\nto a cause of any\npolicy or contract of\nliability insurance,\nor on account of the\nissuance by any such\ncompany of any policy\nor contract of liability\ninsurance for the\nbenefit of or that will\ninure to the benefit of\nany party to any cause.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "will"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 69
+  },
+  "extracted_date": "2025-11-05T02:38:30.607974",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:01.065596",
+  "summary": "Nothing in this section shall be construed to permit the joinder of any insurance company on account of the issuance to any party to a cause of any policy or contract of liability insurance, or on account of the issuance by any such company of any policy or contract of liability insurance for the benefit of or that will inure to the benefit of any party to any cause.",
+  "summary_method": "sumy",
+  "summary_char_count": 369,
+  "original_char_count": 369,
+  "compression_ratio": 1.0
+}

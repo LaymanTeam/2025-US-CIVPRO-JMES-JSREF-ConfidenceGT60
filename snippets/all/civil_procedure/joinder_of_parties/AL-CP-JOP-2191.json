@@ -1,0 +1,87 @@
+{
+  "snippet_id": "AL-CP-JOP-2191",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 85,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Public duty does n\ncreate specific dut\n \nUT ST \u00a7 78B-13-2\nNotice--Opportuni\nbe heard--Joinder\n \nUT R RCP Rule 1\nCounterclaim and\nCross-Claim\n \nUT R RCP Rule 1\nParties Plaintiff an\nDefendant\n \nUT R RCP Rule 1\nJoinder of Persons\nNeeded for Just\nAdjudication\n \nUT R RCP Rule 2\nPermissive Joinde\nParties\n \nUT R RCP Rule 2\nMisjoinder and No\nJoinder of Parties\n \nUT R RCP Rule 2\nClass Actions\n \n\notof the action in his\nyabsence may (i) as a\npractical matter impair\n05or impede his ability\nty toto protect that interest\nor (ii) leave any of the\npersons already parties\n3subject to a substantial\nrisk of incurring\ndouble, multiple, or\notherwise inconsistent\n7obligations by reason\ndof his claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 119
+  },
+  "extracted_date": "2025-11-05T02:38:30.602653",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 47,
+      "offset_end": 48,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 105,
+      "offset_end": 111,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 152,
+      "offset_end": 158,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 201,
+      "offset_end": 207,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 267,
+      "offset_end": 273,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 311,
+      "offset_end": 317,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 366,
+      "offset_end": 372,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:00.352815",
+  "summary": "otof the action in his yabsence may (i) as a practical matter impair 05or impede his ability ty toto protect that interest or (ii) leave any of the persons already parties 3subject to a substantial risk of incurring double, multiple, or otherwise inconsistent 7obligations by reason dof his claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 308,
+  "original_char_count": 698,
+  "compression_ratio": 0.44
+}

@@ -1,0 +1,13 @@
+{
+  "state": "CT",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ct/adr/intervention/CT-A-I-6989.json"
+    }
+  ]
+}

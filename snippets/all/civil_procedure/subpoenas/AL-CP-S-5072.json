@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5072",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "13:3667.2\n \nNo member of the\nreligious order called\nthe Saint Ursuline\nNuns, established\nin the city of New\nOrleans, shall be\ncompelled by any writ\nor process whatever to\nappear in any court to\ngive testimony or be\nexamined as witness in\nany court whatever.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:34.091910",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:57.437584",
+  "summary": "No member of the religious order called the Saint Ursuline Nuns, established in the city of New Orleans, shall be compelled by any writ or process whatever to appear in any court to give testimony or be examined as witness in any court whatever.",
+  "summary_method": "sumy",
+  "summary_char_count": 245,
+  "original_char_count": 257,
+  "compression_ratio": 0.95
+}

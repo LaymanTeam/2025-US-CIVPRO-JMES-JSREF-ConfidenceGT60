@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-2997",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 83,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MT ST 40-7-201\n \n(a) In a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage,\na tribunal of this state\nmay exercise personal\njurisdiction over a\nnonresident individual\nor the individual's\nguardian or conservator\nif: (1) The individual\nis personally served\nwith notice within\nthis state; (2) The\nindividual submits\nto the jurisdiction of\nthis state by consent,\nby entering a general\nappearance, or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\npersonal jurisdiction;\n(3) The individual\nresided with the child\nin this state; (4) The\nindividual resided in\nthis state and provided\nprenatal expenses or\nsupport for the child;\n(5) The child resides in\nthis state as a result of\nthe acts or directives\nof the individual; (6)\nThe individual engaged\nin sexual intercourse\nin this state and the\nchild may have been\nconceived by that\n\nRegistrants.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 146
+  },
+  "extracted_date": "2025-11-05T02:38:31.379215",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.277591",
+  "summary": "(a) In a proceeding to establish or enforce a support order or to determine parentage, a tribunal of this state may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if: (1) The individual is personally served with notice within this state; (2) The individual submits to the jurisdiction of this state by consent, by entering a general appearance, or by filing a responsive document having the effect of waiving any contest to personal jurisdiction; (3) The individual resided with the child in this state; (4) The individual resided in this state and provided prenatal expenses or support for the child; (5) The child resides in this state as a result of the acts or directives of the individual; (6) The individual engaged in sexual intercourse in this state and the child may have been conceived by that",
+  "summary_method": "sumy",
+  "summary_char_count": 861,
+  "original_char_count": 892,
+  "compression_ratio": 0.97
+}

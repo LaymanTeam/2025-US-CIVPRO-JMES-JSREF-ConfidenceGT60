@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4240",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "younger tha\nyears of ag\nmalpractice\nshall have u\nor her tenth\nto bring an\nminor is ten\nage or olde\n1987, then \nhave no les\nyears from \nbring an ac\n \nVA ST \u00a7 8.\n \njuryProof of fra\n healthintentional\n health careconcealmen\nployee ofpresence of\nrovider, orobject not i\nntity, basedto have dia\nrofessionaltherapeutic\nust beeffect tolls \n within,period unti\nthree yearspatient or p\nomissionrepresentat\nd allegedactual know\ndition,fraud, conc\nfrom timeor presence\noveredobject and \nsonablyhas one yea\n discoveredof actual kn\nausedof harm to \nissionaction.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 83
+  },
+  "extracted_date": "2025-11-05T02:38:33.040409",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 155,
+      "offset_end": 156,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:41.638255",
+  "summary": "juryProof of fra healthintentional health careconcealmen ployee ofpresence of rovider, orobject not i ntity, basedto have dia rofessionaltherapeutic ust beeffect tolls within,period unti three yearspatient or p omissionrepresentat d allegedactual know dition,fraud, conc from timeor presence overedobject and sonablyhas one yea discoveredof actual kn ausedof harm to issionaction.",
+  "summary_method": "sumy",
+  "summary_char_count": 380,
+  "original_char_count": 549,
+  "compression_ratio": 0.69
+}

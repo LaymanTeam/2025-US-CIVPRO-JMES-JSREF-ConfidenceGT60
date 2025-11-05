@@ -1,0 +1,13 @@
+{
+  "state": "ME",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/me/juries/conduct_of_voir_dire/ME-J-COV-8621.json"
+    }
+  ]
+}

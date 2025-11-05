@@ -1,0 +1,41 @@
+{
+  "snippet_id": "CA-SOP-SOO-10043",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "text": "A copy of the notice must be mailed to interested parties and owners of record prior to recording a notice of lis pendens\nCal Code Civ Proc \u00a7 405.22",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:40.109741",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 140,
+      "offset_end": 141,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:21.718580",
+  "summary": "A copy of the notice must be mailed to interested parties and owners of record prior to recording a notice of lis pendens Cal Code Civ Proc \u00a7 405.22",
+  "summary_method": "sumy",
+  "summary_char_count": 148,
+  "original_char_count": 148,
+  "compression_ratio": 1.0
+}

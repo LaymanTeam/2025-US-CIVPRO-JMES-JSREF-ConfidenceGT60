@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-954",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "interest shall be\nadded by the clerk\nof the court to the\namount of damages,\nat the contract rate, if\nestablished, or at the\nrate of twelve per cent\nper annum from the\ndate of the breach or\ndemand.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:29.773757",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:31.385008",
+  "summary": "interest shall be added by the clerk of the court to the amount of damages, at the contract rate, if established, or at the rate of twelve per cent per annum from the date of the breach or demand.",
+  "summary_method": "sumy",
+  "summary_char_count": 196,
+  "original_char_count": 196,
+  "compression_ratio": 1.0
+}

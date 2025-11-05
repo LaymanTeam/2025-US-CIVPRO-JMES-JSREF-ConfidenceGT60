@@ -1,0 +1,98 @@
+{
+  "snippet_id": "AL-CP-SOL-4530",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Statute of Limitati\nin Contracts for Sa\n \nSC ST \u00a7 36\u20132a\u201350\nStatute of Limitati\n(Leases)\n \nSC ST \u00a7 36\u20133\u2013\n118 Statute of\nLimitations (Nego\nInstruments)\n \nSC ST \u00a7 36\u20134\u2013111\nStatute of Limitati\n(Bank Deposits an\nCollections)\n \nSC ST \u00a7 36\u20135\u2013115\nStatute of Limitati\n(Letters of Credit)\n \nSOUTH DAKOTA\n \nSD ST \u00a7 15-2-6\nActions on state\njudgments and sea\ninstruments\n \nSD ST \u00a7 15-2-8\nJudgment of feder\nforeign court--Me\nill person's suppor\nAbstracter's bond-\nRelief not otherwi\nprovided for\n \nSD ST \u00a7 15-2-13\nContract obligatio\nor liability--Statuto\nliability--Trespass\nPersonal property-\nInjury to noncontr\nrights--Fraud--Set\naside corporate\ninstrument\n \nSD ST \u00a7 57a\u20132\u201372\nStatute of Limitati\nin Contracts for Sa\n \nSD ST \u00a7 57a\u20132a\u20135\nStatute of Limitati\n(Leases)\n\nons\nle\n6\nons\ntiable\nons\nd\nons\n6 years\n \nled\nal or\nntally\nt--\n-\nse\nn\nry\n--\n-\nact\nting\n5\nons\nle\n06\nons\n\nSealed instruments: 20\nyears\n \n6 years\n \n\nContract for SalesAction\nprovision omits theSouth\npower of parties to \nagree to a differentAn ac\ntime period.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 166
+  },
+  "extracted_date": "2025-11-05T02:38:33.629626",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 48,
+      "offset_end": 49,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 96,
+      "offset_end": 97,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 158,
+      "offset_end": 159,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 228,
+      "offset_end": 229,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 302,
+      "offset_end": 303,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 366,
+      "offset_end": 367,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 490,
+      "offset_end": 491,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 653,
+      "offset_end": 654,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 712,
+      "offset_end": 713,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:46.777372",
+  "summary": "Contract for SalesAction provision omits theSouth power of parties to agree to a differentAn ac time period.",
+  "summary_method": "sumy",
+  "summary_char_count": 108,
+  "original_char_count": 1006,
+  "compression_ratio": 0.11
+}

@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-SOL-4522",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "OR ST \u00a7An ac\n72A.5060or pre\n penalt\nNegotiabledamag\nInstruments:to pay\n3)Unaccepted drafts:premi\nan action to enforce the \nobligation of a party\nto an unaccepted draft\nto pay the draft must\nbe commenced within\n6 years after dishonor\nof the draft or 10 years\nafter the date of the\ndraft, whichever period\nexpires first;\n \n4)Certified checks,\nteller's checks, cashier's\nchecks, traveler's\nchecks: within 6\nyears of demand for\npayment;\n \n7)Conversion, Breach\nof Warranty, and other\nArticle 3 actions: 6\nyears OR ST \u00a7 73.0118\n \n\n on a judgment:\nrs\ntion for overtime\nmium pay or for\nies or liquidated\nes for failure\n overtime or\num pay: 2 years",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 106
+  },
+  "extracted_date": "2025-11-05T02:38:33.626714",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7An', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 9,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 512,
+      "offset_end": 513,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:46.606788",
+  "summary": "7)Conversion, Breach of Warranty, and other Article 3 actions: 6 years OR ST \u00a7 73.0118",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 639,
+  "compression_ratio": 0.13
+}

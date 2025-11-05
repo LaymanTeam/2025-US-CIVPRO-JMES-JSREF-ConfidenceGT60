@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-JOP-2172",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 82,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "questi\nfact co\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\nmatter\nthe fin\n(a) the\nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nthe de\nor und\nof con\nthe lit\nthe cla\nparticu\nthe dif\nbe enc\nmanag\naction\n \nTN R \n \nMisjoinder of parties(a) Pre\nis not ground forClass \ndismissal of an action.more \nParties may be droppedclass m\nor added, or suits filedsued a\nseparately may beparties\nconsolidated, or actionsall onl\nwhich have beenis so n\nimproperly joined mayjoinde\nbe severed and eachis imp\nground of recoverythere a\nimproperly joinedlaw, o\nmay be docketed as ato the \nseparate suit betweenclaims\n\non of law or\nmmon to the\ners of the class\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 150
+  },
+  "extracted_date": "2025-11-05T02:38:30.599454",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:00.044489",
+  "summary": "Misjoinder of parties(a) Pre is not ground forClass dismissal of an action.more Parties may be droppedclass m or added, or suits filedsued a separately may beparties consolidated, or actionsall onl which have beenis so n improperly joined mayjoinde be severed and eachis imp ground of recoverythere a improperly joinedlaw, o may be docketed as ato the separate suit betweenclaims",
+  "summary_method": "sumy",
+  "summary_char_count": 379,
+  "original_char_count": 823,
+  "compression_ratio": 0.46
+}

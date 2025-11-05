@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-DAI-266",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "16\n \nCO ST RCP Rule 30\n \n32\ns In\n33\nLeave of a judicial\nauthority must be\nobtained only if the\nons.party seeks to take a\ndeposition prior to the\nexpiration of 20 days\nafter the return day\n \nfCT R SUPER CT CIV\n\u00a7 13-27\n \ne\nns.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:29.297814",
+  "citations": [
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 15,
+      "offset_end": 22,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 209,
+      "offset_end": 210,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:15.157646",
+  "summary": "32 s In 33 Leave of a judicial authority must be obtained only if the ons.party seeks to take a deposition prior to the expiration of 20 days after the return day",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 224,
+  "compression_ratio": 0.72
+}

@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-JOP-1998",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(b) Joinder\nof parties not united\nin interest.--The court\n1,may determine any\nclaim before it when\nndit can do so without\nprejudice to the rights\nof any party or to\n1,the rights of others\nonsnot before the court;\nbut when a complete\ndetermination of such\nclaim cannot be made\nwithout the presence of\nother parties, the court\nshall order such other\nparties summoned to\nappear in the action.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "can",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:30.573383",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:56.273302",
+  "summary": "(b) Joinder of parties not united in interest.--The court 1,may determine any claim before it when ndit can do so without prejudice to the rights of any party or to 1,the rights of others onsnot before the court; but when a complete determination of such claim cannot be made without the presence of other parties, the court shall order such other parties summoned to appear in the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 389,
+  "original_char_count": 389,
+  "compression_ratio": 1.0
+}

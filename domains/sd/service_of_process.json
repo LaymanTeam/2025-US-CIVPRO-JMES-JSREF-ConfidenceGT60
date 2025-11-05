@@ -1,0 +1,15 @@
+{
+  "state": "SD",
+  "domain": "Service of Process",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/sd/service_of_process/bonds__expungement.json"
+    },
+    {
+      "$ref": "../../subdomains/sd/service_of_process/service_on_owners.json"
+    }
+  ]
+}

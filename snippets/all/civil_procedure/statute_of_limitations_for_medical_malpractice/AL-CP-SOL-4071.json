@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-CP-SOL-4071",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "MINNESOTA\n \nMN ST \u00a7 145\nCertification o\nreview; affida\n \nMN ST \u00a7 541\nHealth care pr\nactions\n \nMN ST \u00a7 541\nAbsence from\n \nMN ST \u00a7 541\nPeriods of dis\ncounted\n \n\nbelieves mee\nwitness requi\nAffidavit of m\nmust certify \nexpert has re\nnotice and re\nmedical reco\nmust contain\nstatements re\nstandard of c\nof standard, w\nshould have \ndifferently, a\nbreach cause\nat issue.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "should"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 66
+  },
+  "extracted_date": "2025-11-05T02:38:33.009190",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 18,
+      "offset_end": 19,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 63,
+      "offset_end": 64,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 100,
+      "offset_end": 101,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 127,
+      "offset_end": 128,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:37.345169",
+  "summary": "believes mee witness requi Affidavit of m must certify expert has re notice and re medical reco must contain statements re standard of c of standard, w should have differently, a breach cause at issue.",
+  "summary_method": "sumy",
+  "summary_char_count": 201,
+  "original_char_count": 362,
+  "compression_ratio": 0.56
+}

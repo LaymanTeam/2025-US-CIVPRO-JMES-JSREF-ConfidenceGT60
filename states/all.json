@@ -1,0 +1,25 @@
+{
+  "state": "ALL",
+  "state_code": "ALL",
+  "domain_count": 5,
+  "subdomain_count": 22,
+  "total_snippets": 3441,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/all/civil_procedure.json"
+    },
+    {
+      "$ref": "../domains/all/debtor_and_creditor_relations.json"
+    },
+    {
+      "$ref": "../domains/all/gaming.json"
+    },
+    {
+      "$ref": "../domains/all/remedies.json"
+    },
+    {
+      "$ref": "../domains/all/torts.json"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "state": "SD",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 4,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/sd/juries/jury_size_and_verdict_requirements/SD-J-JS&-8865.json"
+    },
+    {
+      "$ref": "../../snippets/sd/juries/jury_size_and_verdict_requirements/SD-J-JS&-8866.json"
+    },
+    {
+      "$ref": "../../snippets/sd/juries/jury_size_and_verdict_requirements/SD-J-JS&-8867.json"
+    },
+    {
+      "$ref": "../../snippets/sd/juries/jury_size_and_verdict_requirements/SD-J-JS&-8869.json"
+    }
+  ]
+}

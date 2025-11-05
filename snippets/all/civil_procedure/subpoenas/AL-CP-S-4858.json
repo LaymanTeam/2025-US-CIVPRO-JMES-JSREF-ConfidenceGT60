@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4858",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "On timely\nmotion, the Court shall\nquash or modify the\nsubpoena if it: (i) fails\nto allow reasonable\ntime for compliance,\n(ii) requires disclosure\nof privileged or other\nprotected matter and\nno exception or waiver\napplies, or (iii) subjects\na person to undue\nburden.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:34.059910",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.169530",
+  "summary": "On timely motion, the Court shall quash or modify the subpoena if it: (i) fails to allow reasonable time for compliance, (ii) requires disclosure of privileged or other protected matter and no exception or waiver applies, or (iii) subjects a person to undue burden.",
+  "summary_method": "sumy",
+  "summary_char_count": 265,
+  "original_char_count": 265,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4074",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "912d\nxpertAction again\nbe servedcare provide\nntmalpractice,\ns andmistake, or \nactioncure, based \nractice,or tort, must\ne, orwithin four \ne, based ondate cause o\nrt, againstaccrues.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:33.009726",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.418842",
+  "summary": "912d xpertAction again be servedcare provide ntmalpractice, s andmistake, or actioncure, based ractice,or tort, must e, orwithin four e, based ondate cause o rt, againstaccrues.",
+  "summary_method": "sumy",
+  "summary_char_count": 177,
+  "original_char_count": 180,
+  "compression_ratio": 0.98
+}

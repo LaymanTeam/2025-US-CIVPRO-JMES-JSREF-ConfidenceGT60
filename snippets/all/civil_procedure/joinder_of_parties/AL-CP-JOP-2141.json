@@ -1,0 +1,116 @@
+{
+  "snippet_id": "AL-CP-JOP-2141",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 78,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "or joinder of ident\nowner or operator\n \nSC ST \u00a7 44-54-90\nJoinder of claims a\npersons; recovery\nagainst person join\n \nSC ST \u00a7 63-15-33\nNotice; obligation\njoin party and righ\nintervene\n \nSC R RCP Rule 13\nCounterclaim And\nCross-Claim\n \nSC R RCP Rule 17\nParties Plaintiff A\nDefendant: Capaci\n \nSC R RCP Rule 19\nJoinder Of Person\nNeeded For Just\nAdjudication\n \nSC R RCP Rule 20\nPermissive Joinde\nParties\n \nSC R RCP Rule 21\nMisjoinder And N\nJoinder Of Parties\n \nSC R RCP Rule 23\nClass Actions\n \nSOUTH DAKOTA\n \nSD ST \u00a7 12-22-11\nJoinder of parties \ncommencement of\ncontest--Denomin\nof plaintiffs and\ndefendants\n \nSD ST \u00a7 15-6-13(\nJoinder of addition\nparties\n \nSD ST \u00a7 15-6-17(\nReal party in inter\n \n\nifiedabsence may (i) as a\npractical matter impair\nor impede his ability\nto protect that interest\nndor (ii) leave any of the\npersons already parties\nedsubject to a substantial\nrisk of incurring\n8double, multiple, or\n tootherwise inconsistent\nt toobligations by reason\nof his claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 164
+  },
+  "extracted_date": "2025-11-05T02:38:30.593757",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 46,
+      "offset_end": 47,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 123,
+      "offset_end": 124,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 13",
+      "type": "court_rule",
+      "offset_start": 194,
+      "offset_end": 201,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 17",
+      "type": "court_rule",
+      "offset_start": 242,
+      "offset_end": 249,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 299,
+      "offset_end": 306,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 365,
+      "offset_end": 372,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 21",
+      "type": "court_rule",
+      "offset_start": 410,
+      "offset_end": 417,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 465,
+      "offset_end": 472,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 510,
+      "offset_end": 511,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 611,
+      "offset_end": 612,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 658,
+      "offset_end": 659,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:59.521067",
+  "summary": "ifiedabsence may (i) as a practical matter impair or impede his ability to protect that interest ndor (ii) leave any of the persons already parties edsubject to a substantial risk of incurring 8double, multiple, or tootherwise inconsistent t toobligations by reason of his claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 290,
+  "original_char_count": 983,
+  "compression_ratio": 0.3
+}

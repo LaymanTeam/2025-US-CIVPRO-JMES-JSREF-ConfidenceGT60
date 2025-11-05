@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3646",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 163,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The effect of\nany determination of a\nchild's custody shall not\nbe binding personally\nagainst any parent or\nguardian unless the\nparent or guardian\nhas been made\npersonally subject to\nthe jurisdiction of the\ncourt in the action\nas provided under\nthis chapter or has\nbeen notified under s.\n822.08 as provided in\ns. 822.06.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:31.505311",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:32.413827",
+  "summary": "The effect of any determination of a child's custody shall not be binding personally against any parent or guardian unless the parent or guardian has been made personally subject to the jurisdiction of the court in the action as provided under this chapter or has been notified under s. 822.08 as provided in s. 822.06.",
+  "summary_method": "sumy",
+  "summary_char_count": 319,
+  "original_char_count": 319,
+  "compression_ratio": 1.0
+}

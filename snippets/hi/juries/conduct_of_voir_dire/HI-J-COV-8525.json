@@ -1,0 +1,43 @@
+{
+  "snippet_id": "HI-J-COV-8525",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "HI",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "Each party have the right, under the direction of the court, to examine a proposed juror (HRS \u00a7 635-27)\nThe court, or parties, or their attorneys may conduct the examination of each prospective juror and permit the parties or their attorneys to supplement the examination (Haw.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:38.161860",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 94,
+      "offset_end": 95,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:41.087345",
+  "summary": "Each party have the right, under the direction of the court, to examine a proposed juror (HRS \u00a7 635-27) The court, or parties, or their attorneys may conduct the examination of each prospective juror and permit the parties or their attorneys to supplement the examination (Haw.",
+  "summary_method": "sumy",
+  "summary_char_count": 277,
+  "original_char_count": 277,
+  "compression_ratio": 1.0
+}

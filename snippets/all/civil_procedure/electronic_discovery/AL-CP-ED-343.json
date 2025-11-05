@@ -1,0 +1,74 @@
+{
+  "snippet_id": "AL-CP-ED-343",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "order\n \nCA ST CIVIL RU\nRule 3.724 Duty to\nmeet and confer\n \nCOLORADO\n \nCO ST \u00a7 13-21-11\nStay of proceeding\npending motion to\ndismiss\n \nCO ST RCP Rule \nCase Management\nTrial Management\n \nCO ST RCP Rule \nGeneral Provision\nGoverning Discov\nDuty of Disclosure\n \nCONNECTICUT\n \nCT R SUPER\nCT CIV \u00a7 13-3 --\nMaterials Prepared\n\nLES\nNone\n \n06\ns\n16\n and\n26\ns\nery;\nWhen referring\nto documents or\nelectronically stored\ninformation, to\n\u201cidentify\u201d means: to\n\nNone\n \nA party may obtain,\nwithout the showing\nrequired under this\nsection, discovery of\nany recording, by film,\n\nNoneDurin\n discov\nmotio\nunless\nordere\nany pa\ncase, i\nplainti\ndefend\nproper\nthe co\npreser\ndata c\ninclud\nlimite\nrecord\nelectro\ndata, a\nobject\ncustod\nof suc\nthat ar\nthe all\ncompl\nreques\nof tho\nthings\npursua\n \nCO ST\n \nPropo\nmanag\naddres\ncontin\nand re\nelectro\ninform\n \nCO ST\n \nNoneIf info\n been e\nstored\nfor pro\nnot sp\n\ng a stay of\nery (pending a\nn to dismiss),\n otherwise\nd by the court,\nrty in the\nncluding any\nff and any\nant that has been\nly served with\nmplaint, shall\nve all documents,\nompilations\ning but not\nd to electronically\ned data and\nnically stored\nnd tangible\ns that are in the\ny or control\nh party and\ne relevant to\negations in the\naint as though a\nt for production\nse documents and\n had been served\nnt to court rule\n \u00a7 13-21-1106\nsed case\nement order shall\ns production,\nued preservation,\nstoration of\nnically stored\nation\n RCP Rule 16\nrmation has\nlectronically\n, and if a request\nduction does\necify a form",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 266
+  },
+  "extracted_date": "2025-11-05T02:38:29.383732",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 23,
+      "offset_end": 29,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 77,
+      "offset_end": 78,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 290,
+      "offset_end": 291,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1286,
+      "offset_end": 1287,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 1397,
+      "offset_end": 1404,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:16.996752",
+  "summary": "g a stay of ery (pending a n to dismiss), otherwise d by the court, rty in the ncluding any ff and any ant that has been ly served with mplaint, shall ve all documents, ompilations ing but not d to electronically ed data and nically stored nd tangible s that are in the y or control h party and e relevant to egations in the aint as though a t for production se documents and had been served nt to court rule \u00a7 13-21-1106 sed case ement order shall s production, ued preservation, storation of nically stored ation RCP Rule 16 rmation has lectronically , and if a request duction does ecify a form",
+  "summary_method": "sumy",
+  "summary_char_count": 597,
+  "original_char_count": 1475,
+  "compression_ratio": 0.4
+}

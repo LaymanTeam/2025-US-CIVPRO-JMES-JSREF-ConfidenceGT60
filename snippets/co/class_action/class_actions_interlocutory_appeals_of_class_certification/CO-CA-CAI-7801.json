@@ -1,0 +1,33 @@
+{
+  "snippet_id": "CO-CA-CAI-7801",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "CO",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Interlocutory Appeals of Class Certification",
+  "text": "A court of appeals may permit an interlocutory appeal of a district court's order that grants or denies class action certification under court rule so long as application is made to the court of appeals within 14 days after entry of the district court's order (C.R.S.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:37.552266",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:33.047255",
+  "summary": "A court of appeals may permit an interlocutory appeal of a district court's order that grants or denies class action certification under court rule so long as application is made to the court of appeals within 14 days after entry of the district court's order (C.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 267,
+  "original_char_count": 267,
+  "compression_ratio": 1.0
+}

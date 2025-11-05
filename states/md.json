@@ -1,0 +1,37 @@
+{
+  "state": "MD",
+  "state_code": "MD",
+  "domain_count": 9,
+  "subdomain_count": 14,
+  "total_snippets": 20,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/md/adr.json"
+    },
+    {
+      "$ref": "../domains/md/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/md/class_action.json"
+    },
+    {
+      "$ref": "../domains/md/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/md/juries.json"
+    },
+    {
+      "$ref": "../domains/md/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/md/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/md/notice.json"
+    },
+    {
+      "$ref": "../domains/md/venue.json"
+    }
+  ]
+}

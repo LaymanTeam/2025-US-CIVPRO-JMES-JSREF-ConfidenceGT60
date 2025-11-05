@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MT-JI-TFS-9223",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MT",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "At the close of the evidence or earlier at direction of the court (Title 25, Ch.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:39.179444",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:47.423148",
+  "summary": "At the close of the evidence or earlier at direction of the court (Title 25, Ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 80,
+  "original_char_count": 80,
+  "compression_ratio": 1.0
+}

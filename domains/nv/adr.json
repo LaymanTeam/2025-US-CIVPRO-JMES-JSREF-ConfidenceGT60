@@ -1,0 +1,12 @@
+{
+  "state": "NV",
+  "domain": "ADR",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nv/adr/party_submission_of_exceptions_objections.json"
+    }
+  ]
+}

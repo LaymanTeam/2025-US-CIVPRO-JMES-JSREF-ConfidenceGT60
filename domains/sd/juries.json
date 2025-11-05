@@ -1,0 +1,18 @@
+{
+  "state": "SD",
+  "domain": "Juries",
+  "subdomain_count": 3,
+  "total_snippets": 7,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/sd/juries/conduct_of_voir_dire.json"
+    },
+    {
+      "$ref": "../../subdomains/sd/juries/jury_size_and_verdict_requirements.json"
+    },
+    {
+      "$ref": "../../subdomains/sd/juries/time_to_demand_a_jury_trial_or_consent_to_waive_the_right_to_a_jury_trial.json"
+    }
+  ]
+}

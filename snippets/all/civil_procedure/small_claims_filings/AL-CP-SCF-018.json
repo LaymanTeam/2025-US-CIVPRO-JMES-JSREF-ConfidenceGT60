@@ -1,0 +1,131 @@
+{
+  "snippet_id": "AL-CP-SCF-018",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "116.750 Notice of\nappeal\n \nCA CIV PRO \u00a7\n116.760 Filing fee\ndistribution\n \nCA ST APPELLA\nRule 8.954 Filing \nappeal\n \nCOLORADO\n \nCO ST \u00a7 13-6-411\nLimitation on num\nof claims filed\n \n\nstate within the last 12\nmonths\n \nCA CIV PRO \u00a7\ns;116.230\n \nThe clerk shall collect a\nTEfee of $20 for the filing\ntheof a motion to vacate\n \nCA CIV PRO \u00a7\n116.745\n \nThe appealing party\nshall pay a fee of $75\nfor filing a notice of\nappeal; party who does\nnot appeal shall not\nbe charged any fee for\nfiling any document\nrelating to the appeal\n \nCA CIV PRO \u00a7\n116.760\n \nDepending on amount\nof money judgment\nsought, fees for filing\nberrange from $26 to $55\n \nCO ST \u00a7 13-32-101\n\na right of appeal; the\nform or accompanying\ninstructions shall\ninclude information\nthat the plaintiff (1)\nmay not be represented\nby an attorney, (2) has\nno right of appeal, and\n(3) may ask the court\nto waive fees for filing\nand serving the claim\non the ground that the\nplaintiff is unable to\npay them, using the\nforms approved by the\nJudicial Council for\nthat purpose\n \nCA CIV PRO \u00a7\n116.320\n \nA small claims action\nis commenced by\nfiling with the court a\nshort statement of the\nplaintiff's claim setting\nforth the facts giving\n\nsmall claims court, the30 day\ndefendant may file ahas de\nmotion to vacate thenotice\njudgment with the clerkjudgm\nof the small claimsnotice\ncourt; motion shallafter t\nbe accompanied by ais inef\nsupporting declaration,purpo\nand shall be fileda notic\nwithin 180 daysextend\nafter the defendantof a re\ndiscovers or shoulda mist\nhave discovered thatof any\njudgment was enteredprocee\nagainst the defendantreques\n new p\nCA CIV PRO \u00a7notice\n116.740begin \n or ma\nentry \njudgm\n \nCA C\n116.75\n \nTo app\njudgm\nclaims\nappell\na notic\nin the \ncourt;\nappell\nmust s\nnotice\nstates \nthe ap\nfrom a\njudgm\ncase o\ndefend\ndenial\nvacate\n \nCA ST\nRule 8\n \nNo plaintiff may fileNo mo\nmore than two claimstrial sh\nper month, eighteenthe sm\nclaims per year, inwheth\nthe small claims courtappea\nof any county; eachproced\n\ns after the clerk\nlivered or mailed\n of entry of the\nent to the parties;\n of appeal filed\nhe 30-day period\nfective for any\nse; time for filing\ne of appeal is not\ned by the filing\nquest to correct\nake or by virtue\n subsequent\ndings on that\nt, except that a\neriod for filing\n of appeal shall\non the delivery\niling of notice of\nof any modified\nent\nIV PRO \u00a7\n0\neal from a\nent in a small\n case, an\nant must file\ne of appeal\nsmall claims\n appellant or the\nant's attorney\nign the notice;\n is sufficient if it\nin substance that\npellant appeals\n specified\nent or, in the\nf a defaulting\nant, from the\n of a motion to\n the judgment\n APPELLATE\n.954\ntion for new\nall be filed in\nall claims court,\ner or not an\nl is taken; appeal\nures shall be as",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "shall",
+      "must",
+      "may",
+      "shall",
+      "must",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 491
+  },
+  "extracted_date": "2025-11-05T02:38:29.016504",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 38,
+      "offset_end": 39,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 8",
+      "type": "court_rule",
+      "offset_start": 88,
+      "offset_end": 94,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 133,
+      "offset_end": 134,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 226,
+      "offset_end": 227,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 332,
+      "offset_end": 333,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 533,
+      "offset_end": 534,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 640,
+      "offset_end": 641,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1034,
+      "offset_end": 1035,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7notice', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1604,
+      "offset_end": 1611,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 8",
+      "type": "court_rule",
+      "offset_start": 1797,
+      "offset_end": 1803,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2320,
+      "offset_end": 2321,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:41:06.767692",
+  "summary": "small claims court, the30 day defendant may file ahas de motion to vacate thenotice judgment with the clerkjudgm of the small claimsnotice court; motion shallafter t be accompanied by ais inef supporting declaration,purpo and shall be fileda notic within 180 daysextend after the defendantof a re discovers or shoulda mist have discovered thatof any judgment was enteredprocee against the defendantreques new p CA CIV PRO \u00a7notice 116.740begin or ma entry judgm",
+  "summary_method": "sumy",
+  "summary_char_count": 460,
+  "original_char_count": 2699,
+  "compression_ratio": 0.17
+}

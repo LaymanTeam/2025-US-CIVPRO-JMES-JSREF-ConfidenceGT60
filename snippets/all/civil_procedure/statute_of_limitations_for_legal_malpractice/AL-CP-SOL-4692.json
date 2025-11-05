@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-SOL-4692",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "Action base\nerror or omi\nproviding li\ncertified pro\nservices mu\ncommenced\ntwo (2) year\nerror or omi\nexcept that i\ncan demons\nact, error or\nwas not reas\ndiscoverable\ntwo (2) year\nclaimant did\ndiscover the\nerror or omi\nwithin the tw\nyear limitati\ndespite exer\ndiligence, th\naction may b\nnot more tha\n\nligation \nxpress\nust be\nin 6 years\nf action\n43\njury to\n rights\not based\n must be\n within\n cause\nrues,\n a different\nriod is\n53\nd on act,None\nssion in \ncensed or\nfessional\nst be\n within\ns of act,\nssion,\nf claimant\ntrate that\n omission\nonably\n within\ns or the\n not\n act,\nssion\no (2)\non period\ncising due\nen the\ne brought\nn two (2)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "can",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 121
+  },
+  "extracted_date": "2025-11-05T02:38:33.870884",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:50.653728",
+  "summary": "ligation xpress ust be in 6 years f action 43 jury to rights ot based must be within cause rues, a different riod is 53 d on act,None ssion in censed or fessional st be within s of act, ssion, f claimant trate that omission onably within s or the not act, ssion o (2) on period cising due en the e brought n two (2)",
+  "summary_method": "sumy",
+  "summary_char_count": 315,
+  "original_char_count": 626,
+  "compression_ratio": 0.5
+}

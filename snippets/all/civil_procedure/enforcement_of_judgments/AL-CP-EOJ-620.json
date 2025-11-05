@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-EOJ-620",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "If the judgment or\njudgment and lien\ndocket fails to give the\nplace of residence of\nthe judgment debtor or\nthe judgment debtor's\nspouse or former\nspouse, the validity\nof the judgment is\nnot affected, but the\njudgment creditor may\nat any time file with the\nclerk of circuit court\nan affidavit stating,\non knowledge or\ninformation and belief,\nthe information.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:29.556602",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:23.666267",
+  "summary": "If the judgment or judgment and lien docket fails to give the place of residence of the judgment debtor or the judgment debtor's spouse or former spouse, the validity of the judgment is not affected, but the judgment creditor may at any time file with the clerk of circuit court an affidavit stating, on knowledge or information and belief, the information.",
+  "summary_method": "sumy",
+  "summary_char_count": 357,
+  "original_char_count": 357,
+  "compression_ratio": 1.0
+}

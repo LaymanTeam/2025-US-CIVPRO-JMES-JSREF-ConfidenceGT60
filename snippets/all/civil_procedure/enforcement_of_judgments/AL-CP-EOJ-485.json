@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-EOJ-485",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "CONNECTICUT\n \nCT ST \u00a7 52-350a\nDefinitions\n \nCT ST \u00a7 52-350b\nApplicability\n \nCT ST \u00a7 52-350c \nof court.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:29.505421",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 20,
+      "offset_end": 21,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 50,
+      "offset_end": 51,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 82,
+      "offset_end": 83,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:20.049088",
+  "summary": "CT ST \u00a7 52-350a Definitions",
+  "summary_method": "sumy",
+  "summary_char_count": 27,
+  "original_char_count": 102,
+  "compression_ratio": 0.26
+}

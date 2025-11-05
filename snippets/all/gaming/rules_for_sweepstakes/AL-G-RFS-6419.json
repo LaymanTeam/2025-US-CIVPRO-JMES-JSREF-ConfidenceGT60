@@ -1,0 +1,113 @@
+{
+  "snippet_id": "AL-G-RFS-6419",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "HAWAII\n \nHI ST \u00a7 481B-1.6\nOffers of gifts or\nprizes; unlawful\n \nHI ST \u00a7 481B-4\nRemedies\n \nHI ST \u00a7 481P-1\nDefinitions\n \nHI ST \u00a7 481P-2\nViolations\n \nHI ST \u00a7 481P-6\nUnfair or\ndeceptive act or\npractice\n \n\nIt shall be anIt i\nunlawful practiceor d\nfor any person inor p\nany sweepstakes:a te\n(1) to promoteto o\na contest orcon\nsweepstakes inSta\nwhich some or allpro\nof the prizes maywh\nnot be awarded,or p\nor to fail to awardnec\nall prizes orobt\nawards offered, \nunless the personHI \ndiscloses in \nwriting and inHI \na conspicuous \nmanner prior toTel\nthe acceptance:fra\n(A) that somegen\nor all of the \nprizes may notHI \nbe awarded; and \n(B) the date or\n\nitem described\nby other terms o\nsimilar meaning\nis being offered\ngiven, awarded,\nor otherwise\ndistributed\nunless: (i) the\nitem includes al\ntransportation,\nmeals, and\nlodging; (ii) the\nrepresentation\nspecifically\ndescribes any\ntransportation,\nmeals, or lodgin\nwhich is not\nincluded; or (iii)\nthe representatio\ndiscloses that\na deposit is\nrequired to secu\na reservation, if\nthat is the case\n \nGA ST \u00a7\n10-1-393\n \ns an unfairAny person who\neceptive actviolates this\nractice forchapter shall be\nlemarketerdeemed to have\nffer toengaged in an\nsumers in theunfair method\nte any prizeof competition\nmotion, inand unfair or\nich a purchasedeceptive act\nayment isor practice in\nessary tothe conduct of\nain the prizeany trade or\ncommerce withi\nST \u00a7 481P-1the meaning of\nsection 480-2\nST \u00a7 481P-2 \nHI ST \u00a7 481B-4\nemarketing \nud prevention,\nerally\nST \u00a7 481P-1\n\nemployees, or\nfagents of the\n,business entity\n,who had actual\nknowledge of the\nacts constituting\nthe violation and\nwho directly\nlauthorized,\nsupervised,\nordered, or did\nany of the acts\nconstituting in\nwhole or in part\nthe violation; (d)\nthe administrator\ngshall have the\nauthority to\ncompromise or\nnsettle claims for\npenalty brought\nunder this Code\nresection\n \nGA ST \u00a7\n10-1-405\n \nNoneN\n  \nn\n\none",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 312
+  },
+  "extracted_date": "2025-11-05T02:38:35.959036",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 70,
+      "offset_end": 71,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 96,
+      "offset_end": 97,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 125,
+      "offset_end": 126,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 153,
+      "offset_end": 154,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1043,
+      "offset_end": 1044,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1380,
+      "offset_end": 1381,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1420,
+      "offset_end": 1421,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1436,
+      "offset_end": 1437,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1482,
+      "offset_end": 1483,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1859,
+      "offset_end": 1860,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:41:22.073882",
+  "summary": "s an unfairAny person who eceptive actviolates this ractice forchapter shall be lemarketerdeemed to have ffer toengaged in an sumers in theunfair method te any prizeof competition motion, inand unfair or ich a purchasedeceptive act ayment isor practice in essary tothe conduct of ain the prizeany trade or commerce withi ST \u00a7 481P-1the meaning of section 480-2",
+  "summary_method": "sumy",
+  "summary_char_count": 360,
+  "original_char_count": 1887,
+  "compression_ratio": 0.19
+}

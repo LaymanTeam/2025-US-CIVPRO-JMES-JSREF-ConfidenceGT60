@@ -1,0 +1,71 @@
+{
+  "snippet_id": "AL-CP-PJ-2488",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Appearance and li\nimmunity\n \nCO ST \u00a7 14-13-20\nInitial child-custod\njurisdiction\n \nCO ST \u00a7 15-1.5-1\nForm and effect of\nreceipt and accept\nby custodial truste\njurisdiction\n \nCO ST \u00a7 15-5-207\nEffect of failure to\nregister\n \nCO ST \u00a7 39-22-60\nReturns\n \nCO ST \u00a7 44-3-104\nWine shipments--\npermits\n \n\nmitedof a matrimonial\ndomicile within this\nstate with respect to\n1all issues relating\nyto obligations for\nsupport to children and\nspouse in any action for\n04dissolution of marriage,\nlegal separation,\nancedeclaration of invalidity\ne--of marriage, or support\nof children if one\nof the parties of the\nmarriage continues\nwithout interruption to\nbe domiciled within the\nstate; (f) The engaging\n1of sexual intercourse in\nthis state as to an action\nbrought under article 4\nor article 6 of title 19,\nC.R.S., with respect to\na child who may have\nbeen conceived by that\nact of intercourse, as\nset forth in verified\npetition; or (g) The\nentering into of an\nagreement pursuant to\npart 2 or 5 of article 22\nof this title.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 168
+  },
+  "extracted_date": "2025-11-05T02:38:31.283662",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 35,
+      "offset_end": 36,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 88,
+      "offset_end": 89,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 178,
+      "offset_end": 179,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 227,
+      "offset_end": 228,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 254,
+      "offset_end": 255,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:06.306622",
+  "summary": "mitedof a matrimonial domicile within this state with respect to 1all issues relating yto obligations for support to children and spouse in any action for 04dissolution of marriage, legal separation, ancedeclaration of invalidity e--of marriage, or support of children if one of the parties of the marriage continues without interruption to be domiciled within the state; (f) The engaging 1of sexual intercourse in this state as to an action brought under article 4 or article 6 of title 19, C.R.S., with respect to a child who may have been conceived by that act of intercourse, as set forth in verified petition; or (g) The entering into of an agreement pursuant to part 2 or 5 of article 22 of this title.",
+  "summary_method": "sumy",
+  "summary_char_count": 708,
+  "original_char_count": 1001,
+  "compression_ratio": 0.71
+}

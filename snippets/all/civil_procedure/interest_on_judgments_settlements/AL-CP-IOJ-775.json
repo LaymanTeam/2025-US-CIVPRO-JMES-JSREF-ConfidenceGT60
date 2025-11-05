@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-775",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "If\nthe plaintiff fails to\nmake the payment as\naforesaid, the defendant\nshall be entitled to\nrecover judgment as\nprovided in section\n101-27.",
+  "confidence_scores": {
+    "actionable": 0.97,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:29.753685",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:27.258054",
+  "summary": "If the plaintiff fails to make the payment as aforesaid, the defendant shall be entitled to recover judgment as provided in section 101-27.",
+  "summary_method": "sumy",
+  "summary_char_count": 139,
+  "original_char_count": 139,
+  "compression_ratio": 1.0
+}

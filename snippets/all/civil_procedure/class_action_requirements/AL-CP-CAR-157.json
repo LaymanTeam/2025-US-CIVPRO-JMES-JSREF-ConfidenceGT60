@@ -1,0 +1,90 @@
+{
+  "snippet_id": "AL-CP-CAR-157",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "AK R RCP 23\n \nThe prerequisites for\na member or members\n19to sue or be sued on\nfbehalf of the class\nare: the class is so\nnumerous that joinder\n23of all members is\nimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nAZ ST RCP Rule 23\n \n\nmaintainable if the\nprosecution of separate\nactions would create\na risk of inconsistent\nadjudications or\nadjudications that\nwould be dispositive\nof the interests of other\nmembers not parties\nto the adjudications;\nthe party opposing\nthe class has acted\nor refuses to act on\ngrounds generally\napplicable to the class;\nor the court finds that\nthe questions of law\nor fact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members\n \nAK R RCP Rule 23\n \nClass actions are\nmaintainable if the\nprosecution of separate\nactions would create\na risk of inconsistent\nadjudications or\nadjudications that\nwould be dispositive\nof the interests of other\nmembers not parties\nto the adjudications;\nthe party opposing\nthe class has acted\nor refuses to act on\ngrounds generally\napplicable to the class;\nor the court finds that\nthe questions of law\nor fact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members\n \n\nmaintained undernot be\nsubdivision, thecompr\ncourt shall direct tothe ap\nthe members of thecourt,\nclass the best noticepropo\npracticable undercompr\nthe circumstances,given \nincluding individualof the\nnotice to all membersmanne\nwho can be identifieddirects\nthrough reasonable \neffort; notice shallAK R\nadvise each member \nthat the court will\nexclude the member\nfrom the class if the\nmember so requests\nby a specified date;\nthe judgment will\ninclude all members\nwho do not request\nexclusion; and any\nmember who does not\nrequest exclusion may\nenter an appearance\nthrough his counsel\n \nAK R RCP Rule 23\n \nIn any class actionA clas\nmaintained undernot be\nsubdivision, thecompr\ncourt shall direct tothe ap\nthe members of thecourt,\nclass the best noticepropo\npracticable undercompr\nthe circumstances,given \nincluding individualof the\nnotice to all membersmanne\nwho can be identifieddirects\nthrough reasonable \neffort; notice shallAZ ST\nadvise each member \nthat the court will\nexclude the member\nfrom the class if the\nmember so requests\nby a specified date;\nthe judgment will\ninclude all members\nwho do not request\nexclusion; and any\nmember who does not\n\n dismissed or\nomised without\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such\nr as the court\n RCP Rule 23\ns action shall\n dismissed or\nomised without\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such\nr as the court\n RCP Rule 23",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "would",
+      "would",
+      "would",
+      "would",
+      "shall",
+      "can",
+      "will",
+      "will",
+      "may",
+      "shall",
+      "can",
+      "will",
+      "will",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 478
+  },
+  "extracted_date": "2025-11-05T02:38:29.185680",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 444,
+      "offset_end": 451,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 935,
+      "offset_end": 942,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2026,
+      "offset_end": 2033,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2726,
+      "offset_end": 2733,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2893,
+      "offset_end": 2900,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:37.069976",
+  "summary": "maintainable if the prosecution of separate actions would create a risk of inconsistent adjudications or adjudications that would be dispositive of the interests of other members not parties to the adjudications; the party opposing the class has acted or refuses to act on grounds generally applicable to the class; or the court finds that the questions of law or fact common to the members of the class predominate over any questions affecting only individual members",
+  "summary_method": "sumy",
+  "summary_char_count": 468,
+  "original_char_count": 2900,
+  "compression_ratio": 0.16
+}

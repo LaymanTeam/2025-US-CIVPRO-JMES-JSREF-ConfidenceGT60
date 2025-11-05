@@ -1,0 +1,16 @@
+{
+  "state": "MI",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/mi/juries/jury_size_and_verdict_requirements/MI-J-JS&-8652.json"
+    },
+    {
+      "$ref": "../../snippets/mi/juries/jury_size_and_verdict_requirements/MI-J-JS&-8653.json"
+    }
+  ]
+}

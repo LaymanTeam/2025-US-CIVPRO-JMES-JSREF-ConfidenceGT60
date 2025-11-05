@@ -1,0 +1,99 @@
+{
+  "snippet_id": "AL-CP-QOE-3778",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "& REM \u00a7 74.401\nQualifications of\nExpert Witness in \nAgainst Physician\n \nTX CIV PRAC\n& REM \u00a7 74.402\nQualifications of\nExpert Witness in \nAgainst Health Ca\nProvider\n \nTX CIV PRAC\n& REM \u00a7 74.403\nQualifications of\nExpert Witness on\nCausation in Healt\nCare Liability Cla\n \nTX R EVID Rule \nInterpreter\n \nTX R EVID Rule \nTestimony by Exp\nWitnesses\n \nTX R EVID Rule \nTranslating a Fore\nLanguage Docume\n \nUTAH\n \n\nREM \u00a7 74.401\n \nSuitIn suits against health\ncare providers, no\ndistinction for experts\ntestifying on the\nstandard of care\n \nSuitTX CIV PRAC &\nreREM \u00a7 74.402\n \nIn suits against\nphysicians or health\ncare providers,\nno distinction for\nexperts testifying as to\nhcausation\nim \nTX CIV PRAC &\n604REM \u00a7 74.403\n \n702\nert\n1009\nign\nnt\nNo; a witness\nqualified as expert\n\nproper circumstances\n \nTX CIV PRAC &\nREM \u00a7 74.401\n \nSuits against health\ncare providers -\nexpert testifying on\nthe standard of care:\nyes, but the court\nmay depart from this\nrequirement under the\nproper circumstances\n \nTX CIV PRAC &\nREM \u00a7 74.402\n \nSuits against physicians\nor health care providers\n- expert testifying as\nto causation: statute\nonly requires that the\nexpert be a physician\nand that the expert be\notherwise qualified\nunder the Texas Rules\nof Evidence; suits\nagainst dentists -\nexpert testifying as\nto causation: statute\nonly requires that the\nexpert be a dentist\nor a physician and\nthat the expert be\notherwise qualified\nunder the Texas Rules\nof Evidence; suits\nagainst podiatrists -\nexpert testifying as\nto causation: statute\nonly requires that the\nexpert be a podiatrist\nor a physician and\nthat the expert be\notherwise qualified\nunder the Texas Rules\nof Evidence\n \nTX CIV PRAC &\nREM \u00a7 74.401\n \nNone\n \n\nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 283
+  },
+  "extracted_date": "2025-11-05T02:38:32.712230",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 90,
+      "offset_end": 91,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 183,
+      "offset_end": 184,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 408,
+      "offset_end": 409,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 551,
+      "offset_end": 552,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 696,
+      "offset_end": 697,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 803,
+      "offset_end": 804,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 998,
+      "offset_end": 999,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1660,
+      "offset_end": 1661,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:31.984644",
+  "summary": "In suits against physicians or health care providers, no distinction for experts testifying as to hcausation im",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 1687,
+  "compression_ratio": 0.07
+}

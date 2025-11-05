@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5333",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The title\nof the action, the name\n;of the court in which\nthe action is pending,\nthe number of the\ncivil action, and the\nntilname of the party at\nfwhose instance the\nwitness is summoned.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:34.131834",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.443985",
+  "summary": "The title of the action, the name ;of the court in which the action is pending, the number of the civil action, and the ntilname of the party at fwhose instance the witness is summoned.",
+  "summary_method": "sumy",
+  "summary_char_count": 185,
+  "original_char_count": 185,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AK-DC-MAA-8110",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AK",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "In an action to recover damages for personal injury or wrongful death, all damage claims for noneconomic losses shall be limited to compensation for pain, suffering, inconvenience, physical impairment, disfigurement, loss of enjoyment of life, loss of consortium, and other nonpecuniary damage (Alaska Stat.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:37.860608",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:10.571762",
+  "summary": "In an action to recover damages for personal injury or wrongful death, all damage claims for noneconomic losses shall be limited to compensation for pain, suffering, inconvenience, physical impairment, disfigurement, loss of enjoyment of life, loss of consortium, and other nonpecuniary damage (Alaska Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 307,
+  "original_char_count": 307,
+  "compression_ratio": 1.0
+}

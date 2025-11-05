@@ -1,0 +1,15 @@
+{
+  "state": "NH",
+  "domain": "Juries",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nh/juries/conduct_of_voir_dire.json"
+    },
+    {
+      "$ref": "../../subdomains/nh/juries/number_of_alternate_jurors.json"
+    }
+  ]
+}

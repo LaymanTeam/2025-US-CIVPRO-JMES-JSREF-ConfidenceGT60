@@ -1,0 +1,150 @@
+{
+  "snippet_id": "AL-CP-CAR-158",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "ARKANSAS\n \nAR ST \u00a7 4-87-103\nClass actions\n \nAR R RCP Rule 1\nJoinder Of Person\nNeeded For Just\nAdjudication\n \nAR R RCP Rule 2\nClass Actions\n \nCALIFORNIA\n \nCA CIV PRO \u00a7\n382 Nonconsent to\njoinder as plaintiff\nrepresentative acti\n \nCA CIV PRO \u00a7 42\nNames of parties i\ncomplaint; names \nother pleadings\n \nCA CIVIL \u00a7 1781\nConsumer's class\naction; conditions;\nnotices; judgment\n \nCA ST CIVIL RU\nRule 3.760 Applic\n \nCA ST CIVIL RU\nRule 3.761 Form o\ncomplaint\n \n\nThe prerequisites for\na member or members\nto sue or be sued on\nbehalf of the class\nare: the class is so\n9numerous that joinder\nsof all members is\nimpracticable; there\nare questions of law\nor fact common to\n3the class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nAR R RCP Rule 23\n \nNone\n \n;\nons\n2.40\nn\nin\nLES\nation\nLES\nf\n\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nAR R RCP Rule 23\n \nWhen the question\nis one of a common\nor general interest,\nof many persons, or\nwhen the parties are\nnumerous, and it is\nimpracticable to bring\nthem all before the\ncourt, one or more may\nsue or defend for the\nbenefit of all\n \nCA CIV PRO \u00a7 382\n \n\nenter an appearance\nthrough his counsel\n \nAZ ST RCP Rule 23\n \nIn any class actionThe co\nin which monetaryapprov\nrelief is sought, thevolunt\ncourt shall direct toor com\nthe members of thethe cla\nclass the best noticedefens\npracticable underclass\nthe circumstances, \nincluding individualAR R\nnotice to all members \nwho can be identified\nthrough reasonable\neffort\n \nAR R RCP Rule 23\n \nAfter certification,A dism\nthe court may requireclass a\neither party to notifyany pa\nthe class of the action;action\nclass proponent mustrequir\nsubmit a statement \nregarding class noticeCA ST\nand a proposed noticeRule 3\nto class members; \ncontent of the class\nnotice is subject to\ncourt approval\n \nCA ST CIVIL RULES\nRule 3.766\n \n\nurt must\ne any settlement,\nary dismissal,\npromise of\nims, issues, or\nes of a certified\n RCP Rule 23\nissal of an entire\nction, or of\nrty or cause of\n in a class action,\nes court approval\n CIVIL RULES\n.770",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "shall",
+      "can",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 422
+  },
+  "extracted_date": "2025-11-05T02:38:29.186831",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 53,
+      "offset_end": 59,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 118,
+      "offset_end": 124,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 165,
+      "offset_end": 166,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 308,
+      "offset_end": 309,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 387,
+      "offset_end": 393,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 422,
+      "offset_end": 428,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 880,
+      "offset_end": 887,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1250,
+      "offset_end": 1257,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1495,
+      "offset_end": 1496,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1556,
+      "offset_end": 1563,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1876,
+      "offset_end": 1883,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 2201,
+      "offset_end": 2207,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2307,
+      "offset_end": 2314,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 15,
+  "last_updated": "2025-11-05T02:41:37.093959",
+  "summary": "When the question is one of a common or general interest, of many persons, or when the parties are numerous, and it is impracticable to bring them all before the court, one or more may sue or defend for the benefit of all",
+  "summary_method": "sumy",
+  "summary_char_count": 221,
+  "original_char_count": 2418,
+  "compression_ratio": 0.09
+}

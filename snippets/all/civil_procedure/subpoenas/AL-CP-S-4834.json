@@ -1,0 +1,73 @@
+{
+  "snippet_id": "AL-CP-S-4834",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If a court\ncontinues a proceeding\non its own motion,\nno additional witness\nfee shall be required\nprior to the issuance\nof a subpoena or the\nmaking of an order\ndirecting the peace\nofficer, firefighter, state\nemployee, or trial court\nemployee to appear on\nthe date to which the\nproceeding is continued\n \nCA GOVT \u00a7 68097.2\n \nFees of witnessesFailur\n to ans\nCO ST \u00a7 13-33-102directe\n be con\nMileage feesof cou\n  \nCO ST \u00a7 13-33-103CO ST\n  \nIn mu\nfailure\nsubpo\ncontem\n \nCO ST\nRule 2\n \n\ne of deponent\nwer after being\nd to do so may\nsidered contempt\nrt\n RCP Rule 37\nnicipal court,\n to obey\nena may be\npt of court\n MUN CT P\n17",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 115
+  },
+  "extracted_date": "2025-11-05T02:38:34.055966",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 310,
+      "offset_end": 311,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 360,
+      "offset_end": 361,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 415,
+      "offset_end": 416,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 470,
+      "offset_end": 476,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 550,
+      "offset_end": 557,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:55.874062",
+  "summary": "If a court continues a proceeding on its own motion, no additional witness fee shall be required prior to the issuance of a subpoena or the making of an order directing the peace officer, firefighter, state employee, or trial court employee to appear on the date to which the proceeding is continued",
+  "summary_method": "sumy",
+  "summary_char_count": 299,
+  "original_char_count": 617,
+  "compression_ratio": 0.48
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "VT-J-COV-8931",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VT",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The parties or their attorneys shall conduct the examination, but the court may supplement the inquiry, or, upon agreement of the parties, may conduct the examination (V.R.C.P.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:38.197037",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:40.224083",
+  "summary": "The parties or their attorneys shall conduct the examination, but the court may supplement the inquiry, or, upon agreement of the parties, may conduct the examination (V.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 176,
+  "compression_ratio": 1.0
+}

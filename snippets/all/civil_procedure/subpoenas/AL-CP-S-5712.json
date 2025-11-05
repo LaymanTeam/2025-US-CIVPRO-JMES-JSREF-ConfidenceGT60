@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-S-5712",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 113,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 7206 W\nWarrant May Issue\nBring Witness\n \nGU ST SUPER CT\nRCP Rule 45 Subp\n \n\nRule 45\n \nSubpoena of persons in\nforeign country\n \n28 U.S.C.A.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:34.188274",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 62,
+      "offset_end": 69,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 78,
+      "offset_end": 85,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:09.124846",
+  "summary": "Subpoena of persons in foreign country",
+  "summary_method": "sumy",
+  "summary_char_count": 38,
+  "original_char_count": 140,
+  "compression_ratio": 0.27
+}

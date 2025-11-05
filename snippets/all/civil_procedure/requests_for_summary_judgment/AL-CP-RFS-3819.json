@@ -1,0 +1,155 @@
+{
+  "snippet_id": "AL-CP-RFS-3819",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "on the Pleadings\n \nMS R RCP Rule 5\nSummary Judgme\n \nMISSOURI\n \nMO R RCP Rule\n55.27 Defenses an\nObjections--How\nPresented--By Ple\nor Motion--Motion\nfor Judgment on th\nPleadings\n \nMO R RCP Rule 7\nSummary Judgme\n \nMONTANA\n \nMT R RCP Rule\n12 Defenses and\nObjections: When\nand How Presente\nMotion for Judgm\non the Pleadings;\nConsolidating Mo\nWaiving Defenses\nPretrial Hearing\n \nMT R RCP Rule 5\nSummary Judgme\n \nMT R RCP Rule 5\nDeclaratory Judgm\n \nNEBRASKA\n \n\nMS R RCP Rule 56\n \n6\nnt\nAt any time after\nthe expiration of\n30 days from the\ndcommencement of\nthe action or after\nadingservice of a motion for\nsummary judgment by\nethe adverse party\n \nMO R RCP Rule 74.04\n4.04 \nnt\nAt any time after\nthe expiration of\n20 days from the\ncommencement of\nthe action or after\nd;service of a motion for\nentsummary judgment by\nthe adverse party\ntions; \n;MT R RCP Rule 56\n \n6\nnt\n7\nents\nAt any time after the\nexpiration of thirty\ndays from the service\n\nAt any time\n \nMO R RCP Rule 74.04\n \nAt any time\n \nMT R RCP Rule 56\n \nAt any time\n \nNE ST \u00a7 25-1331\n\n \nWithin 30 days after aStatem\nmotion for summaryuncon\njudgment is served,facts s\nthe adverse party shallto mo\nserve a response on \nall parties; withinMO R\n15 days after service \nof the response, the\nmovant may file a\nreply memorandum of\nlaw explaining why\nsummary judgment\nshould be granted;\nwithin 15 days of\nservice, if movant\nfiles a statement of\nadditional material\nfacts, the adverse party\nshall file a sur-reply\nadmitting or denying\neach such factual\nstatement\n \nMO R RCP Rule 74.04\n \nThe motion shall beCourt \nserved at least 10 daysaffida\nbefore the time fixedsupple\nfor the hearing; adverseor opp\nparty prior to the daydepos\nof hearing may serveto inte\nopposing affidavitsfurthe\n  \nMT R RCP Rule 56MT R\n  \nThe motion shall beNo req\nserved at least ten daysdocum\nbefore the time fixedadditio\n\nent of\ntroverted material\nhall be attached\ntion\n RCP Rule 74.04\nmay permit\nvits to be\nmented\nosed by\nitions, answers\nrrogatories, or\nr affidavits\n RCP Rule 56\nuirement of\nentation in\nn to affidavits",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "should",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 356
+  },
+  "extracted_date": "2025-11-05T02:38:32.783271",
+  "citations": [
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 28,
+      "offset_end": 34,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n55",
+      "type": "court_rule",
+      "offset_start": 72,
+      "offset_end": 79,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 187,
+      "offset_end": 193,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 230,
+      "offset_end": 237,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 382,
+      "offset_end": 388,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 415,
+      "offset_end": 421,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 463,
+      "offset_end": 470,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 74",
+      "type": "court_rule",
+      "offset_start": 647,
+      "offset_end": 654,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 841,
+      "offset_end": 848,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 74",
+      "type": "court_rule",
+      "offset_start": 952,
+      "offset_end": 959,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 988,
+      "offset_end": 995,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1018,
+      "offset_end": 1019,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 74",
+      "type": "court_rule",
+      "offset_start": 1508,
+      "offset_end": 1515,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56M",
+      "type": "court_rule",
+      "offset_start": 1730,
+      "offset_end": 1738,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 74",
+      "type": "court_rule",
+      "offset_start": 1884,
+      "offset_end": 1891,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1982,
+      "offset_end": 1989,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:40:32.945986",
+  "summary": "6 nt At any time after the expiration of 30 days from the dcommencement of the action or after adingservice of a motion for summary judgment by ethe adverse party",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 2029,
+  "compression_ratio": 0.08
+}

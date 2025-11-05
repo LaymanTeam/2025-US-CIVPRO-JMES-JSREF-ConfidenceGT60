@@ -1,0 +1,41 @@
+{
+  "snippet_id": "KS-A-AA-7441",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "\u00a7 5-441)\nAn arbitrator may award punitive damages or other exemplary relief, reasonable attorney's fees, other reasonable expenses of arbitration, and other remedies considered just (K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.85,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:37.089590",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:22.582732",
+  "summary": "\u00a7 5-441) An arbitrator may award punitive damages or other exemplary relief, reasonable attorney's fees, other reasonable expenses of arbitration, and other remedies considered just (K.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 189,
+  "compression_ratio": 1.0
+}

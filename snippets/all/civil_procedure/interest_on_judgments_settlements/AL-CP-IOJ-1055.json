@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-IOJ-1055",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "In all nontort\nactions, interest shall\nbe allowed on all\nnts,money due upon any\njudgment or order of\nstany court from the date\njudgment is entered\nby the trial court until\nsatisfaction be made\nby payment, accord\nor sale of property;\nall such judgments\nand orders for money\nupon contracts bearing\nmore than nine percent\ninterest shall bear the\nsame interest borne by\nsuch contracts, and all\nother judgments and\n\nNone\n \nIn tort actions,\na judgment for\nprejudgment interest\nawarded pursuant to\nthis subsection should\nbear interest at a per\nannum interest rate\nequal to the intended\nFederal Funds Rate,\nas established by the\nFederal Reserve Board,\nplus three percent.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "should"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 110
+  },
+  "extracted_date": "2025-11-05T02:38:29.785896",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.622806",
+  "summary": "In all nontort actions, interest shall be allowed on all nts,money due upon any judgment or order of stany court from the date judgment is entered by the trial court until satisfaction be made by payment, accord or sale of property; all such judgments and orders for money upon contracts bearing more than nine percent interest shall bear the same interest borne by such contracts, and all other judgments and",
+  "summary_method": "sumy",
+  "summary_char_count": 409,
+  "original_char_count": 663,
+  "compression_ratio": 0.62
+}

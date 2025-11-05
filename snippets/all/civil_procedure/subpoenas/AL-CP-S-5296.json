@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5296",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 65,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NJ R GEN\nAPPLICATION R.\n1:9-2\n \nEvery subpoena shall:\n(a) state the name of\nerthe court from which\nforit is issued; (b) state\nthe title of the action\nand action number; (c)\nCPcommand each person\nenato whom it is directed\nto attend and give\n Ruletestimony or to produce\nand permit inspection,\ncopying, testing or\nsampling of designated\nbooks, documents,\nelectronically stored\ninformation or\ntangible things in the\npossession, custody\nor control of that\nperson, or to permit\ninspection of premises,\nat a time and place\ntherein specified; and\n(d) be substantially in\nthe form approved by\nthe Supreme Court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 99
+  },
+  "extracted_date": "2025-11-05T02:38:34.126304",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.542000",
+  "summary": "Every subpoena shall: (a) state the name of erthe court from which forit is issued; (b) state the title of the action and action number; (c) CPcommand each person enato whom it is directed to attend and give Ruletestimony or to produce and permit inspection, copying, testing or sampling of designated books, documents, electronically stored information or tangible things in the possession, custody or control of that person, or to permit inspection of premises, at a time and place therein specified; and (d) be substantially in the form approved by the Supreme Court.",
+  "summary_method": "sumy",
+  "summary_char_count": 570,
+  "original_char_count": 603,
+  "compression_ratio": 0.95
+}

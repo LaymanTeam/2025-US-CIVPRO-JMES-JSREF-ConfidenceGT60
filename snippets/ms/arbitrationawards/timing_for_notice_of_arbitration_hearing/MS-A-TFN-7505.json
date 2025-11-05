@@ -1,0 +1,41 @@
+{
+  "snippet_id": "MS-A-TFN-7505",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "\u00a7 11-15-7)\nThe arbitrators so appointed shall set a time and place for the hearing and cause notification to the parties to be served personally in any manner provided for by law or by registered or certified mail not less than 20 days before the hearing\nMiss.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:37.097304",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:23.563026",
+  "summary": "\u00a7 11-15-7) The arbitrators so appointed shall set a time and place for the hearing and cause notification to the parties to be served personally in any manner provided for by law or by registered or certified mail not less than 20 days before the hearing Miss.",
+  "summary_method": "sumy",
+  "summary_char_count": 260,
+  "original_char_count": 260,
+  "compression_ratio": 1.0
+}

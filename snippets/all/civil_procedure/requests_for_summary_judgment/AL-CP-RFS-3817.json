@@ -1,0 +1,111 @@
+{
+  "snippet_id": "AL-CP-RFS-3817",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Summary Judgme\n \nMA R SUPER CT\n9A Civil Motions\n \nMICHIGAN\n \nMI R RCP MCR 2\nSummary Disposi\n \nMINNESOTA\n \nMN ST RCP Rule\n12.01 When Prese\n \nMN ST RCP Rule\n12.02 How Presen\n \nMN ST RCP Rule\n12.03 Motion for\nJudgment on the\nPleadings\n \nMN ST RCP Rule\n12.04 Preliminary\nHearing\n \nMN ST RCP Rule\n12.05 Motion for M\nDefinite Statemen\nParagraphing and \nSeparate Statemen\n \nMN ST RCP Rule\n12.06 Motion to S\n \n\nnt\n Rule\nAt any time\n \n.116MI R RCP MCR 2.116\ntion \nService and filing\nof the motion must\ncomply with the\nntedrequirements of Rule\n115.03 of the General\nRules of Practice for\ntedthe District Courts,\nprovided that in no\nevent shall the motion\nbe served less than 14\ndays before the time\nfixed for the hearing\n \nMN ST RCP Rule\n56.02\n \nore\nt, for\nfor\nt\ntrike\n\nAt any time\n \nMI R RCP MCR 2.116\n \nService and filing\nof the motion must\ncomply with the\nrequirements of Rule\n115.03 of the General\nRules of Practice for\nthe District Courts,\nprovided that in no\nevent shall the motion\nbe served less than 14\ndays before the time\nfixed for the hearing\n \nMN ST RCP Rule\n56.02\n \n\nA written motion mustNo req\nbe filed and served atdocum\nleast 21 days before theadditio\ntime set for the hearing, \nand any response toMI R \nthe motion must be \nfiled and served at\nleast 7 days before the\nhearing; hearing on a\nmotion brought by a\nparty asserting a claim\nshall not take place\nuntil at least 28 days\nafter the opposing party\nwas served with the\npleading stating the\nclaim\n \nMI R RCP MCR 2.116\n \nNoneA part\n there i\nissue a\nfact m\nasserti\nto par\nmateri\ninclud\ndocum\nelectro\ninform\nstipula\nthose \npurpo\nonly),\ninterro\nor oth\n \n(2) sh\nmateri\nestabl\npresen\nissue f\nan adv\nprodu\neviden\nfact\n\nuirement of\nentation in\nn to affidavits\nRCP MCR 2.116\ny asserting that\ns no genuine\ns to any material\nust support the\non by: (1) citing\nticular parts of\nals in the record,\ning depositions,\nents,\nnically stored\nation, affidavits,\ntions (including\nmade for\nses of the motion\n admissions,\ngatory answers,\ner materials; or\nowing that the\nals cited do not\nish the absence or\nce of a genuine\nor trial, or that\nerse party cannot\nce admissible\nce to support the",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must",
+      "shall",
+      "must",
+      "shall",
+      "must",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 391
+  },
+  "extracted_date": "2025-11-05T02:38:32.781488",
+  "citations": [
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 116,
+      "offset_end": 123,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 150,
+      "offset_end": 157,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 184,
+      "offset_end": 191,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 244,
+      "offset_end": 251,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 287,
+      "offset_end": 294,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 377,
+      "offset_end": 384,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n115",
+      "type": "court_rule",
+      "offset_start": 529,
+      "offset_end": 537,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 723,
+      "offset_end": 730,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n115",
+      "type": "court_rule",
+      "offset_start": 865,
+      "offset_end": 873,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 1056,
+      "offset_end": 1063,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:32.904906",
+  "summary": "NoneA part there i issue a fact m asserti to par materi includ docum electro inform stipula those purpo only), interro or oth",
+  "summary_method": "sumy",
+  "summary_char_count": 125,
+  "original_char_count": 2124,
+  "compression_ratio": 0.06
+}

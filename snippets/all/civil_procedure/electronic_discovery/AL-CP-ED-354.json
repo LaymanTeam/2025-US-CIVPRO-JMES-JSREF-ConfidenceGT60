@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-ED-354",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "If\na party so states, the\nresponding party must\nproduce electronically\nstored information in\nthe form requested.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:29.385247",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:17.182577",
+  "summary": "If a party so states, the responding party must produce electronically stored information in the form requested.",
+  "summary_method": "sumy",
+  "summary_char_count": 112,
+  "original_char_count": 112,
+  "compression_ratio": 1.0
+}

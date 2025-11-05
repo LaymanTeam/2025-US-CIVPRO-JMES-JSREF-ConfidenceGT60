@@ -1,0 +1,71 @@
+{
+  "snippet_id": "AL-CP-CAR-249",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "\u00a7 109 C\naction requiremen\n \nVI ST FRCP Rule\nRequired Joinder O\nParties\n \nVI ST FRCP Rule\nClass Actions\n \nVI ST FRCP Rule\nDerivative Actions\n \nVI ST FRCP Rule\n23.2 Actions Rela\nTo Unincorporated\nAssociations\n \nVI ST DIST CT R\nRule 23.1 Designa\n\nlebehalf of the class\nare: the class is so\nnumerous that joinder\n.V, \u00a7of all members is\nto aimpracticable; there\nare questions of law\nor fact common to\n.V,the class; the claims\nsor defenses of the\nrepresentative parties\nare typical of the claims\n.V, \u00a7or defenses of the class;\nn byand the representative\nertifyparties will fairly and\nce;adequately protect the\ninterests of the class\n as \n32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 110
+  },
+  "extracted_date": "2025-11-05T02:38:29.228082",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 153,
+      "offset_end": 160,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 225,
+      "offset_end": 232,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7of', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 313,
+      "offset_end": 316,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7or', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 494,
+      "offset_end": 497,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:14.718386",
+  "summary": "VI ST FRCP Rule 23.2 Actions Rela To Unincorporated Associations",
+  "summary_method": "sumy",
+  "summary_char_count": 64,
+  "original_char_count": 644,
+  "compression_ratio": 0.1
+}

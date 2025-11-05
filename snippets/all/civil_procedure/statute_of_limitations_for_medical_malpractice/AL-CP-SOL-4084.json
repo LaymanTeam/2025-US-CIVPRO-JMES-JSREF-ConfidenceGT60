@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4084",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "I\no claimant.involves for\nintroduced d\n1-36medical or s\nprocedure le\n expertpatient\u2019s bod\nmustaccrual of ca\nomplaintaction shall \ninstat which for\n careobject is firs\n injuriesor discovere\neathreasonably s\nrenderinghave been k\nurgicalor discovere\nessionalpatient\u2019s bod\nre expertcause of act\nrequired.fraudulently\nust befrom claima\nintiff\u2019saccrual of ca\nstate thataction shall \nreviewedat which fra\nand hasknown or di\nth at leastor reasonabl\nfied experthave been k\no providediscovered.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 66
+  },
+  "extracted_date": "2025-11-05T02:38:33.011931",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.973889",
+  "summary": "o claimant.involves for introduced d 1-36medical or s procedure le expertpatient\u2019s bod mustaccrual of ca omplaintaction shall instat which for careobject is firs injuriesor discovere eathreasonably s renderinghave been k urgicalor discovere essionalpatient\u2019s bod re expertcause of act required.fraudulently ust befrom claima intiff\u2019saccrual of ca state thataction shall reviewedat which fra and hasknown or di th at leastor reasonabl fied experthave been k o providediscovered.",
+  "summary_method": "sumy",
+  "summary_char_count": 477,
+  "original_char_count": 484,
+  "compression_ratio": 0.99
+}

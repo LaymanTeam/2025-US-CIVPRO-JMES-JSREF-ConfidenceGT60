@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1004",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(b)\n\u201cDefendant\u201d means a\ndefendant, a counter-\ndefendant, or a cross-\ndefendant.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:29.779885",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:25.510314",
+  "summary": "(b) \u201cDefendant\u201d means a defendant, a counter- defendant, or a cross- defendant.",
+  "summary_method": "sumy",
+  "summary_char_count": 79,
+  "original_char_count": 79,
+  "compression_ratio": 1.0
+}

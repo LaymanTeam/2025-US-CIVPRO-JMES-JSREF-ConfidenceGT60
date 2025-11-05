@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-2101",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(c) Parties\nmay join or be joined in\nthe alternative although\nthe cause of action\nasserted by or against\nany one or more of\nthem is inconsistent\nwith the cause of action\nasserted by or against\nany of the others so\njoined.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:30.587079",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.279431",
+  "summary": "(c) Parties may join or be joined in the alternative although the cause of action asserted by or against any one or more of them is inconsistent with the cause of action asserted by or against any of the others so joined.",
+  "summary_method": "sumy",
+  "summary_char_count": 221,
+  "original_char_count": 221,
+  "compression_ratio": 1.0
+}

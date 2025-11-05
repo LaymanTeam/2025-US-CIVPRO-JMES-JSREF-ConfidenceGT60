@@ -1,0 +1,34 @@
+{
+  "snippet_id": "VT-JI-WII-9362",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VT",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "The court may provide the jury with written copies of the instructions to take to the jury room when they retire for deliberation (V.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:39.193634",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:40.475250",
+  "summary": "The court may provide the jury with written copies of the instructions to take to the jury room when they retire for deliberation (V.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 139,
+  "original_char_count": 139,
+  "compression_ratio": 1.0
+}

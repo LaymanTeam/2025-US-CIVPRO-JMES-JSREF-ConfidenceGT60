@@ -1,0 +1,41 @@
+{
+  "snippet_id": "IA-A-TFN-7431",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "The arbitrators shall appoint a time and place for the hearing and serve the parties with not less than 5 days\u2019 notice of the hearing (Iowa Code \u00a7 679A.5)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:37.088543",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 145,
+      "offset_end": 146,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:46.220336",
+  "summary": "The arbitrators shall appoint a time and place for the hearing and serve the parties with not less than 5 days\u2019 notice of the hearing (Iowa Code \u00a7 679A.5)",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 154,
+  "compression_ratio": 1.0
+}

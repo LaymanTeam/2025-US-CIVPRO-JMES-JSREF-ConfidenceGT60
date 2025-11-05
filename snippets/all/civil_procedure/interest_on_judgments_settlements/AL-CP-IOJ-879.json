@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-879",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(11)\nOn and after January\n1, 1997, until August\n1, 1997, the rate shall\nbe nine and one-quarter\npercent per annum.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:29.766409",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.503492",
+  "summary": "(11) On and after January 1, 1997, until August 1, 1997, the rate shall be nine and one-quarter percent per annum.",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 114,
+  "compression_ratio": 1.0
+}

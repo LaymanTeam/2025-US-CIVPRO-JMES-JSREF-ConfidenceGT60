@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4163",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "of complaint\nto comply wi\nrequirement \non the merits\nmay grant re\ntime not to ex\ndays to cure \naffidavit.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:33.026080",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:39.869657",
+  "summary": "of complaint to comply wi requirement on the merits may grant re time not to ex days to cure affidavit.",
+  "summary_method": "sumy",
+  "summary_char_count": 103,
+  "original_char_count": 105,
+  "compression_ratio": 0.98
+}

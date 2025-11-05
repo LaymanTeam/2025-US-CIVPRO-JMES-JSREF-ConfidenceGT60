@@ -1,0 +1,48 @@
+{
+  "snippet_id": "MI-DC-MAA-8233",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MI",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "Claim for damages alleging medical malpractice by or against a person or party, the total amount of damages for noneconomic loss recoverable by all plaintiffs, resulting from the medical malpractice of all defendants, shall not exceed $280,000.00, unless exceptions or one or more defendants (MCLS \u00a7 600.1483; MCLS \u00a7 600.2946a)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:37.872711",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 298,
+      "offset_end": 299,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 315,
+      "offset_end": 316,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:44.114615",
+  "summary": "Claim for damages alleging medical malpractice by or against a person or party, the total amount of damages for noneconomic loss recoverable by all plaintiffs, resulting from the medical malpractice of all defendants, shall not exceed $280,000.00, unless exceptions or one or more defendants (MCLS \u00a7 600.1483; MCLS \u00a7 600.2946a)",
+  "summary_method": "sumy",
+  "summary_char_count": 327,
+  "original_char_count": 327,
+  "compression_ratio": 1.0
+}

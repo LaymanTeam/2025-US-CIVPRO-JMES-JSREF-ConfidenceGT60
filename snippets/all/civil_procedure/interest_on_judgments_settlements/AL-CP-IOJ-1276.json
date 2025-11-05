@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1276",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "No judgment\nagainst this state or its\npolitical subdivisions,\nincluding counties,\nmunicipalities,\nschool districts,\nand public trusts of\nwhich this state or a\npolitical subdivision\nof this state is a\nbeneficiary, inclusive\nof postjudgment\ninterest, shall exceed\nthe total amount\nof liability of the\ngovernmental entity\npursuant to the\nGovernmental Tort\nClaims Act.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:29.813904",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.293117",
+  "summary": "No judgment against this state or its political subdivisions, including counties, municipalities, school districts, and public trusts of which this state or a political subdivision of this state is a beneficiary, inclusive of postjudgment interest, shall exceed the total amount of liability of the governmental entity pursuant to the Governmental Tort Claims Act.",
+  "summary_method": "sumy",
+  "summary_char_count": 364,
+  "original_char_count": 364,
+  "compression_ratio": 1.0
+}

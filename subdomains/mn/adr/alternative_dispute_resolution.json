@@ -1,0 +1,13 @@
+{
+  "state": "MN",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/mn/adr/alternative_dispute_resolution/MN-A-ADR-7100.json"
+    }
+  ]
+}

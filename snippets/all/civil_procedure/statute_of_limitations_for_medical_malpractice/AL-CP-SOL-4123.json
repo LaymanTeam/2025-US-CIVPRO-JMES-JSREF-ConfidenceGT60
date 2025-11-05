@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4123",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": ".097\nedicalIf notice of\nbe broughtis served w\nrs of act,of end of ap\n failure atlimitation p\n if actiontime for bri\nleavingshall be ext\nbject indays from d\nmantservice of n\nobject is \ned andNH ST \u00a7 5\nould not \niscovered\nr period,\nay be\nin 2\nearlier of\n\n In case\nnjury to\n, limitation\n not be tolled\njury is brain\nbirth defect,\nion period\nnded until\n birthday\n is sterility,\nion period is\nntil 2 years\nery of injury\n.097\n intent to sue\nithin 60 days\nplicable\neriod, then\nnging action\nended 60\nate of\notice.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:33.018759",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 196,
+      "offset_end": 197,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:38.997656",
+  "summary": ".097 edicalIf notice of be broughtis served w rs of act,of end of ap failure atlimitation p if actiontime for bri leavingshall be ext bject indays from d mantservice of n object is ed andNH ST \u00a7 5 ould not iscovered r period, ay be in 2 earlier of",
+  "summary_method": "sumy",
+  "summary_char_count": 247,
+  "original_char_count": 505,
+  "compression_ratio": 0.49
+}

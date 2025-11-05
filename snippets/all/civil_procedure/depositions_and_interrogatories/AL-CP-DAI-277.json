@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-DAI-277",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "14\nDeposition upon o\nexamination; when\ndeposition may be\ntaken\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:29.303473",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:15.478661",
+  "summary": "14 Deposition upon o examination; when deposition may be taken",
+  "summary_method": "sumy",
+  "summary_char_count": 62,
+  "original_char_count": 74,
+  "compression_ratio": 0.84
+}

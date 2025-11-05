@@ -1,0 +1,35 @@
+{
+  "snippet_id": "WY-V-GFC-10471",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WY",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court, upon motion of any party, shall transfer the action to another county for trial if the court is satisfied that there exists such prejudice against the party or the party's cause that the party cannot obtain a fair and impartial trial, or that the convenience of witnesses would be promoted thereby (WY R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:40.268731",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.194747",
+  "summary": "The court, upon motion of any party, shall transfer the action to another county for trial if the court is satisfied that there exists such prejudice against the party or the party's cause that the party cannot obtain a fair and impartial trial, or that the convenience of witnesses would be promoted thereby (WY R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 320,
+  "original_char_count": 320,
+  "compression_ratio": 1.0
+}

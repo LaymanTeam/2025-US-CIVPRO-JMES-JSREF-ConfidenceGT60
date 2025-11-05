@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-PJ-3467",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 139,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "TN ST \u00a7 36-6-216\n \n(a) If the petitioner in\na suit for dissolution of\na marriage is a resident\nor a domiciliary of this\nstate at the time the\nsuit for dissolution is\nfiled, the court may\nexercise personal\n\nWine Shipper Permits.Custo\nAn out-of-state winerydesign\ndirect shipper's permitunder \nmay only be issuedsubjec\nto a person who: (1)jurisdi\ndoes not hold a winerywith r\npermit in the State ofmatter\nTexas; (2) operatescustod\n\ndians.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:31.470861",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:26.823424",
+  "summary": "Wine Shipper Permits.Custo An out-of-state winerydesign direct shipper's permitunder may only be issuedsubjec to a person who: (1)jurisdi does not hold a winerywith r permit in the State ofmatter Texas; (2) operatescustod",
+  "summary_method": "sumy",
+  "summary_char_count": 221,
+  "original_char_count": 436,
+  "compression_ratio": 0.51
+}

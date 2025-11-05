@@ -1,0 +1,161 @@
+{
+  "snippet_id": "AL-CP-ED-445",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "28 U.S.C.A., FCL\nRule 33 Interrogat\nto Parties\n \n28 U.S.C.A.,\nFCL CT Rule 34\nProducing Docum\nElectronically Stor\nInformation, and\nTangible Things, o\nEntering onto Lan\nInspection and Oth\nPurposes\n \n28 U.S.C.A., FCL\nCT Rule 37 Failur\nto Make Disclosur\nor to Cooperate in\nDiscovery; Sanctio\n \n28 U.S.C.A., FCL\nRule 45 Subpoena\n \n28 U.S.C.A., CIT \n16 Postassignmen\nConferences;\nScheduling;\nManagement\n \n28 U.S.C.A., CIT \n26 Duty to Disclos\nGeneral Provision\nGoverning Discov\n \n28 U.S.C.A., CIT \n33 Interrogatories \nParties\n \n28 U.S.C.A., CIT\nRule 34 Productio\nof Documents,\nElectronically Stor\nInformation, and\nTangible Things, o\nEntering onto Lan\nInspection and Oth\nPurposes\n \n28 U.S.C.A., CIT\nRule 37 Failure To\nMake Disclosure\nor to Cooperate in\nDiscovery: Sanctio\n \n\n CT\nories\nents,\ned\nr\nd, for\ner\ne\nes\nns\n CT\nRule\nt\nRule\ne;\ns\nery\nRule\nto\nn\ned\nr\nd, for\ner\nns\n\nRule 16\n \n28 U.S.C.A., FCL CT\nRule 26\n \n28 U.S.C.A., FCL CT\nRule 33\n \n28 U.S.C.A., FCL CT\nRule 34\n \n28 U.S.C.A., FCL CT\nRule 37\n \n28 U.S.C.A., FCL CT\nRule 45\n \nU.S. Court of\nInternational Trade\n \n28 U.S.C.A., CIT Rule\n16\n \n28 U.S.C.A., CIT Rule\n26\n \n28 U.S.C.A., CIT Rule\n33\n \n28 U.S.C.A., CIT Rule\n34\n \n28 U.S.C.A., CIT Rule\n37\n \n28 U.S.C.A., CIT Rule\n45",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 208
+  },
+  "extracted_date": "2025-11-05T02:38:29.412155",
+  "citations": [
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 17,
+      "offset_end": 24,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 69,
+      "offset_end": 76,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 217,
+      "offset_end": 224,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 307,
+      "offset_end": 314,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 538,
+      "offset_end": 545,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 691,
+      "offset_end": 698,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 860,
+      "offset_end": 867,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 890,
+      "offset_end": 897,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 920,
+      "offset_end": 927,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 950,
+      "offset_end": 957,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 980,
+      "offset_end": 987,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 1010,
+      "offset_end": 1017,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n16",
+      "type": "court_rule",
+      "offset_start": 1073,
+      "offset_end": 1080,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n26",
+      "type": "court_rule",
+      "offset_start": 1100,
+      "offset_end": 1107,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n33",
+      "type": "court_rule",
+      "offset_start": 1127,
+      "offset_end": 1134,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n34",
+      "type": "court_rule",
+      "offset_start": 1154,
+      "offset_end": 1161,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n37",
+      "type": "court_rule",
+      "offset_start": 1181,
+      "offset_end": 1188,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n45",
+      "type": "court_rule",
+      "offset_start": 1208,
+      "offset_end": 1215,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 18,
+  "last_updated": "2025-11-05T02:39:19.190015",
+  "summary": "FCL CT Rule 34 Producing Docum Electronically Stor Information, and Tangible Things, o Entering onto Lan Inspection and Oth Purposes",
+  "summary_method": "sumy",
+  "summary_char_count": 132,
+  "original_char_count": 1215,
+  "compression_ratio": 0.11
+}

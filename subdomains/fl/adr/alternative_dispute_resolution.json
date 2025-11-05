@@ -1,0 +1,13 @@
+{
+  "state": "FL",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/fl/adr/alternative_dispute_resolution/FL-A-ADR-7002.json"
+    }
+  ]
+}

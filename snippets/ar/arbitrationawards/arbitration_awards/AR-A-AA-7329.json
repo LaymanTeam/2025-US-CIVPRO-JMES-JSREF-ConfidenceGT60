@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AR-A-AA-7329",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "AR",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "\u00a7 16-108-219)\nAn arbitrator may award any damages that would be available in a civil action, reasonable attorneys\u2019 fees, other reasonable expenses of arbitration, and other remedies considered just (A.C.A.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:37.076617",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:32.718769",
+  "summary": "\u00a7 16-108-219) An arbitrator may award any damages that would be available in a civil action, reasonable attorneys\u2019 fees, other reasonable expenses of arbitration, and other remedies considered just (A.C.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 205,
+  "original_char_count": 205,
+  "compression_ratio": 1.0
+}

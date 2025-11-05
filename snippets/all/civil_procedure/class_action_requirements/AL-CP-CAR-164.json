@@ -1,0 +1,129 @@
+{
+  "snippet_id": "AL-CP-CAR-164",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "Class actions proh\n \nHAWAII\n \nHI ST \u00a7 480-13.3 \nactions by private\npersons\n \nHI R RCP Rule 19\nJoinder of Persons\nNeeded for Just\nAdjudication\n \nHI R RCP Rule 23\nClass Actions\n \nIDAHO\n \nID R RCP Rule 19\nRequired joinder o\nparties\n \nID R RCP Rule 77\nClass actions\n \n\n ofthe class; the claims\nor defenses of the\nrepresentative parties\nClassare typical of the claims\nor defenses of the class;\nand the representative\n1parties will fairly and\nibitedadequately protect the\ninterests of the class\n \nGA ST \u00a7 9-11-19\n \nGA ST \u00a7 9-11-23\n \nThe prerequisites for\na member or members\nClassto sue or be sued on\nbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\nimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nHI R RCP Rule 23\n \nThe prerequisites for\na member or members\nto sue or be sued on\nfbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\nimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\n\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nGA ST \u00a7 9-11-23\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nHI R RCP Rule 23\n \nA class action may\nbe maintained if\nsubdivision (a) is\nsatisfied and if: (1)\nprosecuting separate\nactions by or against\nindividual class\nmembers would\ncreate a risk of: (A)\ninconsistent or varying\nadjudications with\nrespect to individual\nclass members that\nwould establish\nincompatible standards\nof conduct for the party\n\nwho can be identifiedas it d\nthrough reasonable \neffortGA ST\n  \nGA ST \u00a7 9-11-23\n \nIn any class actionA clas\nin which monetarynot be\nrelief is sought, thecompr\ncourt shall direct tothe ap\nthe members of thejudicia\nclass the best noticejudicia\npracticable underrequir\nthe circumstances,propo\nincluding individualor com\nnotice to all membersgiven \nwho can be identifiedas it d\nthrough reasonable \neffortHI R R\n  \nHI R RCP Rule 23\n \n(A) For (b)(1) or (b)The cl\n(2) Classes.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "will",
+      "may",
+      "would",
+      "would",
+      "can",
+      "shall",
+      "can"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 429
+  },
+  "extracted_date": "2025-11-05T02:38:29.192126",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 36,
+      "offset_end": 37,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 86,
+      "offset_end": 93,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 153,
+      "offset_end": 160,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 194,
+      "offset_end": 201,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 77",
+      "type": "court_rule",
+      "offset_start": 240,
+      "offset_end": 247,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 497,
+      "offset_end": 498,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 515,
+      "offset_end": 516,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 956,
+      "offset_end": 963,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1417,
+      "offset_end": 1418,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1747,
+      "offset_end": 1754,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2149,
+      "offset_end": 2150,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2498,
+      "offset_end": 2505,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:41:37.279061",
+  "summary": "In any class actionA clas in which monetarynot be relief is sought, thecompr court shall direct tothe ap the members of thejudicia class the best noticejudicia practicable underrequir the circumstances,propo including individualor com notice to all membersgiven who can be identifiedas it d through reasonable effortHI R R",
+  "summary_method": "sumy",
+  "summary_char_count": 322,
+  "original_char_count": 2548,
+  "compression_ratio": 0.13
+}

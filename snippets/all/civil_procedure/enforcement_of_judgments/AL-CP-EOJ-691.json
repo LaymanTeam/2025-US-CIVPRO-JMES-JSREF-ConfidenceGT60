@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-EOJ-691",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 65,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "End of Document\n\ns to\nn\nSThere shall be three\nkinds of executions:\nht toone against the\nproperty of the\njudgment debtor,\nds ofanother against his\nperson, and the third\nfor the delivery of\nancethe possession of real\nfor personal property,\nor such delivery\nwith damages for\nwithholding the same\n \nrn of5 V.I.C.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:29.564456",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:25.274051",
+  "summary": "s to n SThere shall be three kinds of executions: ht toone against the property of the judgment debtor, ds ofanother against his person, and the third for the delivery of ancethe possession of real for personal property, or such delivery with damages for withholding the same",
+  "summary_method": "sumy",
+  "summary_char_count": 275,
+  "original_char_count": 308,
+  "compression_ratio": 0.89
+}

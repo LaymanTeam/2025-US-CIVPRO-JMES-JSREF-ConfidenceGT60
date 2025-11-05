@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-G-RFS-6403",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "This table \n state rules and commissions re\nCivil RemediesM\nand Penaltieso\nS\ne\nA person whoV\nsuffers damaget\nmay bring a civils\naction againstp\nthe sponsor or \npromoter orA\nboth; damages3\nshall not exceed \nthree times the\ncompensatory\ndamages of the\nparty claiming\npunitive damages\nor five hundred\nthousand dollars\n($500,000),\nwhichever is\ngreater\n \nAL ST \u00a7 8-19D-2\n \n\nout a product by\nactivities, or mail\ndisclosures, rules\nndustry-specific,\ne or advertising\ngoverning unfair\not cover federal\ndoes not include\ngarding gaming,\niscellaneous\nr Industry-\npecific Rules\nacation\nime shares:\nweepstakes\nrohibited\nL ST \u00a7\n4-27-60",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 95
+  },
+  "extracted_date": "2025-11-05T02:38:35.953289",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 356,
+      "offset_end": 357,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 612,
+      "offset_end": 613,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:21.763138",
+  "summary": "out a product by activities, or mail disclosures, rules ndustry-specific, e or advertising governing unfair ot cover federal does not include garding gaming, iscellaneous r Industry- pecific Rules acation ime shares: weepstakes rohibited",
+  "summary_method": "sumy",
+  "summary_char_count": 237,
+  "original_char_count": 621,
+  "compression_ratio": 0.38
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4625",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "MO ST 516.1\ndelay filing of\nwhen\n \nMO ST 516.2\ndefendant be o\nof state before\ndeparts after c\naction comme\nwhen action m\ncommenced\n \nMO ST 516.2\nnot to be com\nduring a war\n \nMO ST 516.2\nstayed by inju\ntime not comp\n \nMO ST 516.2\nLimitation no\nextended by im\nacts of defend\n \nMO ST 516.2\nof two or mor\ndisabilities\n \nMONTANA\n \nMT ST 27-2-1\naction comme\n \nMT ST 27-2-2\nActions for le\nmalpractice\n \nMT ST 27-2-4\nperson entitle\nbring action is\ndisability\n \nMT ST 27-2-4\ndefendant is o\n \nMT ST 27-2-4\nActions invol\naliens in time \n \nMT ST 27-2-4\ncontroversy su\nto arbitration\n\n70 May\n action,\n00 If\nut\n or\nause of\nnces,\nay be\n10 Time\nputed\n60 Suit\nnction,\nuted\n80\nt to be\nproper\nant\n90 Effect\ne existing\nNone\n \n02 When\nnced\n06\ngal\n01 When\nd to\n under a\n02 When\nut of state\n03\nving\nof war\n05 When\nbmitted\n\nto person or\nof another, n\non contract \notherwise se\nstatute.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 170
+  },
+  "extracted_date": "2025-11-05T02:38:33.856942",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:48.975619",
+  "summary": "70 May action, 00 If ut or ause of nces, ay be 10 Time puted 60 Suit nction, uted 80 t to be proper ant 90 Effect e existing None",
+  "summary_method": "sumy",
+  "summary_char_count": 129,
+  "original_char_count": 861,
+  "compression_ratio": 0.15
+}

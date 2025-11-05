@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-S-5675",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 182\nPer diem and mile\ngenerally; subsiste\n \n28 U.S.C.A., FRC\nRule 45 Subpoena\n \n\nEvery subpoena shall:\n(A) state the name of\nthe court from which\ndit is issued; and (B)\nstate the title of the\naction, the name of\n3the court in which it is\nn inpending, and its civil\naction number; and (C)\ncommand each person\n4to whom it is directed\nto attend and give\ntestimony or to produce\nand permit inspection,\ncopying, testing, or\nrumsampling of designated\nbooks, documents,\nelectronically stored\n1information, or\nagetangible things in the\nncepossession, custody\nor control of that\nPperson, or to permit\ninspection of premises,\nat a time and place\ntherein specified.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 110
+  },
+  "extracted_date": "2025-11-05T02:38:34.183991",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 63,
+      "offset_end": 70,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:08.522920",
+  "summary": "Every subpoena shall: (A) state the name of the court from which dit is issued; and (B) state the title of the action, the name of 3the court in which it is n inpending, and its civil action number; and (C) command each person 4to whom it is directed to attend and give testimony or to produce and permit inspection, copying, testing, or rumsampling of designated books, documents, electronically stored 1information, or agetangible things in the ncepossession, custody or control of that Pperson, or to permit inspection of premises, at a time and place therein specified.",
+  "summary_method": "sumy",
+  "summary_char_count": 573,
+  "original_char_count": 656,
+  "compression_ratio": 0.87
+}

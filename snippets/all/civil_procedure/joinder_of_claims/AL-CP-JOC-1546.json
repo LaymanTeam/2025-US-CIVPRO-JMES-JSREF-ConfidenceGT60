@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOC-1546",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "However, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \n\nNo joinder of claimsClaim\nunless grounds existaction\nunder this section for \npersonal jurisdictionWI ST\nover the defendant as to \nthe claims to be joinedWI ST\n  \nWI ST 801.05WI ST\n  \nNoneNone\n  \nNoneNone\n  \n\ns in eviction\ns\n 799.40\n 799.41\n 799.44",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:30.462370",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:47.576938",
+  "summary": "However, the court may grant relief in that action only in accordance with the relative substantive rights of the parties",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 372,
+  "compression_ratio": 0.33
+}

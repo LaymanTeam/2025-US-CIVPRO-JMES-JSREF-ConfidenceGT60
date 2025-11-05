@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4080",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "If\n can not\nrior to\n action due\npiration\n period,\nt of\n must be\nfendant\ns\nin\nwing\nmmons\nt. An\nidavit\nach\nalled at\ng facts\nf each\nmony, and\n basis of\n must be\ndefendant\nays after\nent of\nty for\nply with\nirements\nith\neach cause\nwhich\nony is\nablish\nase upon\nfendant.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "can",
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:33.010771",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.861014",
+  "summary": "If can not rior to action due piration period, t of must be fendant s in wing mmons t. An idavit ach alled at g facts f each mony, and basis of must be defendant ays after ent of ty for ply with irements ith each cause which ony is ablish ase upon fendant.",
+  "summary_method": "sumy",
+  "summary_char_count": 256,
+  "original_char_count": 262,
+  "compression_ratio": 0.98
+}

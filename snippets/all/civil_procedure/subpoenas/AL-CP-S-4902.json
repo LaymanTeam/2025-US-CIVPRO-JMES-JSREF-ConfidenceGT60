@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4902",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A witness shall not be\narrested on any civil\nprocess while attending\nany court to which he\nor she is subpoenaed\nor otherwise required\nto attend as a witness\nor while going to or\nreturning from such\ncourt.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:34.068345",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.013048",
+  "summary": "A witness shall not be arrested on any civil process while attending any court to which he or she is subpoenaed or otherwise required to attend as a witness or while going to or returning from such court.",
+  "summary_method": "sumy",
+  "summary_char_count": 204,
+  "original_char_count": 204,
+  "compression_ratio": 1.0
+}

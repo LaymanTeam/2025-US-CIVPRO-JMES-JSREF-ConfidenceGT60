@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3027",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 87,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Obtaining a\nlicense pursuant to\nthe Delayed Deposit\nServices Licensing\nAct shall constitute\nsufficient contact\nwith the state for the\nexercise of personal\njurisdiction over the\nlicensee in any action\narising out of the\nlicensee's activities in\nthis state.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:31.386064",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.853472",
+  "summary": "Obtaining a license pursuant to the Delayed Deposit Services Licensing Act shall constitute sufficient contact with the state for the exercise of personal jurisdiction over the licensee in any action arising out of the licensee's activities in this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 255,
+  "original_char_count": 255,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5112",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Tenderthe fai\nmust be made in cash,consid\nby money order, byof cou\ncashier's check, orin whi\nby a check drawnpendin\non the account of anrefuse\nattorney of recordto test\nin the action or thematter\nattorney's authorizedafter b\nagent.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:34.097829",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:58.444715",
+  "summary": "Tenderthe fai must be made in cash,consid by money order, byof cou cashier's check, orin whi by a check drawnpendin on the account of anrefuse attorney of recordto test in the action or thematter attorney's authorizedafter b agent.",
+  "summary_method": "sumy",
+  "summary_char_count": 231,
+  "original_char_count": 231,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,13 @@
+{
+  "state": "MN",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/mn/adr/intervention/MN-A-I-7102.json"
+    }
+  ]
+}

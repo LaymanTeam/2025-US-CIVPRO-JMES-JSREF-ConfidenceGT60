@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-JOP-2216",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "No action orNone\nsuit shall abate \nor be defeated by\nthe nonjoinder or\nmisjoinder of parties,\nplaintiff or defendant,\nbut whenever such\nnonjoinder or\nmisjoinder shall be\nmade to appear by\naffidavit or otherwise,\nnew parties may be\nadded and parties\nmisjoined may be\ndropped by order of\nthe court at any time as\n\ners of the class\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 83
+  },
+  "extracted_date": "2025-11-05T02:38:30.606504",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:00.905969",
+  "summary": "ers of the class inate over any ons affecting only dual members, at a class action erior to other ble methods for r and efficient cation of the versy.",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 462,
+  "compression_ratio": 0.32
+}

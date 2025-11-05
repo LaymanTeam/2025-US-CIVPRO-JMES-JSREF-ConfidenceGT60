@@ -1,0 +1,86 @@
+{
+  "snippet_id": "AL-CP-DAI-309",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "020\ns at\nLeave must be obtained\nif a plaintiff seeks to\ntake a deposition prior\n Oralto the expiration of\n30 days after service\nof process on any\ndefendant or the filing\nof a waiver of service\n \nRI R RCP Rule 30\n\neach party or the\nattorney of record of\neach party; subsequent\ninterrogatories shall be\nsimilarly served within\n10 days\n \nPA ST RCP Rule 4004\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\n\nspecifiedbe lim\n justice\nPA ST RCP Rule 4020protec\n from u\nannoy\nembar\noppres\nexpen\n \nPA ST\n \nIf testimony is inNo mo\nnonstenographic form,withou\na transcript of the \nportions offered mustRI R R\nbe provided \n \nRI R RCP Rule 32\n \n\nited as\n requires to\nt the party\nnreasonable\nance,\nrassment,\nsion, burden or\nse\n RCP Rule 4005\nre than 30\nt leave of court\nCP Rule 33",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 171
+  },
+  "extracted_date": "2025-11-05T02:38:29.314742",
+  "citations": [
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 204,
+      "offset_end": 211,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4004",
+      "type": "court_rule",
+      "offset_start": 345,
+      "offset_end": 354,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4020p",
+      "type": "court_rule",
+      "offset_start": 624,
+      "offset_end": 634,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 808,
+      "offset_end": 815,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4005",
+      "type": "court_rule",
+      "offset_start": 904,
+      "offset_end": 913,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 945,
+      "offset_end": 952,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:16.182614",
+  "summary": "If testimony is inNo mo nonstenographic form,withou a transcript of the portions offered mustRI R R be provided",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 952,
+  "compression_ratio": 0.12
+}

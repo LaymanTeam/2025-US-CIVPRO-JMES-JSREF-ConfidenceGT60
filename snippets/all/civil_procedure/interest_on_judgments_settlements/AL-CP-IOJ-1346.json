@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-1346",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 100,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(c) Interest\naccruing from the\ndate of the entry of a\njudgment shall also\naccrue on interest that\n\nmethod for computing\npostjudgment interest\nprescribed by this\nsection shall be\napplicable to all\njudgments remaining\nunpaid rendered\nprior to January\n1, 2000.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:29.823473",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:42.549540",
+  "summary": "method for computing postjudgment interest prescribed by this section shall be applicable to all judgments remaining unpaid rendered prior to January 1, 2000.",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 257,
+  "compression_ratio": 0.61
+}

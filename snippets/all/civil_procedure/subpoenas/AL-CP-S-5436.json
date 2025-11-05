@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5436",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 79,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nperson commanded\nto produce and permit\ninspection and copying\nof designated books,\npapers, documents\nor tangible things\nbut not commanded\nto also appear for\ndeposition, hearing or\ntrial may, within 14\ndays after service of\nthe subpoena or before\nthe time specified for\ncompliance if such\ntime is less than 14\ndays after service,\nserve upon the party or\n\norder to perform duties\nas a witness.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 67
+  },
+  "extracted_date": "2025-11-05T02:38:34.146795",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.141385",
+  "summary": "person commanded to produce and permit inspection and copying of designated books, papers, documents or tangible things but not commanded to also appear for deposition, hearing or trial may, within 14 days after service of the subpoena or before the time specified for compliance if such time is less than 14 days after service, serve upon the party or",
+  "summary_method": "sumy",
+  "summary_char_count": 352,
+  "original_char_count": 393,
+  "compression_ratio": 0.9
+}

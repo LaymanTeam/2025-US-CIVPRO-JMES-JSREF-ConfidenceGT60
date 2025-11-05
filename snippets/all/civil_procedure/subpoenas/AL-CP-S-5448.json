@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5448",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 80,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The\namount of $160 shall\nbe tendered with any\nsubpoena issued under\nORS 44.552 (2) to\ncompel the attendance\nof a police officer as an\nexpert witness for each\nday that the officer is\nrequired to remain in\nattendance pursuant\nto the subpoena.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:34.148429",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.357207",
+  "summary": "The amount of $160 shall be tendered with any subpoena issued under ORS 44.552 (2) to compel the attendance of a police officer as an expert witness for each day that the officer is required to remain in attendance pursuant to the subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 240,
+  "original_char_count": 240,
+  "compression_ratio": 1.0
+}

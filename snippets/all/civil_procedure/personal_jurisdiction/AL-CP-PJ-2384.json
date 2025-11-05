@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2384",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "An Alabamadistric\nS corporation shall filecourts\nwith the Departmentaccord\nof Revenue, in therespec\nform prescribedjurisdi\nby the Departmentexerci\nof Revenue, theover a\nagreement of eachrespec\nnonresident shareholderin this\nof the corporationby thi\n(1) to file a returnwith r\nand to make timelyclaim \npayment of all taxestransa\nimposed by this chapterto this\non the shareholderadditio\nwith respect to themetho\nincome of the Alabamarule o\nS corporation, andperson\n(2) to be subject toover a\npersonal jurisdiction inbe acq\nthis state for purposesaction\nof the collection ofinstitu\nunpaid income tax,by the\ntogether with relatedproces\ninterest and penalties,provid\nfrom the nonresidentsectio\nshareholder.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 98
+  },
+  "extracted_date": "2025-11-05T02:38:31.260507",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:04.104324",
+  "summary": "An Alabamadistric S corporation shall filecourts with the Departmentaccord of Revenue, in therespec form prescribedjurisdi by the Departmentexerci of Revenue, theover a agreement of eachrespec nonresident shareholderin this of the corporationby thi (1) to file a returnwith r and to make timelyclaim payment of all taxestransa imposed by this chapterto this on the shareholderadditio with respect to themetho income of the Alabamarule o S corporation, andperson (2) to be subject toover a personal jurisdiction inbe acq this state for purposesaction of the collection ofinstitu unpaid income tax,by the together with relatedproces interest and penalties,provid from the nonresidentsectio shareholder.",
+  "summary_method": "sumy",
+  "summary_char_count": 700,
+  "original_char_count": 701,
+  "compression_ratio": 1.0
+}

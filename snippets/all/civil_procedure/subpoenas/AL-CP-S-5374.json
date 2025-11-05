@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5374",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 72,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "6-51, continue to attend\nfrom session to session\nuntil discharged,\nwhen summoned in a\ncivil action or special\nproceeding, by the\ncourt.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:34.136629",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.157453",
+  "summary": "6-51, continue to attend from session to session until discharged, when summoned in a civil action or special proceeding, by the court.",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 135,
+  "compression_ratio": 1.0
+}

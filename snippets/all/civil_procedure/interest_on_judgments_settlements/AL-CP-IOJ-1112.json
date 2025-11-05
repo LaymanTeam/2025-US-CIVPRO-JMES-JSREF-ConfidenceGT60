@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-1112",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "NEW JERSEY\n \nNJ ST 2A:49A-10\njudgment or pre-aw\ninterest\n \nNJ R SUPER TAX\nSURR CTS CIV R\n4:42-11 Interest; R\non Judgments; in T\nActions\n \n\nrecognized, there shall\nbe added forthwith by\nthe clerk of court to\nthe amount of damages\ninterest thereon from\nthe date of the writ\nor the filing of the\npetition to the date of\njudgment even though\nsuch interest brings the\namount of the judgment\nbeyond the maximum\nliability imposed by\nlaw.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:29.793400",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.571421",
+  "summary": "recognized, there shall be added forthwith by the clerk of court to the amount of damages interest thereon from the date of the writ or the filing of the petition to the date of judgment even though such interest brings the amount of the judgment beyond the maximum liability imposed by law.",
+  "summary_method": "sumy",
+  "summary_char_count": 291,
+  "original_char_count": 430,
+  "compression_ratio": 0.68
+}

@@ -1,0 +1,12 @@
+{
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain_count": 1,
+  "total_snippets": 37,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/all/remedies/punitive_damages.json"
+    }
+  ]
+}

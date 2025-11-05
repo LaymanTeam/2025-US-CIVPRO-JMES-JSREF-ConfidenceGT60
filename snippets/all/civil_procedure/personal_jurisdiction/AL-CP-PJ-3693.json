@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-3693",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 169,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 14109\ner \n of\n\nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal\nof Guam may exercise\npersonal jurisdiction\nover a non-resident\nindividual or the\nindividual's guardian\nor conservator if:\n(1) the individual is\npersonally served with\nsummons or notice\nwithin Guam; (2) the\n\nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:31.511989",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:30.516897",
+  "summary": "In a proceeding to establish, enforce, or modify a support order or to determine parentage, a tribunal of Guam may exercise personal jurisdiction over a non-resident individual or the individual's guardian or conservator if: (1) the individual is personally served with summons or notice within Guam; (2) the",
+  "summary_method": "sumy",
+  "summary_char_count": 308,
+  "original_char_count": 335,
+  "compression_ratio": 0.92
+}

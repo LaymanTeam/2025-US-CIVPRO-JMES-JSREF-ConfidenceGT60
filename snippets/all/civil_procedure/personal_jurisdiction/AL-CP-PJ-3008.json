@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-PJ-3008",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 84,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(3) Any\nrganized state,\n, or municipal\nunit of another\nf the United\n that authorizes\nmbers to enter\nate during fresh\nt under authority\n Uniform Act on\nPursuit shall be\nd to have given\nsent to be subject\nlaws of this\nand such action\n members shall\ntute sufficient\nt with this state\n exercise of\nal jurisdiction\nuch peace unit,\nespect to a cause\non regarding\n injury, or\nty damage to an\nnt third party\nately caused\n actions of such\ners during fresh\nt.\n \u00a7 29-417.01\ndians.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 86
+  },
+  "extracted_date": "2025-11-05T02:38:31.382376",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 451,
+      "offset_end": 452,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:17.496905",
+  "summary": "(3) Any rganized state, , or municipal unit of another f the United that authorizes mbers to enter ate during fresh t under authority Uniform Act on Pursuit shall be d to have given sent to be subject laws of this and such action members shall tute sufficient t with this state exercise of al jurisdiction uch peace unit, espect to a cause on regarding injury, or ty damage to an nt third party ately caused actions of such ers during fresh t. \u00a7 29-417.01 dians.",
+  "summary_method": "sumy",
+  "summary_char_count": 462,
+  "original_char_count": 469,
+  "compression_ratio": 0.99
+}

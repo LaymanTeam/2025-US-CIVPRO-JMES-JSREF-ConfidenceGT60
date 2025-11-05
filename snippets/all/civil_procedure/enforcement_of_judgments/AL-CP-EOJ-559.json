@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-EOJ-559",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "In all other civil cases,\nthe court shall promptly\napprove the form of the\njudgment, and the clerk\nshall thereupon enter\nit as of the judgment\nday next following the\nreturn of verdict or\nfiling of findings; entry\nof judgment shall not\nprejudice the rights of\nany party to undertake\nfurther proceedings\nin the same cause on\nthe basis of exceptions\npreviously preserved\n \nNH ST \u00a7 524:1-c\n \nEvery writ of execution\nwhich shall be sued\nforth against real\nestate shall, before its\ndelivery to the sheriff\nor other officer, be\nrecorded in a book to\nbe kept for that purpose\nby the clerk of the court\nout of which the same\nwas issued; such record\nso made shall be as\ngood evidence as the\nwrit itself\n \nNJ ST 2A:17-2\n \nAll goods, money, and\nproperty are subject to\nlevy\n \nNJ ST 2A:17-1\n \n\n20 yearsA judg\n court \nNJ ST 2A:17-3state m\n proper\nan act\nbe com\nwithin\nafter t\nbut no\n \nNJ ST\n \n\nment in any\nof record in this\nay be revived by\n proceedings or\nion at law may\nmenced thereon\n 20 years next\nhe date thereof,\nt thereafter\n 2A:14-5",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 189
+  },
+  "extracted_date": "2025-11-05T02:38:29.535685",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 376,
+      "offset_end": 377,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:21.886778",
+  "summary": "ment in any of record in this ay be revived by proceedings or ion at law may menced thereon 20 years next he date thereof, t thereafter",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 1026,
+  "compression_ratio": 0.13
+}

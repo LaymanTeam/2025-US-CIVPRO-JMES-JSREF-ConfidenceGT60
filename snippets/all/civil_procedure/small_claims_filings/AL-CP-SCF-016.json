@@ -1,0 +1,94 @@
+{
+  "snippet_id": "AL-CP-SCF-016",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "The\nonsfee for answering a\ntioncomplaint\n \nAZ ST \u00a7 22-522\n \nees\nFor initiating a cause\nof action in the small\n5claims division of\ntsdistrict court, fee is $50\n \nuleAR ST \u00a7 16-17-705\nall \nIn a small claims\ncase, the clerk of the\ncourt shall charge\nsand collect only those\nfees authorized under\nthis chapter; if the\nparty filing a claim\nhas filed 12 or fewer\nsmall claims in the state\nwithin the previous 12\nllmonths, the filing fee\nis the following: (1)\n$30 if the amount of\nthe demand is $1,500\nor less; (2) $50 if the\nfamount of the demand\nis more than $1,500 but\nility;less than or equal to\n$5,000; (3) $75 if the\namount of the demand\nis more than $5,000;\nsif the party has filed\nmore than 12 other\nsmall claims in the state\nwithin the previous\nns12 months, the filing\nmandfee is $100; if, after\nshaving filed a claim\nand paid the required\nfee under paragraph (1)\nof subdivision (b), a\n aparty files an amended\nclaim or amendment to\n\nComplaint form\nand other forms are\nprovided in rule, along\nwith instructions\n \nAR R DIST CT Rule\n10\n \nExcept as provided\nin subdivision (d), no\nperson may file more\nthan two small claims\nactions in which the\namount demanded\nexceeds $2,500,\nanywhere in the state\nin any calendar year;\nexcept as provided\nin subdivision (d), if\nthe amount demanded\nin any small claims\naction exceeds $2,500,\nthe party making the\ndemand shall file a\ndeclaration under\npenalty of perjury\nattesting to the fact\nthat not more than two\nsmall claims actions in\nwhich the amount of\nthe demand exceeded\n$2,500 have been\nfiled by that party in\nthis state within the\ncalendar year\n \nCA CIV PRO \u00a7\n116.231\n \nThe limitation on the\nnumber of filings\n\nInstructions and formsAppea\nfor answer and third-in sam\nparty practice areother \nprovided in rulecases\n  \nAR R DIST CT RuleAR R\n1010\n  \nNo formal pleading,If a de\nother than the claima claim\ndescribed in Sectionplainti\n116.320 or 116.360, isthe jur\nnecessary to initiate astated\nsmall claims action116.22\n 116.23\nCA CIV PRO \u00a7relates\n116.310transa\n or eve\nThe defendant maysubjec\nfile a claim against theclaim,\nplaintiff in the samemay c\naction in an amountaction\nnot to exceed theplainti\njurisdictional limitscompe\nstated in Sectionsand re\n116.220, 116.221, andclaims\n116.231; claim needthe sm\nnot relate to the sameto that\nsubject or event as the \nplaintiff's claimCA C\n 116.39\nCA CIV PRO \u00a7 \n116.360The d\n make \nThe defendant's claimby fili\nshall be filed andsmall \nserved in the mannerwhich\nprovided for filing andcomm\nserving a claim of theaction\nplaintiff under Sectionsthe tim\n116.330 and 116.340hearin\n\nls may be taken\ne manner as\ndistrict court civil\n DIST CT Rule\nfendant has\n against a\nff that exceeds\nisdictional limits\n in Sections\n0, 116.221, and\n1, and the claim\n to the contract,\nction, matter,\nnt which is the\nt of the plaintiff's\n the defendant\nommence an\n against the\nff in a court of\ntent jurisdiction\nquest the small\n court to transfer\nall claims action\n court\nIV PRO \u00a7\n0\nefendant may\nthe request\nng with the\nclaims court in\n the plaintiff\nenced the\n, at or before\ne set for the\ng of that action,",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 534
+  },
+  "extracted_date": "2025-11-05T02:38:29.013417",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 49,
+      "offset_end": 50,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 170,
+      "offset_end": 171,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n10",
+      "type": "court_rule",
+      "offset_start": 1028,
+      "offset_end": 1035,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1601,
+      "offset_end": 1602,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7relates', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1978,
+      "offset_end": 1986,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2344,
+      "offset_end": 2345,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2941,
+      "offset_end": 2942,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:10.384907",
+  "summary": "Instructions and formsAppea for answer and third-in sam party practice areother provided in rulecases",
+  "summary_method": "sumy",
+  "summary_char_count": 101,
+  "original_char_count": 3069,
+  "compression_ratio": 0.03
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-3980",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "iod may not\nays unless\nson petitions\ntension of\nod beyond\ne to failure\necords or\ng records not\nor control\n within 85\n-3-97.1\n is under\nf age shall\nears from\nor\u2019s fifth\n commence",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:32.990130",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.809462",
+  "summary": "iod may not ays unless son petitions tension of od beyond e to failure ecords or g records not or control within 85 -3-97.1 is under f age shall ears from or\u2019s fifth commence",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 177,
+  "compression_ratio": 0.98
+}

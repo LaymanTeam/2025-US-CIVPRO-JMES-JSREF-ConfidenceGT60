@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-S-4993",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "KS ST\n \nIf a pe\nappea\nan ord\nin aid \nif a pe\nbeen s\ntestify\nfails to\ntestify\nanythi\nthe pe\nbe que\nshall i\nfor co\nperson\nthe pe\nin cou\ntime s\ncause \nshould\ncontem\nfor co\ncitatio\ndoes n\nsuppo\nor oth\n \nKS ST\n \n\n 60-245\nrson fails to\nr in response to\ner for a hearing\nof execution, or\nrson who has\nubpoenaed to\n at the hearing\n appear or to\n concerning\nng about which\nrson can lawfully\nstioned, the court\nssue a citation\nntempt to that\n providing that\nrson must appear\nrt at a date and\npecified to show\nwhy the debtor\n not be held in\npt and punished\nntempt.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "should",
+      "can",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 114
+  },
+  "extracted_date": "2025-11-05T02:38:34.082543",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:55.217811",
+  "summary": "60-245 rson fails to r in response to er for a hearing of execution, or rson who has ubpoenaed to at the hearing appear or to concerning ng about which rson can lawfully stioned, the court ssue a citation ntempt to that providing that rson must appear rt at a date and pecified to show why the debtor not be held in pt and punished ntempt.",
+  "summary_method": "sumy",
+  "summary_char_count": 339,
+  "original_char_count": 553,
+  "compression_ratio": 0.61
+}

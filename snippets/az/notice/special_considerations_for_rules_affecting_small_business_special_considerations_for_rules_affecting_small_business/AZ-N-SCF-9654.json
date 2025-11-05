@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AZ-N-SCF-9654",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "AZ",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Must reduce the impact of a rule to small businesses using specified methods, if legal and feasible(A.R.S.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:39.777770",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:05.899853",
+  "summary": "Must reduce the impact of a rule to small businesses using specified methods, if legal and feasible(A.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 106,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-SCF-098",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "\u00a7\nhe or she might pleadappea\nthe claim in an actionwritin\nbegun by complaintof the\nand summons, andDistric\nshall file a statementthe sm\nin writing of his or herwas en\ncounterclaim with thesimult\ncourtthe ap\n fee; th\nRI ST \u00a7 10-16-9versio\n form i\nJudici\nat ww\nunder \nof Pub\nForms\ncounte\ndefend\nright t\ncounte\nthe pla\nright t\ncounte\n \nRI R D\nRule 7\n\nnt to G.L.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "might",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:29.055161",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 222,
+      "offset_end": 223,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 340,
+      "offset_end": 346,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:12.290521",
+  "summary": "\u00a7 he or she might pleadappea the claim in an actionwritin begun by complaintof the and summons, andDistric shall file a statementthe sm in writing of his or herwas en counterclaim with thesimult courtthe ap fee; th RI ST \u00a7 10-16-9versio form i Judici at ww under of Pub Forms counte defend right t counte the pla right t counte",
+  "summary_method": "sumy",
+  "summary_char_count": 327,
+  "original_char_count": 358,
+  "compression_ratio": 0.91
+}

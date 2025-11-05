@@ -1,0 +1,43 @@
+{
+  "snippet_id": "MO-J-JS&-8685",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MO",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "Trials in the circuit court shall consist of 12 jurors, unless all parties agree on a lesser number, but not less than 8; 3/4 or more jurors may return a lawful verdict (\u00a7 494.490 R.S.Mo.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:38.177117",
+  "citations": [
+    {
+      "text": "UnknownCitation('(\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 169,
+      "offset_end": 171,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:09.715448",
+  "summary": "Trials in the circuit court shall consist of 12 jurors, unless all parties agree on a lesser number, but not less than 8; 3/4 or more jurors may return a lawful verdict (\u00a7 494.490 R.S.Mo.",
+  "summary_method": "sumy",
+  "summary_char_count": 187,
+  "original_char_count": 187,
+  "compression_ratio": 1.0
+}

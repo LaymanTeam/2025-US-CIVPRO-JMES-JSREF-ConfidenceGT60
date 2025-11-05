@@ -1,0 +1,82 @@
+{
+  "snippet_id": "AL-CP-JOP-1887",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "MISSISSIPPI\n \nMS ST \u00a7 93-17-8\nContested adoptio\n \nMS ST \u00a7 93-20-11\nGuardian ad litem\n \nMS ST \u00a7 93-27-20\nNotice; opportunit\nbe heard; joinder\n \nMS R RCP Rule 1\nCounter-Claim and\nCross-Claim\n \nMS R RCP Rule 1\nParties Plaintiff an\nDefendant; Capaci\n \nMS R RCP Rule 1\nJoinder of Persons\nNeeded for Just\nAdjudication\n \n\nA person who\nis subject to the\njurisdiction of the court\nnsshall be joined as a\nparty in the action\n5if: (1) in his absence\ncomplete relief cannot\nbe accorded among\n5those already parties,\ny toor (2) he claims an\ninterest relating to the\nsubject of the action\n3and is so situated\nthat the disposition\nof the action in his\nabsence may (i) as a\n7practical matter impair\ndor impede his ability\ntyto protect that interest\nor (ii) leave any of the\n9persons already parties\nsubject to a substantial\nrisk of incurring\ndouble, multiple, or\notherwise inconsistent\nobligations by reason\nof his claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 157
+  },
+  "extracted_date": "2025-11-05T02:38:30.554678",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 20,
+      "offset_end": 21,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 56,
+      "offset_end": 57,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 93,
+      "offset_end": 94,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 152,
+      "offset_end": 158,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 200,
+      "offset_end": 206,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 257,
+      "offset_end": 263,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:53.497890",
+  "summary": "A person who is subject to the jurisdiction of the court nsshall be joined as a party in the action 5if: (1) in his absence complete relief cannot be accorded among 5those already parties, y toor (2) he claims an interest relating to the subject of the action 3and is so situated that the disposition of the action in his absence may (i) as a 7practical matter impair dor impede his ability tyto protect that interest or (ii) leave any of the 9persons already parties subject to a substantial risk of incurring double, multiple, or otherwise inconsistent obligations by reason of his claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 601,
+  "original_char_count": 916,
+  "compression_ratio": 0.66
+}

@@ -1,0 +1,106 @@
+{
+  "snippet_id": "AL-CP-SOL-4673",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "SD ST \u00a7 15-2\nTime for bring\nmalpractice ac\nProspective ap\n \nSD ST \u00a7 15-2\nTime for bring\naction against\ncertain profes\ncorporations\nand profession\npractitioners f\nor omissions o\nprior to Janua\n \nSD ST \u00a7 15-2\nTolling of stat\nabsence of de\nfrom state--Re\nmortgage fore\nactions excep\n \nSD ST \u00a7 15-2\nRunning of st\nagainst enemy\nduring war\n \nSD ST \u00a7 15-2\nTolling of stat\ndisability--Ma\nperiod of exte\nActions excep\n \nSD ST \u00a7 15-2\nCoexisting dis\n \nSD ST \u00a7 15-2\nTolling of stat\ninjunction or s\nprohibition\n \nTENNESSEE\n \nTN ST \u00a7 28-1\nIncapacity\n \nTN ST \u00a7 28-1\nIncapacity; m\ndisabilities\n \nTN ST \u00a7 28-1\nTolling; injun\n\n \n-14.2\ning legal\ntions--\nplication\n-14.8\ning\nsional\nal\nor acts\nccurring\nry 1, 1980\n-20\nute during\nfendant\nal estate\nclosure\nted\n-21\natute\n alien\n-22\nute during\nximum\nnsion--\nted\n-24\nabilities\n-25\nute during\ntatutory\nNone\n \n-106\n-108\nultiple\n-109\nction\n\nattorney, his\nor employee\nmalpractice,\nmistake, or \nbased on co\ntort, may be\nonly within \nafter occurre\nalleged malp\nerror, mistak\nomission.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 175
+  },
+  "extracted_date": "2025-11-05T02:38:33.867823",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 66,
+      "offset_end": 67,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 200,
+      "offset_end": 201,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 288,
+      "offset_end": 289,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 342,
+      "offset_end": 343,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 417,
+      "offset_end": 418,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 447,
+      "offset_end": 448,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 518,
+      "offset_end": 519,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 544,
+      "offset_end": 545,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 586,
+      "offset_end": 587,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:50.354489",
+  "summary": "Time for bring action against certain profes corporations and profession practitioners f or omissions o prior to Janua",
+  "summary_method": "sumy",
+  "summary_char_count": 118,
+  "original_char_count": 1003,
+  "compression_ratio": 0.12
+}

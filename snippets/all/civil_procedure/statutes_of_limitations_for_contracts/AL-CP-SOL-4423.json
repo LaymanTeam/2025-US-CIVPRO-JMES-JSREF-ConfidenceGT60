@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-SOL-4423",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "An\naction subject to this\nsection which is not\nbarred on or before\nMay 15, 2001, and\nwhich is based upon an\nact or omission which\noccurred before six\nmonths before May 15,\n2001 shall not in any\nevent be barred until\nthe expiration of six\nmonths after May 15,\n2001.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:33.583150",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:44.595908",
+  "summary": "An action subject to this section which is not barred on or before May 15, 2001, and which is based upon an act or omission which occurred before six months before May 15, 2001 shall not in any event be barred until the expiration of six months after May 15, 2001.",
+  "summary_method": "sumy",
+  "summary_char_count": 264,
+  "original_char_count": 264,
+  "compression_ratio": 1.0
+}

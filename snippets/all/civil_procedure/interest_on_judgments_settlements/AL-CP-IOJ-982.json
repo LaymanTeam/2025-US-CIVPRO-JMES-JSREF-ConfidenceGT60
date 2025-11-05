@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-982",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "In that\ncase, interest shall\nbe calculated at the\nrate specified in the\ninstrument if the rate\nwas legal at the time\nthe instrument was\nexecuted.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:29.777250",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:32.062542",
+  "summary": "In that case, interest shall be calculated at the rate specified in the instrument if the rate was legal at the time the instrument was executed.",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 145,
+  "compression_ratio": 1.0
+}

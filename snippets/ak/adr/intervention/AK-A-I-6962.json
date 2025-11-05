@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AK-A-I-6962",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AK",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "The administrative law judge may allow a person to intervene in an administrative hearing if a statute or regulation provides for intervention and the person seeking to intervene shows that intervention is appropriate under the standards set by the applicable law\n(2 Alaska Admin.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:36.735989",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:09.028556",
+  "summary": "The administrative law judge may allow a person to intervene in an administrative hearing if a statute or regulation provides for intervention and the person seeking to intervene shows that intervention is appropriate under the standards set by the applicable law (2 Alaska Admin.",
+  "summary_method": "sumy",
+  "summary_char_count": 280,
+  "original_char_count": 280,
+  "compression_ratio": 1.0
+}

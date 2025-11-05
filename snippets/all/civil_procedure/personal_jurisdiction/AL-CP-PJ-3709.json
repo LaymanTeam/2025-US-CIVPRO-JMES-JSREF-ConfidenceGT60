@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-PJ-3709",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 173,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "App.V, \u00a7\n3.1\n \n\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal\nof Puerto Rico may\nexercise personal\njurisdiction over a\nnonresident individual\nor the individual's\nguardian or conservator\nif: (1) The individual\nis personally served\nwithin Puerto Rico; (2)\nthe individual submits\nto the jurisdiction of\nPuerto Rico by consent,\nby entering a general\nappearance, or by\nfiling a responsive\ndocument having the\neffect of waiving any\ncontest to personal\njurisdiction; (3) the\nindividual resided with\nthe child in Puerto\nRico; (4) the individual\nresided in Puerto Rico\nand provided prenatal\nexpenses or support\nfor the child; (5) the\nchild resides in Puerto\nRico as a result of the\nacts or directives of\nthe individual; (6) the\nindividual engaged\nin sexual intercourse\nin Puerto Rico and\nthe child may have\nbeen conceived by\nthat act of intercourse;\n(7) the individual\nasserted parentage\nin the putative father\nregistry maintained\nin Puerto Rico by the\nappropriate agency, or\n(8) there is any other\nbasis consistent with\nthe constitutions of\nPuerto Rico and the\nUnited States for the\nexercise of personal\njurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "agency",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 184
+  },
+  "extracted_date": "2025-11-05T02:38:31.517406",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:30.763831",
+  "summary": "establish, enforce, or modify a support order or to determine parentage, a tribunal of Puerto Rico may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if: (1) The individual is personally served within Puerto Rico; (2) the individual submits to the jurisdiction of Puerto Rico by consent, by entering a general appearance, or by filing a responsive document having the effect of waiving any contest to personal jurisdiction; (3) the individual resided with the child in Puerto Rico; (4) the individual resided in Puerto Rico and provided prenatal expenses or support for the child; (5) the child resides in Puerto Rico as a result of the acts or directives of the individual; (6) the individual engaged in sexual intercourse in Puerto Rico and the child may have been conceived by that act of intercourse; (7) the individual asserted parentage in the putative father registry maintained in Puerto Rico by the appropriate agency, or (8) there is any other basis consistent with the constitutions of Puerto Rico and the United States for the exercise of personal jurisdiction.",
+  "summary_method": "sumy",
+  "summary_char_count": 1131,
+  "original_char_count": 1147,
+  "compression_ratio": 0.99
+}

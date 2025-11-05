@@ -1,0 +1,45 @@
+{
+  "snippet_id": "TX-CA-CAA-8055",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "TX",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Attorney\u2019s Fees: In an action certified as a class action, the court may award attorney fees and nontaxable costs authorized by law or by agreement of the partiesClass Counsel: Unless a statute provides otherwise, a court that certifies a class must appoint class counselExclusion: In an action previously certified as a class action under Rule 42(b)(3), the court may not approve a settlement unless it affords a new opportunity to request exclusion to individual class members who had an earlier opportunity to request exclusion but did not do so (Tex.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 90
+  },
+  "extracted_date": "2025-11-05T02:38:37.582673",
+  "citations": [
+    {
+      "text": "Rule 42(b)",
+      "type": "court_rule",
+      "offset_start": 340,
+      "offset_end": 350,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:42.222052",
+  "summary": "Attorney\u2019s Fees: In an action certified as a class action, the court may award attorney fees and nontaxable costs authorized by law or by agreement of the partiesClass Counsel: Unless a statute provides otherwise, a court that certifies a class must appoint class counselExclusion: In an action previously certified as a class action under Rule 42(b)(3), the court may not approve a settlement unless it affords a new opportunity to request exclusion to individual class members who had an earlier opportunity to request exclusion but did not do so (Tex.",
+  "summary_method": "sumy",
+  "summary_char_count": 554,
+  "original_char_count": 554,
+  "compression_ratio": 1.0
+}

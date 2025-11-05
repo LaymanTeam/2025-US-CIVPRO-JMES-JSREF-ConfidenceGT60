@@ -1,0 +1,19 @@
+{
+  "state": "MA",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "snippet_count": 3,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ma/damages_civil/measurement_and_awarding_damages_in_civil_claims/MA-DC-MAA-8228.json"
+    },
+    {
+      "$ref": "../../snippets/ma/damages_civil/measurement_and_awarding_damages_in_civil_claims/MA-DC-MAA-8229.json"
+    },
+    {
+      "$ref": "../../snippets/ma/damages_civil/measurement_and_awarding_damages_in_civil_claims/MA-DC-MAA-8230.json"
+    }
+  ]
+}

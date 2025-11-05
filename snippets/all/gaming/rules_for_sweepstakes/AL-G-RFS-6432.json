@@ -1,0 +1,64 @@
+{
+  "snippet_id": "AL-G-RFS-6432",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "3, \u00a7 39(f) Raffles\nand sweepstakes,\ncharitable\n\nNoneNo\n  \nNotification ofNo\nattorney general \nrequired and\ndisclosures\nrequired\n \n\nneNone\n \nneNone\n \n\nintentionala\nviolation of thisg\nsection maye\nbring an actiono\nin any courts\nof competentf\njurisdiction andd\nshall recovero\ncosts, reasonable \nattorney fees, andM\nthe greater of: \n(1) $500; or (2)\ntwice the amount\nof the pecuniary\nloss; (e) the\nrelief provided\nin this section\nis in addition\nto remedies\nor penalties\notherwise\navailable against\nthe same conduct\nunder common\nlaw or other\nstatutes of this\nstate\n \nMN ST \u00a7\n325F.755\n \nNoneR\n n\nm\na\nd\ni\np\nm\na\nd\nf\n \nM\n7\n \nNoneA\n r\nc\nr\nt\nm\n\nccommodations,\nifts, meals, or\nntertainment are\nffered through a\nweepstakes; or to\nail to specifically\nisclose the odds\nf winning\nN ST \u00a7 83.45\neal property:\no sweepstakes\nay be utilized\ns a promotional\nevice for any\nnterest in real\nroperty by any\neans, without\npplicable\nisclosures as set\north in section\nS ST \u00a7\n5-24-101\nny organization\necognized as\nharitable or\neligious pursuant\no federal law\nay sponsor",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 176
+  },
+  "extracted_date": "2025-11-05T02:38:35.964038",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 3,
+      "offset_end": 4,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 568,
+      "offset_end": 569,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 769,
+      "offset_end": 770,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 944,
+      "offset_end": 945,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:23.255970",
+  "summary": "eal property: o sweepstakes ay be utilized s a promotional evice for any nterest in real roperty by any eans, without pplicable isclosures as set orth in section",
+  "summary_method": "sumy",
+  "summary_char_count": 161,
+  "original_char_count": 1039,
+  "compression_ratio": 0.15
+}

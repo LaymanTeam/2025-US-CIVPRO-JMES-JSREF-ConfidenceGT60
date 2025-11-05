@@ -1,0 +1,205 @@
+{
+  "snippet_id": "AL-CP-RFS-3804",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "56 Summary Judg\n \nFLORIDA\n \nFL ST RCP Rule 1\nDefenses\n \nFL ST RCP Rule 1\nSummary Judgme\n \nGEORGIA\n \nGA ST \u00a7 9-11-12\nDefenses and\nobjections--when \nhow presented\n \nGA ST \u00a7 9-11-56\nSummary judgmen\n \nHAWAII\n \nHI R RCP Rule\n12 Defenses and\nObjections--When\nHow Presented--B\nPleading or Motio\nMotion for Judgm\non the Pleadings\n \nHI R RCP Rule 56\nSummary Judgme\n \nHI R FAM CT Ru\n12 Defenses and\nObjections--When\nHow Presented--B\nPleading or Motio\nMotion for Judgm\non the Pleadings\n \n\nment\nAt any time after\nthe expiration of\n.14020 days from the\ncommencement of\nthe action or after\n.510service of a motion for\nntsummary judgment by\nthe adverse party\n \nFL ST RCP Rule 1.510\n \nAt any time after\nthe expiration of\n30 days from the\ncommencement of\nandthe action or after\nservice of a motion for\nsummary judgment by\nthe adverse party\nt \nGA ST \u00a7 9-11-56\n \nAt any time after\nthe expiration of\n20 days from the\ncommencement of\n andthe action or after\nyservice of a motion for\nn--summary judgment\nentby the adverse party,\nprovided, however, that\na motion seeking relief\nunder this rule shall be\nntserved and filed no less\nthan 50 days before the\nledate of the trial unless\ngranted permission by\n andthe court and for good\nycause shown\nn-- \nentHI R RCP Rule 56\n \nHI R FAM CT Rule 56\n\nAt any time\n \nFL ST RCP Rule 1.510\n \nAt any time\n \nGA ST \u00a7 9-11-56\n \nA motion seeking relief\nunder this rule shall be\nfiled and served no less\nthan 50 days before the\ndate of the trial unless\ngranted permission by\nthe court and for good\ncause shown\n \nHI R RCP Rule 56\n \nHI R FAM CT Rule 56\n \nHI R DIST CT RCP\nRule 56\n \n\nThe movant shall serveThe m\nthe motion at least 20with p\ndays before the timegroun\nfixed for the hearing;it is ba\nadverse party shallsubsta\nidentify any summarylaw to\njudgment evidence on \nwhich the adverse partyFL ST\nrelies, at least 5 days \nprior to the day of the\nhearing, or delivered no\nlater than 5:00 p.m. 2\nbusiness days prior to\nthe day of the hearing\n \nFL ST RCP Rule 1.510\n \nThe motion shall beNo req\nserved at least 30 daysdocum\nbefore the time fixedadditio\nfor the hearing; adverse \nparty prior to day ofGA ST\nhearing may serve \nopposing affidavits\n \nGA ST \u00a7 9-11-56\n \nThe motion shallNo req\nbe filed and serveddocum\nnot less than 18additio\ndays before the date \nset for the hearing;HI R R\nadverse party may file \nand serve opposingHI R F\nmemorandum and/or \naffidavits not less thanHI R D\n8 days before the dateRule 5\nset for the hearing; \nmoving party may file\nand serve a reply or\naffidavit not less than 3\ndays before the date set\nfor the hearing\n \nHI R RCP Rule 56\n \nHI R FAM CT Rule 56\n \n\notion shall state\narticularity the\nds upon which\nsed and the\nntial matters of\n be argued\n RCP Rule 1.510\nuirement of\nentation in\nn to affidavits\n \u00a7 9-11-56\nuirement of\nentation in\nn to affidavits\nCP Rule 56\nAM CT Rule 56\nIST CT RCP\n6",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 522
+  },
+  "extracted_date": "2025-11-05T02:38:32.774576",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 38,
+      "offset_end": 44,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 66,
+      "offset_end": 72,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 106,
+      "offset_end": 107,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 169,
+      "offset_end": 170,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 215,
+      "offset_end": 222,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 333,
+      "offset_end": 340,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 656,
+      "offset_end": 662,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 832,
+      "offset_end": 833,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1237,
+      "offset_end": 1244,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1259,
+      "offset_end": 1266,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1292,
+      "offset_end": 1298,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1325,
+      "offset_end": 1326,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1528,
+      "offset_end": 1535,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1550,
+      "offset_end": 1557,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1577,
+      "offset_end": 1584,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1961,
+      "offset_end": 1967,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2158,
+      "offset_end": 2159,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2562,
+      "offset_end": 2569,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2584,
+      "offset_end": 2591,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 2689,
+      "offset_end": 2695,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2741,
+      "offset_end": 2742,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2794,
+      "offset_end": 2801,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2808,
+      "offset_end": 2815,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 23,
+  "last_updated": "2025-11-05T02:40:32.667650",
+  "summary": "A motion seeking relief under this rule shall be filed and served no less than 50 days before the date of the trial unless granted permission by the court and for good cause shown",
+  "summary_method": "sumy",
+  "summary_char_count": 179,
+  "original_char_count": 2828,
+  "compression_ratio": 0.06
+}

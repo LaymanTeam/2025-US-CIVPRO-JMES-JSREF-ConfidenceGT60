@@ -1,0 +1,40 @@
+{
+  "snippet_id": "NJ-CA-CAA-7968",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Attorney\u2019s Fees: In an action certified as a class action, an application for the award of attorney's fees and litigation expenses, if fees and costs are authorized by law, rule, or the parties' agreement, must be made in accordance with the lawClass Counsel: Unless a statute provides otherwise, a court that certifies a class must appoint class counselExclusion: In an action previously certified as a class action under N.J. Court Rules, R. 4:32-1, the court may refuse to approve a settlement unless it affords a new opportunity to request exclusion to individual class members who had an earlier opportunity to request exclusion but did not do so ( N.J. Court Rules, R. 4:32-2)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "attorney",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 113
+  },
+  "extracted_date": "2025-11-05T02:38:37.573174",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:35.654216",
+  "summary": "Attorney\u2019s Fees: In an action certified as a class action, an application for the award of attorney's fees and litigation expenses, if fees and costs are authorized by law, rule, or the parties' agreement, must be made in accordance with the lawClass Counsel: Unless a statute provides otherwise, a court that certifies a class must appoint class counselExclusion: In an action previously certified as a class action under N.J. Court Rules, R. 4:32-1, the court may refuse to approve a settlement unless it affords a new opportunity to request exclusion to individual class members who had an earlier opportunity to request exclusion but did not do so ( N.J. Court Rules, R. 4:32-2)",
+  "summary_method": "sumy",
+  "summary_char_count": 682,
+  "original_char_count": 682,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,72 @@
+{
+  "snippet_id": "AL-CP-SOL-3943",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "C\neviewof review mu\nexecuted by \nfor plaintiff d\n1-112that the attor\nlauses inconsulted an \niabilitythe area of th\nnegligent con\nthat after rev\n0-102.5facts and evi\nactions--expert has co\nalth-carethat the claim\nnot lack subs\n0-108justification\u201d\n of actionbased on pro\nnegligence o\nphysician cer\n0-118must state th\nmeets the req\nf a partyof section 13\nFailure to file\ncertificate of\n1-103pursuant to s\n to run--result in dism\ncomplaint\n \n1-106CO ST \u00a7 13-\nisability-- \nAd damnum \nprayer for da\npleading in p\nliability actio\ndamages mus\nany specific \nother than th\nto obtain juri\nthe court\n \nCO ST \u00a7 13-\n \n\nAll actions f\nbe filedwrongful de\ns afterbe commenc\nmplainttwo years af\nessionalaction accru\nertificatethereafter\nst be \nattorneyCO ST \u00a7 13\neclaring \nney hasAction for d\nexpert inbased on ne\ne allegedbreach of co\nduct andof informed\niew of theor other acti\ndence thein tort or co\nncludedagainst a he\n \u201cdoesinstitution o\ntantialcare profess\n In actionbe commenc\nfessionaltwo years af\nf aaccrual of th\ntificatepursuant to \nat expert13-80-108(1\nuirementsno action m\n-64-401.commenced\n athree years a\n reviewact or omiss\ntatute shallwhich action\nissal ofaction is bas\nor omission\nconcealed b\n20-602then action m\ncommenced\nclause oryears after p\nmages indiscovers or\nrofessionalshould have\nn foract or omiss\nt not stateIf action is b\namounton act or om\nat requiredconsisting o\nsdiction byan unauthor\nobject in the\nthe patient\u201d \n21-112must be com\nwithin two y\nplaintiff disc\nreasonably s\nhave discov\nomission\n \nCO ST \u00a7 13\n\norAction brou\nath mustbehalf of a \ned withineight years\nter cause ofwas under \nes, and notdate of occ\nact or omis\nrise to claim\n-80-102commence\ntime prior t\namagesreaching ag\ngligence,Action brou\nntract, lackbehalf of p\n consent,disability d\non foundedsection 13-\nntractbe commen\nalth caretime period\nr a healthsection 13-\nional must \ned withinCO ST \u00a7 13\nter the \ne action,\nsection\n), but\nay be\n more than\nfter the\nion from\n arose.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 317
+  },
+  "extracted_date": "2025-11-05T02:38:32.979254",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 449,
+      "offset_end": 450,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 596,
+      "offset_end": 597,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 740,
+      "offset_end": 741,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1516,
+      "offset_end": 1517,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1872,
+      "offset_end": 1873,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:35.032076",
+  "summary": "orAction brou ath mustbehalf of a ed withineight years ter cause ofwas under es, and notdate of occ act or omis rise to claim -80-102commence time prior t amagesreaching ag gligence,Action brou ntract, lackbehalf of p consent,disability d on foundedsection 13- ntractbe commen alth caretime period r a healthsection 13- ional must ed withinCO ST \u00a7 13 ter the e action, section ), but ay be more than fter the ion from arose.",
+  "summary_method": "sumy",
+  "summary_char_count": 424,
+  "original_char_count": 1953,
+  "compression_ratio": 0.22
+}

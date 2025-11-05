@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-CAR-195",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "594\ns action shall\n dismissed or\nomised without\nproval of the\n RCP Rule 23",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:29.200346",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 67,
+      "offset_end": 74,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:13.404488",
+  "summary": "594 s action shall dismissed or omised without proval of the RCP Rule 23",
+  "summary_method": "sumy",
+  "summary_char_count": 72,
+  "original_char_count": 74,
+  "compression_ratio": 0.97
+}

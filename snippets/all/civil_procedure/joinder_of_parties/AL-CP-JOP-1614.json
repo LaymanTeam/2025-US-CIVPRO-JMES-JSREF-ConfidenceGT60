@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-JOP-1614",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "AR R RCP Rule 20\n \n(a) All persons may\njoin in one action as\nplaintiffs if: (1) They\nassert any right to relief\njointly, severally, or\nin the alternative, in\nrespect of or arising out\nof the same transaction,\noccurrence, or series\nof transactions or\noccurrences and if any\nquestion of law or fact\ncommon to all these\npersons will arise in\nthe action; or (2) They\n\ncourt \nquesti\nfact co\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\npractic\nthe co\nof an a\nas a cl\ncourt \nby ord\nto be s\nFor pu\nthis su\n\"pract\nreason\nbeing \nAn or\nsectio\nor am\ntime b\nenters\nAn or\na class\ndefine\nclass c\ndefens\n \nAR R\n \nNoneAny m\n foreig\nlimite\ncompa\nclass a\nof all \nmemb\nany cl\nthose \nof tho\nbe gov\ngovern\ngenera\nin ord\nthe cla\n\nfinds that the\nons of law or\nmmon to the\ners of the class\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 186
+  },
+  "extracted_date": "2025-11-05T02:38:30.508768",
+  "citations": [
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:48.532882",
+  "summary": "NoneAny m foreig limite compa class a of all memb any cl those of tho be gov govern genera in ord the cla",
+  "summary_method": "sumy",
+  "summary_char_count": 105,
+  "original_char_count": 923,
+  "compression_ratio": 0.11
+}

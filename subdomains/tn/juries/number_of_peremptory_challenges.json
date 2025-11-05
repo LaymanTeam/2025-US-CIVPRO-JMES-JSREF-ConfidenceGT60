@@ -1,0 +1,13 @@
+{
+  "state": "TN",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tn/juries/number_of_peremptory_challenges/TN-J-NOP-8894.json"
+    }
+  ]
+}

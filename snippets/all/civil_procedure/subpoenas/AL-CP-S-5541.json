@@ -1,0 +1,65 @@
+{
+  "snippet_id": "AL-CP-S-5541",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 91,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Subpoena for Taki\nDepositions; Place\nDeposition\n \nTN R RCP Rule 4\nSubpoena for a He\nor Trial; Personal\nAttendance\n \nTN R RCP Rule 4\nContempt\n \nTN R RCP Rule 4\nProtection of Perso\nSubject to Subpoe\n \nTN R RCP Rule 4\nDuties in Respond\nto Subpoena\n \n\nngmodify within fourteen\n ofdays of service of\nthe subpoena waives\nall objections to the\n5.05subpoena, except\naringthe right to seek the\nreasonable cost for\nproducing books,\npapers, documents,\n5.06electronically stored\ninformation, or tangible\nthings.\u201d The clerk\n5.07shall issue a subpoena\nnsor a subpoena for\nnathe production of\ndocumentary evidence,\n5.08signed but otherwise\ningin blank, to a party\nrequesting it, who shall\nfill it in before service.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 112
+  },
+  "extracted_date": "2025-11-05T02:38:34.162476",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 59,
+      "offset_end": 65,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 125,
+      "offset_end": 131,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 152,
+      "offset_end": 158,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 208,
+      "offset_end": 214,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:05.795802",
+  "summary": "ngmodify within fourteen ofdays of service of the subpoena waives all objections to the 5.05subpoena, except aringthe right to seek the reasonable cost for producing books, papers, documents, 5.06electronically stored information, or tangible things.\u201d The clerk 5.07shall issue a subpoena nsor a subpoena for nathe production of documentary evidence, 5.08signed but otherwise ingin blank, to a party requesting it, who shall fill it in before service.",
+  "summary_method": "sumy",
+  "summary_char_count": 451,
+  "original_char_count": 700,
+  "compression_ratio": 0.64
+}

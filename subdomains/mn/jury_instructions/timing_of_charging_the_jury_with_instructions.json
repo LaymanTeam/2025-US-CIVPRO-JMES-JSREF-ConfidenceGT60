@@ -1,0 +1,19 @@
+{
+  "state": "MN",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "snippet_count": 3,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/mn/jury_instructions/timing_of_charging_the_jury_with_instructions/MN-JI-TOC-9203.json"
+    },
+    {
+      "$ref": "../../snippets/mn/jury_instructions/timing_of_charging_the_jury_with_instructions/MN-JI-TOC-9205.json"
+    },
+    {
+      "$ref": "../../snippets/mn/jury_instructions/timing_of_charging_the_jury_with_instructions/MN-JI-TOC-9206.json"
+    }
+  ]
+}

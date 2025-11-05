@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-JOP-2358",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 104,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Judgment\nmay be given for one\nor more of the plaintiffs\naccording to their\nrespective rights to\nrelief, and against one\nor more defendants\n\nbe enc\nmanag\naction\n \n32A L\n20.2\n \nMisjoinder of parties(a) Pre\nis not ground forClass \ndismissal of an action.more \nParties may be droppedclass m\nor added by order ofsued a\nthe court on motion ofparties\nany party or of its ownall onl\ninitiative at any stageis so n\nof the action and onjoinde\nsuch terms as are just.is imp\nAny claim against athere a\nparty may be severedlaw or\nand proceeded withto the \nseparately.claims\n of the\nVI ST FRCP Rule 21parties\n the cla\nof the\nthe rep\nparties\nadequ\nthe int\nclass.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 116
+  },
+  "extracted_date": "2025-11-05T02:38:30.627004",
+  "citations": [
+    {
+      "text": "Rule 21p",
+      "type": "court_rule",
+      "offset_start": 580,
+      "offset_end": 588,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:03.596137",
+  "summary": "Judgment may be given for one or more of the plaintiffs according to their respective rights to relief, and against one or more defendants",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 647,
+  "compression_ratio": 0.21
+}

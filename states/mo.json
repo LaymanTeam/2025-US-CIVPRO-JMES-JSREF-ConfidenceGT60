@@ -1,0 +1,37 @@
+{
+  "state": "MO",
+  "state_code": "MO",
+  "domain_count": 9,
+  "subdomain_count": 15,
+  "total_snippets": 17,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/mo/adr.json"
+    },
+    {
+      "$ref": "../domains/mo/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/mo/class_action.json"
+    },
+    {
+      "$ref": "../domains/mo/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/mo/juries.json"
+    },
+    {
+      "$ref": "../domains/mo/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/mo/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/mo/notice.json"
+    },
+    {
+      "$ref": "../domains/mo/venue.json"
+    }
+  ]
+}

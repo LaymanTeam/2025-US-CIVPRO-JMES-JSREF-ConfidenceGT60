@@ -1,0 +1,160 @@
+{
+  "snippet_id": "AL-CP-RFS-3816",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Defendant's Motio\nSummary Judgme\n \nLSA CCP Form 5\nThird Party Defen\nRule for Summary\nJudgment\n \nLA DIST COURT\nRULES Rule 9.10\nMotions for Summ\nJudgment\n \nMAINE\n \nME R RCP Rule\n12 Defenses and\nObjections--When\nand How Presente\nPleading or Motio\nMotion for Judgm\nOn Pleadings\n \nME R RCP Rule 5\nSummary Judgme\n \nMARYLAND\n \nMD R RCP CIR C\nRule 2-322 Prelim\nMotions\n \nMD R RCP CIR\nCT Rule 2-324\nPreservation Of C\nDefenses\n \nMD R RCP CIR C\nRule 2-501 Motion\nSummary Judgme\n \nMASSACHUSET\n \nMA ST RCP Rule\n12 Defenses and\nObjections--When\nHow Presented--b\nPleading or Motio\nMotion for Judgm\nOn Pleadings\n \n\nn for\nnt\n37\ndant's\nary\nAny time after\nthe expiration of\n20 days from the\ncommencement of the\naction\nd by \nn--ME R RCP Rule 56\nent \n6\nnt\nThe motion shall be\nsupported by affidavit\nTif it is (1) filed before\ninarythe day on which the\nadverse party's initial\npleading or motion is\nfiled or (2) based on\nfacts not contained in\nertainthe record\n \nMD R RCP CIR CT\nTRule 2-501\n For \nnt\nTSAt any time after\nthe expiration of\n20 days from the\ncommencement of\n andthe action or after\nyservice of a motion for\nn--summary judgment by\nentthe adverse party\n \nMA ST RCP Rule 56\n\nAt any time, but within\nsuch time as not to\ndelay the trial\n \nME R RCP Rule 56\n \nNone\n \nAt any time\n \nMA ST RCP Rule 56\n \n\nAny party opposingNo req\na motion may servedocum\nopposing affidavits asadditio\nprovided in Rule 7(c) \n ME R\nME R RCP Rule 56 \n \nNoneNo req\n docum\nadditio\n \nMD R\nRule 2\n \nThe motion shall beA con\nserved at least 10 daysconsec\nbefore the time fixedparagr\nfor the hearing; adversemateri\nparty prior to the daywhich\nof hearing may serveconten\nopposing affidavitsgenuin\n tried\nMA ST RCP Rule 56 \n MA S\n\nuirement of\nentation in\nn to affidavits\n RCP Rule 56\nuirement of\nentation in\nn to affidavits\n RCP CIR CT\n-501\ncise statement, in\nutive numbered\naphs, of the\nal facts as to\n the moving party\nds there is no\ne issue to be\nT RCP Rule 56",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 352
+  },
+  "extracted_date": "2025-11-05T02:38:32.780288",
+  "citations": [
+    {
+      "text": "Rule 9",
+      "type": "court_rule",
+      "offset_start": 116,
+      "offset_end": 122,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 171,
+      "offset_end": 178,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 285,
+      "offset_end": 291,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 335,
+      "offset_end": 341,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 379,
+      "offset_end": 385,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 434,
+      "offset_end": 440,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 493,
+      "offset_end": 500,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 717,
+      "offset_end": 724,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1154,
+      "offset_end": 1161,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1234,
+      "offset_end": 1241,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1275,
+      "offset_end": 1282,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7(c)",
+      "type": "court_rule",
+      "offset_start": 1377,
+      "offset_end": 1386,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1403,
+      "offset_end": 1410,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 1447,
+      "offset_end": 1453,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1668,
+      "offset_end": 1675,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1729,
+      "offset_end": 1736,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1909,
+      "offset_end": 1916,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 17,
+  "last_updated": "2025-11-05T02:40:32.887505",
+  "summary": "TRule 2-501 For nt TSAt any time after the expiration of 20 days from the commencement of andthe action or after yservice of a motion for n--summary judgment by entthe adverse party",
+  "summary_method": "sumy",
+  "summary_char_count": 181,
+  "original_char_count": 1916,
+  "compression_ratio": 0.09
+}

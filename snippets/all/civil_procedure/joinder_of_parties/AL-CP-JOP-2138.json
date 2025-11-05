@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-JOP-2138",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 77,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "All persons\nmay be joined in one\naction as defendants\n\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\nmatter\nthe fin\n(A) th\nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nthe de\nundes\nconce\nlitigat\nin the \nforum\ndifficu\nbe enc\nthe ma\nclassif\n \nRI R R\n \nMisjoinder of partiesOne o\nis not ground forof a cl\ndismissal of an action.sued a\nParties may be droppedparties\nor added by order ofall onl\nthe court on motion offinds (\nany party or of its ownis so n\ninitiative at any stagejoinde\nof the action and onis imp\nsuch terms as are just.there a\nAny claim against alaw or\nparty may be severedthe cla\nand proceeded withor def\nseparately.repres\n are typ\nSC R RCP Rule 21or def\n (4) the\n\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 164
+  },
+  "extracted_date": "2025-11-05T02:38:30.593004",
+  "citations": [
+    {
+      "text": "Rule 21o",
+      "type": "court_rule",
+      "offset_start": 701,
+      "offset_end": 709,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:59.460951",
+  "summary": "inate over any ons affecting only dual members, at a class action erior to other ble methods for r and efficient cation of the versy.",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 858,
+  "compression_ratio": 0.16
+}

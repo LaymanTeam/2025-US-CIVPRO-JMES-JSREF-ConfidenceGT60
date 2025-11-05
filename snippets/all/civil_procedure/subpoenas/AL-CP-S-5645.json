@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5645",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 107,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "WISCONSIN\n \nWI ST 805.07\nSubpoena\n \nWI ST 814.67 Fee\nof witnesses and\ninterpreters\n \nWI ST 885.01\nSubpoenas, who m\nissue\n \nWI ST 885.05 Wit\nand interpreter fee\n \nWI ST 885.06 Wit\nfees, prepayment\n \nWI ST 885.11\nDisobedient witne\n \nWI ST 885.15\nImmunity\n \nWI ST 889.243\nWitnesses, how\nsubpoenaed; negle\nappear\n \n\nSubpoenas shall be\nissued and served in\naccordance with ch.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:34.179401",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.934175",
+  "summary": "WI ST 814.67 Fee of witnesses and interpreters",
+  "summary_method": "sumy",
+  "summary_char_count": 46,
+  "original_char_count": 371,
+  "compression_ratio": 0.12
+}

@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-S-5624",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 103,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When\ninformation subject to\na subpoena is withheld\non a claim that it is\nprivileged or subject\nto protection as trial\npreparation materials,\nthe claim shall be\nmade expressly and\nshall be supported\nby a description\n\nday's attendance andwhom\n$0.15 per mile foris serv\neach mile necessarilytime s\ntraveled to the placeprodu\nof attendance, and therequir\nsame for returning, plusthe sa\nall necessary bridge,court \nferry and road tolls.under \n book, \nWV ST \u00a7 59-1-16or unl\n inspec\nThe payment of witnessthe co\nfees and mileagethat th\n(where transportationbook, \nis not furnished to anyis such\nwitness subpoenaedbe use\nby or at the instance ofthe tri\neither the claimant orthe co\nthe State agency) shallhim an\nbe the responsibility ofto pro\nthe party by whom orIt may\nat whose instance suchfit, set\nwitness is subpoenaed.such p\n judgm\nWV R CT CL Rule 12by def\n defend\na plain\nsuit to\nwith c\nbe cla\nbefore\ncomm\nsuch c\n \nWV S\n \nFailur\nwithou\nexcuse\nsubpo\nthat pe\ndeeme\nof the\nwhich\nissued\ncause \nobey e\nsubpo\nrequir\ndepon\nat a pl\nthe lim\nsubdiv\nrule.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 179
+  },
+  "extracted_date": "2025-11-05T02:38:34.176467",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 452,
+      "offset_end": 453,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 12b",
+      "type": "court_rule",
+      "offset_start": 840,
+      "offset_end": 848,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:07.575197",
+  "summary": "day's attendance andwhom $0.15 per mile foris serv each mile necessarilytime s traveled to the placeprodu of attendance, and therequir same for returning, plusthe sa all necessary bridge,court ferry and road tolls.under book, WV ST \u00a7 59-1-16or unl inspec The payment of witnessthe co fees and mileagethat th (where transportationbook, is not furnished to anyis such witness subpoenaedbe use by or at the instance ofthe tri either the claimant orthe co the State agency) shallhim an be the responsibility ofto pro the party by whom orIt may at whose instance suchfit, set witness is subpoenaed.such p judgm WV R CT CL Rule 12by def defend a plain suit to with c be cla before comm such c",
+  "summary_method": "sumy",
+  "summary_char_count": 686,
+  "original_char_count": 1042,
+  "compression_ratio": 0.66
+}

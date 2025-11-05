@@ -1,0 +1,34 @@
+{
+  "snippet_id": "PA-J-TTD-8840",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "PA",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded not later than 20 days after service of the last permissible pleading; failure of party to file and serve a written demand constitutes waiver (Pa. R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:38.189477",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:50.356312",
+  "summary": "A jury trial must be demanded not later than 20 days after service of the last permissible pleading; failure of party to file and serve a written demand constitutes waiver (Pa. R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 183,
+  "original_char_count": 183,
+  "compression_ratio": 1.0
+}

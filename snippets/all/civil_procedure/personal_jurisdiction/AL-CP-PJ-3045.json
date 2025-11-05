@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3045",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A\nperson outside this state\nwho receives a license\nshall have established\nsufficient contact\nwith this state for the\nexercise of personal\njurisdiction over the\nperson in any matter or\nissue arising under the\nact.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:31.388144",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:18.175224",
+  "summary": "person outside this state who receives a license shall have established sufficient contact with this state for the exercise of personal jurisdiction over the person in any matter or issue arising under the act.",
+  "summary_method": "sumy",
+  "summary_char_count": 210,
+  "original_char_count": 212,
+  "compression_ratio": 0.99
+}

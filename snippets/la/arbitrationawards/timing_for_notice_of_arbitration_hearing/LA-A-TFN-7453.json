@@ -1,0 +1,33 @@
+{
+  "snippet_id": "LA-A-TFN-7453",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "LA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "The arbitrators shall appoint a time and place for examining the matter submitted to them, and give notice thereof to the parties or to their attorneys\nLa.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:37.091347",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:08.200309",
+  "summary": "The arbitrators shall appoint a time and place for examining the matter submitted to them, and give notice thereof to the parties or to their attorneys La.",
+  "summary_method": "sumy",
+  "summary_char_count": 155,
+  "original_char_count": 155,
+  "compression_ratio": 1.0
+}

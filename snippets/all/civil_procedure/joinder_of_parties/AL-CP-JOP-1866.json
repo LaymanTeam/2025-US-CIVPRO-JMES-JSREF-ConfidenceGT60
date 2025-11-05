@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-JOP-1866",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(2) All persons\nmay be joined in one\naction as defendants\n(a) if there is asserted\nagainst them jointly,\nseverally, or in the\nalternative, a right to\nrelief in respect of or\n\nthe fai\nadjudi\ncontro\n \nMA S\n \nMisjoinder of parties(1) On\nis not a ground formemb\ndismissal of an action.may s\nParties may be addedas rep\nor dropped by order ofparties\nthe court on motion ofof all \na party or on the court'sa class\nown initiative at anyif: (a) \nstage of the action andnumer\non terms that are just.of all \nWhen the presence ofimpra\npersons other than theare qu\noriginal parties to theor fac\naction is required tomemb\ngrant complete reliefthat pr\nin the determinationquesti\nof a counterclaimindivi\nor cross-claim, thethe cla\ncourt shall order thoseof the\npersons to be broughtparties\nin as defendants ifof the\njurisdiction overdefens\nthem can be obtained.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "shall",
+      "can"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 143
+  },
+  "extracted_date": "2025-11-05T02:38:30.550596",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:53.196736",
+  "summary": "(2) All persons may be joined in one action as defendants (a) if there is asserted against them jointly, severally, or in the alternative, a right to relief in respect of or",
+  "summary_method": "sumy",
+  "summary_char_count": 173,
+  "original_char_count": 845,
+  "compression_ratio": 0.2
+}

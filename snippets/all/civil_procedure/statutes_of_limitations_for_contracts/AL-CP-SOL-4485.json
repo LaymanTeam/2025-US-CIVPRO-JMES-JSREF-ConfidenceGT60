@@ -1,0 +1,125 @@
+{
+  "snippet_id": "AL-CP-SOL-4485",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "MD CTS & JUD P\n\u00a7 5-101 Civil actio\n \nMD CTS & JUD P\n\u00a7 5-102 Action on\nspecialties\n \nMD CTS & JUD P\n\u00a7 5-1202 Statute o\nlimitations applica\nto consumer debt\ncollection action\n \nMD COML \u00a7 2-72\nStatute of limitatio\ncontracts for sale\n \nMD COML \u00a7 2A-\nStatute of limitatio\n(Leases)\n \nMD COML \u00a7 3-11\nAction to enforce\npayment on a note\n \nMD COML \u00a7\n4-111 Limitations\n(Bank Deposits an\nCollections)\n \nMD COML \u00a7 5-11\nStatute of limitatio\n(Letters of credit)\n \nMASSACHUSET\n \nMA ST 260 \u00a7 1\nActions requiring\ncommencement w\ntwenty years\n \nMA ST 260 \u00a7 2\nContract actions;\nactions upon judgm\nor decrees of court\n \nMA ST 260 \u00a7 4A\nBack wages, actio\nrecover\n \n\n \nRO\nns\nRO\nRO\nf\nble\n5\nns in\n506\nns\n8\nd\n5\nns\nTS6 years\n \nithin\nents\nns to\n\n12 years\n \n3 years\n \nContracts under seal:\n20 years\n \nContracts not otherwise\nlimited: 20 years\n \n6 years\n \n\npermitting parties to \nreduce the term of theA civi\nlimitations period byshall b\nagreement is omitted.three y\nMD COML \u00a7 2A-506date it\n anothe\nthe Co\ndiffere\nwithin\nshall b\n \nA cred\nmay n\na cons\ncollec\nafter t\nof the\nlimita\nto the \ncollec\n \nAction\n12 yea\n \nNo differences to timeAction\nperiods.judgm\n of cou\nthe Un\nof this\nstate o\nStates\notherw\nbe com\nwithin\n \nAction\nwages\njudicia\nof a st\nstatute\nfrom o\nprevio\n\nl action at law\ne filed within\nears from the\n accrues unless\nr provision of\nde provides a\nnt period of time\n which an action\ne commenced.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 258
+  },
+  "extracted_date": "2025-11-05T02:38:33.612736",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 52,
+      "offset_end": 53,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 99,
+      "offset_end": 100,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 183,
+      "offset_end": 184,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 240,
+      "offset_end": 241,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 286,
+      "offset_end": 287,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 339,
+      "offset_end": 340,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 400,
+      "offset_end": 401,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 474,
+      "offset_end": 475,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 536,
+      "offset_end": 537,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 609,
+      "offset_end": 610,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 944,
+      "offset_end": 945,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:40:45.751737",
+  "summary": "permitting parties to reduce the term of theA civi limitations period byshall b agreement is omitted.three y MD COML \u00a7 2A-506date it anothe the Co differe within shall b",
+  "summary_method": "sumy",
+  "summary_char_count": 169,
+  "original_char_count": 1375,
+  "compression_ratio": 0.12
+}

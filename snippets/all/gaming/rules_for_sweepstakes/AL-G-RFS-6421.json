@@ -1,0 +1,104 @@
+{
+  "snippet_id": "AL-G-RFS-6421",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "ILLINOIS\n \nIL ST CH\n815 \u00a7 505/2II\nProhibition of\nsweepstakes\nboxes and\nconditions upon\nuse of prize\npromotions to\nsolicit authority\nto provide\ntelecommunication\nor related service\n \nIL ST CH 815 \u00a7\n525/1 Short title\n \nIL ST CH 815 \u00a7\n525/5 Legislative\nintent\n \nIL ST CH\n815 \u00a7 525/10\nDefinitions\n \nIL ST CH\n815 \u00a7 525/15\nApplication of\nAct\n \nIL ST CH 815\n\u00a7 525/20 No\npayment required\n \nIL ST CH\n815 \u00a7 525/25\nDisclosures\nrequired\n \nIL ST CH 815\n\u00a7 525/30 Prize\naward required\n \nIL ST CH\n815 \u00a7 525/32\n\nPrize awardNo\nrequired; within \n30 days after\na sponsor\nrepresents a\nperson has\nwon a prize the\nsponsor must\npresent either\nthe award the\nprize, a document\nawarding the\nsprize, or the retail\nvalue of the prize\n \nIL ST CH 815 \u00a7\n525/30\n \nDisclosures\nrequired.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 136
+  },
+  "extracted_date": "2025-11-05T02:38:35.959883",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 24,
+      "offset_end": 25,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 195,
+      "offset_end": 196,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 230,
+      "offset_end": 231,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 272,
+      "offset_end": 273,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 308,
+      "offset_end": 309,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 351,
+      "offset_end": 352,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 395,
+      "offset_end": 396,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 440,
+      "offset_end": 441,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 485,
+      "offset_end": 486,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 720,
+      "offset_end": 721,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:41:22.115214",
+  "summary": "Prohibition of sweepstakes boxes and conditions upon use of prize promotions to solicit authority to provide telecommunication or related service",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 752,
+  "compression_ratio": 0.19
+}

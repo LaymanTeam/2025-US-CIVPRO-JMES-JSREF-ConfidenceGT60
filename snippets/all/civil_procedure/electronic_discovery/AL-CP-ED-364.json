@@ -1,0 +1,71 @@
+{
+  "snippet_id": "AL-CP-ED-364",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "ID R RCP Rule 34\nProducing docume\nelectronically store\ninformation, and\ntangible things, or\nentering onto land\ninspection and oth\npurposes\n \nID R RCP Rule 37\nFailure to coopera\ndiscovery; Sanctio\n \nILLINOIS\n \nIL R S CT Rule 20\nGeneral Discovery\nProvisions\n \nIL R S CT Rule\n214 Discovery of\nDocuments, Objec\nand Tangible Thin\nInspection of Real\nEstate\n \n\nnts,\nd\n, for\ner\nte in\nns\nElectronically Stored\nInformation (\u201cESI\u201d)\n1shall include any\nwritings, drawings,\ngraphs, charts,\nphotographs, sound\nrecordings, images,\nand other data or data\nts,compilations in any\ngs--medium from which\nelectronically stored\ninformation can be\nobtained either directly\nor, if necessary, after\ntranslation by the\nresponding party into a\nreasonably usable form\n \nIL R S CT Rule 201\n \n\nProportionality.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "can"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 121
+  },
+  "extracted_date": "2025-11-05T02:38:29.388317",
+  "citations": [
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 150,
+      "offset_end": 157,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 219,
+      "offset_end": 226,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n214",
+      "type": "court_rule",
+      "offset_start": 268,
+      "offset_end": 276,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 201",
+      "type": "court_rule",
+      "offset_start": 751,
+      "offset_end": 759,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:11.099084",
+  "summary": "ID R RCP Rule 34 Producing docume electronically store information, and tangible things, or entering onto land inspection and oth purposes",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 779,
+  "compression_ratio": 0.18
+}

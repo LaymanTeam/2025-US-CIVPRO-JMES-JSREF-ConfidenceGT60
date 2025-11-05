@@ -1,0 +1,81 @@
+{
+  "snippet_id": "AL-CP-QOE-3763",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "MS ST \u00a7 13-1-409\nExpert testimony\n \nMS ST \u00a7 93-9-23\nGenetic testing, re\nand proceedings o\ntests\n \nMS R REV Rule 6\nInterpreter\n \nMS R REV Rule 7\nTestimony By Exp\nWitnesses\n \nMISSOURI\n \nMO ST 490.065 E\nwitness, opinion\ntestimony admissi\nrequirements for c\nactions\n \nMO R 19 CIR Rul\n68.23 Court Appo\nExperts\n \nMONTANA\n \nMT ST 26-2-601\nMedical malpracti\nexpert witness\nqualifications\n \nMT ST 41-3-102\nDefinitions\n \nMT ST 72-12-402\nCourt to determine\nnecessity of proce\nand qualifications \nexpert\n \nMT R REV Rule 6\nInterpreters\n \n\nmedical standard of\ncare if licensed\n \nMS ST \u00a7 11-1-61\nports \nn\n04\n02\nert\nNo; a witness\nqualified as expert\nxpertby knowledge, skill,\nexperience, training, or\nble,education may testify\nertainthereto in form of\nopinion or otherwise\n \neMO ST 490.065\ninted \nNone\n \nce\ndure\nof\n04\n\nNone\n \nYes, in the previous\nfive years\n \nMT ST 26-2-601\n \n\non cro\n \nMS ST\n \nNoneOn its\n the mo\nthe Co\nan exp\nany is\nCourt \nunder \ndissol\nlegal s\ndeclar\nor dec\npatern\nmodif\ncontem\n \nMO R\n68.23\n \nIn proceedings subjectNone\nto the Indian Child \nWelfare Act, \u201cqualified\nexpert witness\u201d means:\n\u201c(a) a member of the\nIndian child's tribe who\nis recognized by the\ntribal community as\nknowledgeable in tribal\ncustoms as they pertain\nto family organization\nand child-rearing\npractices; (b) a lay\nexpert witness who has\nsubstantial experience\nin the delivery of\nchild and family\nservices to Indians and\nextensive knowledge\n\nss-examination\n 93-9-23\n own motion or\ntion of any party,\nurt may appoint\nert witness on\nsue which the\nmust resolve\nany petition for\nution of marriage,\neparation,\nation of invalidity\nlaration of\nity, motion to\ny or motion for\npt\n 19 CIR Rule",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 276
+  },
+  "extracted_date": "2025-11-05T02:38:32.705710",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 42,
+      "offset_end": 43,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 6",
+      "type": "court_rule",
+      "offset_start": 107,
+      "offset_end": 113,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 137,
+      "offset_end": 143,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 6",
+      "type": "court_rule",
+      "offset_start": 503,
+      "offset_end": 509,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 571,
+      "offset_end": 572,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:31.737865",
+  "summary": "ports n 04 02 ert No; a witness qualified as expert xpertby knowledge, skill, experience, training, or ble,education may testify ertainthereto in form of opinion or otherwise",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 1657,
+  "compression_ratio": 0.11
+}

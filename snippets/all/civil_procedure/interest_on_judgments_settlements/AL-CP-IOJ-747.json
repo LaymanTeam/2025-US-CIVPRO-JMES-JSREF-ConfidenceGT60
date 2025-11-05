@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-747",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The Chief Financial\nOfficer shall inform\nthe clerk of the courts\nand chief judge for\neach judicial circuit of\nthe rate that has been\nestablished for the\nupcoming quarter.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:29.749672",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:26.635011",
+  "summary": "The Chief Financial Officer shall inform the clerk of the courts and chief judge for each judicial circuit of the rate that has been established for the upcoming quarter.",
+  "summary_method": "sumy",
+  "summary_char_count": 170,
+  "original_char_count": 170,
+  "compression_ratio": 1.0
+}

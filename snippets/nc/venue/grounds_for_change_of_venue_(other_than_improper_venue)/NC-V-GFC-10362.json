@@ -1,0 +1,39 @@
+{
+  "snippet_id": "NC-V-GFC-10362",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NC",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court may change the place of trial when the convenience of witnesses and the ends of justice would be promoted by the change, when the judge has been interested as party or counsel, or when the action is for divorce and motion is made by the plaintiff and the defendant has not been personally served with summons (N.C. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "plaintiff",
+      "defendant",
+      "party",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:40.258072",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:11.085759",
+  "summary": "The court may change the place of trial when the convenience of witnesses and the ends of justice would be promoted by the change, when the judge has been interested as party or counsel, or when the action is for divorce and motion is made by the plaintiff and the defendant has not been personally served with summons (N.C. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 335,
+  "original_char_count": 335,
+  "compression_ratio": 1.0
+}

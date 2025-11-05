@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-SOL-3934",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Ac\n6-118medical injur\n personnelon negligenc\n\nracticeAction for in\nnly beto another p\nagainstincluding ac\nth caremedical mal\nd ondefined in se\nained in12-561, mus\n1\u201ccommence\nprosecuted w\n562years after t\naction accru\non forafterward\u201d\nractice \nactionAZ ST \u00a7 12\ndeath \ned\nrovider\nligence,\nerrors or\n breach of\noviding\nedical\nsing\nther\n services\ning such\nout\nplied\nding\nisconduct,\nssions, or\ntract in\nocessing\ng human\nod\n561\nedicalAction for m\nithoutinjury \u201cshal\nuse willcommenced\nssment oftwo (2) year\ns againstthe cause of\nappropriateaccrues\u201d Ac\ntion forcause of act\ny baseddate of wron\ne requiringgiving rise t\n\njuriesNone\nerson \ntions for\npractice\nction\nt be\nd and\nithin two\nhe cause of\nes, and not\n-542\nedicalClaimant w\nl beyears old o\n withintime of act,\ns afteror failure a\n actioncommence\ncrual ofclaimant\u2019s \nion isbirthday or\ngful acttwo years a\no claimomission, o\n\nho is nine\nr younger at\n omission,\nt issue must\n action by\neleventh\n within\nfter act,\nr failure,",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 159
+  },
+  "extracted_date": "2025-11-05T02:38:32.975343",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 255,
+      "offset_end": 256,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:34.878837",
+  "summary": "racticeAction for in nly beto another p againstincluding ac th caremedical mal d ondefined in se ained in12-561, mus 1\u201ccommence prosecuted w 562years after t action accru on forafterward\u201d ractice actionAZ ST \u00a7 12 death ed rovider ligence, errors or breach of oviding edical sing ther services ing such out plied ding isconduct, ssions, or tract in ocessing g human od 561 edicalAction for m ithoutinjury \u201cshal use willcommenced ssment oftwo (2) year s againstthe cause of appropriateaccrues\u201d Ac tion forcause of act y baseddate of wron e requiringgiving rise t",
+  "summary_method": "sumy",
+  "summary_char_count": 560,
+  "original_char_count": 968,
+  "compression_ratio": 0.58
+}

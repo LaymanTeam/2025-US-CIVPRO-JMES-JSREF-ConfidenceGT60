@@ -1,0 +1,86 @@
+{
+  "snippet_id": "AL-CP-ED-391",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "16.1 Mandatory\nPretrial Discovery\nRequirements\n \nNV ST RCP Rule \nGeneral Provision\nGoverning Discov\n \nNV ST RCP Rule \nProducing Docum\nElectronically Stor\nInformation, and\nTangible Things, o\nEntering onto Lan\nInspection and Oth\nPurposes\n \nNV ST RCP Rule\n37 Failure to Mak\nDisclosures or\nto Cooperate in\nDiscovery; Sanctio\n \nNEW HAMPSHIR\n \nNH R SUPER CT\nRule 25 Discovery\n\n26\ns\nery\n34\nents,\ned\nr\nd, for\ner\ne\nns\nENone\n \n CIV\n of\n\nor ordered by the court,\na party must, without\nawaiting a discovery\nrequest, provide to the\nother parties: a copy--\nor a description by\ncategory and location--\nof all documents,\nelectronically stored\ninformation, and\ntangible things that the\ndisclosing party has in\nits possession, custody,\nor control and may use\nto support its claims or\ndefenses\n \nNV ST RCP Rule 16.1\n \nA party may serve\non any other party a\nrequest to produce\nand permit the\nrequesting party or\nits representative to\ninspect, copy, test, or\nsample the following\nitems in the responding\nparty's possession,\ncustody, or control: any\ndesignated documents\nor electronically-stored\ninformation--including\nwritings, drawings,\ngraphs, charts,\nphotographs, sound\nrecordings, images,\nand other data or data\ncompilations--stored\nin any medium from\nwhich information\ncan be obtained either\ndirectly or, if necessary,\nafter translation by the\nresponding party into a\nreasonably usable form\n \nNV ST RCP Rule 34\n \nThe responding party\nmust respond to each\nitem or category\nof items or state an\n\nstored informationin the \nfrom sources that thecondu\nparty identifies as notis lost\nreasonably accessibleparty \nbecause of unduereason\nburden or costpreser\n canno\nNV ST RCP Rule 26or rep\n additio\nthe co\nprejud\nparty \ninform\nmeasu\nthan n\nthe pr\npossib\n \nNV ST\n \nNonePromp\n litigat\ncomm\nmust m\n\nanticipation or\nct of litigation\n because a\nfailed to take\nable steps to\nve it, and it\nt be restored\nlaced through\nnal discovery,\nurt, upon finding\nice to another\nfrom loss of the\nation, may order\nres no greater\necessary to cure\nejudice; other\nle rulings\n RCP Rule 37\ntly after\nion is\nenced, the parties\neet and confer",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "can",
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 341
+  },
+  "extracted_date": "2025-11-05T02:38:29.396187",
+  "citations": [
+    {
+      "text": "Rule\n37",
+      "type": "court_rule",
+      "offset_start": 248,
+      "offset_end": 255,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 25",
+      "type": "court_rule",
+      "offset_start": 352,
+      "offset_end": 359,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 787,
+      "offset_end": 794,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 1387,
+      "offset_end": 1394,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26o",
+      "type": "court_rule",
+      "offset_start": 1651,
+      "offset_end": 1659,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 2031,
+      "offset_end": 2038,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:18.007563",
+  "summary": "NV ST RCP Rule Producing Docum Electronically Stor Information, and Tangible Things, o Entering onto Lan Inspection and Oth Purposes",
+  "summary_method": "sumy",
+  "summary_char_count": 132,
+  "original_char_count": 2089,
+  "compression_ratio": 0.06
+}

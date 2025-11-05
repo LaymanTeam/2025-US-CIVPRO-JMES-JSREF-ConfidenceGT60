@@ -1,0 +1,34 @@
+{
+  "snippet_id": "GU-JI-TFS-9096",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "GU",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "Court may instruct the jury at any time after trial begins and before the jury is discharged (Guam GRCP 51)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:39.166959",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.463025",
+  "summary": "Court may instruct the jury at any time after trial begins and before the jury is discharged (Guam GRCP 51)",
+  "summary_method": "sumy",
+  "summary_char_count": 107,
+  "original_char_count": 107,
+  "compression_ratio": 1.0
+}

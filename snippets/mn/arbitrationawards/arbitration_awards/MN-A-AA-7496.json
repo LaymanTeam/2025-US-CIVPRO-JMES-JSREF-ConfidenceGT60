@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MN-A-AA-7496",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "MN",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "An award shall be made within the time fixed by the agreement or, if not so fixed, within such time as the court orders (Minn. Stat.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:37.096173",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:03.142604",
+  "summary": "An award shall be made within the time fixed by the agreement or, if not so fixed, within such time as the court orders (Minn. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 132,
+  "original_char_count": 132,
+  "compression_ratio": 1.0
+}

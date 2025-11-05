@@ -1,0 +1,75 @@
+{
+  "snippet_id": "CA-JI-QOW-9044",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "A judge should allow jurors to submit written questions directed to witnesses \n(Cal Rules of Court, Rule 2.1033; Cal Rules of Court, Rule 2.1035)\nJurors must be permitted to take written notes in all trials, which may be taken into the jury room\n (Cal Code Civ Proc \u00a7 612; Cal Rules of Court, Rule 2.1031)\nIn complex matters, a judge should encourage counsel to include key documents, exhibits, and other appropriate materials for juror use \n(Cal Rules of Court, Rule 2.1032)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "should",
+      "must",
+      "may",
+      "should"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "jury",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:39.161708",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 100,
+      "offset_end": 106,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 133,
+      "offset_end": 139,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 266,
+      "offset_end": 267,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 293,
+      "offset_end": 299,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 463,
+      "offset_end": 469,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:55.128183",
+  "summary": "A judge should allow jurors to submit written questions directed to witnesses (Cal Rules of Court, Rule 2.1033; Cal Rules of Court, Rule 2.1035) Jurors must be permitted to take written notes in all trials, which may be taken into the jury room (Cal Code Civ Proc \u00a7 612; Cal Rules of Court, Rule 2.1031) In complex matters, a judge should encourage counsel to include key documents, exhibits, and other appropriate materials for juror use (Cal Rules of Court, Rule 2.1032)",
+  "summary_method": "sumy",
+  "summary_char_count": 472,
+  "original_char_count": 475,
+  "compression_ratio": 0.99
+}

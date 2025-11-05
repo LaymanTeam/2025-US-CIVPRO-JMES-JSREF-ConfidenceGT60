@@ -1,0 +1,35 @@
+{
+  "snippet_id": "MS-JI-TOC-9215",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "At the commencement of and during the trial, the court may give the jury cautionary and other instructions of law; instructions shall be read to the jury at the close of all the evidence and prior to oral argument (M.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:39.178784",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:09.227321",
+  "summary": "At the commencement of and during the trial, the court may give the jury cautionary and other instructions of law; instructions shall be read to the jury at the close of all the evidence and prior to oral argument (M.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 223,
+  "original_char_count": 223,
+  "compression_ratio": 1.0
+}

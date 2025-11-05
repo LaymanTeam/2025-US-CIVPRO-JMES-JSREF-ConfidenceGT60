@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-ED-402",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "r, counsel for\nties who appear\npreliminary\nence must be\nently versed in\ns relating to their\n' technological\ns to discuss\ntently all issues\ng to electronic\nery: counsel\nring a client\nentative or",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:29.398207",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:18.215613",
+  "summary": "r, counsel for ties who appear preliminary ence must be ently versed in s relating to their ' technological s to discuss tently all issues g to electronic ery: counsel ring a client entative or",
+  "summary_method": "sumy",
+  "summary_char_count": 193,
+  "original_char_count": 193,
+  "compression_ratio": 1.0
+}

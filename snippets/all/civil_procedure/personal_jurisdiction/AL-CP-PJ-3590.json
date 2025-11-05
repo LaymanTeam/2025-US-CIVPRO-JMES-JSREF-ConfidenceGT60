@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-PJ-3590",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 157,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "WV ST \u00a7 56-3-33\n \n\na court of the home\nstate of the child has\ndeclined to exercise\njurisdiction on the\nground that this state\nis the more appropriate\nforum under section\n20-207 or 20-208,\nand: (A) The child and\nthe child's parents, or\nthe child and at least\none parent or a person\nacting as a parent, have\na significant connection\nwith this state other\nthan mere physical\npresence; and (B)\nSubstantial evidence\nis available in this\nstate concerning the\nchild's care, protection,\ntraining and personal\nrelationships; (3)\nAll courts having\njurisdiction under\nsubdivision (1) or (2)\nof this subdivision have\ndeclined to exercise\njurisdiction on the\nground that a court of\nthis state is the more\nappropriate forum to\ndetermine the custody\nof the child under\nsection 20-207 or\n20-208; or (4) No\ncourt of any other state\nwould have jurisdiction\nunder the criteria\nspecified in subdivision\n(1), (2) or (3) of\nthis subsection.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 155
+  },
+  "extracted_date": "2025-11-05T02:38:31.498143",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:29.071045",
+  "summary": "a court of the home state of the child has declined to exercise jurisdiction on the ground that this state is the more appropriate forum under section 20-207 or 20-208, and: (A) The child and the child's parents, or the child and at least one parent or a person acting as a parent, have a significant connection with this state other than mere physical presence; and (B) Substantial evidence is available in this state concerning the child's care, protection, training and personal relationships; (3) All courts having jurisdiction under subdivision (1) or (2) of this subdivision have declined to exercise jurisdiction on the ground that a court of this state is the more appropriate forum to determine the custody of the child under section 20-207 or 20-208; or (4) No court of any other state would have jurisdiction under the criteria specified in subdivision (1), (2) or (3) of this subsection.",
+  "summary_method": "sumy",
+  "summary_char_count": 899,
+  "original_char_count": 918,
+  "compression_ratio": 0.98
+}

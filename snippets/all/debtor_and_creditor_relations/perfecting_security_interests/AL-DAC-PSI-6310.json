@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-DAC-PSI-6310",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Debtor and Creditor Relations/18 - Perfecting Security Interests.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Debtor and Creditor Relations",
+  "subdomain": "Perfecting Security Interests",
+  "text": "T \u00a7 46-9-313\ntion may be by\nl for investment\nty, deposit\nnts, letter-of-\nrights, electronic\nl paper, or\nnic documents.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:35.273709",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2,
+      "offset_end": 3,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:20.295187",
+  "summary": "tion may be by l for investment ty, deposit nts, letter-of- rights, electronic l paper, or nic documents.",
+  "summary_method": "sumy",
+  "summary_char_count": 105,
+  "original_char_count": 118,
+  "compression_ratio": 0.89
+}

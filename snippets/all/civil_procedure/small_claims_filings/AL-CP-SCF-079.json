@@ -1,0 +1,88 @@
+{
+  "snippet_id": "AL-CP-SCF-079",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "n; \nNE ST \u00a7 25-2805\n \n\nsubstantially the same\nform as set forth in\n25-35-602\n \nMT ST 25-35-601\n \nActions in the Small\nClaims Court shall be\ncommenced by the\nplaintiff by filing a\nclaim personally, by\nmail, or by another\nmethod established by\nSupreme Court rules\n \nNE ST \u00a7 25-2804\n \n\none, is allowedjustice\n of the\nMT ST 25-35-607compl\n  \nMT S\n \nAn ap\ncomm\nwritte\nsmall \nservin\nnotice\nadvers\n10 day\njudgm\n \nMT S\n \nThe defendantIf the \nmay file a setoff orcounte\ncounterclaim; anythe jur\nsetoff or counterclaimof the\nshall be filed and aCourt \ncopy delivered to thepursua\nplaintiff at least two25-28\ndays prior to the timecause \nof trialto be t\n regula\nNE ST \u00a7 25-2804docke\n  \nIn any actionNE ST\ntransferred to the \nregular docket thereExcep\nshall be no furthersectio\npleadings or motionsany de\nchallenging pleadingsan act\nunless ordered bydefend\nthe court upon amay tr\nshowing that any suchto the \nprocedure is necessaryof the\nto the prompt and justgiving\ndetermination of thecourt \nactionprior t\n the he\nNE ST \u00a7 25-2805 \n NE ST\nNo formal pleadings \nother than the claimUnles\nand notice, and theis sub\ncounterclaim orUnifo\nsetoff and notice ifAct, a\nappropriate, shall beappea\n\n within 10 days\n service of the\naint and order\nT 25-35-605\npeal shall be\nenced by giving\nn notice to the\nclaims court and\ng a copy of the\n of appeal on the\ne party within\ns after entry of\nent\nT 25-35-803\nsetoff or\nrclaim exceeds\nisdictional limits\n Small Claims\nas established\nnt to section\n02, the court shall\nthe entire matter\nransferred to the\nr county court\nt and set for trial\n \u00a7 25-2804\nt as provided in\nn 25-2618.01,\nfendant in\nion or such\nant's attorney\nansfer the case\nregular docket\n county court by\n notice to the\nat least two days\no the time set for\naring\n \u00a7 25-2805\ns the controversy\nject to the\nrm Arbitration\nny party may\nl to the district",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 319
+  },
+  "extracted_date": "2025-11-05T02:38:29.043685",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 270,
+      "offset_end": 271,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 657,
+      "offset_end": 658,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1010,
+      "offset_end": 1011,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1560,
+      "offset_end": 1561,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1746,
+      "offset_end": 1747,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:11.750377",
+  "summary": "In any actionNE ST transferred to the regular docket thereExcep shall be no furthersectio pleadings or motionsany de challenging pleadingsan act unless ordered bydefend the court upon amay tr showing that any suchto the procedure is necessaryof the to the prompt and justgiving determination of thecourt actionprior t the he",
+  "summary_method": "sumy",
+  "summary_char_count": 324,
+  "original_char_count": 1831,
+  "compression_ratio": 0.18
+}

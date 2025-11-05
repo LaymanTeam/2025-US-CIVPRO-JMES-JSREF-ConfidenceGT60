@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5508",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 87,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "On timely\nmotion, the court by\nwhich a subpoena was\nissued, or regarding a\nsubpoena commanding\nappearance at a\ndeposition, or\nproduction or\ninspection directed to\na non-party, the court\nin the county where the\nnon-party resides, is\nemployed or regularly\ntransacts business in\nperson, shall quash or\nmodify the subpoena\nif it:(i) fails to allow\nreasonable time for\ncompliance; or (ii)\nrequires a person who\nis not a party nor an\nofficer, director or\nmanaging agent of a\nparty, nor a general\npartner of a partnership\nthat is a party, to travel\nmore than 50 miles\nfrom the county where\nthat person resides, is\nemployed or regularly\ntransacts business\nin person, except\nthat, subject to the\nprovisions of clause\n\nor copying of any or\nall of the designated\nmaterials or of the\npremises.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 134
+  },
+  "extracted_date": "2025-11-05T02:38:34.156885",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:05.274726",
+  "summary": "On timely motion, the court by which a subpoena was issued, or regarding a subpoena commanding appearance at a deposition, or production or inspection directed to a non-party, the court in the county where the non-party resides, is employed or regularly transacts business in person, shall quash or modify the subpoena if it:(i) fails to allow reasonable time for compliance; or (ii) requires a person who is not a party nor an officer, director or managing agent of a party, nor a general partner of a partnership that is a party, to travel more than 50 miles from the county where that person resides, is employed or regularly transacts business in person, except that, subject to the provisions of clause",
+  "summary_method": "sumy",
+  "summary_char_count": 707,
+  "original_char_count": 781,
+  "compression_ratio": 0.91
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOJ-3898",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "1766LA C.\n  \n\n.915\nr more alternate\n may be\neled\n 60-248\n alternate jurors\ne impaneled\n RCP Rule\nore alternate\n may be\neled\nC.P.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:32.891832",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:34.255024",
+  "summary": ".915 r more alternate may be eled 60-248 alternate jurors e impaneled RCP Rule ore alternate may be eled",
+  "summary_method": "sumy",
+  "summary_char_count": 104,
+  "original_char_count": 128,
+  "compression_ratio": 0.81
+}

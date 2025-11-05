@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-SCF-004",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "Filing Fees\n$35 for cases filed on\nthe small claims docket\nof the district court in\ntwhich the matter in\ncontroversy, exclusive\nof interest, costs, and\nattorney fees, totals\n$1,500 or less; $109\nfor cases filed on the\nesmall claims docket\nof the district court in\n Mwhich the matter in\ncontroversy, exclusive\nof interest, costs, and\nattorney fees, exceeds\n\n0020 SURVEYS 14\nTORY SURVEYS: Civil Law\nSmall Claims Filings\nhomson Reuters August 2023\ns courts, others have instead e\nrpose is to resolve disputes spe\nsive, and a party may move to\nplicable to civil actions in cou\n to small claims court.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 102
+  },
+  "extracted_date": "2025-11-05T02:38:29.009470",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:10.146446",
+  "summary": "TORY SURVEYS: Civil Law Small Claims Filings homson Reuters August 2023 s courts, others have instead e rpose is to resolve disputes spe sive, and a party may move to plicable to civil actions in cou to small claims court.",
+  "summary_method": "sumy",
+  "summary_char_count": 222,
+  "original_char_count": 596,
+  "compression_ratio": 0.37
+}

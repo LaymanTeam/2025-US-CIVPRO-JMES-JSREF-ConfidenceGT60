@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SCF-133",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "GU ST SUPER CT MR\n5.1.18\n \nA motion shall be\nserved not later than\nfive (5) days before the\ntime set for hearing.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:29.068185",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:35.541821",
+  "summary": "A motion shall be served not later than five (5) days before the time set for hearing.",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 113,
+  "compression_ratio": 0.76
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-4725",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Witness and mileage \n federal and state statutes and \nrt\u2019s power to issue such subpo\ntempt of court and other sanct\not cover the issuance of subpoe\nencies.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:34.035262",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.492413",
+  "summary": "Witness and mileage federal and state statutes and rt\u2019s power to issue such subpo tempt of court and other sanct ot cover the issuance of subpoe encies.",
+  "summary_method": "sumy",
+  "summary_char_count": 152,
+  "original_char_count": 155,
+  "compression_ratio": 0.98
+}

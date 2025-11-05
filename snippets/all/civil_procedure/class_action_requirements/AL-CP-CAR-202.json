@@ -1,0 +1,73 @@
+{
+  "snippet_id": "AL-CP-CAR-202",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "MA ST RCP Rule\nClass Actions\n \nMICHIGAN\n \nMI ST 14.320 Cla\nactions by attorney\ngeneral; procedure\n \nMI ST 445.910 Cl\nactions by attorney\ngeneral for damag\norders for relief;\nhearing; receiver;\nsequestration of\nassets; cost of noti\nlimitations\n \nMI ST 445.911\nAction for damage\ndeclaratory judgm\nor injunction; clas\nactions; procedure\n \nMI ST 445.963 Cl\nactions by attorney\ngeneral; notice;\ndamages; limitatio\n \nMI R SPEC P MC\n3.501 Class Action\n \nMINNESOTA\n \n\n 23or defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nMA ST RCP Rule 23\n \nOne or more members\nof a class may sue or be\nsssued as representative\nparties on behalf of\nall members in a class\naction only if: the class\nassis so numerous that\njoinder of all members\nes;is impracticable; there\nare questions of law\nor fact common to the\nmembers of the class\nce;that predominate over\nquestions affecting only\nindividual members;\nthe claims or defenses\ns,of the representative\nent,parties are typical\nsof the claims or\ndefenses of the class;\nthe representative\nassparties will fairly and\nadequately assert and\nprotect the interests\nnsof the class; and the\nmaintenance of the\nRaction as a class action\nswill be superior to\nother available methods\nof adjudication\nin promoting\nthe convenient\nadministration of\njustice\n \nMI R SPEC P MCR\n3.501\n \nThe prerequisites for\na member or members\nto sue or be sued on\n\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nMA ST RCP Rule 23\n \nAn action for a penalty\nor minimum amount of\nrecovery without regard\nto actual damages\nimposed or authorized\nby statute may not be\nmaintained as a class\naction unless the statute\nspecifically authorizes\nits recovery in a class\naction\n \nMI R SPEC P MCR\n3.501\n \nA class action is\nmaintainable if the\ncourt finds that the\n\ncome in and presentMA S\nclaims and defenses if \nthey so desire\n \nMA ST RCP Rule 23\n \nNotice shall be givenAn ac\nas provided in thisas a cl\nsubrule to persons whonot be\nare included in a classcompr\naction by certificationthe ap\nor amendment of acourt\nprior certification, \nand to persons whoMI R \nwere included in a3.501\nclass action by a prior \ncertification but who\nare to be excluded from\nthe class by amendment\nor revocation of the\ncertification\n \nMI R SPEC P MCR\n3.501\n \nThe court shall directA clas\nto the members of thenot be\nclass the best noticecompr\n\nT RCP Rule 23\ntion certified\nass action may\n dismissed or\nomised without\nproval of the\nSPEC P MCR\ns action shall\n dismissed or\nomised without",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "will",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 442
+  },
+  "extracted_date": "2025-11-05T02:38:29.203162",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 662,
+      "offset_end": 669,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1584,
+      "offset_end": 1591,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1989,
+      "offset_end": 1996,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2480,
+      "offset_end": 2487,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:13.595255",
+  "summary": "MI ST 445.910 Cl actions by attorney general for damag orders for relief; hearing; receiver; sequestration of assets; cost of noti limitations",
+  "summary_method": "sumy",
+  "summary_char_count": 142,
+  "original_char_count": 2615,
+  "compression_ratio": 0.05
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4399",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "When \nstarts ticking and action must b\nns for actions sounding in cont\n beyond the scope of this surv\nct when the time period begins\nacts, and the collection of deb\ny obligations seemed related en\nU.C.C.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:33.578280",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:49.662142",
+  "summary": "When starts ticking and action must b ns for actions sounding in cont beyond the scope of this surv ct when the time period begins acts, and the collection of deb y obligations seemed related en",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 203,
+  "compression_ratio": 0.96
+}

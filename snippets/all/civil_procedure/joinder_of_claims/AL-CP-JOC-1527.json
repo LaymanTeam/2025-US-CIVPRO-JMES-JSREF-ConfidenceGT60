@@ -1,0 +1,58 @@
+{
+  "snippet_id": "AL-CP-JOC-1527",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "Jurisdiction and V\n \nMISSOURI\n \nMO ST 386.390\nComplaint, who m\nmake--procedure\nto hear--service of\nprocess, how had-\nand place of hearin\nhow fixed\n \nMO ST 407.915 C\naction for all claim\nagainst principal m\nbe joined--express\nor contract waiver\nof commission law\ninvalid\n \nMO ST 509.060\nJoinder of claims\n \nMO ST 509.070 T\nclaims may be join\na single action, wh\ncourt shall grant re\nwhen\n \nMO ST 535.020\nProcedure to recov\npossession--filing \nstatement--issuanc\nsummons--proced\n \nMO ST 622.320\nComplaints made\nby division or othe\nparty--joinder of\nclaims--dismissal \ncomplaint--service\nsummons--hearing\ntime and place set\n \n\nenue \nA party may join either\nas independent or as\nalternate claims as\naymany claims either\nlegal or equitable or\nboth as he may have\n-timeagainst an opposing\ng,party\n \nMO ST 509.060\nivil \ns\nay\ns\ns,\nwo\ned in\nen--\nlief,\ner\nof\ne of\nure\nr\nof\n of\n,\n\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nMS R RCP Rule 18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nMO ST 509.070\n \n\nhave been litigated\n \nMS R RCP Rule 82\n \nNoneCases\n comm\n \nMO S\n \nCertai\nmoney\naction\na land\nunpaid\n \nMO S\n \n\n involving sales\nissions\nT 407.915\nn claims for\n damages in an\n commenced by\nlord to recover\n rent\nT 535.020",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 258
+  },
+  "extracted_date": "2025-11-05T02:38:30.455194",
+  "citations": [
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1011,
+      "offset_end": 1018,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 82",
+      "type": "court_rule",
+      "offset_start": 1339,
+      "offset_end": 1346,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:35.322470",
+  "summary": "Complaint, who m make--procedure to hear--service of process, how had- and place of hearin how fixed",
+  "summary_method": "sumy",
+  "summary_char_count": 100,
+  "original_char_count": 1526,
+  "compression_ratio": 0.07
+}

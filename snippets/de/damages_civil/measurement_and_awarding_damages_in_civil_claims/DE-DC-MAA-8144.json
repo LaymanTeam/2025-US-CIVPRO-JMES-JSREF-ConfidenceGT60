@@ -1,0 +1,31 @@
+{
+  "snippet_id": "DE-DC-MAA-8144",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DE",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "A person may recover a judgment against a health-care provider for future pain and suffering (18 Del.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:37.864244",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.051061",
+  "summary": "A person may recover a judgment against a health-care provider for future pain and suffering (18 Del.",
+  "summary_method": "sumy",
+  "summary_char_count": 101,
+  "original_char_count": 101,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-869",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The rate of judicial\ninterest resulting from\na lawsuit pending\nor filed during the\nindicated periods shall\nbe as follows: (1)\nPrior to September 12,\n1980, the rate shall\nbe seven percent per\nannum.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:29.765565",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.311231",
+  "summary": "The rate of judicial interest resulting from a lawsuit pending or filed during the indicated periods shall be as follows: (1) Prior to September 12, 1980, the rate shall be seven percent per annum.",
+  "summary_method": "sumy",
+  "summary_char_count": 197,
+  "original_char_count": 197,
+  "compression_ratio": 1.0
+}

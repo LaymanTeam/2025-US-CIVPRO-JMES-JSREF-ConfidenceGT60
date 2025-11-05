@@ -1,0 +1,59 @@
+{
+  "snippet_id": "AL-CP-PJ-3504",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 147,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(b) Upon the service,\n201and if it appears that\nionthe contact with the\nstate by the party or the\nactivity in the state by\n202the party or the contact\nalor activity imputable\nto him is sufficient\nto support a personal\n314judgment against him,\n ofthe same proceedings\nmay be had for a\npersonal judgment\nagainst him as if the\nprocess or pleading\nhad been served on\n\nUnder Uniform\nInterstate Family\nSupport Act,\njurisdiction continues\nas long as tribunal has\ncontinuing, exclusive\njurisdiction\n \nUT ST \u00a7 78B-14-202\n \nAppearing without\nsubmitting to personal\njurisdiction\n \nUT ST \u00a7 78B-13-109\n \nLimited immunity of\npetitioner\n \nUT ST \u00a7 78B-14-314\n \n(a) In a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage\nof a child, a tribunal of\nthis State may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator for any of\nthe following: (1) The\nindividual is personally\nserved with notice of\nthe proceeding within\nthis State.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 159
+  },
+  "extracted_date": "2025-11-05T02:38:31.483851",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 499,
+      "offset_end": 500,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 576,
+      "offset_end": 577,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 630,
+      "offset_end": 631,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:27.339504",
+  "summary": "(b) Upon the service, 201and if it appears that ionthe contact with the state by the party or the activity in the state by 202the party or the contact alor activity imputable to him is sufficient to support a personal 314judgment against him, ofthe same proceedings may be had for a personal judgment against him as if the process or pleading had been served on",
+  "summary_method": "sumy",
+  "summary_char_count": 361,
+  "original_char_count": 991,
+  "compression_ratio": 0.36
+}

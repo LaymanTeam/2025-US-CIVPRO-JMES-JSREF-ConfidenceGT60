@@ -1,0 +1,18 @@
+{
+  "state": "AL",
+  "domain": "Jury Instructions",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/al/jury_instructions/timing_for_submission_of_jury_instructions_by_the_parties.json"
+    },
+    {
+      "$ref": "../../subdomains/al/jury_instructions/timing_of_charging_the_jury_with_instructions.json"
+    },
+    {
+      "$ref": "../../subdomains/al/jury_instructions/written_instructions_in_the_jury_room.json"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "snippet_id": "AL-CP-CAR-149",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "A class action is a\nbring, and later m\npotential member\nClass actions may\nThis table covers\ngeneral rules rega\nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST \u00a7 6-5-640\nScope and effect o\nother laws or rules\n \nAL ST \u00a7 6-5-641\nCertification of cla\n \nAL ST \u00a7 6-5-642\nAppeal of certifica\norder\n \nAL R RCP Rule 1\nJoinder of Persons\nNeeded for Just\nAdjudication\n \nAL R RCP Rule 2\nClass Actions\n \n\n50 STATE STATU\nT\n lawsuit that allows a group of\naintain, a class action, the clas\ns of the class must be given, an\n be federal or state.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 99
+  },
+  "extracted_date": "2025-11-05T02:38:29.182978",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 157,
+      "offset_end": 158,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 214,
+      "offset_end": 215,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 253,
+      "offset_end": 254,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 300,
+      "offset_end": 306,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 366,
+      "offset_end": 372,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:42:05.760721",
+  "summary": "AL R RCP Rule 1 Joinder of Persons Needed for Just Adjudication",
+  "summary_method": "sumy",
+  "summary_char_count": 63,
+  "original_char_count": 527,
+  "compression_ratio": 0.12
+}

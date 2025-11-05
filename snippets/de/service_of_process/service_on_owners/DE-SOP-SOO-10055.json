@@ -1,0 +1,33 @@
+{
+  "snippet_id": "DE-SOP-SOO-10055",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DE",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "text": "A copy of the lis pendens notice must be served on all interested parties within 5 days after recording\n25 Del.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:40.111451",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.891559",
+  "summary": "A copy of the lis pendens notice must be served on all interested parties within 5 days after recording 25 Del.",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 111,
+  "compression_ratio": 1.0
+}

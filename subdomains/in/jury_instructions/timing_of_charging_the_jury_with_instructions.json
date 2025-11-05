@@ -1,0 +1,22 @@
+{
+  "state": "IN",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "snippet_count": 4,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/in/jury_instructions/timing_of_charging_the_jury_with_instructions/IN-JI-TOC-9131.json"
+    },
+    {
+      "$ref": "../../snippets/in/jury_instructions/timing_of_charging_the_jury_with_instructions/IN-JI-TOC-9132.json"
+    },
+    {
+      "$ref": "../../snippets/in/jury_instructions/timing_of_charging_the_jury_with_instructions/IN-JI-TOC-9133.json"
+    },
+    {
+      "$ref": "../../snippets/in/jury_instructions/timing_of_charging_the_jury_with_instructions/IN-JI-TOC-9134.json"
+    }
+  ]
+}

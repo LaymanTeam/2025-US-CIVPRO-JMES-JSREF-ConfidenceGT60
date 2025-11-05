@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-JOP-2022",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 64,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(1) In\nining whether\nss action should\nmitted for the\nd efficient\ncation of\nntroversy, as\nriately limited\nsubdivision (b)\ne court shall\ner, and give\nriate weight\n following and\nrelevant factors:\nhether a joint or\non interest exists\n members of\nss; (B) whether\nosecution of\nte actions by\ninst individual\ners of the class\n create a risk of\nistent or varying\ncations with\nt to individual\ners of the class\nould establish\npatible standards\nduct for a\nopposing the\n(C) whether\ncations with\nt to individual\ners of the class\nactical matter\n be dispositive\n interests of other\ners not parties\nadjudication or\nntially impair or\ne their ability to\nt their interests;\nhether a party\ning the class\nted or refused\non grounds\nlly applicable\nclass, thereby\ng final injunctive\nor corresponding\natory relief",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "should",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 135
+  },
+  "extracted_date": "2025-11-05T02:38:30.576346",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:56.780900",
+  "summary": "(1) In ining whether ss action should mitted for the d efficient cation of ntroversy, as riately limited subdivision (b) e court shall er, and give riate weight following and relevant factors: hether a joint or on interest exists members of ss; (B) whether osecution of te actions by inst individual ers of the class create a risk of istent or varying cations with t to individual ers of the class ould establish patible standards duct for a opposing the (C) whether cations with t to individual ers of the class actical matter be dispositive interests of other ers not parties adjudication or ntially impair or e their ability to t their interests; hether a party ing the class ted or refused on grounds lly applicable class, thereby g final injunctive or corresponding atory relief",
+  "summary_method": "sumy",
+  "summary_char_count": 783,
+  "original_char_count": 788,
+  "compression_ratio": 0.99
+}

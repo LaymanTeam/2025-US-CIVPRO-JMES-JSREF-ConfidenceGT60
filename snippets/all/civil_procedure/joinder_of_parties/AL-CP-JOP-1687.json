@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-JOP-1687",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Before\naim or defense\ne maintained\nalf of a class\n party or more\nor being sued as\nresentative of\n members of a\nthe court shall\nonclude that (1)\nmbers of the\nre so numerous\nparate joinder\nh member is\ncticable, (2) the\nor defense of the\nentative party\nquestions of law\nt common to the\nons of law or\nised by the claim\nense of each\ner of the class,\n claim or defense\n representative\nis typical of\nim or defense\nh member of\nss, and (4)\nresentative\ncan fairly and\nately protect and\nent the interests\nh member of the\n(b) Claims and\nses Maintainable.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "can"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 105
+  },
+  "extracted_date": "2025-11-05T02:38:30.521161",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:49.892694",
+  "summary": "Before aim or defense e maintained alf of a class party or more or being sued as resentative of members of a the court shall onclude that (1) mbers of the re so numerous parate joinder h member is cticable, (2) the or defense of the entative party questions of law t common to the ons of law or ised by the claim ense of each er of the class, claim or defense representative is typical of im or defense h member of ss, and (4) resentative can fairly and ately protect and ent the interests h member of the (b) Claims and ses Maintainable.",
+  "summary_method": "sumy",
+  "summary_char_count": 538,
+  "original_char_count": 542,
+  "compression_ratio": 0.99
+}

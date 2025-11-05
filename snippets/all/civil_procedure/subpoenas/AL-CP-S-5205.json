@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5205",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If objection\nis made, the party\nserving the subpoena\nshall not be entitled to\ninspect, copy, test or\nsample the materials\nor inspect the premises\nexcept pursuant to an\norder of the court by\nwhich the subpoena\nwas issued.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:34.112463",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.858216",
+  "summary": "If objection is made, the party serving the subpoena shall not be entitled to inspect, copy, test or sample the materials or inspect the premises except pursuant to an order of the court by which the subpoena was issued.",
+  "summary_method": "sumy",
+  "summary_char_count": 220,
+  "original_char_count": 220,
+  "compression_ratio": 1.0
+}

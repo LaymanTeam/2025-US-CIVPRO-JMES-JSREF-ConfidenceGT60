@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SCF-069",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "13:5203 \n LA R.\n \nNoneNone\n  \nNoneNone\n  \n\nntiff who files a\naint in a small\n division shall be\nd to have waived\nht to appeal\n the complaint is\ned as provided\nsection B below\nansferred as\ned in R.S.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:29.034208",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:11.503878",
+  "summary": "ntiff who files a aint in a small division shall be d to have waived ht to appeal the complaint is ed as provided section B below ansferred as ed in R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 153,
+  "original_char_count": 198,
+  "compression_ratio": 0.77
+}

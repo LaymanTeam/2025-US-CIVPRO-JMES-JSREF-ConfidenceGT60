@@ -1,0 +1,117 @@
+{
+  "snippet_id": "AL-T-TR-6909",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Definitions--Paym\nof damages\n \nOK ST T. 23 \u00a7 15 \ntortfeasor liability-\nSeveral only\n \nOK ST T. 63 \u00a7\n1-1708.1D Medica\nliability actions--\nEvidence\n \nOREGON\n \nOR ST \u00a7 30.925\nPunitive damages\n \nOR ST \u00a7 31.580\nCollateral benefits\ndeduction from aw\n \nOR ST \u00a7 31.610\nActions for injury,\ndeath, or property\ndamage; several\nliability; damage\nawards; judgment;\nreallocation of\nuncollectible\nobligations\n \nOR ST \u00a7 31.710\nAwards for\nnoneconomic dam\n\"economic damag\n\"noneconomic\ndamages\" defined\n \nOR ST \u00a7 31.715 In\nor death arising ou\nmotor vehicle ope\nunder the influenc\nintoxicants; limita\non noneconomic\ndamages; conclusi\npresumption\n \nOR ST \u00a7 31.730\nStandard for recov\nof punitive damag\ncourt review of aw\nreduction\n \n\nent\nJoint\n-\nl\nNone\n \n;\nard\nages;\nes\",\njury\nt of\nration\ne of\ntion\nve\nery\nes;\nard;\n\nPunitive damages are\nnot recoverable in a\ncivil action unless it\nis proven by clear and\nconvincing evidence\nthat the defendant has\nacted with malice or\nhas shown a reckless\nand outrageous\nindifference to a highly\nunreasonable risk of\nharm and has acted\nwith a conscious\nindifference to the\nhealth, safety, and\nwelfare of others\n \nOR ST \u00a7 31.730\n \n\nIn a civil action whenIn any\na party is awardedseekin\ndamages for bodilyarising\ninjury or death ofinjury\na person and theemotio\ndefendant receiveddistres\nbenefits for the injuryproper\nor death from aof any\ncollateral source, theinclud\ncourt may reduce theloss o\ndamages accordinglycompa\n societ\nOR ST \u00a7 31.580conso\n for no\ndamag\nexceed\n \nOR ST\n \n\n civil action\ng damages\n out of bodily\n, including\nnal injury or\ns, death or\nty damage\n one person\ning claims for\nf care, comfort,\nnionship and\ny and loss of\nrtium, the amount\nneconomic\nes shall not\n $500,000\n \u00a7 31.715",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 282
+  },
+  "extracted_date": "2025-11-05T02:38:36.631671",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 43,
+      "offset_end": 44,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 98,
+      "offset_end": 99,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 163,
+      "offset_end": 164,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 197,
+      "offset_end": 198,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 252,
+      "offset_end": 253,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 402,
+      "offset_end": 403,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 492,
+      "offset_end": 493,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 634,
+      "offset_end": 635,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1130,
+      "offset_end": 1131,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1443,
+      "offset_end": 1444,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1699,
+      "offset_end": 1700,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:41:31.747059",
+  "summary": "OR ST \u00a7 31.715 In or death arising ou motor vehicle ope under the influenc intoxicants; limita on noneconomic damages; conclusi presumption",
+  "summary_method": "sumy",
+  "summary_char_count": 139,
+  "original_char_count": 1707,
+  "compression_ratio": 0.08
+}

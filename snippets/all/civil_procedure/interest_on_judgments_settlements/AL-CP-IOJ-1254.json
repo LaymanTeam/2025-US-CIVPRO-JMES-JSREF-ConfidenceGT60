@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-1254",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 86,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "ND ST 28-20-34\n \nThe plaintiff, within\nthirty days after the\nentry of final judgment,\nmust pay the sum of\nmoney assessed, except\nwhere school or public\nland upon which no\ncontract is outstanding\nis taken for public use\nunder this chapter, the\nplaintiff shall pay for\nsuch land as follows:\none-fifth of the sale\nprice in cash at the time\nof the sale; one-fifth of\nthe purchase price each\nfive years thereafter on\nthe anniversary date of\nthe sale, with interest\nat the rate of not less\nthan three percent",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 90
+  },
+  "extracted_date": "2025-11-05T02:38:29.809507",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:40.710304",
+  "summary": "The plaintiff, within thirty days after the entry of final judgment, must pay the sum of money assessed, except where school or public land upon which no contract is outstanding is taken for public use under this chapter, the plaintiff shall pay for such land as follows: one-fifth of the sale price in cash at the time of the sale; one-fifth of the purchase price each five years thereafter on the anniversary date of the sale, with interest at the rate of not less than three percent",
+  "summary_method": "sumy",
+  "summary_char_count": 485,
+  "original_char_count": 502,
+  "compression_ratio": 0.97
+}

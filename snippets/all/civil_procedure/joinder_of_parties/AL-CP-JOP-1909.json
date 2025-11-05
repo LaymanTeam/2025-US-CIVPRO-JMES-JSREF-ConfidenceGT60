@@ -1,0 +1,72 @@
+{
+  "snippet_id": "AL-CP-JOP-1909",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 49,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Just Adjudication\n \nMO R RCP Rule\n52.05 Who may\nJoin as Plaintiff an\nDefendant--Protec\nOrders, When\n \nMO R RCP Rule\n52.06 Misjoinder a\nNonjoinder of Par\n \nMO R RCP Rule 5\nClass Actions\n \nMO R RCP Rule 5\nCounterclaim and\nCross-Claim\n \nMO R RCP Rule 8\nJoinder of Parties-\nMunicipalities--\nAttorney General\n \n\n \nd\ntive\nnd\nties\n2.08\n5.32\n7.04\n-\n\nplaintiffs according to\ntheir respective rights\nto relief, and against\none or more defendants\naccording to their\nrespective liabilities.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 79
+  },
+  "extracted_date": "2025-11-05T02:38:30.557479",
+  "citations": [
+    {
+      "text": "Rule\n52",
+      "type": "court_rule",
+      "offset_start": 29,
+      "offset_end": 36,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n52",
+      "type": "court_rule",
+      "offset_start": 111,
+      "offset_end": 118,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 164,
+      "offset_end": 170,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 196,
+      "offset_end": 202,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 8",
+      "type": "court_rule",
+      "offset_start": 243,
+      "offset_end": 249,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:53.828834",
+  "summary": "MO R RCP Rule 52.05 Who may Join as Plaintiff an Defendant--Protec Orders, When",
+  "summary_method": "sumy",
+  "summary_char_count": 79,
+  "original_char_count": 478,
+  "compression_ratio": 0.17
+}

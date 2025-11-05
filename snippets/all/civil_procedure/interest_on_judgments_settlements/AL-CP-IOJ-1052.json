@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1052",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "MN ST \u00a7 549.09\n \nAll judgments or\ndecrees founded on\nany sale or contract\nshall bear interest at\nreesthe same rate as the\ncontract evidencing\nthe debt on which the\njudgment or decree\nwas rendered.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:29.785491",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:33.576832",
+  "summary": "All judgments or decrees founded on any sale or contract shall bear interest at reesthe same rate as the contract evidencing the debt on which the judgment or decree was rendered.",
+  "summary_method": "sumy",
+  "summary_char_count": 179,
+  "original_char_count": 196,
+  "compression_ratio": 0.91
+}

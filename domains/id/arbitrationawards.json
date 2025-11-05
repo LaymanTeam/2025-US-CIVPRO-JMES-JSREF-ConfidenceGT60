@@ -1,0 +1,15 @@
+{
+  "state": "ID",
+  "domain": "ArbitrationAwards",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/id/arbitrationawards/arbitration_awards.json"
+    },
+    {
+      "$ref": "../../subdomains/id/arbitrationawards/timing_for_notice_of_arbitration_hearing.json"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-756",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "No part of the\njudgment shall bear\ninterest except the\nonprincipal which is due\non the original debt.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:29.750866",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:26.832537",
+  "summary": "No part of the judgment shall bear interest except the onprincipal which is due on the original debt.",
+  "summary_method": "sumy",
+  "summary_char_count": 101,
+  "original_char_count": 101,
+  "compression_ratio": 1.0
+}

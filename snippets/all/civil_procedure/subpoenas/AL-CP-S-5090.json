@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-S-5090",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "On the\nrequest of an attorney\nor other officer of the\ncourt entitled to the\nissuance of a subpoena,\nn Ofthe clerk shall issue a\nsubpoena signed and\nsealed but otherwise\nCTin blank, which shall\nenasbe filled in before\n\nA party or an attorney\nresponsible for the\nissuance and service\nof a subpoena shall\ntake reasonable steps to\navoid imposing undue\nburden or expense on\na person subject to the\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 71
+  },
+  "extracted_date": "2025-11-05T02:38:34.094327",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:57.927968",
+  "summary": "On the request of an attorney or other officer of the court entitled to the issuance of a subpoena, n Ofthe clerk shall issue a subpoena signed and sealed but otherwise CTin blank, which shall enasbe filled in before",
+  "summary_method": "sumy",
+  "summary_char_count": 216,
+  "original_char_count": 402,
+  "compression_ratio": 0.54
+}

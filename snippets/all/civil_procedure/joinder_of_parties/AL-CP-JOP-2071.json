@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-2071",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "T\noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\nas a w\ncourt \nquesti\nfact co\nmemb\npredom\nquesti\n\n will fairly and\nately protect\nerests of the\nB.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:30.582689",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:57.650219",
+  "summary": "oppos has ac to act genera to the makin final i or cor declar respec as a w court questi fact co memb predom questi",
+  "summary_method": "sumy",
+  "summary_char_count": 115,
+  "original_char_count": 169,
+  "compression_ratio": 0.68
+}

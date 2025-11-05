@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2493",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A\ndistributor, jobber,\nor manufacturer who\nis not a resident of\nColorado and who\nenters into any written\ncontract or written sales\nagreement regulated\nby this part 13 shall\nbe deemed to be\ndoing business in\nColorado for purposes\nof personal jurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:31.284598",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:06.420541",
+  "summary": "distributor, jobber, or manufacturer who is not a resident of Colorado and who enters into any written contract or written sales agreement regulated by this part 13 shall be deemed to be doing business in Colorado for purposes of personal jurisdiction.",
+  "summary_method": "sumy",
+  "summary_char_count": 252,
+  "original_char_count": 254,
+  "compression_ratio": 0.99
+}

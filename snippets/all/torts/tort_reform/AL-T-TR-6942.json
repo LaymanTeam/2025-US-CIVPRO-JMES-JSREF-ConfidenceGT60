@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-T-TR-6942",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "\u00a7 1451\nDamages where\ncontributory negli\nhas been proven\n\n2\nts\n3\nloss\n4\ned on\nn\n5\nl and\n8\nalty\nNone\n \nof\nbility\nRight\nages\nNone\n \n4\nts on\nes\nSIn itemizing the\namounts intended to\ncompensate for future\nuledamages, the jury shall\nset forth the period of\nyears over which such\namounts are intended to\nprovide compensation\ngence \n27 V.I.C.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:36.640422",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:32.414704",
+  "summary": "4 ts on es SIn itemizing the amounts intended to compensate for future uledamages, the jury shall set forth the period of years over which such amounts are intended to provide compensation gence",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 334,
+  "compression_ratio": 0.58
+}

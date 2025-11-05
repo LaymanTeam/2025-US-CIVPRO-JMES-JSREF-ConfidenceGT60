@@ -1,0 +1,130 @@
+{
+  "snippet_id": "AL-CP-CAR-214",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "OHIO\n \nOH ST RCP Rule \nJoinder of persons\nneeded for just\nadjudication\n \nOH ST RCP Rule \nClass actions\n \nOKLAHOMA\n \nOK ST T. 12 \u00a7 202\nClass actions\n \nOK ST T. 36 \u00a7 659\nClass action\n \nOK ST T. 72 \u00a7 355\nAttorney General \nrepresent veterans\ncertain class action\n \nOREGON\n \nOR ST \u00a7 1.004\nSupreme Court rul\nfor coordination o\nclass actions\n\n \nThe prerequisites for\na member or members\n19to sue or be sued on\nbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\n23impracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nOH ST RCP Rule 23\n \nThe prerequisites for\na member or members\n3to sue or be sued on\nbehalf of the class\nare: the class is so\n5numerous that joinder\nof all members is\nimpracticable; there\nare questions of law\ntoor fact common to\n inthe class; the claims\nsor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nOK ST T. 12 \u00a7 2023\n \nThe prerequisites for\na member or members\nto sue or be sued on\nesbehalf of the class\nfare: the class is so\nnumerous that joinder\n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nOH ST RCP Rule 23\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nOK ST T. 12 \u00a7 2023\n \nAn action may be\nmaintained as a\nclass action if the\nprerequisites of\nsection A of this rule\nare satisfied, and in\n\nThe court shall directThe cl\nto the members of thedefens\nclass the best noticeclass m\npracticable undervolunt\nthe circumstances,or com\nconsistent with theonly w\ndue process of law,approv\nincluding individualshall d\nnotice to all membersreason\nwho can be identifiedall cla\nthrough reasonablewould\neffortpropo\n  \nOH ST RCP Rule 23OH ST\n  \nThe court shall directThe cl\nto the members of thedefens\nclass the best noticeclass m\npracticable undervolunt\nthe circumstances,or com\nconsistent with theonly w\ndue process of law,approv\nincluding individualshall d\nnotice to all membersreason\nwho can be identifiedall cla\nthrough reasonablewould\neffortpropo\n  \nOK ST T. 12 \u00a7 2023OK ST\n  \nThe court shall directAny a\nthat notice be given toclass a\nsome or all membersthere h\nof the class, shallruling\ndetermine when andordere\nhow this notice shouldclass a\n\naims, issues, or\nes of a certified\nay be settled,\narily dismissed,\npromised\nith the court's\nal; the court\nirect notice in a\nable manner to\nss members who\n be bound by the\nsal\n RCP Rule 23\naims, issues or\nes of a certified\nay be settled,\narily dismissed,\npromised\nith the court's\nal; the court\nirect notice in a\nable manner to\nss members who\n be bound by the\nsal\n T. 12 \u00a7 2023\nction filed as a\nction in which\nas been no\n and any action\nd maintained as a\nction shall not be",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "will",
+      "may",
+      "shall",
+      "can",
+      "shall",
+      "can",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 601
+  },
+  "extracted_date": "2025-11-05T02:38:29.213507",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 128,
+      "offset_end": 129,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 162,
+      "offset_end": 163,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 195,
+      "offset_end": 196,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 276,
+      "offset_end": 277,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 767,
+      "offset_end": 774,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1212,
+      "offset_end": 1213,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1670,
+      "offset_end": 1677,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2001,
+      "offset_end": 2002,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23O",
+      "type": "court_rule",
+      "offset_start": 2447,
+      "offset_end": 2455,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2786,
+      "offset_end": 2787,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 3149,
+      "offset_end": 3156,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 3338,
+      "offset_end": 3339,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:39:13.891334",
+  "summary": "The court shall directThe cl to the members of thedefens class the best noticeclass m practicable undervolunt the circumstances,or com consistent with theonly w due process of law,approv including individualshall d notice to all membersreason who can be identifiedall cla through reasonablewould effortpropo",
+  "summary_method": "sumy",
+  "summary_char_count": 307,
+  "original_char_count": 3440,
+  "compression_ratio": 0.09
+}

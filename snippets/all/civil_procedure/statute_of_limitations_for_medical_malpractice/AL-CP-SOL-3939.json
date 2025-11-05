@@ -1,0 +1,104 @@
+{
+  "snippet_id": "AL-CP-SOL-3939",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "form of notic\nspecified but\n \u00a7 351notify defend\n state;legal basis of\nationtype of loss i\nincluding spe\nof nature of i\n \u00a7 352sustained\n minority \nl capacityCA CIV PRO\nions \n \u00a7\nty of\n \u00a7 354\ning war;\nation\n \u00a7 356\ninst\nnt of\non\niod\n \u00a7 358\nabilities;\nation\n \u00a7 360.5\nute of\nfective\nal\n \u00a7 364\nntion;\nerning;\n\n onAction again\nrovider\u2019scare provide\nnegligenceor death bas\nommencedprovider\u2019s a\nant hasprofessional\nt least 90must be com\nof intent towithin three\n Particularafter time of\ne is notor one year \n mustearlier of pla\nant ofdiscovery of\n claim andor time whe\nncurredshould reaso\ncificsbeen discov\nnjuriesfor commen\nof action mu\nexceed three\n \u00a7 364unless tolled\nof these reas\n\u201c(1) upon pr\nfraud, (2) in\nconcealmen\nthe presence\nforeign body\nhas no thera\ndiagnostic p\neffect, in the\nof the injure\nMinor must\naction withi\nyears from d\nalleged wro\nexcept if mi\nsix full year\nthen action m\ncommenced\nlonger of thr\nprior to min\nbirthday\n \nCA CIV PR\n \n\nnotice\n \nAR ST \u00a7 16\n \nst healthIf parent or\nr for injuryof minor fa\ned onaction for p\nllegednegligence\n negligenceof injured m\nmencedto fraud or \n yearscommitted \n injurydefendant's\nafter thehealth care\nintiff\u2019sthen limitat\n injuryshall be tol\nn injurythe period o\nnably havecollusion\nered.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 206
+  },
+  "extracted_date": "2025-11-05T02:38:32.977975",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 29,
+      "offset_end": 30,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 120,
+      "offset_end": 121,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 174,
+      "offset_end": 175,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 183,
+      "offset_end": 184,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 205,
+      "offset_end": 206,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 230,
+      "offset_end": 231,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 254,
+      "offset_end": 255,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 281,
+      "offset_end": 282,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 642,
+      "offset_end": 643,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 960,
+      "offset_end": 961,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:34.966275",
+  "summary": "st healthIf parent or r for injuryof minor fa ed onaction for p llegednegligence negligenceof injured m mencedto fraud or yearscommitted injurydefendant's after thehealth care intiff\u2019sthen limitat injuryshall be tol n injurythe period o nably havecollusion ered.",
+  "summary_method": "sumy",
+  "summary_char_count": 262,
+  "original_char_count": 1235,
+  "compression_ratio": 0.21
+}

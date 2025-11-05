@@ -1,0 +1,13 @@
+{
+  "state": "NC",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nc/juries/jury_size_and_verdict_requirements/NC-J-JS&-8768.json"
+    }
+  ]
+}

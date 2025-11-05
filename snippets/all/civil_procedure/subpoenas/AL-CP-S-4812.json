@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4812",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If the subpoena\nis to require attendance\nnbefore a court, or at the\ntrial of an issue therein,\nit is obtainable from\nthe clerk, as of course,\n85.7upon the application of\nailurethe party desiring it.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:34.050878",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.469855",
+  "summary": "If the subpoena is to require attendance nbefore a court, or at the trial of an issue therein, it is obtainable from the clerk, as of course, 85.7upon the application of ailurethe party desiring it.",
+  "summary_method": "sumy",
+  "summary_char_count": 198,
+  "original_char_count": 198,
+  "compression_ratio": 1.0
+}

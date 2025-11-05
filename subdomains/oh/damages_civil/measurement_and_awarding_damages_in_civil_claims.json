@@ -1,0 +1,16 @@
+{
+  "state": "OH",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/oh/damages_civil/measurement_and_awarding_damages_in_civil_claims/OH-DC-MAA-8307.json"
+    },
+    {
+      "$ref": "../../snippets/oh/damages_civil/measurement_and_awarding_damages_in_civil_claims/OH-DC-MAA-8308.json"
+    }
+  ]
+}

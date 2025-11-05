@@ -1,0 +1,42 @@
+{
+  "snippet_id": "VT-JI-TOC-9361",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VT",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "Rule 47)\nThe court may instruct the jury before and/or after argument (V.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:39.193525",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 7,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:40.461016",
+  "summary": "Rule 47) The court may instruct the jury before and/or after argument (V.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 79,
+  "original_char_count": 79,
+  "compression_ratio": 1.0
+}

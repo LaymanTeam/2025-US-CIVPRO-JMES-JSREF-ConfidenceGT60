@@ -1,0 +1,35 @@
+{
+  "snippet_id": "NM-A-ADR-7141",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NM",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "Parties may at any time move for an order designating a mediator to assist in the resolution of issues \n(1.2.2.16 NMAC; 1.2.2.17 NMAC)\nA complainant may request arbitration of any dispute\n(1.2.2.18 NMAC)",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "parties",
+      "mediator"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:36.755458",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:20.234491",
+  "summary": "Parties may at any time move for an order designating a mediator to assist in the resolution of issues",
+  "summary_method": "sumy",
+  "summary_char_count": 102,
+  "original_char_count": 203,
+  "compression_ratio": 0.5
+}

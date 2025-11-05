@@ -1,0 +1,37 @@
+{
+  "state": "TX",
+  "state_code": "TX",
+  "domain_count": 9,
+  "subdomain_count": 23,
+  "total_snippets": 28,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/tx/adr.json"
+    },
+    {
+      "$ref": "../domains/tx/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/tx/class_action.json"
+    },
+    {
+      "$ref": "../domains/tx/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/tx/juries.json"
+    },
+    {
+      "$ref": "../domains/tx/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/tx/notice.json"
+    },
+    {
+      "$ref": "../domains/tx/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/tx/venue.json"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "state": "AZ",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/az/jury_instructions/written_instructions_in_the_jury_room/AZ-JI-WII-9033.json"
+    }
+  ]
+}

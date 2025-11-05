@@ -1,0 +1,16 @@
+{
+  "state": "OH",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/oh/jury_instructions/written_instructions_in_the_jury_room/OH-JI-WII-9291.json"
+    },
+    {
+      "$ref": "../../snippets/oh/jury_instructions/written_instructions_in_the_jury_room/OH-JI-WII-9292.json"
+    }
+  ]
+}

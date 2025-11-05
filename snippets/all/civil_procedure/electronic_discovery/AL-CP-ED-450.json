@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-ED-450",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "No claim to original U.S. \n\nmay not impose\nons for loss of\nnically stored\nation from\ne, good-faith\nion\n FRCP Rule 37\nGovernment Works.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:29.412901",
+  "citations": [
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 109,
+      "offset_end": 116,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:19.294897",
+  "summary": "may not impose ons for loss of nically stored ation from e, good-faith ion FRCP Rule 37 Government Works.",
+  "summary_method": "sumy",
+  "summary_char_count": 105,
+  "original_char_count": 134,
+  "compression_ratio": 0.78
+}

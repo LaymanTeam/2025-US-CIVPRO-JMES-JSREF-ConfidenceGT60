@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2682",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 48,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The term \"resident of\nIowa\" shall include any\nIowa corporation, any\nforeign corporation\nholding a certificate\nof authority to\ntransact business in\nIowa, any individual\nresiding in Iowa, and\nany partnership or\nassociation one or more\nof whose members is a\nresident of Iowa.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:31.317443",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:10.480143",
+  "summary": "The term \"resident of Iowa\" shall include any Iowa corporation, any foreign corporation holding a certificate of authority to transact business in Iowa, any individual residing in Iowa, and any partnership or association one or more of whose members is a resident of Iowa.",
+  "summary_method": "sumy",
+  "summary_char_count": 272,
+  "original_char_count": 272,
+  "compression_ratio": 1.0
+}

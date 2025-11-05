@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1336",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 98,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "No award of\nprejudgment interest\nagainst this state or its\npolitical subdivisions,\nincluding counties,\nmunicipalities, school\ndistricts, and public\ntrusts of which this\nstate or a political\nsubdivision of this\nstate is a beneficiary,\nincluding the amount of\nthe judgment awarded\npursuant to trial of the\naction, shall exceed the\ntotal amount of liability\nof the governmental\nentity pursuant to\nthe Governmental\nTort Claims Act.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:29.822155",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:42.331238",
+  "summary": "No award of prejudgment interest against this state or its political subdivisions, including counties, municipalities, school districts, and public trusts of which this state or a political subdivision of this state is a beneficiary, including the amount of the judgment awarded pursuant to trial of the action, shall exceed the total amount of liability of the governmental entity pursuant to the Governmental Tort Claims Act.",
+  "summary_method": "sumy",
+  "summary_char_count": 427,
+  "original_char_count": 427,
+  "compression_ratio": 1.0
+}

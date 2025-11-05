@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-ED-426",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "In\nthe party's objection,\nthe party shall identify\nthe reason for the\nundue burden or\nexpense\n \nRI R RCP Rule 26\n \nA party need notNone\nprovide discovery \nof electronically\nstored information\nfrom sources that the\nparty identifies to the\nrequesting party as not\nreasonably accessible\nbecause of undue\nburden or cost\n \nSC R RCP Rule 26",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:29.403329",
+  "citations": [
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 105,
+      "offset_end": 112,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 327,
+      "offset_end": 334,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:18.726685",
+  "summary": "A party need notNone provide discovery of electronically stored information from sources that the party identifies to the requesting party as not reasonably accessible because of undue burden or cost",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 334,
+  "compression_ratio": 0.6
+}

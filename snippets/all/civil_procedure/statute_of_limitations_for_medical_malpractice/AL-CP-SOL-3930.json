@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-SOL-3930",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "This table does not cove\nimitationTolling of L\nlicable toPeriod Spe\nlpracticeMedical M\nAction\ngainstIf action in\nsurgeons,under four \ndicalthen minor\n or otheror her eigh\nrovidersto commen\n error, \nfailure toAL ST \u00a7 6-\nr based on \nort, must be\n within two\nfter the act,\n, or failure\no the claim,\nrwards;\nat if the\nion is\ned and\nasonably\niscovered\nperiod,\non may be\n within six\n the date\novery or\niscovery\nch would\nead to such\nhichever is\nction shall\nenced more\nars after\n\neral applicability\nin the applicable\nr actions against\nimitation\ncific to\nalpractice\nvolves minor\nyears of age\n has until his\nth birthday\nce action\n5-482",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "would",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 109
+  },
+  "extracted_date": "2025-11-05T02:38:32.972892",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 214,
+      "offset_end": 215,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:34.807879",
+  "summary": "This table does not cove imitationTolling of L licable toPeriod Spe lpracticeMedical M Action gainstIf action in surgeons,under four dicalthen minor or otheror her eigh rovidersto commen error, failure toAL ST \u00a7 6- r based on ort, must be within two fter the act, , or failure o the claim, rwards; at if the ion is ed and asonably iscovered period, on may be within six the date overy or iscovery ch would ead to such hichever is ction shall enced more ars after",
+  "summary_method": "sumy",
+  "summary_char_count": 462,
+  "original_char_count": 625,
+  "compression_ratio": 0.74
+}

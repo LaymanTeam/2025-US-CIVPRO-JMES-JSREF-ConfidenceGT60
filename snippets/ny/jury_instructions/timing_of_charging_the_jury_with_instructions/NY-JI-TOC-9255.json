@@ -1,0 +1,42 @@
+{
+  "snippet_id": "NY-JI-TOC-9255",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The court shall instruct the jury after the arguments are completed (NY CLS CPLR \u00a7 4110-b)",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:39.182518",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 81,
+      "offset_end": 82,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:58.687631",
+  "summary": "The court shall instruct the jury after the arguments are completed (NY CLS CPLR \u00a7 4110-b)",
+  "summary_method": "sumy",
+  "summary_char_count": 90,
+  "original_char_count": 90,
+  "compression_ratio": 1.0
+}

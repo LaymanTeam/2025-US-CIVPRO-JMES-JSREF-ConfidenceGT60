@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-JOP-1875",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "All persons\nmay be joined in one\naction as defendants\nif there is asserted\nagainst them jointly,\nseverally, or in the\nalternative, any right to\nrelief with respect to or\narising out of the same\ntransaction, occurrence,\nor series of transactions\nor occurrences and if\n\nthe co\nissues\nlitigat\nclaims\nclass m\ninsuff\nto sup\naction\nit is pr\namoun\nrecove\nclass m\nlarge e\nto the \neffort \nthe ac\na class\n(f) wh\nof the\nsignifi\nin con\nprosec\nof sep\n \nMI R \n3.501\n \nMisjoinder of partiesOne o\nis not ground forof a cl\ndismissal of an action.sued a\nParties may be droppedparties\nor added by order ofall onl\nthe court on motion ofis so n\nany party or upon thejoinde\ncourt's own initiative atis imp\nany stage of the actionthere a\nand on such terms aslaw or\nare just.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 141
+  },
+  "extracted_date": "2025-11-05T02:38:30.552708",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:53.317751",
+  "summary": "Misjoinder of partiesOne o is not ground forof a cl dismissal of an action.sued a Parties may be droppedparties or added by order ofall onl the court on motion ofis so n any party or upon thejoinde court's own initiative atis imp any stage of the actionthere a and on such terms aslaw or are just.",
+  "summary_method": "sumy",
+  "summary_char_count": 297,
+  "original_char_count": 751,
+  "compression_ratio": 0.4
+}

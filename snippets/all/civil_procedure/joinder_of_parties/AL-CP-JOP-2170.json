@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-JOP-2170",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 81,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "RCP Rule 23.01\ntion may be\ninable as a\nction if the\nuisites of 23.01\ntisfied, and\nition: (1) the\nution of separate\ns by or against\ndual members\n class would\n a risk of (a)\nistent or varying\ncations with\nt to individual\ners of the class\n would establish\npatible standards\nduct for the party\ning the class, or\njudications with\nt to individual\ners of the class\n would as a\nal matter be\nitive of the\nts of the other\ners not parties\nadjudications\nuld substantially\n or impede their\n to protect their\nt; or (2) the party\ning the class\nted or refused\non grounds\nlly applicable\nclass, thereby\ng appropriate\nnjunctive relief\nresponding\natory relief with\nt to the class\nhole; or (3) the",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "would",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 126
+  },
+  "extracted_date": "2025-11-05T02:38:30.598692",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 4,
+      "offset_end": 11,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:00.022889",
+  "summary": "RCP Rule 23.01 tion may be inable as a ction if the uisites of 23.01 tisfied, and ition: (1) the ution of separate s by or against dual members class would a risk of (a) istent or varying cations with t to individual ers of the class would establish patible standards duct for the party ing the class, or judications with t to individual ers of the class would as a al matter be itive of the ts of the other ers not parties adjudications uld substantially or impede their to protect their t; or (2) the party ing the class ted or refused on grounds lly applicable class, thereby g appropriate njunctive relief responding atory relief with t to the class hole; or (3) the",
+  "summary_method": "sumy",
+  "summary_char_count": 670,
+  "original_char_count": 676,
+  "compression_ratio": 0.99
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5440",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 79,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The party\nat whose request a\nsubpoena is issued\npursuant to ORS\n44.552 (2) compelling\nthe attendance of a\npolice officer as an\nexpert witness shall\nreimburse the law\nenforcement unit by\nwhich the officer is\nemployed for the",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:34.147280",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.202618",
+  "summary": "The party at whose request a subpoena is issued pursuant to ORS 44.552 (2) compelling the attendance of a police officer as an expert witness shall reimburse the law enforcement unit by which the officer is employed for the",
+  "summary_method": "sumy",
+  "summary_char_count": 223,
+  "original_char_count": 223,
+  "compression_ratio": 1.0
+}

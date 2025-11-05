@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-JOP-2157",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 79,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "SD ST \u00a7 15-6-20(a)\n \n\nparties\nadequ\ninteres\nand (5\nagains\nthe rec\nimpos\n10-39\n10-41\n10-45\n10- 46\n \nSD ST\n \nAn ac\nmainta\nclass a\nprereq\n15-6-2\nand in\nprosec\naction\nindivi\nof the\ncreate\nIncons\nadjudi\nrespec\nmemb\nwhich\nincom\nof con\noppos\n(B) A\nrespec\nmemb\nwhich\npractic\ndispos\ninteres\nmemb\nto the \nsubsta\nimped\nprotec\nor (2) \noppos\nhas ac\nto act \ngenera\nto the \nmakin\nperma\nrelief \n\n will fairly and\nately protect the\nts of the class;\n) The suit is not\nt this state for\novery of a tax\ned by chapter\n, 10-39A, 10-40,\n, 10-43, 10-44,\n, 10-46, 10-46A,\nB, or 10-52.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 109
+  },
+  "extracted_date": "2025-11-05T02:38:30.596039",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:59.757286",
+  "summary": "An ac mainta class a prereq 15-6-2 and in prosec action indivi of the create Incons adjudi respec memb which incom of con oppos",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 558,
+  "compression_ratio": 0.23
+}

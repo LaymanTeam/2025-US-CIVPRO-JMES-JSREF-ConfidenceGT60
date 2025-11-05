@@ -1,0 +1,41 @@
+{
+  "snippet_id": "NV-A-AA-7539",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "NV",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "\u00a7 38.236)\nAn arbitrator may award reasonable attorney's fees and other reasonable expenses of arbitration, as well as such remedies as the arbitrator considers just and appropriate under the circumstances (Nev. Rev.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:37.100544",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:20.729915",
+  "summary": "\u00a7 38.236) An arbitrator may award reasonable attorney's fees and other reasonable expenses of arbitration, as well as such remedies as the arbitrator considers just and appropriate under the circumstances (Nev. Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 215,
+  "original_char_count": 215,
+  "compression_ratio": 1.0
+}

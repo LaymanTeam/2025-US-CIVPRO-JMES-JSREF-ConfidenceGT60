@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-S-5501",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 86,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Subject\nto paragraph (d)\n(2) of this rule, a\nperson commanded\nto produce and permit\ninspection and copying\nmay, within 14 days\nafter service of the\nsubpoena or before\nthe time specified for\ncompliance if such\ntime is less than 14\ndays after service,\nserve upon the party or\nattorney designated in\nthe subpoena written\n\nService of a subpoenaFailur\nupon a person namedwithou\ntherein shall be madeexcuse\nin the same mannersubpo\nprescribed for servicethat pe\nof a summons anddeeme\ncomplaint in Rulethe co\n4(d) or (j), and, if thethe su\nperson's attendanceAn ad\nis commanded, byfor fai\ntendering to that personexists \nthe fees for one day'spurpo\nattendance of $25 andnon-p\nthe mileage allowed bydepos\nlaw for official travelinspec\nof State officers andat a pl\nemployees.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 125
+  },
+  "extracted_date": "2025-11-05T02:38:34.155766",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.508019",
+  "summary": "Service of a subpoenaFailur upon a person namedwithou therein shall be madeexcuse in the same mannersubpo prescribed for servicethat pe of a summons anddeeme complaint in Rulethe co 4(d) or (j), and, if thethe su person's attendanceAn ad is commanded, byfor fai tendering to that personexists the fees for one day'spurpo attendance of $25 andnon-p the mileage allowed bydepos law for official travelinspec of State officers andat a pl employees.",
+  "summary_method": "sumy",
+  "summary_char_count": 445,
+  "original_char_count": 765,
+  "compression_ratio": 0.58
+}

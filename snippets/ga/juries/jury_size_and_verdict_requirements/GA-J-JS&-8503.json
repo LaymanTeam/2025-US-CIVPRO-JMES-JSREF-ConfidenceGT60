@@ -1,0 +1,36 @@
+{
+  "snippet_id": "GA-J-JS&-8503",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "GA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "In state courts in which the claim for damages is greater than $25,000, either party may demand that the case be tried by a jury of 12, otherwise, a jury of 6 shall try the case; a jury of 12 shall try the case in superior courts \n(O.C.G.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:38.160044",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:55.594717",
+  "summary": "In state courts in which the claim for damages is greater than $25,000, either party may demand that the case be tried by a jury of 12, otherwise, a jury of 6 shall try the case; a jury of 12 shall try the case in superior courts",
+  "summary_method": "sumy",
+  "summary_char_count": 229,
+  "original_char_count": 240,
+  "compression_ratio": 0.95
+}

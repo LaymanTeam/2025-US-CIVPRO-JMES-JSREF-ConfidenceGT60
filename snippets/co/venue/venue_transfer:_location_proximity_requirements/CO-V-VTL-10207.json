@@ -1,0 +1,33 @@
+{
+  "snippet_id": "CO-V-VTL-10207",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CO",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "For changes of venue based on agreement of the parties, the place of trial may be changed to any other county in the district (C.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:40.242674",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.617947",
+  "summary": "For changes of venue based on agreement of the parties, the place of trial may be changed to any other county in the district (C.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 135,
+  "compression_ratio": 1.0
+}

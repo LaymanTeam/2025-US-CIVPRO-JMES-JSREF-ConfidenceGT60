@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-ED-398",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "an agr\nmay m\ngovern\nof ESI\n \nNH R\nRule 2\n \nAbsent exceptionalNone\ncircumstances, court \nmay not impose\nsanctions for failing to\nproduce electronically\nstored information lost\nas result of routine,\ngood-faith operations\n \nNJ R SUPER TAX\nSURR CTS CIV R.\n4:23-6\n \n\n electronically\n information\n In the absence of\neement, any party\nove for an order\ning preservation\n.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:29.397253",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 34,
+      "offset_end": 40,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:11.154837",
+  "summary": "Absent exceptionalNone circumstances, court may not impose sanctions for failing to produce electronically stored information lost as result of routine, good-faith operations",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 363,
+  "compression_ratio": 0.48
+}

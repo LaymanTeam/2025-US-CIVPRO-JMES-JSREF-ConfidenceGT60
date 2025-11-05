@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-827",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "IN ST 34-13-1-6\n \nInterest shall be\nallowed on all money\nterestdue on judgments and\ndecrees on actions\nbrought pursuant to\nthis chapter, subject\nto the following: 1.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:29.760566",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.373991",
+  "summary": "Interest shall be allowed on all money terestdue on judgments and decrees on actions brought pursuant to this chapter, subject to the following: 1.",
+  "summary_method": "sumy",
+  "summary_char_count": 147,
+  "original_char_count": 165,
+  "compression_ratio": 0.89
+}

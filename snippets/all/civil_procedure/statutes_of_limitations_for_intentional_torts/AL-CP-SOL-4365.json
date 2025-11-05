@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4365",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/14 - Statutes of Limitations for Intentional Torts.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Intentional Torts",
+  "text": "If victim\nnis between 18 and 24\nwhen abused, must\n33file before age 30.\nr \n3 years\n \nSexual abuse: within\nns35 years of act\ntalleged to have\ncaused injury, or\nwithin 7 years of\nreasonable discovery.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:33.503539",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:43.605073",
+  "summary": "If victim nis between 18 and 24 when abused, must 33file before age 30. r 3 years",
+  "summary_method": "sumy",
+  "summary_char_count": 81,
+  "original_char_count": 198,
+  "compression_ratio": 0.41
+}

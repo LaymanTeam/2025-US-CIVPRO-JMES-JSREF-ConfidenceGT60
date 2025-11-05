@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-3936",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "ice must be\nertified mail\npt requested\ndant claimed\nsed injury\nmust contain\nlaintiff's full\n of birth,\nress, address\nof treatment\nd social\nmber; (B)\n dates of the\n question\nary of\n wrongful\nd (C) The\naddresses\nn medical\ners relating\ned injury\u201d.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:32.976741",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:34.920951",
+  "summary": "ice must be ertified mail pt requested dant claimed sed injury must contain laintiff's full of birth, ress, address of treatment d social mber; (B) dates of the question ary of wrongful d (C) The addresses n medical ers relating ed injury\u201d.",
+  "summary_method": "sumy",
+  "summary_char_count": 240,
+  "original_char_count": 244,
+  "compression_ratio": 0.98
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-JI-WII-9020",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AL",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "Neither the pleadings nor written instructions may go into the jury room (Ala. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:39.157558",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:24.211449",
+  "summary": "Neither the pleadings nor written instructions may go into the jury room (Ala. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 86,
+  "compression_ratio": 1.0
+}

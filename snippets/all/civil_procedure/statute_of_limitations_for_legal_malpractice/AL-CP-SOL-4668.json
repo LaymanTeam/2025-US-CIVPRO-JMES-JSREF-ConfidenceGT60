@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4668",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "\u00a7 5525\ngalPerson und\nmust bedue to age,\n withinincompeten\nrs fromotherwise a\nf incidentwhom actio\n action isbeen broug\nthree (3) ye\nfrom occur\n-14.3of incident \ncommence\nwithin thre\nfrom remov\ndisability.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:33.866071",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:50.254581",
+  "summary": "\u00a7 5525 galPerson und must bedue to age, withinincompeten rs fromotherwise a f incidentwhom actio action isbeen broug three (3) ye from occur -14.3of incident commence within thre from remov disability.",
+  "summary_method": "sumy",
+  "summary_char_count": 201,
+  "original_char_count": 204,
+  "compression_ratio": 0.99
+}

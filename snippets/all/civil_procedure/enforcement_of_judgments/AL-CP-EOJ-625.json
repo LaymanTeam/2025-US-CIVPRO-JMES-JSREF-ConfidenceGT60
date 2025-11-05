@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-EOJ-625",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "(c) The\nname of the attorney\nfor the judgment\ncreditor, if stated in\nthe record.",
+  "confidence_scores": {
+    "actionable": 0.61,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.7,
+    "modal_verbs": [],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:29.557497",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:23.801049",
+  "summary": "(c) The name of the attorney for the judgment creditor, if stated in the record.",
+  "summary_method": "sumy",
+  "summary_char_count": 80,
+  "original_char_count": 80,
+  "compression_ratio": 1.0
+}

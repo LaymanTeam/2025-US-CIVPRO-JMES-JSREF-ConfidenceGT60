@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-4731",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Witness Fees andConte\nCostsother \nA witness who isWhen\nan expert in any art,shall b\nscience, trade orserved\nprofession may besubsec\ncompelled to appearsectio\nand testify to anwhose\nopinion as such expertthereb\nin relation to anyfail to\nmatter whenever suchrequis\nopinion is materialcourt \nevidence relevant to anissue a\nissue on trial before aagains\ncourt or jury withoutperson\npayment or tender ofinstan\ncompensation otherterm o\n\nnder Rule 45 of\nrson to whom it\nts, electronically\nf premises .",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:34.036262",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 436,
+      "offset_end": 443,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:35.573725",
+  "summary": "Witness Fees andConte Costsother A witness who isWhen an expert in any art,shall b science, trade orserved profession may besubsec compelled to appearsectio and testify to anwhose opinion as such expertthereb in relation to anyfail to matter whenever suchrequis opinion is materialcourt evidence relevant to anissue a issue on trial before aagains court or jury withoutperson payment or tender ofinstan compensation otherterm o",
+  "summary_method": "sumy",
+  "summary_char_count": 427,
+  "original_char_count": 494,
+  "compression_ratio": 0.86
+}

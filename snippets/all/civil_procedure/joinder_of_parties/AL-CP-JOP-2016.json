@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2016",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "of clas\nUnles\nthe co\npractic\ncomm\nclass a\nshall h\nand de\nor not\nto be m\na class\nby ord\nrefuse\nas a cl\nThe co\nan act\naction\n(A) th\nof sub\nhave b\n(B) a c\nshould\nthe fai\nadjudi\ncontro\nthe rep\nparties\nadequ\nthe int\nclass.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "should"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:30.575430",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:56.665702",
+  "summary": "of clas Unles the co practic comm class a shall h and de or not to be m a class by ord refuse as a cl The co an act action (A) th of sub have b (B) a c should the fai adjudi contro the rep parties adequ the int class.",
+  "summary_method": "sumy",
+  "summary_char_count": 217,
+  "original_char_count": 217,
+  "compression_ratio": 1.0
+}

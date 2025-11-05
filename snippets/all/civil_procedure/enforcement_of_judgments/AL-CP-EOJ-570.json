@@ -1,0 +1,84 @@
+{
+  "snippet_id": "AL-CP-EOJ-570",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "an\nd\nnts\nq.\nExecutions are of three\nkinds: (A) Against\nthe property of the\njudgment debtor,\nincluding orders of sale\nor orders to transfer\ntproperty; (B) Against\ngthe person of the\njudgment debtor; (C)\nFor the delivery of\ntionthe possession of real\nproperty, including\nTimereal property sold\nn aunder orders of sale or\n istransferred under orders\nto transfer property\n \nOH ST \u00a7 2327.02\nt \nWhen, in the exercise\nNewof its authority, a court\nororders the deposit or\nathdelivery of money or\nother thing, and the\norder is disobeyed,\nbesides punishing the\nd fordisobedience as for a\n ofcontempt, the court\ny bemay make an order\nrequiring the sheriff to\ntake the money or thing\nand deposit or deliver it\nin conformity with the\ncourt's direction\n \nOH ST \u00a7 2327.04\n \nperty\nf\n\nThe writ must contain\na specific description\nof the property, and\na command to the\nsheriff to deliver it\nto the person entitled\nto the property; it\nalso may require the\nsheriff to make the\ndamages recovered\nfor withholding the\npossession and costs, or\ncosts alone, out of the\nproperty of the person\nwho so withholds it\n \nOH ST \u00a7 2327.02\n \nThe writ of execution\nagainst the property\nof a judgment debtor\nissuing from a court of\nrecord shall command\nthe officer to whom it\nis directed to levy on\nthe goods and chattels\nof the debtor; if no\ngoods or chattels can\nbe found, the officer\nshall levy on the lands\nand tenements of the\ndebtor; if the court\nrendering the judgment\nor decree so orders,\nreal estate may be sold\nunder execution\n \nOH ST \u00a7 2329.09\n \n\n15 yearsDorm\n be rev\nOH ST \u00a7 2305.06 \n OH ST\n \n\nant judgment may\nived\n \u00a7 2325.15",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "shall",
+      "can",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 285
+  },
+  "extracted_date": "2025-11-05T02:38:29.541312",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 376,
+      "offset_end": 377,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 747,
+      "offset_end": 748,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1095,
+      "offset_end": 1096,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1508,
+      "offset_end": 1509,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1548,
+      "offset_end": 1549,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1592,
+      "offset_end": 1593,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:22.119685",
+  "summary": "The writ of execution against the property of a judgment debtor issuing from a court of record shall command the officer to whom it is directed to levy on the goods and chattels of the debtor; if no goods or chattels can be found, the officer shall levy on the lands and tenements of the debtor; if the court rendering the judgment or decree so orders, real estate may be sold under execution",
+  "summary_method": "sumy",
+  "summary_char_count": 392,
+  "original_char_count": 1601,
+  "compression_ratio": 0.24
+}

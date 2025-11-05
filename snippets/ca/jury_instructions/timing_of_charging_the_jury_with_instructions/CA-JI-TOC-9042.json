@@ -1,0 +1,51 @@
+{
+  "snippet_id": "CA-JI-TOC-9042",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "Immediately after the jury is sworn, the trial judge may instruct the jury concerning the elements of the charges as well as other applicable rules and procedural issues \n(Cal Rules of Court, Rule 2.1035)\nThe court may charge the jury after arguments\n (Cal Code Civ Proc \u00a7 607)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:39.161349",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 192,
+      "offset_end": 198,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 271,
+      "offset_end": 272,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:55.208141",
+  "summary": "Immediately after the jury is sworn, the trial judge may instruct the jury concerning the elements of the charges as well as other applicable rules and procedural issues (Cal Rules of Court, Rule 2.1035) The court may charge the jury after arguments (Cal Code Civ Proc \u00a7 607)",
+  "summary_method": "sumy",
+  "summary_char_count": 275,
+  "original_char_count": 277,
+  "compression_ratio": 0.99
+}

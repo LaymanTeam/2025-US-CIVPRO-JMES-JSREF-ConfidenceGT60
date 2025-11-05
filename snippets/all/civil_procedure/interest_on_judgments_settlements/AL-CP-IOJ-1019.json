@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1019",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(7) An offer made\npursuant to this section\nwhich is not accepted\nwithin 21 days after the\noffer is made shall be\nconsidered rejected.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:29.781553",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:32.889156",
+  "summary": "(7) An offer made pursuant to this section which is not accepted within 21 days after the offer is made shall be considered rejected.",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 133,
+  "compression_ratio": 1.0
+}

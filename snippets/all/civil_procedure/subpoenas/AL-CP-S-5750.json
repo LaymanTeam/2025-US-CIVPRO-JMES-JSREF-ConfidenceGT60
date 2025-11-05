@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-5750",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 116,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 660\nCompensation and\nexpenses of witnes\n \nVI ST FRCP Rule\nSubpoena\n \n\nIf a witness goes\ninto hiding so as to\nevade service of a\nsubpoena upon him,\nthe court may, upon\nproof by affidavit of\nthe concealment of\nthe witness and of\nthe relevancy of his\ntestimony, make an\norder directing that\nsubpoena be served by\nthe marshal, who must\nserve it accordingly,\nand, for that purpose,\nmay search any\nbuilding or property\nwhere the witness may\nbe hiding.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:34.192669",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:09.779285",
+  "summary": "If a witness goes into hiding so as to evade service of a subpoena upon him, the court may, upon proof by affidavit of the concealment of the witness and of the relevancy of his testimony, make an order directing that subpoena be served by the marshal, who must serve it accordingly, and, for that purpose, may search any building or property where the witness may be hiding.",
+  "summary_method": "sumy",
+  "summary_char_count": 375,
+  "original_char_count": 447,
+  "compression_ratio": 0.84
+}

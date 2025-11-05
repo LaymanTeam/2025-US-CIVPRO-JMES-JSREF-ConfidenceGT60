@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3300",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 120,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A court\nof another state does\nnot have jurisdiction\nunder paragraph 1\nof this subsection, or\na court of the home\nstate of the child has",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:31.435627",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:23.870755",
+  "summary": "A court of another state does not have jurisdiction under paragraph 1 of this subsection, or a court of the home state of the child has",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 135,
+  "compression_ratio": 1.0
+}

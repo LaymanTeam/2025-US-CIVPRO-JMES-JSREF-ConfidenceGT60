@@ -1,0 +1,13 @@
+{
+  "state": "IL",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/il/arbitrationawards/arbitration_awards/IL-A-AA-7419.json"
+    }
+  ]
+}

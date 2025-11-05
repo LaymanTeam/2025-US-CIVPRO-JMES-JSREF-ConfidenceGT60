@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-RFS-3814",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "966\n \n\nThe motion forNo req\nsummary judgment anddocum\nsupporting affidavitsadditio\nshall be served at least \nfifteen days beforeLA C.\nthe time specified for \nthe hearing; for good\ncause, the court shall\ngive the adverse party\nadditional time to file\na response, including\nopposing affidavits or\ndepositions; adverse\nparty may serve\nopposing affidavits at\nleast eight days prior to\nthe date of the hearing\nunless the Rules for\nLouisiana District\nCourts provide to the\ncontrary\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:32.779267",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:32.845872",
+  "summary": "The motion forNo req summary judgment anddocum supporting affidavitsadditio shall be served at least fifteen days beforeLA C. the time specified for the hearing; for good cause, the court shall give the adverse party additional time to file a response, including opposing affidavits or depositions; adverse party may serve opposing affidavits at least eight days prior to the date of the hearing unless the Rules for Louisiana District Courts provide to the contrary",
+  "summary_method": "sumy",
+  "summary_char_count": 466,
+  "original_char_count": 487,
+  "compression_ratio": 0.96
+}

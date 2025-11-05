@@ -1,0 +1,13 @@
+{
+  "state": "LA",
+  "domain": "Service of Process",
+  "subdomain": "Bonds/ Expungement",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/la/service_of_process/bonds__expungement/LA-SOP-BE-10081.json"
+    }
+  ]
+}

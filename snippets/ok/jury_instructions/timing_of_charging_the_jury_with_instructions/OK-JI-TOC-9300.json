@@ -1,0 +1,34 @@
+{
+  "snippet_id": "OK-JI-TOC-9300",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OK",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "When the evidence is concluded and before arguments, the court shall give the general instructions and any special instructions to the jury (12 Okl.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:39.187003",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:45.014733",
+  "summary": "When the evidence is concluded and before arguments, the court shall give the general instructions and any special instructions to the jury (12 Okl.",
+  "summary_method": "sumy",
+  "summary_char_count": 148,
+  "original_char_count": 148,
+  "compression_ratio": 1.0
+}

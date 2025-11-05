@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-IOJ-823",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "IN ST 34-13-3-18\n \nExcept as otherwise\nprovided by statute,\ninterest on judgments\nfor money whenever\nrendered shall be\nfrom the date of the\nreturn of the verdict\nor finding of the court\nuntil satisfaction at:(1)\nthe rate agreed upon\nin the original contract\nsued upon, which shall\nnot exceed an annual\nrate of eight percent\n(8%) even though a\nhigher rate of interest\nmay properly have\nbeen charged according\nto the contract prior\nto judgment; or(2) an\nannual rate of eight\npercent (8%) if there\nwas no contract by the\nparties.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 91
+  },
+  "extracted_date": "2025-11-05T02:38:29.759851",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:45.001039",
+  "summary": "Except as otherwise provided by statute, interest on judgments for money whenever rendered shall be from the date of the return of the verdict or finding of the court until satisfaction at:(1) the rate agreed upon in the original contract sued upon, which shall not exceed an annual rate of eight percent (8%) even though a higher rate of interest may properly have been charged according to the contract prior to judgment; or(2) an annual rate of eight percent (8%) if there was no contract by the parties.",
+  "summary_method": "sumy",
+  "summary_char_count": 507,
+  "original_char_count": 526,
+  "compression_ratio": 0.96
+}

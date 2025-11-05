@@ -1,0 +1,13 @@
+{
+  "state": "NC",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Statutes & Regulations",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nc/arbitrationawards/statutes_and_regulations/NC-A-S&R-7582.json"
+    }
+  ]
+}

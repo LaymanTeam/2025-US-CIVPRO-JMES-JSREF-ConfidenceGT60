@@ -1,0 +1,13 @@
+{
+  "state": "TX",
+  "domain": "Juries",
+  "subdomain": "Number of Alternate Jurors",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tx/juries/number_of_alternate_jurors/TX-J-NOA-8910.json"
+    }
+  ]
+}

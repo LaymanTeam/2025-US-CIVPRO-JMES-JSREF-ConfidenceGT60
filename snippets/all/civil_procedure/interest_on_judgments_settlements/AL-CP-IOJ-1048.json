@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1048",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The\naffidavit must state the\ndates and amounts of\npayments made upon\nthe judgment after the\nmost recent affidavit\nof partial satisfaction\nfiled, if any; the part\nof each payment that\nis applied to taxable\ndisbursements and\nto accrued interest\nand to the unpaid\nprincipal balance of\nthe judgment; and\nthe accrued, but the\nunpaid interest owing,\nif any, after application\nof each payment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 64
+  },
+  "extracted_date": "2025-11-05T02:38:29.784980",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.526832",
+  "summary": "The affidavit must state the dates and amounts of payments made upon the judgment after the most recent affidavit of partial satisfaction filed, if any; the part of each payment that is applied to taxable disbursements and to accrued interest and to the unpaid principal balance of the judgment; and the accrued, but the unpaid interest owing, if any, after application of each payment.",
+  "summary_method": "sumy",
+  "summary_char_count": 386,
+  "original_char_count": 386,
+  "compression_ratio": 1.0
+}

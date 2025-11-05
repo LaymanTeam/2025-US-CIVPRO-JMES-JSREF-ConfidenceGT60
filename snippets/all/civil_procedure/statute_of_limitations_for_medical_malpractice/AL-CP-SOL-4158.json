@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-SOL-4158",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "abilities \nND ST 32-42\n-32 \n state tolls\nxception\n-03\nspute\nAffidavit of m\nmust be inclu\nwith complai\n\nrder tothe body, th\npleadingmay bring a\n and courtone year fro\notiondiscovery of\nusebut no actio\nn.brought mor\nyears after l\n\u00a7 1A-1,defendant o\naction is bas\n \nNC ST \u00a7 1-1\n \nctionAction for d\n carebased on ma\n not bemust be com\nl claimantwithin two y\nre providerclaim for rel\n-faithaccrued exc\nlve alllimitation pe\nrt ofagainst phys\nlaimlicensed hos\nnativenot be exten\nution.than six yea\n bothalleged malp\n healthoccurred du\n mustto discover i\ntiesunless fraud\nd withconduct of p\nsputeor hospital p\nuirement.discovery.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 100
+  },
+  "extracted_date": "2025-11-05T02:38:33.025165",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 228,
+      "offset_end": 229,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 269,
+      "offset_end": 270,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:39.760419",
+  "summary": "ctionAction for d carebased on ma not bemust be com l claimantwithin two y re providerclaim for rel -faithaccrued exc lve alllimitation pe rt ofagainst phys laimlicensed hos nativenot be exten ution.than six yea bothalleged malp healthoccurred du mustto discover i tiesunless fraud d withconduct of p sputeor hospital p uirement.discovery.",
+  "summary_method": "sumy",
+  "summary_char_count": 339,
+  "original_char_count": 621,
+  "compression_ratio": 0.55
+}

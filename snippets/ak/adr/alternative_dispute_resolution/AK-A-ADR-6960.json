@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AK-A-ADR-6960",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AK",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "Unless otherwise provided by statute, regulation, or written agreement, the parties may engage in alternative dispute resolution \n(2 Alaska Admin.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:36.735640",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:08.906613",
+  "summary": "Unless otherwise provided by statute, regulation, or written agreement, the parties may engage in alternative dispute resolution (2 Alaska Admin.",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 146,
+  "compression_ratio": 0.99
+}

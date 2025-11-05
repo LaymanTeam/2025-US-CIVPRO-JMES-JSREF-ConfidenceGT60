@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-IOJ-1427",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(2) The\ncourt or arbitrator shall\nincrease or decrease the\namount of prejudgment\nor preaward interest\notherwise payable in\na judgment or award\nin foreign money to\nthe extent required by\nthe law of this state\ngoverning a failure to\nmake or accept an offer\nof settlement or offer of\njudgment, or conduct\nby a party or its\nattorney causing undue\ndelay or expense.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 64
+  },
+  "extracted_date": "2025-11-05T02:38:29.834737",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.320480",
+  "summary": "(2) The court or arbitrator shall increase or decrease the amount of prejudgment or preaward interest otherwise payable in a judgment or award in foreign money to the extent required by the law of this state governing a failure to make or accept an offer of settlement or offer of judgment, or conduct by a party or its attorney causing undue delay or expense.",
+  "summary_method": "sumy",
+  "summary_char_count": 360,
+  "original_char_count": 360,
+  "compression_ratio": 1.0
+}

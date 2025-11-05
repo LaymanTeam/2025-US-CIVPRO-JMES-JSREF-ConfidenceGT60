@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-4853",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The\nclerk, after verifying\nthe scheduling of the\nshort calendar hearing,\nspecial proceeding\nor trial, shall present\nthe application to the\njudge before whom\nthe matter is scheduled\nfor hearing, or the\nadministrative judge or\nany judge designated\nby the administrative\njudge if the matter has\nnot been scheduled\nbefore a specific\njudge, which judge\nshall conduct an ex\nparte review of the\napplication and may\ndirect or deny the\nissuance of subpoenas\nas such judge deems\nwarranted under\nthe circumstances,\nkeeping in mind\nthe nature of the\nscheduled hearing and\nfuture opportunities\nfor examination of\nwitnesses, as may be\nappropriate.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "judge",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 101
+  },
+  "extracted_date": "2025-11-05T02:38:34.059102",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.090884",
+  "summary": "The clerk, after verifying the scheduling of the short calendar hearing, special proceeding or trial, shall present the application to the judge before whom the matter is scheduled for hearing, or the administrative judge or any judge designated by the administrative judge if the matter has not been scheduled before a specific judge, which judge shall conduct an ex parte review of the application and may direct or deny the issuance of subpoenas as such judge deems warranted under the circumstances, keeping in mind the nature of the scheduled hearing and future opportunities for examination of witnesses, as may be appropriate.",
+  "summary_method": "sumy",
+  "summary_char_count": 633,
+  "original_char_count": 633,
+  "compression_ratio": 1.0
+}

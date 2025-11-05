@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4932",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The subpoena to\nattend a deposition,\ntrial or hearing may\nalso command the\nperson to whom it is\n\nEvery person who\nhas been, in good\nfaith, served with a\nsubpoena to attend as a\nwitness before a court,\njudge, commissioner,\nreferee or other\nperson in a case where\nthe disobedience\nof the witness may\nbe punished as a\ncontempt, is exonerated\nfrom arrest in a civil\naction while going to\nthe place of attendance,\nnecessarily remaining\nthere, and returning\ntherefrom.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:34.073497",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:54.403443",
+  "summary": "Every person who has been, in good faith, served with a subpoena to attend as a witness before a court, judge, commissioner, referee or other person in a case where the disobedience of the witness may be punished as a contempt, is exonerated from arrest in a civil action while going to the place of attendance, necessarily remaining there, and returning therefrom.",
+  "summary_method": "sumy",
+  "summary_char_count": 365,
+  "original_char_count": 462,
+  "compression_ratio": 0.79
+}

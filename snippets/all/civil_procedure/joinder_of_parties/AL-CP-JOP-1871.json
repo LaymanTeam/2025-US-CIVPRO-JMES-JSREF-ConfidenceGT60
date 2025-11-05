@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-1871",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Judgment\nmay be rendered for\none or more of the\nparties against one or\nmore of the parties as\nthe rights and liabilities\nof the parties are\ndetermined.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:30.551312",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:53.269747",
+  "summary": "Judgment may be rendered for one or more of the parties against one or more of the parties as the rights and liabilities of the parties are determined.",
+  "summary_method": "sumy",
+  "summary_char_count": 151,
+  "original_char_count": 151,
+  "compression_ratio": 1.0
+}

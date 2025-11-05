@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-SOL-4500",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "MONTANA\n \nMT ST 27\u20132\u2013\n201 Actions upon\nJudgments\n \nMT ST 27\u20132\u2013202\nActions Based on\nContract or Other\nObligation\n \nMT ST 30\u20132\u2013725\nStatute of Limitati\nin Contracts for Sa\n \nMT ST 30\u20132a\u2013506\nStatute of Limitati\n(Leases)\n \nMT ST 30\u20133\u2013\n122 Statute of\nLimitations (Nego\nInstruments)\n \nMT ST 30\u20134\u2013112\nStatute of Limitati\n(Bank Deposits an\nCollections)\n \n\n5 years\n \nons\nle\nons\ntiable\nons\nd\n\n8 years\n \n\npayme\nafter t\nof ten\ndate o\nrendit\nupon p\nor from\nthe las\njudgm\nconclu\nto be p\nexecu\nproces\nthereo\nany su\nhad or\nthereo\nwhate\nemanc\nany pe\norder \nshall n\nthe su\n \nNegotiableThe p\nInstruments:for the\n of an a\n3)Unaccepted drafts:obliga\nan action to enforce theother \nobligation of a partyaccou\nto an unaccepted draftnot fo\nto pay the draft mustinstrum\nbe commenced withinwithin\n6 years after dishonor \nof the draft or 10 yearsThe p\nafter the date of thefor the\ndraft, whichever periodof an a\nexpires first;judgm\n any co\n4)Certified checks,the Un\nteller's checks, cashier'sof any\nchecks, traveler'sUnited\nchecks: within 610 yea\nyears of demand for \npayment;\n \n6)Accepted drafts: 6\nyears if payable at a\ndefinite time, or 6 years\nif obligation is payable\non demand MT ST\n30-3-122\n \n\nnt so made, and\nhe expiration\n years from the\nf the original\nion or revival\nersonal service,\n the date of\nt payment, such\nent shall be\nsively presumed\naid, and no\ntion, order or\ns shall issue\nn, nor shall\nit be brought,\n maintained\nn for any purpose\nver.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 246
+  },
+  "extracted_date": "2025-11-05T02:38:33.620266",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:46.069506",
+  "summary": "nt so made, and he expiration years from the f the original ion or revival ersonal service, the date of t payment, such ent shall be sively presumed aid, and no tion, order or s shall issue n, nor shall it be brought, maintained n for any purpose ver.",
+  "summary_method": "sumy",
+  "summary_char_count": 251,
+  "original_char_count": 1427,
+  "compression_ratio": 0.18
+}

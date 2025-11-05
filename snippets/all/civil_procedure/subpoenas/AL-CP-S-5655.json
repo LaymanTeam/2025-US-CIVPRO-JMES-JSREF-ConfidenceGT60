@@ -1,0 +1,88 @@
+{
+  "snippet_id": "AL-CP-S-5655",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 108,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "WYOMING\n \nWY ST \u00a7 1-12-10\nContempt of court\nwitness\n \nWY ST \u00a7 1-12-10\nAttachment of wit\nwho disobeys subp\n \nWY ST \u00a7 1-12-10\nPunishment for\ncontempt by witne\n \nWY ST \u00a7 1-12-11\nImmunity of witne\nobeying subpoena\n \nWY ST \u00a7 1-14-10\nWitness fees; fees \nexpert witnesses in\ncivil and criminal \n \nWY ST \u00a7 1-21-10\nPayment of costs f\nwitness not exami\n \nWY ST \u00a7 1-21-90\nFailure of witness \nattend\n \nWY R RCP Rule 4\nSubpoena\n \n\nto appear and testify\ntouching the execution\nof such deed.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:34.181281",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 60,
+      "offset_end": 61,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 114,
+      "offset_end": 115,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 165,
+      "offset_end": 166,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 218,
+      "offset_end": 219,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 296,
+      "offset_end": 297,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 351,
+      "offset_end": 352,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 399,
+      "offset_end": 405,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:41:08.154463",
+  "summary": "Payment of costs f witness not exami",
+  "summary_method": "sumy",
+  "summary_char_count": 36,
+  "original_char_count": 476,
+  "compression_ratio": 0.08
+}

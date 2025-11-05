@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5050",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "13:3669 \n A pers\nNo subpoena shallreason\nissue until the partyto obe\nwho wishes tomay b\nsubpoena the witnessin con\nfirst deposits with thecourt \nclerk of court a sum ofthe su\nmoney sufficient to paycourt \nall fees and expensesrecalc\nto which the witness isbe atta\nentitled by law.to cou\n a desi\nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:34.089950",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.834656",
+  "summary": "13:3669 A pers No subpoena shallreason issue until the partyto obe who wishes tomay b subpoena the witnessin con first deposits with thecourt clerk of court a sum ofthe su money sufficient to paycourt all fees and expensesrecalc to which the witness isbe atta entitled by law.to cou a desi",
+  "summary_method": "sumy",
+  "summary_char_count": 289,
+  "original_char_count": 304,
+  "compression_ratio": 0.95
+}

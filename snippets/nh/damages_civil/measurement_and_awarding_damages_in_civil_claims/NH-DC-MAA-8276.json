@@ -1,0 +1,34 @@
+{
+  "snippet_id": "NH-DC-MAA-8276",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NH",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "The damages awarded may include compensation for pain and suffering or other non-economic loss; however, compensation for non-economic losses shall in no event exceed the sum of $250,000 (RSA 507-C:7)\nIn any action for personal injury, the damages awarded may include compensation for non-economic loss, including pain and suffering and such other elements of damage which are recognized by law and which are not objectively verifiable monetary losses; however, damages for non-economic loss shall in no case exceed $875,000 (RSA 508:4-d)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:37.877054",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:38.630800",
+  "summary": "The damages awarded may include compensation for pain and suffering or other non-economic loss; however, compensation for non-economic losses shall in no event exceed the sum of $250,000 (RSA 507-C:7) In any action for personal injury, the damages awarded may include compensation for non-economic loss, including pain and suffering and such other elements of damage which are recognized by law and which are not objectively verifiable monetary losses; however, damages for non-economic loss shall in no case exceed $875,000 (RSA 508:4-d)",
+  "summary_method": "sumy",
+  "summary_char_count": 538,
+  "original_char_count": 538,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-RFS-3791",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Under Rule 56 of \nis no genuine disp\non it, Rule 56 furt\nMost states also h\nthe pleadings are \n12(d), \"If, on a m\ncourt, the motion\nThis table covers \njudgment, and oth\nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST RCP Rule\n12 Defenses and\nobjections -- When\nhow presented -- B\npleading or motion\nMotion for judgme\non the pleadings\n \nAL ST RCP Rule \nSummary judgmen\n \nAL ST RCP APP.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:32.767077",
+  "citations": [
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 6,
+      "offset_end": 13,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 44,
+      "offset_end": 51,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 219,
+      "offset_end": 226,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:32.181499",
+  "summary": "Under Rule 56 of is no genuine disp on it, Rule 56 furt Most states also h the pleadings are 12(d), \"If, on a m court, the motion This table covers judgment, and oth Jurisdiction and Relevant Law",
+  "summary_method": "sumy",
+  "summary_char_count": 195,
+  "original_char_count": 382,
+  "compression_ratio": 0.51
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5346",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "(3)\nA subpoena shall issue\nfrom the court in which\nthe action is pending.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:34.133319",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.652046",
+  "summary": "(3) A subpoena shall issue from the court in which the action is pending.",
+  "summary_method": "sumy",
+  "summary_char_count": 73,
+  "original_char_count": 73,
+  "compression_ratio": 1.0
+}

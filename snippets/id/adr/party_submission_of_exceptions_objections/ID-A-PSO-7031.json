@@ -1,0 +1,34 @@
+{
+  "snippet_id": "ID-A-PSO-7031",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ID",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "Agency head shall allow all parties to file exceptions to a recommended order\n(Idaho Code Section 67-5244)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "parties",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:36.744739",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.998022",
+  "summary": "Agency head shall allow all parties to file exceptions to a recommended order (Idaho Code Section 67-5244)",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 106,
+  "compression_ratio": 1.0
+}

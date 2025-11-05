@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-SOL-4206",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "SC ST \u00a7 15-7\n \nAffidavit of e\nmust be filed\ncontemporan\nwith complai\naction for da\nalleging prof\nnegligence ag\nlicensed heal\nprofessional \nhealth care fa\nCertain requi\nfor expert an\nmust contain\none negligen\nomission and\nbasis of each\nbased on evid\navailable at t\nfiling affidav\n \nSC ST \u00a7 15-3\n \nOTAIf claimant a\npractitioner o\n-14.1healing arts h\ningentered into a\nracticeagreement, th\ninstitute claim\ns--must file a w\nplicationstatement of \ncase with pre\n-14.8judge of appr\ningcircuit court \nwith receipt s\nsionalrequired fee \npaid to health\nalservices arbit\nor actsaccount.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 93
+  },
+  "extracted_date": "2025-11-05T02:38:33.032832",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 287,
+      "offset_end": 288,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:40.846929",
+  "summary": "OTAIf claimant a practitioner o -14.1healing arts h ingentered into a racticeagreement, th institute claim s--must file a w plicationstatement of case with pre -14.8judge of appr ingcircuit court with receipt s sionalrequired fee paid to health alservices arbit or actsaccount.",
+  "summary_method": "sumy",
+  "summary_char_count": 277,
+  "original_char_count": 576,
+  "compression_ratio": 0.48
+}

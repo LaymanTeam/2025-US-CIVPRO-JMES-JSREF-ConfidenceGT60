@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4341",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/14 - Statutes of Limitations for Intentional Torts.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Intentional Torts",
+  "text": "Also, if\nabuser was under age\n14, action must be\n\n3 years3 yea\n  \n1 year2 yea\n  \n2 years2 yea\n  \n\nrs33 ye\nyears \n \nrs33 ye\nyears \n \nrs66 ye\nyears \n \n\nars\nars\nars",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:33.498832",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:43.088625",
+  "summary": "Also, if abuser was under age 14, action must be",
+  "summary_method": "sumy",
+  "summary_char_count": 48,
+  "original_char_count": 161,
+  "compression_ratio": 0.3
+}

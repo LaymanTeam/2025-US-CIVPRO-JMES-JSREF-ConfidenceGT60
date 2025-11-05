@@ -1,0 +1,72 @@
+{
+  "snippet_id": "AL-CP-QOE-3745",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "7-\nTestimony by Exp\n \n\nCourt may not permit\nexpert in one medical\n1subspecialty to testify\nxpertagainst physician\nin another medical\ns orsubspecialty unless\nexpert is substantially\nfamiliar with applicable\n 604standards of care and\npractice and there is\nshowing that standards\n 702in the two fields are\nertssimilar\n \nCO ST \u00a7 13-64-401\n \nYes\n \nCT ST \u00a7 52-184c\n \ntions\n2\nerts\n\nMust be licensed\n \nCO ST \u00a7 13-64-401\n \nYes, \u201cwithin the five-\nyear period before the\nincident giving rise to\nthe claim\u201d\n \nCT ST \u00a7 52-184c\n \n\nand child-rearing\npractices of Indian\ntribes, specifically the\nchild's tribe, if possible;\n(C) [a] professional\nperson with substantial\neducation and\nexperience in Indian\nchild and family\nservices and in the\nsocial and cultural\nstandards of Indian\ntribes, specifically the\nchild's tribe, if possible;\nor (D) [a] professional\nperson having\nsubstantial education\nand experience in\nthe area of his or her\nspecialty\u201d\n \nCA WEL & INST \u00a7\n224.6\n \nNoneNone\n  \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 152
+  },
+  "extracted_date": "2025-11-05T02:38:32.698374",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 323,
+      "offset_end": 324,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 349,
+      "offset_end": 350,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 400,
+      "offset_end": 401,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 503,
+      "offset_end": 504,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 945,
+      "offset_end": 946,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:31.322592",
+  "summary": "Court may not permit expert in one medical 1subspecialty to testify xpertagainst physician in another medical s orsubspecialty unless expert is substantially familiar with applicable 604standards of care and practice and there is showing that standards 702in the two fields are ertssimilar",
+  "summary_method": "sumy",
+  "summary_char_count": 289,
+  "original_char_count": 975,
+  "compression_ratio": 0.3
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5111",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The copy of\nthe record must be\naccompanied by a\nsworn certificate, in\nthe form approved\nby the state court\nadministrator, signed\nby the medical record\nlibrarian or another\nauthorized official of\nthe hospital, verifying\nthat it is a complete and\n\nThe fee for attendanceIf a pe\nand mileage providedto com\nby law must besubpo\ntendered to the personaccord\non whom the subpoenarule o\nis served at the timeunder \nof service.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 71
+  },
+  "extracted_date": "2025-11-05T02:38:34.097723",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:58.426253",
+  "summary": "The fee for attendanceIf a pe and mileage providedto com by law must besubpo tendered to the personaccord on whom the subpoenarule o is served at the timeunder of service.",
+  "summary_method": "sumy",
+  "summary_char_count": 171,
+  "original_char_count": 418,
+  "compression_ratio": 0.41
+}

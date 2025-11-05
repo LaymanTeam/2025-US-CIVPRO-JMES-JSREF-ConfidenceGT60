@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-1424",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "ntsWA ST 6.44.090\n \nnsInterest on judgments\nshall accrue as follows:\ns(1) Judgments founded\non written contracts,\nproviding for the\npayment of interest\nuntil paid at a specified\nrate, shall bear interest\nat the rate specified\nin the contracts:\nPROVIDED, That said\ninterest rate is set forth\nin the judgment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:29.834181",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.262584",
+  "summary": "nsInterest on judgments shall accrue as follows: s(1) Judgments founded on written contracts, providing for the payment of interest until paid at a specified rate, shall bear interest at the rate specified in the contracts: PROVIDED, That said interest rate is set forth in the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 287,
+  "original_char_count": 307,
+  "compression_ratio": 0.93
+}

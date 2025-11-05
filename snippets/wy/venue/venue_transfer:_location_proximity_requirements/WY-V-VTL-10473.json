@@ -1,0 +1,34 @@
+{
+  "snippet_id": "WY-V-VTL-10473",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WY",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "If a change of venue motion is granted the court shall order that the action be transferred to the most convenient county to which the objections of the parties do not apply or are the least applicable (WY R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:40.268907",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.251633",
+  "summary": "If a change of venue motion is granted the court shall order that the action be transferred to the most convenient county to which the objections of the parties do not apply or are the least applicable (WY R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 213,
+  "original_char_count": 213,
+  "compression_ratio": 1.0
+}

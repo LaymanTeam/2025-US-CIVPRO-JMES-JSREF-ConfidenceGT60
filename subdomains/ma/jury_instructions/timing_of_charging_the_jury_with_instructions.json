@@ -1,0 +1,13 @@
+{
+  "state": "MA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ma/jury_instructions/timing_of_charging_the_jury_with_instructions/MA-JI-TOC-9185.json"
+    }
+  ]
+}

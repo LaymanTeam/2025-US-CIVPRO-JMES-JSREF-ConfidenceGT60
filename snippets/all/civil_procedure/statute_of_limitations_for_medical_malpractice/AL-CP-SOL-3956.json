@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-SOL-3956",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Exper\naffidavit of m\nbe licensed to\nmedicine and\n3 years imme\npreceding ne\nact or omissi\nhave been en\nin same or si\narea of medic\ndefendant(s) \ntreating patie\nor teaching a\ndefendant is \ncertified then\nmust be certi\nwith one exc\n\u201cRebuttable i\nthat personal\nor death was\nby negligenc\narise where e\nis presented t\npersonal inju\noccurred in a\nmore of the f\ncircumstance\n\n the breachoccurrence o\nte causeMinor unde\nmplainedof age may \ny grantaction withi\nxtensionof the limita\ndavit ofprovided ab\nn timelyminor\u2019s 6th \nintiffcause of act\n causeon sexual ab\nbility tochild patien\nal recordscare provide\n expert.brought at a\ns granted \nnt does notDE ST TI 1\nany action \nomplaint\n after\n affidavit\nidavit of\nriculum\n sealed\nor filing\nain sealed\ntial and\nic record\nble in any\nigence\nt signing\nerit must\n practice\n for the\ndiately\ngligent\non must\ngaged\nmilar\nine as\ninvolving\nnts\nnd if\nboard\n expert\nfied\neption.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "may",
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 156
+  },
+  "extracted_date": "2025-11-05T02:38:32.982625",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.208021",
+  "summary": "the breachoccurrence o te causeMinor unde mplainedof age may y grantaction withi xtensionof the limita davit ofprovided ab n timelyminor\u2019s 6th intiffcause of act causeon sexual ab bility tochild patien al recordscare provide expert.brought at a s granted nt does notDE ST TI 1 any action omplaint after affidavit idavit of riculum sealed or filing ain sealed tial and ic record ble in any igence t signing erit must practice for the diately gligent on must gaged milar ine as involving nts nd if board expert fied eption.",
+  "summary_method": "sumy",
+  "summary_char_count": 521,
+  "original_char_count": 902,
+  "compression_ratio": 0.58
+}

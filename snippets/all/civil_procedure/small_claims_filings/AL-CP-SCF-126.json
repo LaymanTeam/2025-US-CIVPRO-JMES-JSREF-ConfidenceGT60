@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-SCF-126",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "\u00a7 4204\n \n MRThe filing fee for\nmentfiling a complaint or\ncounterclaim or cross-\ntionclaim in Small Claims\ncases shall be 1% of\n MRthe amount claimed\nmfor the first $1,000 and\n2% for all amounts\n MRthereafter, provided,\ncticethat the total filing fee\ndoes not exceed the\ncost of filing a civil\ncase in the Superior\nCourt of Guam.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:29.067406",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:37.480496",
+  "summary": "MRThe filing fee for mentfiling a complaint or counterclaim or cross- tionclaim in Small Claims cases shall be 1% of MRthe amount claimed mfor the first $1,000 and 2% for all amounts MRthereafter, provided, cticethat the total filing fee does not exceed the cost of filing a civil case in the Superior Court of Guam.",
+  "summary_method": "sumy",
+  "summary_char_count": 316,
+  "original_char_count": 328,
+  "compression_ratio": 0.96
+}

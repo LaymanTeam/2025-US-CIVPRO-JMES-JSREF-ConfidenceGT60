@@ -1,0 +1,31 @@
+{
+  "snippet_id": "WA-JI-TFS-9383",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "Proposed instructions shall be submitted when the case is called for trial.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:39.195237",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:40.754038",
+  "summary": "Proposed instructions shall be submitted when the case is called for trial.",
+  "summary_method": "sumy",
+  "summary_char_count": 75,
+  "original_char_count": 75,
+  "compression_ratio": 1.0
+}

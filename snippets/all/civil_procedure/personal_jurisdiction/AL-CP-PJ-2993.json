@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-PJ-2993",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 82,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "child on the date of the\ncommencement of the\nproceeding or was the\nhome state of the child\nwithin 6 months before\nthe commencement of\nthe proceeding and the\nchild is absent from\nthis state but a parent\nor person acting as a\nparent continues to live\nin this state; (b) a court\nof another state does\nnot have jurisdiction\nunder subsection (1)\n(a), or a court of the\nhome state of the child\nhas declined to exercise\njurisdiction on the\nground that this state\nis the more appropriate\nforum under 40-7-108\nor 40-7-109, and: (i)\nthe child and the child's\nparents, or the child\nand at least one parent\nor a person acting\nas a parent, have a\nsignificant connection\nwith this state other\nthan mere physical\npresence; and (ii)\nsubstantial evidence\nis available in this\nstate concerning the\nchild's care, protection,\ntraining, and personal\nrelationships; (c)\nall courts having\njurisdiction under\nsubsection (1)(a) or (1)\n(b) have declined to\nexercise jurisdiction on\nthe ground that a court\nof this state is the more\nappropriate forum to\ndetermine the custody\nof the child under\n40-7-108 or 40-7-109;\nor (d) no state would\nhave jurisdiction\nunder subsection\n(1)(a), (1)(b), or (1)\n(c).",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 202
+  },
+  "extracted_date": "2025-11-05T02:38:31.377741",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.213486",
+  "summary": "child on the date of the commencement of the proceeding or was the home state of the child within 6 months before the commencement of the proceeding and the child is absent from this state but a parent or person acting as a parent continues to live in this state; (b) a court of another state does not have jurisdiction under subsection (1) (a), or a court of the home state of the child has declined to exercise jurisdiction on the ground that this state is the more appropriate forum under 40-7-108 or 40-7-109, and: (i) the child and the child's parents, or the child and at least one parent or a person acting as a parent, have a significant connection with this state other than mere physical presence; and (ii) substantial evidence is available in this state concerning the child's care, protection, training, and personal relationships; (c) all courts having jurisdiction under subsection (1)(a) or (1) (b) have declined to exercise jurisdiction on the ground that a court of this state is the more appropriate forum to determine the custody of the child under 40-7-108 or 40-7-109; or (d) no state would have jurisdiction under subsection (1)(a), (1)(b), or (1) (c).",
+  "summary_method": "sumy",
+  "summary_char_count": 1174,
+  "original_char_count": 1174,
+  "compression_ratio": 1.0
+}

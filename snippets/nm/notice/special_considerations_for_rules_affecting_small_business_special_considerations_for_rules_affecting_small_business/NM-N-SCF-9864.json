@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NM-N-SCF-9864",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NM",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Must consider regulatory methods to minimize adverse effects on small business(N.M. Stat.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:39.795885",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:20.490321",
+  "summary": "Must consider regulatory methods to minimize adverse effects on small business(N.M. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 89,
+  "original_char_count": 89,
+  "compression_ratio": 1.0
+}

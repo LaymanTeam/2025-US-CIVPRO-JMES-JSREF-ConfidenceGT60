@@ -1,0 +1,33 @@
+{
+  "snippet_id": "OH-DC-MAA-8308",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OH",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "2315.18)\nShall not exceed the greater $250,000 or an amount that is equal to three times the plaintiff's economic loss, as determined by the trier of fact, to a maximum of $350,000 for each plaintiff or a maximum of $500,000 for each occurrence (ORC Ann.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:37.881423",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:35.942300",
+  "summary": "2315.18) Shall not exceed the greater $250,000 or an amount that is equal to three times the plaintiff's economic loss, as determined by the trier of fact, to a maximum of $350,000 for each plaintiff or a maximum of $500,000 for each occurrence (ORC Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 254,
+  "original_char_count": 254,
+  "compression_ratio": 1.0
+}

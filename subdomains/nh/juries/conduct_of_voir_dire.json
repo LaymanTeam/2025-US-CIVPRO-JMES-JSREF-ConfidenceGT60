@@ -1,0 +1,13 @@
+{
+  "state": "NH",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nh/juries/conduct_of_voir_dire/NH-J-COV-8730.json"
+    }
+  ]
+}

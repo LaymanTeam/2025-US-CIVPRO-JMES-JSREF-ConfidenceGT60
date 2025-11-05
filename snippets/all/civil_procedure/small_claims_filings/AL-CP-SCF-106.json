@@ -1,0 +1,110 @@
+{
+  "snippet_id": "AL-CP-SCF-106",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "A\n00.3plaintiff who is unable\nles into afford the fees must\nsfile a Statement of\nInability to Afford\n02.2Payment of Court Costs\n \nTX R RCP Rule 502.3\n02.3 \n02.5\n02.6\nss-\n06.1\n\nSessions has\njurisdiction\n \nTN ST 16-15-501\n \nSuing out of warrant\ncommences civil action\n \nTN ST \u00a7 16-15-710\n \nFormal pleadings other\nthan the statement are\nnot required\n \nTX GOVT \u00a7 27.060\n \nTo initiate a lawsuit, a\npetition must be filed\nwith the court\n \nTX R RCP Rule 502.2\n \n\n consid\n \nTN ST\n \nAppea\n \nTN ST\n \nA defendant must fileA part\nwith the court a writtenjudgm\nanswer to a lawsuit asbond, \ndirected by the citationdepos\nand must also serve aStatem\ncopy of the answer onto Aff\nthe plaintiffCourt \n justice\nTX R RCP Rule 502.5days a\n is sign\nA defendant mayto rein\nfile a petition statingset asi\nas a counterclaimfor ne\nany claim against adenied\nplaintiff that is within \nthe jurisdiction ofTX R \nthe justice court, \nwhether or not related\nto the claims in the\nplaintiff's petition;\na plaintiff seeking\nrelief against another\nplaintiff, or a defendant\nseeking relief against\nanother defendant may\nfile a cross-claim; a\ndefendant seeking to\nbring another party into\na lawsuit who may be\nliable for all or part\nof the plaintiff's claim\nagainst the defendant\nmay file a petition\nas provided in Rule\n502.2, and must pay a\nfiling fee or provide a\nStatement of Inability\n\nered on merits\n \u00a7 16-15-729\nl to circuit court\n \u00a7 16-15-719\ny may appeal a\nent by filing a\nmaking a cash\nit, or filing a\nent of Inability\nord Payment of\nCosts with the\n court within 21\nfter the judgment\ned or the motion\nstate, motion to\nde, or motion\nw trial, if any, is\nRCP Rule 506.1",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "must",
+      "must",
+      "may",
+      "may",
+      "may",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 289
+  },
+  "extracted_date": "2025-11-05T02:38:29.058826",
+  "citations": [
+    {
+      "text": "Rule 502",
+      "type": "court_rule",
+      "offset_start": 139,
+      "offset_end": 147,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 274,
+      "offset_end": 275,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 357,
+      "offset_end": 358,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 502",
+      "type": "court_rule",
+      "offset_start": 442,
+      "offset_end": 450,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 502",
+      "type": "court_rule",
+      "offset_start": 701,
+      "offset_end": 709,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n502",
+      "type": "court_rule",
+      "offset_start": 1276,
+      "offset_end": 1284,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1367,
+      "offset_end": 1368,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1399,
+      "offset_end": 1400,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 506",
+      "type": "court_rule",
+      "offset_start": 1626,
+      "offset_end": 1634,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:12.537438",
+  "summary": "A defendant must fileA part with the court a writtenjudgm answer to a lawsuit asbond, directed by the citationdepos and must also serve aStatem copy of the answer onto Aff the plaintiffCourt justice TX R RCP Rule 502.5days a is sign A defendant mayto rein file a petition statingset asi as a counterclaimfor ne any claim against adenied plaintiff that is within the jurisdiction ofTX R the justice court, whether or not related to the claims in the plaintiff's petition; a plaintiff seeking relief against another plaintiff, or a defendant seeking relief against another defendant may file a cross-claim; a defendant seeking to bring another party into a lawsuit who may be liable for all or part of the plaintiff's claim against the defendant may file a petition as provided in Rule 502.2, and must pay a filing fee or provide a Statement of Inability",
+  "summary_method": "sumy",
+  "summary_char_count": 852,
+  "original_char_count": 1636,
+  "compression_ratio": 0.52
+}

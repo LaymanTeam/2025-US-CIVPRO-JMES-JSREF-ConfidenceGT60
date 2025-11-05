@@ -1,0 +1,34 @@
+{
+  "snippet_id": "PR-A-TFN-7645",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "PR",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "The referees shall fix a date and place for the hearing and shall give notice to the parties within a reasonable time (32 L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:37.110006",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:12.804024",
+  "summary": "The referees shall fix a date and place for the hearing and shall give notice to the parties within a reasonable time (32 L.P.R.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 130,
+  "original_char_count": 130,
+  "compression_ratio": 1.0
+}

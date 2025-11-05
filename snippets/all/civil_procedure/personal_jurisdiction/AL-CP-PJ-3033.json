@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3033",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The\nperformance of any\nservice in connection\nwith exploring for oil\nand gas, drilling wells\ntherefor, regardless of\nwhether such wells be\ndry, development of oil\nand gas interests, and\noperating and servicing\noil and gas properties\nby (1) a nonresident of\nthe State of Nebraska\nor (2) an agent or\nemployer of any such\npersons, shall constitute\nsufficient contact with\nthis state for exercise\nof personal jurisdiction\nover such person in any\naction arising out of\nthe activities within the\nState of Nebraska.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:31.386854",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.944665",
+  "summary": "The performance of any service in connection with exploring for oil and gas, drilling wells therefor, regardless of whether such wells be dry, development of oil and gas interests, and operating and servicing oil and gas properties by (1) a nonresident of the State of Nebraska or (2) an agent or employer of any such persons, shall constitute sufficient contact with this state for exercise of personal jurisdiction over such person in any action arising out of the activities within the State of Nebraska.",
+  "summary_method": "sumy",
+  "summary_char_count": 507,
+  "original_char_count": 507,
+  "compression_ratio": 1.0
+}

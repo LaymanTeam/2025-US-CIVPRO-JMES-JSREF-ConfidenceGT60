@@ -1,0 +1,61 @@
+{
+  "snippet_id": "AL-CP-SOJ-3879",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "random selection;\ndisqualification\n \nAL ST \u00a7 18-1A-15\nDemand for trial b\njury; waiver; proce\nfor jury selection, \n \nAL ST RCP Rule \nJurors\n \nALASKA\n \nAK ST \u00a7 09.20.04\nCompliance with\nstatute\n \nAK R RCP Rule 4\nJurors\n \nARIZONA\n \nAZ ST RCP Rule \nJury Selection; Jur\nInformation; Voir \nChallenges\n \nARKANSAS\n \nAR ST \u00a7 16-33-10\nExamination of\nprospective jurors\nSuperseded in part\ncourt rule\n\n1\ny\ndure\netc.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:32.886325",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 43,
+      "offset_end": 44,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 156,
+      "offset_end": 157,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 202,
+      "offset_end": 208,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 313,
+      "offset_end": 314,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:33.970142",
+  "summary": "AZ ST RCP Rule Jury Selection; Jur Information; Voir Challenges",
+  "summary_method": "sumy",
+  "summary_char_count": 63,
+  "original_char_count": 402,
+  "compression_ratio": 0.16
+}

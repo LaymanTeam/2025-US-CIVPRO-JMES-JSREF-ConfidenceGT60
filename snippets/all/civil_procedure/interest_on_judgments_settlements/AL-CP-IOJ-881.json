@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-881",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(13) On January 1,\n1998, and for the entire\nyear of 1998, the rate\nshall be seven and\nsix-tenths percent\nper annum.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:29.766561",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.552779",
+  "summary": "(13) On January 1, 1998, and for the entire year of 1998, the rate shall be seven and six-tenths percent per annum.",
+  "summary_method": "sumy",
+  "summary_char_count": 115,
+  "original_char_count": 115,
+  "compression_ratio": 1.0
+}

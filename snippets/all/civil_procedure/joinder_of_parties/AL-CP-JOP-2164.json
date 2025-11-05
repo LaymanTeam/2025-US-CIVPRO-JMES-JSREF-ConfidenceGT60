@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-2164",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 81,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If the person\nproperly should join as\n3.08a plaintiff but refuses\n mayto do so, he or she may\nbe made a defendant,\nor in a proper case, an\n7.01involuntary plaintiff.",
+  "confidence_scores": {
+    "actionable": 0.91,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "should",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:30.597898",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:59.910513",
+  "summary": "If the person properly should join as 3.08a plaintiff but refuses mayto do so, he or she may be made a defendant, or in a proper case, an 7.01involuntary plaintiff.",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 165,
+  "compression_ratio": 0.99
+}

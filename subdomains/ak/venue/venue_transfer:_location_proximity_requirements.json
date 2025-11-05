@@ -1,0 +1,13 @@
+{
+  "state": "AK",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ak/venue/venue_transfer:_location_proximity_requirements/AK-V-VTL-10187.json"
+    }
+  ]
+}

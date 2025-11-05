@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-2090",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 71,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "The\ns pertinent to this\ng include: B(1)\ntent to which the\nution of separate\ns by or against\ndual members\n class creates\nof: B(1)(a)\nistent or varying\ncations with\nt to members of\nss which would\nish incompatible\nrds of conduct\n party opposing\nss; or B(1)(b)\nications with\nt to members of\nss which would\nactical matter\npositive of the\nts of the other\ners not parties\nadjudications or\nntially impair or\ne their ability to\nt their interests;\nhe extent to\n the relief sought\n take the form\nnctive relief\nresponding\natory relief",
+  "confidence_scores": {
+    "actionable": 0.66,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 94
+  },
+  "extracted_date": "2025-11-05T02:38:30.585467",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:57.989118",
+  "summary": "The s pertinent to this g include: B(1) tent to which the ution of separate s by or against dual members class creates of: B(1)(a) istent or varying cations with t to members of ss which would ish incompatible rds of conduct party opposing ss; or B(1)(b) ications with t to members of ss which would actical matter positive of the ts of the other ers not parties adjudications or ntially impair or e their ability to t their interests; he extent to the relief sought take the form nctive relief responding atory relief",
+  "summary_method": "sumy",
+  "summary_char_count": 518,
+  "original_char_count": 522,
+  "compression_ratio": 0.99
+}

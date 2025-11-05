@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-S-5538",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "TN R RCP Rule 45.02\n \n\nother than that of his\nofficial residence, he\nshall be paid his actual\nand necessary expenses\nincluding mileage at\nthe same rate currently\neffective in the state\ntravel regulations\nadopted by the State\nBoard of Finance for\neach mile necessarily\ntraveled and provided\nfurther that this section\nshall not apply to any\nofficer or employee\nof the state or any\npolitical subdivision\nthereof including\nmunicipalities of\nthe first class whose\ncompensation as such\nofficer or employee is\npaid in whole by fees\nprovided for by law.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 91
+  },
+  "extracted_date": "2025-11-05T02:38:34.161800",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:05.746029",
+  "summary": "other than that of his official residence, he shall be paid his actual and necessary expenses including mileage at the same rate currently effective in the state travel regulations adopted by the State Board of Finance for each mile necessarily traveled and provided further that this section shall not apply to any officer or employee of the state or any political subdivision thereof including municipalities of the first class whose compensation as such officer or employee is paid in whole by fees provided for by law.",
+  "summary_method": "sumy",
+  "summary_char_count": 522,
+  "original_char_count": 545,
+  "compression_ratio": 0.96
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5695",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 111,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If a\nsubpoena does not\nspecify the form or\nforms for producing\nelectronically stored\ninformation, a person\nresponding to a\nsubpoena must produce\nthe information in a\nform or forms in which\nthe person ordinarily\nmaintains it or in a\nform or forms that are\nreasonably usable.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:34.186271",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.839333",
+  "summary": "If a subpoena does not specify the form or forms for producing electronically stored information, a person responding to a subpoena must produce the information in a form or forms in which the person ordinarily maintains it or in a form or forms that are reasonably usable.",
+  "summary_method": "sumy",
+  "summary_char_count": 273,
+  "original_char_count": 273,
+  "compression_ratio": 1.0
+}

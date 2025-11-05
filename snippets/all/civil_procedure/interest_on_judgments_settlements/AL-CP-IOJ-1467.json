@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1467",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 117,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Such interest shall be\ncalculated from the\ndate of the entry of\nthe judgment, at a rate\nequal to the weekly\naverage 1-year constant\nmaturity Treasury\nyield, as published by\nthe Board of Governors\nof the Federal\nReserve System, for\nthe calendar week\npreceding.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:29.840444",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:45.547721",
+  "summary": "Such interest shall be calculated from the date of the entry of the judgment, at a rate equal to the weekly average 1-year constant maturity Treasury yield, as published by the Board of Governors of the Federal Reserve System, for the calendar week preceding.",
+  "summary_method": "sumy",
+  "summary_char_count": 259,
+  "original_char_count": 259,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,12 @@
+{
+  "state": "NJ",
+  "domain": "Damages Civil",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nj/damages_civil/statutes_and_regulations.json"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1030",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 49,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(b) Except\nas otherwise provided\nby contract or allowed\nby law, preverdict,\npreaward, or prereport\ninterest on pecuniary\ndamages shall be\ncomputed as provided\nin paragraph (c)\nfrom the time of the\ncommencement of the\naction or a demand\nfor arbitration, or the\ntime of a written notice\nof claim, whichever\noccurs first, except\nas provided herein.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:29.782781",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.144287",
+  "summary": "(b) Except as otherwise provided by contract or allowed by law, preverdict, preaward, or prereport interest on pecuniary damages shall be computed as provided in paragraph (c) from the time of the commencement of the action or a demand for arbitration, or the time of a written notice of claim, whichever occurs first, except as provided herein.",
+  "summary_method": "sumy",
+  "summary_char_count": 345,
+  "original_char_count": 345,
+  "compression_ratio": 1.0
+}

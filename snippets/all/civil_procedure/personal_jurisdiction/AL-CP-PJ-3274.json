@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3274",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 117,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "ForCusto\npurposes of the Salesdesign\nRepresentativescustod\nRecognition Act, athe pr\nperson who entersOklah\ninto an agreement,Transf\nas a principal, with ais sub\nsales representativejurisdi\nfor the solicitation ofwith r\norders in this state ismatter\ntransacting business incustod\nthis state and therefore \nauthorizes the exerciseOK ST\nof personal jurisdiction \nover said principal by\nthe court.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:31.431965",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:23.375665",
+  "summary": "ForCusto purposes of the Salesdesign Representativescustod Recognition Act, athe pr person who entersOklah into an agreement,Transf as a principal, with ais sub sales representativejurisdi for the solicitation ofwith r orders in this state ismatter transacting business incustod this state and therefore authorizes the exerciseOK ST of personal jurisdiction over said principal by the court.",
+  "summary_method": "sumy",
+  "summary_char_count": 391,
+  "original_char_count": 393,
+  "compression_ratio": 0.99
+}

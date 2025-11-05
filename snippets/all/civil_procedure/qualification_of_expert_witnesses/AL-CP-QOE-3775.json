@@ -1,0 +1,90 @@
+{
+  "snippet_id": "AL-CP-QOE-3775",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "\u00a7\n1303.512 Expert\nqualifications\n \nPA ST RCP Rule\n1042.3 Certificate\nMerit\n \nPA ST REV Rule \nInterpreter\n \nPA ST REV Rule \nTestimony by Exp\nWitnesses\n \nRHODE ISLAND\n \nRI ST \u00a7 9-19-41\nExpert witnesses i\nmalpractice cases\n \nRI ST \u00a7 15-8.1-60\nRequirements for\ngenetic testing\n \nRI R REV Rule 60\nInterpreters\n \n\n \nule\nule\nsts;\nsults\ning\nNone\n \no\ny\n of\n604\n702\nert\nNone\n \nn\n2\n4\n\n \nYes: expert must be\n\u201cengaged in or retired\nwithin the previous\nfive years from active\nclinical practice or\nteaching;\" under proper\ncircumstances, the\ncourt may waive this\nrequirement if the\nexpert is providing\ntestimony on a subject\nother than the standard\nof care\n \n40 PA ST \u00a7 1303.512\n \nNone\n \n\n patern\nperfor\nexpert\nexami\nmarke\nmay b\n \nOR ST\n \nNoneTests \n patern\nperfor\nexpert\nan exa\ntypes;\nshall b\nwitnes\n \n23 Pa.\n \nNoneNone\n  \n\nity must be\nmed by an\n qualified as an\nner of genetic\nrs; such an expert\ne called to testify\n \u00a7 109.254\nto determine\nity must be\nmed by an\n qualified as\nminer of blood\n such an expert\ne called as\ns\nC.S.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "shall",
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 179
+  },
+  "extracted_date": "2025-11-05T02:38:32.710671",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n1042",
+      "type": "court_rule",
+      "offset_start": 45,
+      "offset_end": 54,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 173,
+      "offset_end": 174,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 228,
+      "offset_end": 229,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 60",
+      "type": "court_rule",
+      "offset_start": 284,
+      "offset_end": 291,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 652,
+      "offset_end": 653,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 903,
+      "offset_end": 904,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:31.938114",
+  "summary": "Yes: expert must be \u201cengaged in or retired within the previous five years from active clinical practice or teaching;\" under proper circumstances, the court may waive this requirement if the expert is providing testimony on a subject other than the standard of care",
+  "summary_method": "sumy",
+  "summary_char_count": 264,
+  "original_char_count": 1013,
+  "compression_ratio": 0.26
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-834",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Interest\nshall be computed\ndaily to the date of\nthe payment, except\nas may otherwise be\nordered by the court\npursuant to a structured\njudgment under section\n668.3, subsection 7.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:29.761627",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.568444",
+  "summary": "Interest shall be computed daily to the date of the payment, except as may otherwise be ordered by the court pursuant to a structured judgment under section 668.3, subsection 7.",
+  "summary_method": "sumy",
+  "summary_char_count": 177,
+  "original_char_count": 177,
+  "compression_ratio": 1.0
+}

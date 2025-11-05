@@ -1,0 +1,42 @@
+{
+  "snippet_id": "GU-CA-CMC-7829",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "GU",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "Actions may be consolidated, in the discretion of the court, whenever it can be done without prejudice to a substantial right (7 GCA \u00a7 26706)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "can"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:37.556166",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 133,
+      "offset_end": 134,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:22.370029",
+  "summary": "Actions may be consolidated, in the discretion of the court, whenever it can be done without prejudice to a substantial right (7 GCA \u00a7 26706)",
+  "summary_method": "sumy",
+  "summary_char_count": 141,
+  "original_char_count": 141,
+  "compression_ratio": 1.0
+}

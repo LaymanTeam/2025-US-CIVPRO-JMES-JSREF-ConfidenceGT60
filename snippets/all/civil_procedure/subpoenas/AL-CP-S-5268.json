@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-S-5268",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When\ninformation subject to\na subpoena is withheld\non a claim that it is\nprivileged or subject\nto protection as trial\npreparation materials,\nthe claim shall be\nmade expressly and\nshall be supported\nby a description\nof the nature of\nthe documents,\ncommunications, or\n\ncounty commissionersparty \nso decides, the standardsum o\nmileage rate establisheddamag\nby State Board ofmay s\nExaminers for statefailure\nofficers and employeesattend\n and da\nNV ST 50.225recove\n action\ndisobe\nissued\nof a de\ncrimin\nalso fo\ndefend\n$100, \nrecove\naction\ncause \nhis no\n \nNV ST\n \nIn cas\nwitnes\ncourt \nthe su\nproof \nthereo\nfailure\nmay is\nthe sh\nto arre\nand br\nthe co\nwhere\nwas re\n \nNV ST\n \nFailur\nwithou\nexcuse\nsubpo\nthat pe\ndeeme\nthe co\nthe su\n \nNV ST\nRULE\n \nNV ST\n \n\naggrieved the\nf $100 and all\nes which he\nustain by the\n of the witness to\n, which forfeiture\nmages may be\nred in a civil\n.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 155
+  },
+  "extracted_date": "2025-11-05T02:38:34.121864",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.991731",
+  "summary": "county commissionersparty so decides, the standardsum o mileage rate establisheddamag by State Board ofmay s Examiners for statefailure officers and employeesattend and da NV ST 50.225recove action disobe issued of a de crimin also fo defend $100, recove action cause his no",
+  "summary_method": "sumy",
+  "summary_char_count": 274,
+  "original_char_count": 867,
+  "compression_ratio": 0.32
+}

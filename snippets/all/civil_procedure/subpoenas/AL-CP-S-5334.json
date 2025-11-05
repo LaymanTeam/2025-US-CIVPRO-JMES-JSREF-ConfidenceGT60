@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5334",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A command to each\nperson to whom it\n fromis directed to attend\nand give testimony\nor to produce and\n1,permit inspection and\ncopying of designated\nrecords, books,\npapers, documents,\nor tangible things\nin the possession,\ncustody, or control\n\nA party or an attorney\nresponsible for the\nissuance and service\nof a subpoena shall\ntake reasonable steps\nto avoid imposing\nan undue burden\nor expense on a\nperson subject to the\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 71
+  },
+  "extracted_date": "2025-11-05T02:38:34.132008",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.463120",
+  "summary": "A command to each person to whom it fromis directed to attend and give testimony or to produce and 1,permit inspection and copying of designated records, books, papers, documents, or tangible things in the possession, custody, or control",
+  "summary_method": "sumy",
+  "summary_char_count": 237,
+  "original_char_count": 427,
+  "compression_ratio": 0.56
+}

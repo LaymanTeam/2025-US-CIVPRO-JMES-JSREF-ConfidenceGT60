@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AK-LOA-EOD-9425",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AK",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Time of disability is not included; however, the limitation period may not be extended more than 2 years after disability ceases\nAlaska Stat.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:39.596701",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:54.986403",
+  "summary": "Time of disability is not included; however, the limitation period may not be extended more than 2 years after disability ceases Alaska Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 141,
+  "original_char_count": 141,
+  "compression_ratio": 1.0
+}

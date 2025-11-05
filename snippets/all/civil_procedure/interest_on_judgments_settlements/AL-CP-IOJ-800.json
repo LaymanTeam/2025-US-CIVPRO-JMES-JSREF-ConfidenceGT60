@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-800",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(d) For purposes of\nthis section, \u201cannual\ninterest\u201d shall mean the\nrate specified in section\n28-22-104(2), Idaho\nCode.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:29.756747",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:27.785862",
+  "summary": "(d) For purposes of this section, \u201cannual interest\u201d shall mean the rate specified in section 28-22-104(2), Idaho Code.",
+  "summary_method": "sumy",
+  "summary_char_count": 118,
+  "original_char_count": 118,
+  "compression_ratio": 1.0
+}

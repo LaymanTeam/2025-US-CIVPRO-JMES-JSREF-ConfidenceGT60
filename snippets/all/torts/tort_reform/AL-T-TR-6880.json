@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-T-TR-6880",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "KS ST 1-402 Liab\nfor professional\nnegligence; restric\n \nKS ST 40-463 Sam\napproval of transfe\nrequired findings\n \nKS ST 60-223 Cla\nactions\n \nKS ST 60-258a\nComparative\nnegligence\n \nKS ST 60-19a01\nPersonal injury\naction defined;\nlimitation establish\nitemization of verd\nno jury instruction\non limitation to be\ngiven; wrongful de\nlimitation not affe\napplication limited\n \nKS ST 60-19a02\nPersonal injury\naction defined;\nlimitation establish\nitemization of verd\nno jury instruction\non limitation to be\ngiven; wrongful de\nlimitation not affe\nlimited to actions\naccruing on or afte\nJuly 1, 1988\n \nKS ST 60-3701\nPunitive and exem\ndamages; separate\nproceeding for\ndetermination of\namount; considera\nlimitations; maxim\namount of award;\napplication limited\n \nKS ST 60-3702\nSame; trier of fact\ndetermines whethe\n\nof accountants\nility \nKS ST 1-402\ntions \ne;\nr;\nss\ned;\nict;\nath\ncted;\ned;\nict;\nath\ncted;\nr\nplary\ntions;\num\nr\n\nwhere claims for\npunitive damages are\nincluded, the plaintiff\nshall have the burden\nof proving by clear and\nconvincing evidence\nin the initial phase\nof the trial, that the\ndefendant acted toward\nthe plaintiff with\nwillful conduct, wanton\nconduct, fraud, or\nmalice\n \nKS ST 60-3701",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 187
+  },
+  "extracted_date": "2025-11-05T02:38:36.620562",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:31.206820",
+  "summary": "where claims for punitive damages are included, the plaintiff shall have the burden of proving by clear and convincing evidence in the initial phase of the trial, that the defendant acted toward the plaintiff with willful conduct, wanton conduct, fraud, or malice",
+  "summary_method": "sumy",
+  "summary_char_count": 263,
+  "original_char_count": 1188,
+  "compression_ratio": 0.22
+}

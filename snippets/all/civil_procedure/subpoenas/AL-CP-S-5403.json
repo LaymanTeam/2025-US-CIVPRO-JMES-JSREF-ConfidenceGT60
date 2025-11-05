@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5403",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 75,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "On timely motion,\nthe court from which\nthe subpoena was\nissued shall quash or\nmodify the subpoena,\nor order appearance\nor production only\nunder specified\nconditions, if the\nsubpoena does any of\nthe following: (a) Fails\nto allow reasonable\ntime to comply; (b)\nRequires disclosure of\nprivileged or otherwise\nprotected matter and\nno exception or waiver\napplies; (c) Requires\ndisclosure of a fact\nknown or opinion\nheld by an expert not\nretained or specially\nemployed by any\nparty in anticipation of\nlitigation or preparation\nfor trial as described\nby Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 90
+  },
+  "extracted_date": "2025-11-05T02:38:34.141318",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.577516",
+  "summary": "On timely motion, the court from which the subpoena was issued shall quash or modify the subpoena, or order appearance or production only under specified conditions, if the subpoena does any of the following: (a) Fails to allow reasonable time to comply; (b) Requires disclosure of privileged or otherwise protected matter and no exception or waiver applies; (c) Requires disclosure of a fact known or opinion held by an expert not retained or specially employed by any party in anticipation of litigation or preparation for trial as described by Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 551,
+  "original_char_count": 551,
+  "compression_ratio": 1.0
+}

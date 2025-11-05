@@ -1,0 +1,91 @@
+{
+  "snippet_id": "AL-CP-JOP-2296",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 98,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "\u00a7 411\nJoinder of parties\n \n28 U.S.C.A., FRC\nRule 13 Countercl\nand Crossclaim\n \n28 U.S.C.A., FRC\nRule 17 Plaintiff a\nDefendant; Capaci\nPublic Officers\n \n28 U.S.C.A., FRC\nRule 19 Required\nJoinder of Parties\n \n28 U.S.C.A., FRC\nRule 20 Permissiv\nJoinder of Parties\n \n28 U.S.C.A., FRC\nRule 21 Misjoinde\nNonjoinder of Par\n \n28 U.S.C.A., FRC\nRule 23 Class Act\n \n\nA person who is\nsubject to service of\nprocess and whose\nljoinder will not deprive\nthe court of jurisdiction\nover the subject matter\n1of the action shall be\ndjoined as a party in\nthe action if (1) in\nthe person's absence\ncomplete relief cannot\nbe accorded among\nthose already parties,\nPor (2) the person claims\naiman interest relating to\nthe subject of the action\nand is so situated that\nPthe disposition of the\nndaction in the person's\nty;absence may (i) as a\npractical matter impair\nor impede the person's\nPability to protect that\ninterest or (ii) leave\nany of the persons\nalready parties subject\nPto a substantial risk\neof incurring double,\nmultiple, or otherwise\ninconsistent obligations\nPby reason of the\nr andclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 181
+  },
+  "extracted_date": "2025-11-05T02:38:30.618969",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 13",
+      "type": "court_rule",
+      "offset_start": 44,
+      "offset_end": 51,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 17",
+      "type": "court_rule",
+      "offset_start": 96,
+      "offset_end": 103,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 169,
+      "offset_end": 176,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 224,
+      "offset_end": 231,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 21",
+      "type": "court_rule",
+      "offset_start": 280,
+      "offset_end": 287,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 335,
+      "offset_end": 342,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:04.530764",
+  "summary": "A person who is subject to service of process and whose ljoinder will not deprive the court of jurisdiction over the subject matter 1of the action shall be djoined as a party in the action if (1) in the person's absence complete relief cannot be accorded among those already parties, Por (2) the person claims aiman interest relating to the subject of the action and is so situated that Pthe disposition of the ndaction in the person's ty;absence may (i) as a practical matter impair or impede the person's Pability to protect that interest or (ii) leave any of the persons already parties subject Pto a substantial risk eof incurring double, multiple, or otherwise inconsistent obligations Pby reason of the r andclaimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 731,
+  "original_char_count": 1087,
+  "compression_ratio": 0.67
+}

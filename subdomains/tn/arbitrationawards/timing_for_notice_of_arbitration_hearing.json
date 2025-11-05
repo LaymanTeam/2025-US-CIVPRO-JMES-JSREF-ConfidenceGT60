@@ -1,0 +1,13 @@
+{
+  "state": "TN",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tn/arbitrationawards/timing_for_notice_of_arbitration_hearing/TN-A-TFN-7676.json"
+    }
+  ]
+}

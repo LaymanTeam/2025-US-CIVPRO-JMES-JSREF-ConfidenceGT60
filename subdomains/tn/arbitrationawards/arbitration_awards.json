@@ -1,0 +1,16 @@
+{
+  "state": "TN",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tn/arbitrationawards/arbitration_awards/TN-A-AA-7679.json"
+    },
+    {
+      "$ref": "../../snippets/tn/arbitrationawards/arbitration_awards/TN-A-AA-7680.json"
+    }
+  ]
+}

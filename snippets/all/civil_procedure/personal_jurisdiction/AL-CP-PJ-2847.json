@@ -1,0 +1,93 @@
+{
+  "snippet_id": "AL-CP-PJ-2847",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 65,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MASSACHUSET\n \nMA ST 104 \u00a7 9\nLiability for failur\nto pay commission\njurisdiction; waive\nstatutory provision\n \nMA ST 159C \u00a7\n12 Jurisdiction;\nnonresidents\n \nMA ST 201A \u00a7 2\nScope and Jurisdic\n \nMA ST 203B \u00a7 4\nCustodial trustee's\nacceptance\n \nMA ST 209D \u00a7 2-\nBases for jurisdict\nover nonresident\n \nMA ST 209D \u00a7 2-\nDuration of person\njurisdiction\n \nMA ST 209D \u00a7 3-\nLimited immunity\npetitioner\n \nMA ST 223A \u00a7 2\nDomicile, organiz\nor place of busines\npersonal jurisdictio\n \n\nTSA court may exercise\npersonal jurisdiction\nover a person, who\neacts directly or by an\ns;agent, as to a cause\nr ofof action in law or\nsequity arising from the\nperson's (a) transacting\nany business in this\ncommonwealth; (b)\ncontracting to supply\nservices or things in\nthis commonwealth; (c)\ntioncausing tortious injury\nby an act or omission\nin this commonwealth;\n(d ) causing tortious\ninjury in this\ncommonwealth by an\n201act or omission outside\nionthis commonwealth if\nhe regularly does or\nsolicits business, or\n202engages in any other\nalpersistent course of\nconduct, or derives\nsubstantial revenue\n314from goods used or\n ofconsumed or services\nrendered, in this\ncommonwealth; (e)\nhaving an interest in,\nationusing or possessing\ns forreal property in this\nncommonwealth; (f)\ncontracting to insure\n\nprenatal expenses or\nsupport for the child;\n(4) the child resides in\nthis State as result of\nthe acts or directives of\nthe individual; (5) the\nchild may have been\nconceived in this State;\nor (6) there is any other\nbasis consistent with\nthe constitutions of this\nState and the United\nStates for the exercise\nof personal jurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 262
+  },
+  "extracted_date": "2025-11-05T02:38:31.348281",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 24,
+      "offset_end": 25,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 120,
+      "offset_end": 121,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 165,
+      "offset_end": 166,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 201,
+      "offset_end": 202,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 249,
+      "offset_end": 250,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 304,
+      "offset_end": 305,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 354,
+      "offset_end": 355,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 400,
+      "offset_end": 401,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:14.254426",
+  "summary": "Liability for failur to pay commission jurisdiction; waive statutory provision",
+  "summary_method": "sumy",
+  "summary_char_count": 78,
+  "original_char_count": 1597,
+  "compression_ratio": 0.05
+}

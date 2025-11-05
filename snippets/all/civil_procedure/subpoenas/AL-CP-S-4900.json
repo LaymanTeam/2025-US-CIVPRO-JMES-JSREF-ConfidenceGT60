@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-4900",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "GA ST \u00a7 24-13-21\n \nenceAt the request of any\nparty, subpoenas for\nattendance at a hearing\naor trial shall be issued\nby the clerk of the\ncourt in which the\nhearing or trial is held.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:34.068178",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:53.850542",
+  "summary": "enceAt the request of any party, subpoenas for attendance at a hearing aor trial shall be issued by the clerk of the court in which the hearing or trial is held.",
+  "summary_method": "sumy",
+  "summary_char_count": 161,
+  "original_char_count": 180,
+  "compression_ratio": 0.89
+}

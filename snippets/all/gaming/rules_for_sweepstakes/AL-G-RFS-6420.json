@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-G-RFS-6420",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "IDAHO\n \nID ST \u00a7 48-603D\nUnfair telephone\nservices--\nUnordered goods\nand services--\nDisclosure to\nconsumers\n \n\na determination\nof winners will\nbe made; and\n(2) to offer a\nprize of real\nproperty unless\nthe offeror files\nand maintains\nwith the director a\nbond in a sum not\nless than $10,000,\nexecuted by the\nofferor, naming\nthe director as\nthe obligee and a\nsurety company\nauthorized to\ndo business\nin the State\nas surety, and\ncomplying with\nother provisions\nof this section\n \nHI ST \u00a7 481B-1.6\n \nNoneNo\n  \n\nneNone\n \n\nNoneT\n p\nt\np\np\nn\nc\nh\nt\nt\ns\na\nn\nb\nd\nt\no\nt\no\ne\nt\ns\na\nn\na\nc\na\n\nelecommunications\nroviders: a\nelecommunications\nrovider must\nrovide written\notice to a\nonsumer who\nas agreed\no enter into\nelecommunications\nervice\ngreement; the\notice must\ne a separate\nocument sent for\nhe sole purpose\nf advising\nhe consumer\nf his or her\nntering into a\nelecommunications\nervice\ngreement; the\notice shall\nlso not be\nombined with\nny sweepstakes",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "will",
+      "must",
+      "must",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 170
+  },
+  "extracted_date": "2025-11-05T02:38:35.959474",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 14,
+      "offset_end": 15,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 480,
+      "offset_end": 481,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:22.096083",
+  "summary": "a determination of winners will be made; and (2) to offer a prize of real property unless the offeror files and maintains with the director a bond in a sum not less than $10,000, executed by the offeror, naming the director as the obligee and a surety company authorized to do business in the State as surety, and complying with other provisions of this section",
+  "summary_method": "sumy",
+  "summary_char_count": 361,
+  "original_char_count": 932,
+  "compression_ratio": 0.39
+}

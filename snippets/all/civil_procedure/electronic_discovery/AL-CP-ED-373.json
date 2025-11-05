@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-ED-373",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "15\nPretrial and schedu\nconference; order\n \n\nNone\n \nand\nf\nent\nother\nring\nf\nNone\n \n24\n;\n60\nf\nngs;\ncope\n51\nling\n\nNone\n \nCourt shall not\norder production\nor inspection of\nelectronically stored\ninformation unless\ndenial of production or\ninspection will unfairly\nprejudice party or cause\nundue hardship\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:29.390734",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:17.589991",
+  "summary": "Court shall not order production or inspection of electronically stored information unless denial of production or inspection will unfairly prejudice party or cause undue hardship",
+  "summary_method": "sumy",
+  "summary_char_count": 179,
+  "original_char_count": 308,
+  "compression_ratio": 0.58
+}

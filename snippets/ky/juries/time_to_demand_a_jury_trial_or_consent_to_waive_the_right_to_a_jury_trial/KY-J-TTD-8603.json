@@ -1,0 +1,49 @@
+{
+  "snippet_id": "KY-J-TTD-8603",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KY",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded not later than 10 days after service of the last pleading; failure of party to serve a demand and file it constitutes a waiver of trial by jury\n (Ky. CR Rule 38.02; Ky. CR Rule 38.04)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:38.168709",
+  "citations": [
+    {
+      "text": "Rule 38",
+      "type": "court_rule",
+      "offset_start": 183,
+      "offset_end": 190,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 38",
+      "type": "court_rule",
+      "offset_start": 202,
+      "offset_end": 209,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:56.406079",
+  "summary": "A jury trial must be demanded not later than 10 days after service of the last pleading; failure of party to serve a demand and file it constitutes a waiver of trial by jury (Ky. CR Rule 38.02; Ky. CR Rule 38.04)",
+  "summary_method": "sumy",
+  "summary_char_count": 212,
+  "original_char_count": 213,
+  "compression_ratio": 1.0
+}

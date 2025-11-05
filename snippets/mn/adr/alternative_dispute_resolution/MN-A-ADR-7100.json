@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MN-A-ADR-7100",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MN",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "Parties may enter into a written agreement to submit to arbitration as an alternative method of dispute resolution \n(Minn. Stat.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:36.751436",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:03.189802",
+  "summary": "Parties may enter into a written agreement to submit to arbitration as an alternative method of dispute resolution (Minn. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 128,
+  "compression_ratio": 0.99
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-2255",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Leave\nany of the persons\nalready parties subject\nto a substantial risk\n ofof incurring double,\nmultiple or otherwise\ninconsistent obligations\nby reason of his or\nher claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:30.612814",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:01.698923",
+  "summary": "Leave any of the persons already parties subject to a substantial risk ofof incurring double, multiple or otherwise inconsistent obligations by reason of his or her claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 182,
+  "original_char_count": 183,
+  "compression_ratio": 0.99
+}

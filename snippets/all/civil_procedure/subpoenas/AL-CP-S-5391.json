@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5391",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A person\nproducing documents\nor electronically stored\ninformation pursuant\nto a subpoena for\nthem shall permit their\ninspection and copying\nby all parties present\nat the time and place\nset in the subpoena for\ninspection and copying.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:34.139662",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.427565",
+  "summary": "A person producing documents or electronically stored information pursuant to a subpoena for them shall permit their inspection and copying by all parties present at the time and place set in the subpoena for inspection and copying.",
+  "summary_method": "sumy",
+  "summary_char_count": 232,
+  "original_char_count": 232,
+  "compression_ratio": 1.0
+}

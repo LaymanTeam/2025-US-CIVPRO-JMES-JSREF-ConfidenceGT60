@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-PJ-3365",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 127,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Without excluding\nother acts which may\nconstitute transacting\nbusiness in this\nCommonwealth,\nany of the following\nshall constitute\ntransacting business\nfor the purpose\nof this paragraph:\n(i) The doing by\nany person in this\nCommonwealth of a\nseries of similar acts for\nthe purpose of thereby\nrealizing pecuniary\nbenefit or otherwise\naccomplishing an\nobject.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:31.446235",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:25.288322",
+  "summary": "Without excluding other acts which may constitute transacting business in this Commonwealth, any of the following shall constitute transacting business for the purpose of this paragraph: (i) The doing by any person in this Commonwealth of a series of similar acts for the purpose of thereby realizing pecuniary benefit or otherwise accomplishing an object.",
+  "summary_method": "sumy",
+  "summary_char_count": 356,
+  "original_char_count": 356,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,102 @@
+{
+  "snippet_id": "AL-CP-QOE-3779",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "Interpreter\n \nUT R REV Rule 7\nTestimony By Exp\n \nVERMONT\n \nVT R REV Rule 6\nInterpreters\n \nVT R REV Rule 7\nTestimony By Exp\n \nVIRGINIA\n \nVA ST \u00a7 8.01-401\nChiropractor, nurs\npractitioner, or\nphysician assistant\nexpert witness\n \nVA ST \u00a7 8.01-401\nOpinion testimony\nand conclusions as\nto facts critical to\ncivil case resolutio\n(Supreme Court R\n2:701 derived from\nsubsection B of th\nsection, subdivisio\n(i) of Supreme Co\nRule 2:702 derived\nfrom subsection A\nof this section, and\nsubsection (a) of\n\nexperience, training, or\neducation may testify\n02thereto in form of\nertsopinion or otherwise;\nspecialized knowledge\nmay serve as basis for\nexpert testimony if\nprinciples or methods\nare reliable, are based\non sufficient facts or\ndata, and are reliably\napplied to case\n \nUT R REV Rule 702\n \nNo; a witness\nqualified as expert\n04by knowledge, skill,\nexperience, training, or\neducation may testify\n02thereto in form of\nertsopinion or otherwise if\nprinciples or methods\nare reliable, are based\non sufficient facts or\ndata, and are reliably\napplied to case\n \nVT R REV Rule 702\n \nNone\n \n.2\ne\n as\n.3\nn\nule\nis\nn (a)\nurt\n\nNone\n \nYes: expert must be\nengaged in active\nclinical practice within\none year of the date of\nthe alleged occurrence\n \nVA ST \u00a7 8.01-581.20\n \n\nNoneNone\n  \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 211
+  },
+  "extracted_date": "2025-11-05T02:38:32.712806",
+  "citations": [
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 23,
+      "offset_end": 29,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 6",
+      "type": "court_rule",
+      "offset_start": 68,
+      "offset_end": 74,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 99,
+      "offset_end": 105,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 142,
+      "offset_end": 143,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 232,
+      "offset_end": 233,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 415,
+      "offset_end": 421,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 702",
+      "type": "court_rule",
+      "offset_start": 770,
+      "offset_end": 778,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 702",
+      "type": "court_rule",
+      "offset_start": 1053,
+      "offset_end": 1061,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1228,
+      "offset_end": 1229,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:32.008961",
+  "summary": "Yes: expert must be engaged in active clinical practice within one year of the date of the alleged occurrence",
+  "summary_method": "sumy",
+  "summary_char_count": 109,
+  "original_char_count": 1265,
+  "compression_ratio": 0.09
+}

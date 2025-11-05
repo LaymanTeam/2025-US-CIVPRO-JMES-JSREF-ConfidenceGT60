@@ -1,0 +1,87 @@
+{
+  "snippet_id": "AL-CP-S-4899",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "GEORGIA\n \nGA ST \u00a7 24-13-20\nApplicability\n \nGA ST \u00a7 24-13-21\nIssuance of subpoe\n \nGA ST \u00a7 24-13-22\nSubpoenas for\nattendance at hear\ntrial\n \nGA ST \u00a7 24-13-23\nSubpoenas for\nproduction of evid\n \nGA ST \u00a7 24-13-24\nService of subpoen\n \nGA ST \u00a7 24-13-25\nWitness fees\n \nGA ST \u00a7 24-13-26\nEnforcement of\nsubpoenas; contin\nof proceeding;\nsecondary evidenc\n \n\nA subpoena shall state\nthe name of the court,\nthe name of the clerk,\nand the title of the\nproceeding and shall\ncommand each person\nnasto whom it is directed\nto attend and give\ntestimony or produce\nevidence at a time and\ning orplace specified by the\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 105
+  },
+  "extracted_date": "2025-11-05T02:38:34.068076",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 49,
+      "offset_end": 50,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 87,
+      "offset_end": 88,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 145,
+      "offset_end": 146,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 197,
+      "offset_end": 198,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 235,
+      "offset_end": 236,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 267,
+      "offset_end": 268,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:53.828305",
+  "summary": "A subpoena shall state the name of the court, the name of the clerk, and the title of the proceeding and shall command each person nasto whom it is directed to attend and give testimony or produce evidence at a time and ing orplace specified by the subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 258,
+  "original_char_count": 605,
+  "compression_ratio": 0.43
+}

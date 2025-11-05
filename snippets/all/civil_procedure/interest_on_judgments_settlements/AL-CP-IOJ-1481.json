@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1481",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 118,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(b) Interest on\na judgment against the\nUnited States affirmed\nby the Supreme Court\nafter review on petition\nof the United States is",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:29.841839",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:45.957483",
+  "summary": "(b) Interest on a judgment against the United States affirmed by the Supreme Court after review on petition of the United States is",
+  "summary_method": "sumy",
+  "summary_char_count": 131,
+  "original_char_count": 131,
+  "compression_ratio": 1.0
+}

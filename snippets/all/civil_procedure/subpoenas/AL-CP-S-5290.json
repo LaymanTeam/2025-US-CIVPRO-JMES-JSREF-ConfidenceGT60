@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5290",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 64,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "2A:10-5\n person on whom\n process shall\neen duly served\nify or give\nce concerning\nuse or matter\ng in any court\n whom shall\neen paid or\ned at the time\nh service, $0.50\ns to attend in\nunty, and $1, if\no attend out of\nunty, shall not\nr according to\nmmand of such\ns, having no\n or reasonable\n for such default,\nll: a.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 64
+  },
+  "extracted_date": "2025-11-05T02:38:34.125364",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.433055",
+  "summary": "person on whom process shall een duly served ify or give ce concerning use or matter g in any court whom shall een paid or ed at the time h service, $0.50 s to attend in unty, and $1, if o attend out of unty, shall not r according to mmand of such s, having no or reasonable for such default, ll: a.",
+  "summary_method": "sumy",
+  "summary_char_count": 299,
+  "original_char_count": 312,
+  "compression_ratio": 0.96
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-2274",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 95,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Nothing\nherein contained\nshall be construed as\nprohibiting the trial\ncourt from directing\nand conducting\nseparate trials on\nthe issue of liability\nto the plaintiff or\nother party seeking\naffirmative relief and\non the issue of whether\nthe insurance policy\nin question affords\ncoverage.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:30.615439",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:02.054514",
+  "summary": "Nothing herein contained shall be construed as prohibiting the trial court from directing and conducting separate trials on the issue of liability to the plaintiff or other party seeking affirmative relief and on the issue of whether the insurance policy in question affords coverage.",
+  "summary_method": "sumy",
+  "summary_char_count": 284,
+  "original_char_count": 284,
+  "compression_ratio": 1.0
+}

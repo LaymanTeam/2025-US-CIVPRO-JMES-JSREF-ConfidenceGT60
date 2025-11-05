@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3100",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 96,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A corporation shall be\ndeemed represented for\npurposes of this section\nif the corporation\nhas filed with the\nSecretary of State a\nnotice designating a\nrepresentative to accept\nservice of process.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:31.397588",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:19.405075",
+  "summary": "A corporation shall be deemed represented for purposes of this section if the corporation has filed with the Secretary of State a notice designating a representative to accept service of process.",
+  "summary_method": "sumy",
+  "summary_char_count": 195,
+  "original_char_count": 195,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,15 @@
+{
+  "state": "IA",
+  "domain": "ADR",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ia/adr/intervention.json"
+    },
+    {
+      "$ref": "../../subdomains/ia/adr/party_submission_of_exceptions_objections.json"
+    }
+  ]
+}

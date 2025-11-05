@@ -1,0 +1,18 @@
+{
+  "state": "WV",
+  "domain": "Juries",
+  "subdomain_count": 3,
+  "total_snippets": 4,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/wv/juries/conduct_of_voir_dire.json"
+    },
+    {
+      "$ref": "../../subdomains/wv/juries/jury_size_and_verdict_requirements.json"
+    },
+    {
+      "$ref": "../../subdomains/wv/juries/time_to_demand_a_jury_trial_or_consent_to_waive_the_right_to_a_jury_trial.json"
+    }
+  ]
+}

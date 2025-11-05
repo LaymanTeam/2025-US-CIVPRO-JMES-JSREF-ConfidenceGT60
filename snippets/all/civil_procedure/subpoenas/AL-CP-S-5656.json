@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5656",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 108,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "WI ST 889.243\n \nSubpoena shall\nstate name of court,\n6title of action, civil\n byaction number, shall\ncommand person\nto attend and give\n7testimony or produce\nnessand permit inspection,\noenacopying, testing or\nsampling of designated\n8books, documents,\nelectronically stored\nssinformation, or tangible\nthings in possession,\n3custody, or control\nssof that person, or to\npermit inspection of\npremises.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:34.181450",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.648037",
+  "summary": "Subpoena shall state name of court, 6title of action, civil byaction number, shall command person to attend and give 7testimony or produce nessand permit inspection, oenacopying, testing or sampling of designated 8books, documents, electronically stored ssinformation, or tangible things in possession, 3custody, or control ssof that person, or to permit inspection of premises.",
+  "summary_method": "sumy",
+  "summary_char_count": 378,
+  "original_char_count": 395,
+  "compression_ratio": 0.96
+}

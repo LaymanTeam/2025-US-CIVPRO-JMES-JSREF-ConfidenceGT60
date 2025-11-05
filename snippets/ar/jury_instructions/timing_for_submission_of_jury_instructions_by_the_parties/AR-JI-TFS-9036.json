@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AR-JI-TFS-9036",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AR",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "At the close of the evidence or earlier by direction of the court (ARCP Rule 51)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:39.160490",
+  "citations": [
+    {
+      "text": "Rule 51",
+      "type": "court_rule",
+      "offset_start": 72,
+      "offset_end": 79,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:00.032653",
+  "summary": "At the close of the evidence or earlier by direction of the court (ARCP Rule 51)",
+  "summary_method": "sumy",
+  "summary_char_count": 80,
+  "original_char_count": 80,
+  "compression_ratio": 1.0
+}

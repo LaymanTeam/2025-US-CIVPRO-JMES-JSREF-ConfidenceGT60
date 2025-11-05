@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5394",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Theis sub\nparty at whose instancewitnes\nthe witness appearscourt \nshall pay the fees andto app\nmileage, except thattestify\nthe state may not payparty \nthe fees to its ownhe wa\nemployees.for all\n party \nOH ST \u00a7 2743.06of the\n or refu\n \nOH ST\n \n\ns or neglects to\n in conformity\nhe subpoena,\nge shall issue\nant to arrest\ntness for the\nse of compelling\nendance\nnishing his\ndience.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:34.140320",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 208,
+      "offset_end": 209,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:03.470073",
+  "summary": "s or neglects to in conformity he subpoena, ge shall issue ant to arrest tness for the se of compelling endance nishing his dience.",
+  "summary_method": "sumy",
+  "summary_char_count": 131,
+  "original_char_count": 376,
+  "compression_ratio": 0.35
+}

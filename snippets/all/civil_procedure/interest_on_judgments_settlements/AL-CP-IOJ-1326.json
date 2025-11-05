@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1326",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 96,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "This rate\nshall be in effect until\nthe end of the calendar\nyear in which the suit\nresulting in judgment\nwas filed or until the\ndate judgment is filed,\nwhichever first occurs.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:29.820725",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:42.151727",
+  "summary": "This rate shall be in effect until the end of the calendar year in which the suit resulting in judgment was filed or until the date judgment is filed, whichever first occurs.",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 174,
+  "compression_ratio": 1.0
+}

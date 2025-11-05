@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5127",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "An adequate\nfor failure to\nxists when a\nena purports to\ne a non-party to\n or produce at",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:34.099823",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:58.681349",
+  "summary": "An adequate for failure to xists when a ena purports to e a non-party to or produce at",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 87,
+  "compression_ratio": 0.99
+}

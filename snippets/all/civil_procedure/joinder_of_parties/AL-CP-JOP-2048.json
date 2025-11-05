@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-2048",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If a party to the action\nor a person described\nin subdivision (A)\nshows good cause why\nthat person should not\nbe joined, the court\nshall proceed without\nrequiring joinder.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "should",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:30.580425",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:57.266853",
+  "summary": "If a party to the action or a person described in subdivision (A) shows good cause why that person should not be joined, the court shall proceed without requiring joinder.",
+  "summary_method": "sumy",
+  "summary_char_count": 171,
+  "original_char_count": 171,
+  "compression_ratio": 1.0
+}

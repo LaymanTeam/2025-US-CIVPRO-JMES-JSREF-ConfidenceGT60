@@ -1,0 +1,19 @@
+{
+  "state": "NJ",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 3,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nj/juries/jury_size_and_verdict_requirements/NJ-J-JS&-8737.json"
+    },
+    {
+      "$ref": "../../snippets/nj/juries/jury_size_and_verdict_requirements/NJ-J-JS&-8740.json"
+    },
+    {
+      "$ref": "../../snippets/nj/juries/jury_size_and_verdict_requirements/NJ-J-JS&-8743.json"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MT-J-NOP-8704",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MT",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "text": "4 challenges (2 challenges for a 6 person jury) (Mont.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 10
+  },
+  "extracted_date": "2025-11-05T02:38:38.178550",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:47.234352",
+  "summary": "4 challenges (2 challenges for a 6 person jury) (Mont.",
+  "summary_method": "sumy",
+  "summary_char_count": 54,
+  "original_char_count": 54,
+  "compression_ratio": 1.0
+}

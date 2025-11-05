@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5236",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NE ST \u00a7 25-1273\n \n;Witnesses may be\nentrequired, upon the\norder of the judge or by\na subpoena issued by\n4(A)the clerk of the court,\nto appear and testify\n aupon any proceedings\nunder sections 25-1564\nto 25-1580 in the same\nmanner as upon the\ntrial of an issue.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:34.117130",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:00.336716",
+  "summary": ";Witnesses may be entrequired, upon the order of the judge or by a subpoena issued by 4(A)the clerk of the court, to appear and testify aupon any proceedings under sections 25-1564 to 25-1580 in the same manner as upon the trial of an issue.",
+  "summary_method": "sumy",
+  "summary_char_count": 241,
+  "original_char_count": 260,
+  "compression_ratio": 0.93
+}

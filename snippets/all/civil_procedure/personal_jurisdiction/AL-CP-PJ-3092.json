@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-PJ-3092",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 95,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "If (1) any person\nagainst whom there\n9is any of the causes\niseof action specified in\nctionsections 2A: 14-1 to\n2A: 14-5 and 2A: 14-8,\nor if any surety against\n0whom there is a cause\nof action specified in\nnany of the sections of\narticle 2 of this chapter,\n3is not a resident of\nrthis State when such\noncause of action accrues,\ntyor removes from this\nState after the accrual\nthereof and before the\nexpiration of the times\nlimited in said sections,\nor if any corporation\nor corporate surety\nnot organized under\nthe laws of this State,\nagainst whom there is\nsuch a cause of action,\nis not represented\nin this State by any\nmitedperson or officer\nupon whom summons\nor other original\nprocess may be served,\nywhen such cause of\naction accrues or at\nany time before the\nexpiration of the times\nipalso limited, and (2) it\nappears by affidavit of\nplaintiff's attorney or\n\nIn a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage\nof a child, a tribunal of\nthis State may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian\nor conservator if:\n(1) the individual is\npersonally served with\na summons or notice\nwithin this State; (2)\nthe individual submits\nto the jurisdiction of\nthis State by consent in\na record, by entering a\ngeneral appearance, or\nby filing a responsive\ndocument having the\neffect of waiving any\ncontest to personal\njurisdiction;\n \n(3) the individual\nresided with the child\nin this State; (4) the\nindividual resided in\nthis State and provided\nprenatal expenses or\nsupport for the child;\n(5) the child resides in\nthis State as a result of\nthe acts or directives\nof the individual; (6)\nthe individual engaged\n\nagainst the insurer\nholding assets in which\nthe receiver claims\nan interest on behalf\nof the insurer, in any\naction concerning the\nassets.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "attorney",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 313
+  },
+  "extracted_date": "2025-11-05T02:38:31.396422",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:19.233089",
+  "summary": "In a proceeding to establish or enforce a support order or to determine parentage of a child, a tribunal of this State may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if: (1) the individual is personally served with a summons or notice within this State; (2) the individual submits to the jurisdiction of this State by consent in a record, by entering a general appearance, or by filing a responsive document having the effect of waiving any contest to personal jurisdiction;",
+  "summary_method": "sumy",
+  "summary_char_count": 536,
+  "original_char_count": 1815,
+  "compression_ratio": 0.3
+}

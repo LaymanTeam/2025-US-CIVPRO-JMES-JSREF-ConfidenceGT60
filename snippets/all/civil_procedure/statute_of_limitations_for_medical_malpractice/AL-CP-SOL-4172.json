@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4172",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "OK ST T. 1\n \nMinority or\nincompeten\nplaintiff at \nof action ac\nextend limi\nperiod.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:33.027756",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:40.055137",
+  "summary": "Minority or incompeten plaintiff at of action ac extend limi period.",
+  "summary_method": "sumy",
+  "summary_char_count": 68,
+  "original_char_count": 82,
+  "compression_ratio": 0.83
+}

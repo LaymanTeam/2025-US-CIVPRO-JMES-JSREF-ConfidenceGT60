@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-4775",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The\nhealth care provider is\nrequired by another law\nto release the records\nto the party seeking the\nrecords.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:34.043312",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:51.908509",
+  "summary": "The health care provider is required by another law to release the records to the party seeking the records.",
+  "summary_method": "sumy",
+  "summary_char_count": 108,
+  "original_char_count": 108,
+  "compression_ratio": 1.0
+}

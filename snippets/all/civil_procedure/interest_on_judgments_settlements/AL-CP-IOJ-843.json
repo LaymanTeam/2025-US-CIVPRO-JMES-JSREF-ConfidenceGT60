@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-843",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(2) On and\nafter the effective date\nof this act, the rate of\ninterest on judgments\nrendered by courts\nof this state pursuant\nto the code of civil\nprocedure for limited\nactions shall be 12%\nper annum.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:29.763016",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.745772",
+  "summary": "(2) On and after the effective date of this act, the rate of interest on judgments rendered by courts of this state pursuant to the code of civil procedure for limited actions shall be 12% per annum.",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 199,
+  "compression_ratio": 1.0
+}

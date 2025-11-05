@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5247",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NEVADA\n \nNV ST 50.165 Du\nappear and testify\n \nNV ST 50.175 Wi\nprotected from arr\nwhen attending, go\nto and returning fr\ncourt or other plac\nattendance\n \nNV ST 50.195\nPenalties for\ndisobedience\n \nNV ST 50.205 Wa\nfor arrest of witnes\nfailing to attend;\nappointment of\nattorney; appearan\nbefore court or off\nexceptions for wit\nwho is victim of\ndomestic violence\nsexual assault\n \nNV ST 50.225 Fee\nand expenses of\nwitnesses\n \nNV ST RCP RUL\nSubpoena\n \n\nsubpoenaed if the court\nfinds that they have\nevidence material and\nnecessary to the case\nand that they are within\nthe judicial district in\nwhich the court is held\nor within one hundred\nmiles of the place of\ntrial.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 115
+  },
+  "extracted_date": "2025-11-05T02:38:34.118741",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.555166",
+  "summary": "NV ST 50.205 Wa for arrest of witnes failing to attend; appointment of attorney; appearan before court or off exceptions for wit who is victim of domestic violence sexual assault",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 660,
+  "compression_ratio": 0.27
+}

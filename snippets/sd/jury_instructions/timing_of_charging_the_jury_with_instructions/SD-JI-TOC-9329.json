@@ -1,0 +1,42 @@
+{
+  "snippet_id": "SD-JI-TOC-9329",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "SD",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "Codified Laws \u00a7 15-14-1)\nThe court may instruct the jury at any time after trial begins and before the jury is discharged (S.D.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:39.189795",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 14,
+      "offset_end": 15,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:03.524450",
+  "summary": "Codified Laws \u00a7 15-14-1) The court may instruct the jury at any time after trial begins and before the jury is discharged (S.D.",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 127,
+  "compression_ratio": 1.0
+}

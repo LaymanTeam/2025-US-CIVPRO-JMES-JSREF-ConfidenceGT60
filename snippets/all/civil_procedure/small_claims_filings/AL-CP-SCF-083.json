@@ -1,0 +1,95 @@
+{
+  "snippet_id": "AL-CP-SCF-083",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "NH ST \u00a7 503:3-a E\nof Claims; Genera\n \nNH ST \u00a7 503:3-b \nof Claims; Nonres\nDefendant\n \nNH ST \u00a7 503:4\nDisposition of Fee\n \nNH R DIST CT R\n3.3 Court fees\n \nNH R DIST CT R\n4.1 Filing small cl\ncomplaint\n \nNH R DIST CT R\n4.3 Responding to\nsmall claim compl\nor counterclaim\n \nNH R DIST CT R\n4.9 Appeal\n \nNEW JERSEY\n \nNJ ST 22A:2-37.1\nof clerk of Special\nPart of the Superio\nCourt, Law Divisi\n \nNJ R LAW DIV C\nPT R. 6:11 [Small\nClaims Section;\nPractice]\n \nNEW MEXICO\n \nNM ST \u00a7 35-3-3\nJurisdiction; civil\nactions\n \nNM ST \u00a7 35-6-1\nMagistrate costs;\nschedule; definitio\n\"convicted\"\n \nNM ST \u00a7 35-13-1\nAppeals; right of\nappeal\n\nparty claims): $135\nntry \nllyNH R DIST CT Rule\n3.3\nEntry \nident\ns\nule\nule\naim\nule\naint\nule\n$15 for filing of small\nclaim against one\n Feesdefendant, with $2\n Civilfor each additional\nrdefendant\non \nNJ ST 22A:2-37.1\nIV \nDocket fee of $72\n \nNM ST \u00a7 35-6-1\n \nn of\n\n4.1\n \nThe general rules of\npractice and procedure\nin the Special Civil\nPart, including the\nprovisions of R. 1:40-6,\nshall apply to the Small\nClaims Section\n \nNJ R LAW DIV CIV\nPT R. 6:11\n \nNone\n \n\njudgm\nlater.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 201
+  },
+  "extracted_date": "2025-11-05T02:38:29.045970",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 44,
+      "offset_end": 45,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 91,
+      "offset_end": 92,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 466,
+      "offset_end": 467,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 511,
+      "offset_end": 512,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 578,
+      "offset_end": 579,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n3",
+      "type": "court_rule",
+      "offset_start": 656,
+      "offset_end": 662,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 859,
+      "offset_end": 860,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:11.873175",
+  "summary": "The general rules of practice and procedure in the Special Civil Part, including the provisions of R. 1:40-6, shall apply to the Small Claims Section",
+  "summary_method": "sumy",
+  "summary_char_count": 149,
+  "original_char_count": 1084,
+  "compression_ratio": 0.14
+}

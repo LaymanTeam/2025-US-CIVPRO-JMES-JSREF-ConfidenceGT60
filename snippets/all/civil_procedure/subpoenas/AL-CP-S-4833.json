@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-S-4833",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A subpoena\n3may also command\nrorsthe person to whom it\nis directed to produce\nthe books, papers,\n5documents, or tangible\nathings designated\ntherein; but the court,\nupon motion made\npromptly and in any\nevent at or before\nthe time specified\nnsin the subpoena for\ncompliance therewith,\n45may: (1) Quash or\nmodify the subpoena\nif it is unreasonable\nand oppressive; or\na(2) condition denial\nof the motion upon\nthe advancement by\nthe person in whose\nbehalf the subpoena is\nissued of the reasonable\n\nWhere a subpoena\nis issued to a state\nagency of an executive\ndepartment seeking\nan appearance in any\ncourt of record, and\nthe evidence sought is\nproof of the absence\nof a public record or\nentry, or the foundation\nfor or the authenticity\nof the documents\nwhich are otherwise\nadmissible pursuant\nto the Colorado rules\nof evidence, such\nsubpoena may be\ncomplied with by the\nsubmission of the\ndocuments under the\nofficial certificate of\nthe head officer, or\nacting head officer,\nor official custodian\nacting under the\nauthority of the head\nofficer of any executive\ndepartment of the\ngovernment of the\nstate of Colorado, as\nprovided for in this\nsection, without an\n\ndifference shall be paid\nto the public entity\nby the party at whose\nrequest the subpoena\nis issued.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 212
+  },
+  "extracted_date": "2025-11-05T02:38:34.055607",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.791654",
+  "summary": "Where a subpoena is issued to a state agency of an executive department seeking an appearance in any court of record, and the evidence sought is proof of the absence of a public record or entry, or the foundation for or the authenticity of the documents which are otherwise admissible pursuant to the Colorado rules of evidence, such subpoena may be complied with by the submission of the documents under the official certificate of the head officer, or acting head officer, or official custodian acting under the authority of the head officer of any executive department of the government of the state of Colorado, as provided for in this section, without an",
+  "summary_method": "sumy",
+  "summary_char_count": 659,
+  "original_char_count": 1253,
+  "compression_ratio": 0.53
+}

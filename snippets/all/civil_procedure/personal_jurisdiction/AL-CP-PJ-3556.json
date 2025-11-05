@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-PJ-3556",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 152,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "WASHINGTON\n \nWA ST 4.28.185\nPersonal service o\nstate--Acts submit\nperson to jurisdict\ncourts--Saving\n \nWA ST 9A.04.030\nState criminal\njurisdiction\n \nWA ST 11.114.020\nScope and jurisdic\n \nWA ST 19.220.02\nJurisdiction\n \nWA ST 25.15.316\ngoverning\n \nWA ST 26.21A.10\nBases for jurisdict\nover nonresident\n \nWA ST 26.21A.10\nDuration of person\njurisdiction\n \nWA ST 26.21A.26\nLimited immunity\npetitioner\n \nWA ST 26.26A.24\nProcedure for chal\nof an acknowledgm\nor denial of parent\nby signatory\n \nWA ST 26.26A.41\nProceeding to\nadjudicate parenta\nPersonal jurisdicti\n \nWA ST 26.27.091\nAppearance and li\nimmunity\n \nWA ST 26.27.201\nInitial child custod\njurisdiction\n \n\n \n(1) Any person,\nwhether or not a citizen\nor resident of this\nut-of-state, who in person or\ntingthrough an agent does\nion ofany of the acts in this\nsection enumerated,\nthereby submits said\nperson, and, if an\nindividual, his personal\nrepresentative, to the\njurisdiction of the\ncourts of this state as\ntionto any cause of action\narising from the doing\n0of any of said acts:\n(a) The transaction of\nany business within\n Lawthis state; (b) The\ncommission of a\ntortious act within\n0this state; (c) The\nionownership, use, or\npossession of any\nproperty whether real\n6or personal situated\nalin this state; (d)\nContracting to insure\nany person, property\n5or risk located within\n ofthis state at the time\nof contracting; (e)\nThe act of sexual\n5intercourse within this\nlengestate with respect to\nentwhich a child may\nagehave been conceived;\n(f) Living in a marital\nrelationship within this\n5state notwithstanding\nsubsequent departure\nge--from this state, as\nonto all proceedings\nauthorized by chapter\n26.09 RCW, so long\nmitedas the petitioning\nparty has continued to\nreside in this state or\nhas continued to be a\nymember of the armed\nforces stationed in this\nstate.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 282
+  },
+  "extracted_date": "2025-11-05T02:38:31.492095",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:27.799640",
+  "summary": "(1) Any person, whether or not a citizen or resident of this ut-of-state, who in person or tingthrough an agent does ion ofany of the acts in this section enumerated, thereby submits said person, and, if an individual, his personal representative, to the jurisdiction of the courts of this state as tionto any cause of action arising from the doing 0of any of said acts: (a) The transaction of any business within Lawthis state; (b) The commission of a tortious act within 0this state; (c) The ionownership, use, or possession of any property whether real 6or personal situated alin this state; (d) Contracting to insure any person, property 5or risk located within ofthis state at the time of contracting; (e) The act of sexual 5intercourse within this lengestate with respect to entwhich a child may agehave been conceived; (f) Living in a marital relationship within this 5state notwithstanding subsequent departure ge--from this state, as onto all proceedings authorized by chapter 26.09 RCW, so long mitedas the petitioning party has continued to reside in this state or has continued to be a ymember of the armed forces stationed in this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 1150,
+  "original_char_count": 1808,
+  "compression_ratio": 0.64
+}

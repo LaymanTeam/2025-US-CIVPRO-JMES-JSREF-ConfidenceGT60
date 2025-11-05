@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-JOP-2149",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 78,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "SC R \n \nMisjoinder of partiesOne o\nis not ground forof a cl\ndismissal of an action.sued a\nParties may be droppedparties\nor added by order ofonly i\nthe court on motion ofis so n\nany party or of its ownjoinde\ninitiative at any stageis imp\nof the action and onThere\nsuch terms as are just.law or\nAny claim against ato the \nparty may be severedclaims\nand proceeded withof the\nseparately.parties\n of the\nSD ST \u00a7 15-6-21defens\n\nately protect\nerests of the\nand (5) in cases\nch the relief\nrily sought\ninjunctive or\natory with\nt to the class as\nle, the amount in\nversy exceeds\nndred dollars\nch member of the\nRCP Rule 23\nr more members\nass may sue or be\ns representative\n on behalf of all\nf: (1) The class\numerous that\nr of all members\nracticable; (2)\n are questions of\n fact common\nclass; (3) The\n or defenses\n representative\n are typical\n claims or\nes of the class;",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 159
+  },
+  "extracted_date": "2025-11-05T02:38:30.594796",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 405,
+      "offset_end": 406,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 603,
+      "offset_end": 610,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:59.645166",
+  "summary": "Misjoinder of partiesOne o is not ground forof a cl dismissal of an action.sued a Parties may be droppedparties or added by order ofonly i the court on motion ofis so n any party or of its ownjoinde initiative at any stageis imp of the action and onThere such terms as are just.law or Any claim against ato the party may be severedclaims and proceeded withof the separately.parties of the SD ST \u00a7 15-6-21defens",
+  "summary_method": "sumy",
+  "summary_char_count": 410,
+  "original_char_count": 857,
+  "compression_ratio": 0.48
+}

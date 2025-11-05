@@ -1,0 +1,13 @@
+{
+  "state": "NE",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ne/adr/intervention/NE-A-I-7117.json"
+    }
+  ]
+}

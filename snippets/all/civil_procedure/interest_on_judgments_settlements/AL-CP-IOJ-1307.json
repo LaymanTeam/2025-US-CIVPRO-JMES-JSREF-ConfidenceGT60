@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-IOJ-1307",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "subsection B of this\nsection shall accrue\nfrom the earlier of the\ndate the judgment is\nrendered as expressly\nstated in the judgment,\nor the date the\njudgment is filed with\nthe court clerk, and\nshall initially accrue at\nthe rate in effect for the\ncalendar year during\nwhich the judgment\nis rendered until the\nend of the calendar\nyear in which the\njudgment was rendered,\nor until the judgment\nis paid, whichever\nfirst occurs.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:29.818439",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.830146",
+  "summary": "subsection B of this section shall accrue from the earlier of the date the judgment is rendered as expressly stated in the judgment, or the date the judgment is filed with the court clerk, and shall initially accrue at the rate in effect for the calendar year during which the judgment is rendered until the end of the calendar year in which the judgment was rendered, or until the judgment is paid, whichever first occurs.",
+  "summary_method": "sumy",
+  "summary_char_count": 423,
+  "original_char_count": 423,
+  "compression_ratio": 1.0
+}

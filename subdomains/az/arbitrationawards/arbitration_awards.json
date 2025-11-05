@@ -1,0 +1,16 @@
+{
+  "state": "AZ",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/az/arbitrationawards/arbitration_awards/AZ-A-AA-7317.json"
+    },
+    {
+      "$ref": "../../snippets/az/arbitrationawards/arbitration_awards/AZ-A-AA-7318.json"
+    }
+  ]
+}

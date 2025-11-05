@@ -1,0 +1,35 @@
+{
+  "snippet_id": "MN-J-COV-8665",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MN",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The examination may be conducted by the parties, or their attorneys, or by the court, which may be supplemented by the parties (Minn. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:38.175212",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:39.372127",
+  "summary": "The examination may be conducted by the parties, or their attorneys, or by the court, which may be supplemented by the parties (Minn. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 141,
+  "original_char_count": 141,
+  "compression_ratio": 1.0
+}

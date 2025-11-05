@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5449",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 80,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If\nthe person causing\nthe issuance of a\nsubpoena requiring\nthe expert opinion of\na police officer makes\narrangements with\nthe officer and with\nthe tribunal prior to\nthe issuance of the\nsubpoena to take the\ntestimony of the officer\nby telephone, and\ntestimony by telephone\nis otherwise allowed\nby the Oregon Rules\nof Civil Procedure,\nthe amount of $80\nshall be tendered\nwith the subpoena\nfor each day that the\nofficer is required\nto testify pursuant\nto the subpoena.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:34.148618",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.379678",
+  "summary": "If the person causing the issuance of a subpoena requiring the expert opinion of a police officer makes arrangements with the officer and with the tribunal prior to the issuance of the subpoena to take the testimony of the officer by telephone, and testimony by telephone is otherwise allowed by the Oregon Rules of Civil Procedure, the amount of $80 shall be tendered with the subpoena for each day that the officer is required to testify pursuant to the subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 465,
+  "original_char_count": 465,
+  "compression_ratio": 1.0
+}

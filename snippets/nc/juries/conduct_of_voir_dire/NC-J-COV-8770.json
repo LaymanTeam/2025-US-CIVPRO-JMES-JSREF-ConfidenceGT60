@@ -1,0 +1,36 @@
+{
+  "snippet_id": "NC-J-COV-8770",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NC",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The court, and any party, or his counsel shall be allowed, in selecting the jury, to make direct oral inquiry of any prospective juror (N.C. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:38.183894",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:19.087603",
+  "summary": "The court, and any party, or his counsel shall be allowed, in selecting the jury, to make direct oral inquiry of any prospective juror (N.C. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 151,
+  "original_char_count": 151,
+  "compression_ratio": 1.0
+}

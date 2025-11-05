@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-JOC-1534",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "\u00a7 1923.081\nes that a trial in\nion for forcible\nand detainer for\nntial premises, or\ntorage space at\nservice storage\ny, may also\ne a trial on claims\n plaintiff for past\nnt and other\nes under a rental\nent\n \u00a7 323.27\ns in small claims\n T. 12 \u00a7 1751",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:30.458434",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 203,
+      "offset_end": 204,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 237,
+      "offset_end": 238,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:47.347757",
+  "summary": "\u00a7 1923.081 es that a trial in ion for forcible and detainer for ntial premises, or torage space at service storage y, may also e a trial on claims plaintiff for past nt and other es under a rental ent \u00a7 323.27 s in small claims",
+  "summary_method": "sumy",
+  "summary_char_count": 227,
+  "original_char_count": 243,
+  "compression_ratio": 0.93
+}

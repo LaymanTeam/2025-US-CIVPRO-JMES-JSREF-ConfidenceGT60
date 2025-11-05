@@ -1,0 +1,35 @@
+{
+  "snippet_id": "MS-J-TTD-8681",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "Parties to an action may waive their rights to a jury trial by filing with the court a specific, written stipulation that the right has been waived and requesting that the action be tried by the court (M.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:38.176733",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:09.190937",
+  "summary": "Parties to an action may waive their rights to a jury trial by filing with the court a specific, written stipulation that the right has been waived and requesting that the action be tried by the court (M.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 210,
+  "original_char_count": 210,
+  "compression_ratio": 1.0
+}

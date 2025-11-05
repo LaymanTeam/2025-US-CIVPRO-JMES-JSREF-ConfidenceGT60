@@ -1,0 +1,33 @@
+{
+  "snippet_id": "FL-JI-WII-9083",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "The court shall provide each juror with a written set of the instructions for his or her use in deliberations (Fla. R. Civ.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:39.165711",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:55.533656",
+  "summary": "The court shall provide each juror with a written set of the instructions for his or her use in deliberations (Fla. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 123,
+  "original_char_count": 123,
+  "compression_ratio": 1.0
+}

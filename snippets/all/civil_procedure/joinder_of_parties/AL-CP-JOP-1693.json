@@ -1,0 +1,69 @@
+{
+  "snippet_id": "AL-CP-JOP-1693",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "GA ST \u00a7 9-11-19\nJoinder of persons\nneeded for just\nadjudication\n \nGA ST \u00a7 9-11-20\nPermissive joinder\nparties\n \nGA ST \u00a7 9-11-21\nMisjoinder and\nnonjoinder of part\n \nGA ST \u00a7 9-11-23 \nActions\n \nGA ST \u00a7 45-8-24\nJoinder of parties \naccounting procee\njurisdiction as to\nsubject-matter\n \n\nof the action in his\nabsence may: (A) As a\npractical matter impair\nor impede his ability\nto protect that interest;\nor (B) Leave any of\n ofthe persons who are\nalready parties subject\nto a substantial risk\nof incurring double,\nmultiple, or otherwise\niesinconsistent obligations\nby reason of his\nClassclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:30.522989",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 72,
+      "offset_end": 73,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 117,
+      "offset_end": 118,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 169,
+      "offset_end": 170,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 196,
+      "offset_end": 197,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:49.992255",
+  "summary": "of the action in his absence may: (A) As a practical matter impair or impede his ability to protect that interest; or (B) Leave any of ofthe persons who are already parties subject to a substantial risk of incurring double, multiple, or otherwise iesinconsistent obligations by reason of his Classclaimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 314,
+  "original_char_count": 596,
+  "compression_ratio": 0.53
+}

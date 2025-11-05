@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-CP-SOL-4117",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "NV ST 11.300\nfrom State sus\nrunning of sta\n \nNV ST 11.330\nby enemy alie\nsuspends limi\n \nNV ST 11.350\nstayed by inju\n \nNV ST 11.370\nCoexisting dis\nmust be remo\n \nNV ST 41A.0\nDismissal of a\nfiled without a\nof medical ex\n \nNV ST 41A.0\nLimitation of \ntolling of limi\n \nNEW HAMP\n \nNH ST \u00a7 507-\nStatute of Lim\n \nNH ST \u00a7 507-\nNotice of Inte\n \nNH ST \u00a7 507-\nElimination o\nDamnum\n \nNH ST \u00a7 508:\nPersonal Acti\n \n\n Absencepracticed in a\npendsto type of pra\ntuteengaged in a\nalleged malp\n Action \nn; warNV ST 41A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 97
+  },
+  "extracted_date": "2025-11-05T02:38:33.017743",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 282,
+      "offset_end": 283,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 312,
+      "offset_end": 313,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 342,
+      "offset_end": 343,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 378,
+      "offset_end": 379,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:38.818083",
+  "summary": "Absencepracticed in a pendsto type of pra tuteengaged in a alleged malp Action n; warNV ST 41A.",
+  "summary_method": "sumy",
+  "summary_char_count": 95,
+  "original_char_count": 500,
+  "compression_ratio": 0.19
+}

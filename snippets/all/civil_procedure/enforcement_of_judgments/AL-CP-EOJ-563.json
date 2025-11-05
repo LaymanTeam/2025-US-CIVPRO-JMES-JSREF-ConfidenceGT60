@@ -1,0 +1,75 @@
+{
+  "snippet_id": "AL-CP-EOJ-563",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "An execution shall\nspecify the date that\nthe judgment or order\nwas entered, the court\nin which it was entered,\nthe amount of the\njudgment or order and\nthe amount due thereon\nentand it shall specify the\nnames of the parties\n\nreal estate is situate;\nupon approval and\nfiling of a supersedeas\nbond upon appeal of\nthe cause as provided\nby law, the lien shall be\nvoid\n \nNM ST \u00a7 39-1-6\n \nThe execution shall\nbe against the goods,\nchattels and lands of\nthe defendant against\nwhom the judgment,\norder or decree shall be\nrendered\n \nNM ST \u00a7 39-4-2\n \nImmediately after filing\nthe judgment-roll the\nclerk shall docket a\nmoney judgment, and\nat the request of any\nparty specifying the\nparticular adverse party\nor parties against whom\ndocketing shall be\nmade, the clerk shall\n\n20 yearsAction\n expira\nNY CPLR \u00a7 211is a re\n  \nNY C\n \n\n begun before\ntion of 10 years\nnewal judgment\nPLR \u00a7 5014",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "party",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 155
+  },
+  "extracted_date": "2025-11-05T02:38:29.537416",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 371,
+      "offset_end": 372,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 529,
+      "offset_end": 530,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 793,
+      "offset_end": 794,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 867,
+      "offset_end": 868,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:21.979019",
+  "summary": "real estate is situate; upon approval and filing of a supersedeas bond upon appeal of the cause as provided by law, the lien shall be void",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 873,
+  "compression_ratio": 0.16
+}

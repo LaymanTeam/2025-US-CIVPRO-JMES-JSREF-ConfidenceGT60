@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3098",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 96,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Service of process\n \nNJ ST 46:38A-4\nJurisdiction over\ncustodian\n \n\nknowledge of the facts\nthat, after diligent\ninquiry and effort,\nlong-arm service\ncannot be effectuated,\nthe time or times during\nwhich such person or\nsurety is not residing\nwithin this State or\nsuch corporation or\ncorporate surety is not\nso represented within\nthis State shall not be\ncomputed as part of\nthe periods of time\nwithin which such\nan action is required\nto be commenced\nby the section.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:31.397344",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:19.362781",
+  "summary": "knowledge of the facts that, after diligent inquiry and effort, long-arm service cannot be effectuated, the time or times during which such person or surety is not residing within this State or such corporation or corporate surety is not so represented within this State shall not be computed as part of the periods of time within which such an action is required to be commenced by the section.",
+  "summary_method": "sumy",
+  "summary_char_count": 395,
+  "original_char_count": 462,
+  "compression_ratio": 0.85
+}

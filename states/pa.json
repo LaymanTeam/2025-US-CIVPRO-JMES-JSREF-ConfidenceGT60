@@ -1,0 +1,37 @@
+{
+  "state": "PA",
+  "state_code": "PA",
+  "domain_count": 9,
+  "subdomain_count": 20,
+  "total_snippets": 24,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/pa/adr.json"
+    },
+    {
+      "$ref": "../domains/pa/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/pa/class_action.json"
+    },
+    {
+      "$ref": "../domains/pa/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/pa/juries.json"
+    },
+    {
+      "$ref": "../domains/pa/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/pa/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/pa/notice.json"
+    },
+    {
+      "$ref": "../domains/pa/venue.json"
+    }
+  ]
+}

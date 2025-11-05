@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-T-PL-6851",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "\u00a7 802\n \nNo person or entity\ndonating food to a\nnonprofit organization\nshall be liable for\ncivil damages for any\ninjury arising out of\nthe condition of the\nfood; unless at the\ntime of the donation\nthe food donated was\nknowingly misbranded\nor adulterated, or\nwas manufactured,\nprocessed, prepared,\nhandled or stored in\na grossly negligent\nmanner\n \n19 V.I.C.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:36.401263",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:30.599993",
+  "summary": "No person or entity donating food to a nonprofit organization shall be liable for civil damages for any injury arising out of the condition of the food; unless at the time of the donation the food donated was knowingly misbranded or adulterated, or was manufactured, processed, prepared, handled or stored in a grossly negligent manner",
+  "summary_method": "sumy",
+  "summary_char_count": 335,
+  "original_char_count": 355,
+  "compression_ratio": 0.94
+}

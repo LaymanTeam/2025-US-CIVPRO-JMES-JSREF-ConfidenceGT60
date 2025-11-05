@@ -1,0 +1,16 @@
+{
+  "state": "MD",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/md/adr/party_submission_of_exceptions_objections/MD-A-PSO-7081.json"
+    },
+    {
+      "$ref": "../../snippets/md/adr/party_submission_of_exceptions_objections/MD-A-PSO-7083.json"
+    }
+  ]
+}

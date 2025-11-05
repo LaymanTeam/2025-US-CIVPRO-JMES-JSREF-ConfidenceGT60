@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4801",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "cum;An attorney at law\nfwho is the attorney\nof record in an action\nor proceeding, may\n\ntrial or hearing.",
+  "confidence_scores": {
+    "actionable": 0.85,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:34.048436",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.248150",
+  "summary": "cum;An attorney at law fwho is the attorney of record in an action or proceeding, may",
+  "summary_method": "sumy",
+  "summary_char_count": 85,
+  "original_char_count": 104,
+  "compression_ratio": 0.82
+}

@@ -1,0 +1,15 @@
+{
+  "state": "NY",
+  "domain": "Notice",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ny/notice/public_notice_requirements_before_an_agency\u2019s_intended:_comment_period_closing.json"
+    },
+    {
+      "$ref": "../../subdomains/ny/notice/special_considerations_for_rules_affecting_small_business_special_considerations_for_rules_affecting_small_business.json"
+    }
+  ]
+}

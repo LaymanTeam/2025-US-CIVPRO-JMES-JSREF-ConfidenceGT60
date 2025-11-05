@@ -1,0 +1,189 @@
+{
+  "snippet_id": "AL-CP-DAI-262",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "AK R RCP Rule 3\nAudio and Audio-\nVisual Depositions\n \nAK R RCP Rule 3\nDepositions Upon\nWritten Questions\n \nAK R RCP Rule 3\nUse of Deposition\nCourt Proceedings\n \nAK R RCP Rule 3\nInterrogatories to\nParties\n \nARIZONA\n \nAZ ST RCP Rule \nDepositions by Or\nExamination\n \nAZ ST RCP Rule \nDepositions by Wr\nQuestions\n \nAZ ST RCP Rule \nUsing Depositions\nCourt Proceedings\n \nAZ ST RCP Rule\n33 Interrogatories \nParties\n \nARKANSAS\n \nAR R RCP Rule 3\nDepositions Upon\nExamination\n \nAR R RCP Rule 3\nDepositions Upon\nWritten Questions\n \nAR R RCP Rule 3\nUse Of Deposition\nCourt Proceedings\n \nAR R RCP Rule 3\nInterrogatories To\nParties\n\n0.1by Rule 26(f)\n \nAK R RCP Rule 30\n \n1\n2\ns in\n3\nLeave of court must\nbe obtained only if\n30the plaintiff seeks to\naltake a deposition prior\nto the expiration of\n30 days after service\n31of the summons and\nittencomplaint\n \nAZ ST RCP Rule 30\n32 \n in\nto\nLeave of court must\nbe obtained only if\n0the plaintiff seeks to\n Oraltake a deposition prior\nto the expiration of\n30 days after service\n1of the summons and\ncomplaint\n \nAR R RCP Rule 30\n2 \ns In\n3\n\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nAK R RCP Rule 31\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nAZ ST RCP Rule 31\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \n\nAK R RCP Rule 32\n \nIf testimony is inNo mo\nnonstenographic form,withou\na transcript of theleave \nportions offered must \nbe providedAZ ST\n  \nAZ ST RCP Rule 32\n \nIf testimony is inNo lim\nnonstenographic form,prescr\na transcript of the \nportions offered mustAR R\nbe provided \n \nAR R RCP Rule 32\n \n\nre than 40\nt stipulation or\nof court\n RCP Rule 33.1\nit on number is\nibed\n RCP Rule 33",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 424
+  },
+  "extracted_date": "2025-11-05T02:38:29.296475",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 15,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 63,
+      "offset_end": 69,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 116,
+      "offset_end": 122,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 170,
+      "offset_end": 176,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n33",
+      "type": "court_rule",
+      "offset_start": 374,
+      "offset_end": 381,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 429,
+      "offset_end": 435,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 476,
+      "offset_end": 482,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 529,
+      "offset_end": 535,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 583,
+      "offset_end": 589,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26(f)",
+      "type": "court_rule",
+      "offset_start": 624,
+      "offset_end": 634,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 646,
+      "offset_end": 653,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 849,
+      "offset_end": 856,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 1045,
+      "offset_end": 1052,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1295,
+      "offset_end": 1302,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1676,
+      "offset_end": 1683,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 2055,
+      "offset_end": 2062,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 2196,
+      "offset_end": 2203,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 2330,
+      "offset_end": 2337,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 2383,
+      "offset_end": 2390,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 2419,
+      "offset_end": 2426,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 20,
+  "last_updated": "2025-11-05T02:39:10.924129",
+  "summary": "AZ ST RCP Rule 30 32 in to Leave of court must be obtained only if 0the plaintiff seeks to Oraltake a deposition prior to the expiration of 30 days after service 1of the summons and complaint",
+  "summary_method": "sumy",
+  "summary_char_count": 191,
+  "original_char_count": 2426,
+  "compression_ratio": 0.08
+}

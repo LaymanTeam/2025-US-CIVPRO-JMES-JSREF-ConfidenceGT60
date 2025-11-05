@@ -1,0 +1,36 @@
+{
+  "snippet_id": "KS-A-IOM-7442",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "(1) An arbitration organization acting in that capacity is immune from civil liability to the same extent as a judge of a court of this state acting in a judicial capacity; (2) the immunity afforded by this section supplements any immunity under other law; (3) the failure of an arbitrator to make a disclosure and amendments thereto, does not cause any loss of immunity; (4) in a judicial, administrative or similar proceeding, an arbitrator or its representative is not competent to testify, and may not be required to produce records as to any statement, conduct, decision or ruling occurring during the arbitration proceeding, to the same extent as a judge of a court of this state acting in a judicial capacity\nK.S.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 122
+  },
+  "extracted_date": "2025-11-05T02:38:37.089975",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.656712",
+  "summary": "(1) An arbitration organization acting in that capacity is immune from civil liability to the same extent as a judge of a court of this state acting in a judicial capacity; (2) the immunity afforded by this section supplements any immunity under other law; (3) the failure of an arbitrator to make a disclosure and amendments thereto, does not cause any loss of immunity; (4) in a judicial, administrative or similar proceeding, an arbitrator or its representative is not competent to testify, and may not be required to produce records as to any statement, conduct, decision or ruling occurring during the arbitration proceeding, to the same extent as a judge of a court of this state acting in a judicial capacity",
+  "summary_method": "sumy",
+  "summary_char_count": 715,
+  "original_char_count": 722,
+  "compression_ratio": 0.99
+}

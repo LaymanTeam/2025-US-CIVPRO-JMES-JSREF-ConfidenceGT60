@@ -1,0 +1,122 @@
+{
+  "snippet_id": "AL-CP-SCF-112",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "VIRGINIA\n \nVA ST \u00a7 16.1-77\nCivil jurisdiction o\ngeneral district cou\namending amount\nclaim\n \nVA ST \u00a7 16.1-81\nActions brought b\nmotion for judgme\n \nVA ST \u00a7 16.1-88\nProcedure when\nplaintiff sues on sw\nclaim\n \nVA ST \u00a7 16.1-88.0\nCounterclaims\n \nVA ST \u00a7 16.1-88.0\nCross-claims\n \nVA ST \u00a7 16.1-106\nAppeals from cour\nnot of record in civ\ncases\n \nVA ST \u00a7 16.1-122\nActions; how\ncommenced; notic\ncontinuances; plea\n \nVA ST \u00a7 16.1-122\nAppeals\n \n\nAt the time of filing\na small claims civil\nwarrant, the plaintiff\nfshall pay to the clerk a\nrts;required fee, which will\n ofbe taxed as costs in the\ncase\n \nVA ST \u00a7 16.1-122.3\ny \nnt\norn\n1\n2\nts\nil\n.3\ne;\ndings\n.7\n\nActions in the small\nclaims court shall be\ncommenced by the\nfiling of a small claims\ncivil warrant by a\nplaintiff\n \nVA ST \u00a7 16.1-122.3\n \nThe chief judge may\nlimit the number of\ncases any one person\nmay set for trial on any\none date\n \nVA ST \u00a7 16.1-122.3\n \n\ndefendant will be\nentitled to have a trial\nby jury governed by\nthe Vermont Rules of\nCivil Procedure and\nthe Vermont Rules of\nEvidence.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "may",
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 190
+  },
+  "extracted_date": "2025-11-05T02:38:29.062661",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 99,
+      "offset_end": 100,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 153,
+      "offset_end": 154,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 213,
+      "offset_end": 214,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 247,
+      "offset_end": 248,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 280,
+      "offset_end": 281,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 344,
+      "offset_end": 345,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 412,
+      "offset_end": 413,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 596,
+      "offset_end": 597,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 767,
+      "offset_end": 768,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 885,
+      "offset_end": 886,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:12.641349",
+  "summary": "At the time of filing a small claims civil warrant, the plaintiff fshall pay to the clerk a rts;required fee, which will ofbe taxed as costs in the case",
+  "summary_method": "sumy",
+  "summary_char_count": 152,
+  "original_char_count": 1035,
+  "compression_ratio": 0.15
+}

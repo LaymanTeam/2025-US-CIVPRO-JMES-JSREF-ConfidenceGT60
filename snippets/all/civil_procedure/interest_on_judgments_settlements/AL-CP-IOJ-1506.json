@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-1506",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 122,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(b) Notwithstanding\nsubsection (a) of this\nsection, an increase or\ndecrease in the amount\nof pre-judgment\ninterest otherwise\npayable may be made\nin a foreign-money\njudgment to the extent\nrequired by the law of\nthis territory governing\n\nNoneNotwi\n provis\n11, se\nand tit\n3408(\nor any\njudgm\nnot be\nthe Go\nVirgin\njudgm\nthe pa\nby the\n \n5 V.I.C\n \n\nthstanding the\nions of title\nction 951(a)(1)\nle 33, section\na), of this code,\n other law, pre-\nent interest shall\n charged against\nvernment of the\n Islands on any\nent or decree for\nyment of money\n Government.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 95
+  },
+  "extracted_date": "2025-11-05T02:38:29.845476",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:46.575564",
+  "summary": "(b) Notwithstanding subsection (a) of this section, an increase or decrease in the amount of pre-judgment interest otherwise payable may be made in a foreign-money judgment to the extent required by the law of this territory governing",
+  "summary_method": "sumy",
+  "summary_char_count": 234,
+  "original_char_count": 550,
+  "compression_ratio": 0.43
+}

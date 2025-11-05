@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-749",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Judgments\nobtained on or after\nJanuary 1, 1995,\nshall use the previous\nstatutory rate for time\nperiods before January\n1, 1995, for which\ninterest is due and shall\napply the rate set by\nthe Chief Financial\nOfficer for time periods\nafter January 1, 1995,\nfor which interest is\ndue.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:29.749857",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:26.684626",
+  "summary": "Judgments obtained on or after January 1, 1995, shall use the previous statutory rate for time periods before January 1, 1995, for which interest is due and shall apply the rate set by the Chief Financial Officer for time periods after January 1, 1995, for which interest is due.",
+  "summary_method": "sumy",
+  "summary_char_count": 279,
+  "original_char_count": 279,
+  "compression_ratio": 1.0
+}

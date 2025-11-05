@@ -1,0 +1,119 @@
+{
+  "snippet_id": "AL-R-PD-6592",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "OH ST \u00a7 1333\nDamages\n \nOH ST \u00a7 2305\nJurisdiction, c\nappellate; tria\n \nOH ST \u00a7 2315\nRecovery of\ncompensatory\nor exemplary \nin tort action; \ntrial; burden o\n \nOKLAHOMA\n \nOK ST T. 12 \nAmount of aw\n \nOK ST T. 12 \nPleading spec\nmatters\n \nOK ST T. 23 \nPunitive dama\nawards by jur\n \nOK ST T. 23 \nExclusive of e\ndamages\n \nOK ST T. 23 \nLimitation of \ndamages\n\nevidence\n.63 \nOH ST \u00a7 231\n \n.01\nivil and\nl transfer\n.21\n, punitive,\ndamages\nbifurcated\nf proof\nClear and co\nevidence, in \n\u00a7 1872cases\nard \nOK ST T. 23\n\u00a7 2009 \nial\n\u00a7 9.1\nges\ny\n\u00a7 95\nxemplary\n\u00a7 96\namount of\n\nmisappropri\ntrade secret\n5.21 \nOH ST \u00a7 13\n \nMalice or ag\negregious fr\ndefendant as\nor master kn\nauthorized, \nin, or ratifie\nor omission\nagent or serv\ndemonstrate\n \nOH ST \u00a7 23\n \nnvincingWillful and \ninsurancemisappropri\ntrade secret\n \n & 9.1OK ST T. 78\n \n\nation oftimes the a\ncompensato\nawarded to\n33.63from that d\nthe defenda\ngravated oremployer o\naud, or thatthe court sh\n principalenter judgm\nowinglypunitive or\nparticipateddamages in\nd actionsof the lesse\ns of antimes the a\nant that sothe compen\ndamages aw\nthe plaintif\n15.21defendant o\nof the empl\nindividual's\nwhen the to\ncommitted \nmaximum o\nhundred fif\ndollars; any\nfees awarde\nresult of a c\npunitive or\ndamages sh\nconsidered\nof determin\non punitive\n \nOH ST \u00a7 2\n \nmaliciousA.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 232
+  },
+  "extracted_date": "2025-11-05T02:38:36.101396",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 29,
+      "offset_end": 30,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 76,
+      "offset_end": 77,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 371,
+      "offset_end": 372,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 473,
+      "offset_end": 474,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 502,
+      "offset_end": 503,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 514,
+      "offset_end": 515,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 526,
+      "offset_end": 527,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 540,
+      "offset_end": 541,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 593,
+      "offset_end": 594,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 726,
+      "offset_end": 727,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1272,
+      "offset_end": 1273,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:41:28.445321",
+  "summary": "ation oftimes the a compensato awarded to 33.63from that d the defenda gravated oremployer o aud, or thatthe court sh principalenter judgm owinglypunitive or participateddamages in d actionsof the lesse s of antimes the a ant that sothe compen damages aw the plaintif 15.21defendant o of the empl individual's when the to committed maximum o hundred fif dollars; any fees awarde result of a c punitive or damages sh considered of determin on punitive",
+  "summary_method": "sumy",
+  "summary_char_count": 450,
+  "original_char_count": 1289,
+  "compression_ratio": 0.35
+}

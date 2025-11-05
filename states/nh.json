@@ -1,0 +1,31 @@
+{
+  "state": "NH",
+  "state_code": "NH",
+  "domain_count": 7,
+  "subdomain_count": 14,
+  "total_snippets": 14,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/nh/adr.json"
+    },
+    {
+      "$ref": "../domains/nh/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/nh/class_action.json"
+    },
+    {
+      "$ref": "../domains/nh/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/nh/juries.json"
+    },
+    {
+      "$ref": "../domains/nh/notice.json"
+    },
+    {
+      "$ref": "../domains/nh/venue.json"
+    }
+  ]
+}

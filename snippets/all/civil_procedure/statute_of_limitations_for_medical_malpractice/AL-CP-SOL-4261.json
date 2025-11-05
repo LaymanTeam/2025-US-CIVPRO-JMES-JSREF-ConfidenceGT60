@@ -1,0 +1,59 @@
+{
+  "snippet_id": "AL-CP-SOL-4261",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "against health\nproviders\n \nWI ST 655.44\nfor mediation\ncourt action\n \nWI ST 893.13\nof statutes of \n \nWI ST 893.16\nunder disabili\n \nWI ST 893.19\nLimitation wh\nout of state\n \nWI ST 893.20\nApplication to\nenemy\n \nWI ST 893.21\nof military ex\nfrom civil pro\n \nWI ST 893.23\naction stayed\n \nWI ST 893.55\nmalpractice; l\nof actions; lim\ndamages; item\ndamages\n \nWI ST 893.56\ncare providers\nactions\n \nWYOMING\n \nWY ST \u00a7 1-3\nerror or omiss\nrendering pro\nor health care\n \nWY ST \u00a7 1-3\nLegal disabili\n \nWY ST \u00a7 1-3\nAbsence from\n\n caredamages plai\nseeking in ac\n \n RequestWI ST 655.0\n prior to \nAction may n\nbrought until\n Tollingfor mediation\nlimitationfiled and the \nperiod has ex\n PersonClaimant wh\ntyrequest for m\nand brings ac\nafter expirati\nen personmediation pe\nsend notice o\nby first class\ndirector of st\n alienRequest for m\nmust be writt\ninclude claim\n Effectname and ad\nemptionname of patie\ncessand address o\ncare provider\n Whento have been\nin treating pa\ncondition or \n Medicalfor which pro\nimitationwas treating \nitation ofand brief des\nization ofof injury cau\nprovider\u2019s ne\nRequest for m\n Healthmust be deliv\n; minorsin person or s\nregistered ma\ndirector of st\n \nWI ST 655.4\n \nNone\n \n-107 Act,\nion in\nfessional\n services\n-114\nties\n-116\n state,\n\nntiff isno matter th\ntion.which action\nmust be bro\n09the later of t\nfrom date of\not beor one year \n requestinjury was d\n has beenor reasonabl\nmediationhave been d\npired.except that n\no filesmay be com\nediationmore than fi\ntionfrom date of\non ofomission.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 252
+  },
+  "extracted_date": "2025-11-05T02:38:33.043871",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 404,
+      "offset_end": 405,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 462,
+      "offset_end": 463,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 491,
+      "offset_end": 492,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:41.949200",
+  "summary": "RequestWI ST 655.0 prior to Action may n brought until Tollingfor mediation limitationfiled and the period has ex PersonClaimant wh tyrequest for m and brings ac after expirati en personmediation pe send notice o by first class director of st alienRequest for m must be writt include claim Effectname and ad emptionname of patie cessand address o care provider Whento have been in treating pa condition or Medicalfor which pro imitationwas treating itation ofand brief des ization ofof injury cau provider\u2019s ne Request for m Healthmust be deliv ; minorsin person or s registered ma director of st",
+  "summary_method": "sumy",
+  "summary_char_count": 596,
+  "original_char_count": 1492,
+  "compression_ratio": 0.4
+}

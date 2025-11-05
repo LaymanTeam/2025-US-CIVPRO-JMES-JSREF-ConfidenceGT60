@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5573",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 96,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The court\nmay, to protect a person\nsubject to or affected\nby the subpoena, quash\nor modify the subpoena\nor, if the party serving\nthe subpoena shows a\nsubstantial need for the\ntestimony or material\nthat cannot otherwise\nbe met without undue\nhardship, the court\nmay order appearance\nor production upon\nspecified conditions.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:34.167636",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.821209",
+  "summary": "The court may, to protect a person subject to or affected by the subpoena, quash or modify the subpoena or, if the party serving the subpoena shows a substantial need for the testimony or material that cannot otherwise be met without undue hardship, the court may order appearance or production upon specified conditions.",
+  "summary_method": "sumy",
+  "summary_char_count": 321,
+  "original_char_count": 321,
+  "compression_ratio": 1.0
+}

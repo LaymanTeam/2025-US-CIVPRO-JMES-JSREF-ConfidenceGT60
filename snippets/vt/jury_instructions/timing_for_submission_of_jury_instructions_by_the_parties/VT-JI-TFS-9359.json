@@ -1,0 +1,31 @@
+{
+  "snippet_id": "VT-JI-TFS-9359",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VT",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "At the close of evidence or at such earlier time during the trial as the court reasonably directs (V.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:39.193320",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:40.425708",
+  "summary": "At the close of evidence or at such earlier time during the trial as the court reasonably directs (V.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 107,
+  "original_char_count": 107,
+  "compression_ratio": 1.0
+}

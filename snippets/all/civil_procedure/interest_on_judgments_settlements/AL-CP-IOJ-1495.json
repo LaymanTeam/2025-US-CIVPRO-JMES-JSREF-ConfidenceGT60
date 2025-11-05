@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1495",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 121,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "As soon as\nthe judgment referred\nto in the preceding\nparagraph is final\nand unappealable,\nthe Secretary of the\nTreasury of Puerto\nRico shall pay to\nthe defendant in\nsuch condemnation\nproceedings the amount\nof the difference\nspecified in the\npreceding paragraph,\nwith interest thereon,\nas therein specified,\nand the Secretary of",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:29.844060",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:46.322632",
+  "summary": "As soon as the judgment referred to in the preceding paragraph is final and unappealable, the Secretary of the Treasury of Puerto Rico shall pay to the defendant in such condemnation proceedings the amount of the difference specified in the preceding paragraph, with interest thereon, as therein specified, and the Secretary of",
+  "summary_method": "sumy",
+  "summary_char_count": 327,
+  "original_char_count": 327,
+  "compression_ratio": 1.0
+}

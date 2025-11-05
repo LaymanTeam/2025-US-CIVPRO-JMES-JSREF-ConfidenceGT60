@@ -1,0 +1,75 @@
+{
+  "snippet_id": "AL-T-TR-6903",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Damages Recover\n \nNH ST \u00a7 507:7-e\nApportionment of\nDamages\n \nNH ST \u00a7 507:16\nPunitive Damages\nOutlawed\n \nNH ST \u00a7 508:4-d\nDamages Recover\nfor Non-Economic\nLoss\n \nNH ST \u00a7 541-B:14\nLimitation on Acti\nand Claims\n \nNEW JERSEY\n \nNJ ST 2A:15-5.2\nComparative\nnegligence; findin\nof fact; damages;\npercentage of\nnegligence of each\nparty; molded\njudgment\n \nNJ ST 2A:15-5.9 S\ntitle; Punitive dam\nact\n \nNJ ST 2A:15-5.10\nDefinitions\n \nNJ ST 2A:15-5.11\nPunitive damages \nrequested in comp\n \nNJ ST 2A:15-5.12\nStandard of proof;\ndetermination\n \nNJ ST 2A:15-5.13\nBifurcated trials;\nmultiple defendan\n \nNJ ST 2A:15-5.14\nDetermination of\naward; cap on amo\nexceptions\n\nableperson be paid in\nwhole or in part by\nperiodic payments\nas determined by the\ncourt, rather than by\nlump sum payment,\non such terms as the\ncourt deems just and\nequitable\n \nNH ST \u00a7 507-C:7\nable \non\nLimit on liability of\naccountants\n \nNJ ST 2A:53A-25\ngs \nhort\nages\nto be\nlaint\nts\nunt;\n\nPunitive damages may\nbe awarded only if\nplaintiff proves by\nclear and convincing\nevidence that the harm\nsuffered was the result\nof the defendant\u2019s acts\nor omissions, and such\nacts or omissions were\nactuated by actual\nmalice or accompanied\nby wanton and willful\ndisregard of persons\nwho foreseeable might\nbe harmed by those acts\nor omissions\n \nNJ ST 2A:15-5.12\n \n\n \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "might"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 211
+  },
+  "extracted_date": "2025-11-05T02:38:36.627951",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 24,
+      "offset_end": 25,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 67,
+      "offset_end": 68,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 110,
+      "offset_end": 111,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 166,
+      "offset_end": 167,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 828,
+      "offset_end": 829,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:31.620751",
+  "summary": "Punitive damages may be awarded only if plaintiff proves by clear and convincing evidence that the harm suffered was the result of the defendant\u2019s acts or omissions, and such acts or omissions were actuated by actual malice or accompanied by wanton and willful disregard of persons who foreseeable might be harmed by those acts or omissions",
+  "summary_method": "sumy",
+  "summary_char_count": 340,
+  "original_char_count": 1307,
+  "compression_ratio": 0.26
+}

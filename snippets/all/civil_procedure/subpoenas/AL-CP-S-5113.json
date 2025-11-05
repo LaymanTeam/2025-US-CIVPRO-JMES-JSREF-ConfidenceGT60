@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-S-5113",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When serviceto do s\nis by mail, the feesthe ref\nfor attendance andconsid\nmileage provided byof cou\nlaw are to be givenan off\nto the witness aftermanag\nthe witness appearsparty \nat the court, and theprodu\nacknowledgment cardor oth\nmust so indicate.eviden\n subpo\nMI R RCP MCR 2.506to atte\n may: (\nprocee\n\nrson fails\nply with a\nena served in\nance with this\nr with a notice\nsubrule (C)(2),\nlure may be\nered a contempt\nrt by the court\nch the action is\ng. If a person\ns to be sworn or\nify regarding a\n not privileged\neing ordered\no by the court,\nusal may be\nered a contempt\nrt.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 109
+  },
+  "extracted_date": "2025-11-05T02:38:34.098063",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:58.463841",
+  "summary": "rson fails ply with a ena served in ance with this r with a notice subrule (C)(2), lure may be ered a contempt rt by the court ch the action is g. If a person s to be sworn or ify regarding a not privileged eing ordered o by the court, usal may be ered a contempt rt.",
+  "summary_method": "sumy",
+  "summary_char_count": 267,
+  "original_char_count": 571,
+  "compression_ratio": 0.47
+}

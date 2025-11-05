@@ -1,0 +1,44 @@
+{
+  "snippet_id": "WI-V-GFC-10467",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WI",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "\u00a7 801.52)\nWhen the judge is a party or interested in any action or is related to or has been of counsel for either party, the court, upon application, shall change the place of trial (Wis. Stat.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:40.268317",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:16.602268",
+  "summary": "\u00a7 801.52) When the judge is a party or interested in any action or is related to or has been of counsel for either party, the court, upon application, shall change the place of trial (Wis. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 194,
+  "compression_ratio": 1.0
+}

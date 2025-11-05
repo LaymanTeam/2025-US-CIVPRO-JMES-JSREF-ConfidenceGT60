@@ -1,0 +1,77 @@
+{
+  "snippet_id": "AL-R-PD-6597",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "OREGON\n \nOR ST \u00a7 30.9\nPunitive dama\n \nOR ST \u00a7 31.7\nRequest for pu\ndamages; plea\ncontinuance; h\n \nOR ST \u00a7 31.7\nStandard for r\nof punitive da\ncourt review o\nreduction\n \nOR ST \u00a7 31.7\nAllocation of \ndamages; iden\nof judgment c\n\nClear and co\nevidence (sta\n25unconstitutio\ngeslaw)\n \n25OR ST \u00a7 31.\nnitive \nding;\nearing\n30\necovery\nmages;\nf award;\n35\npunitive\ntification\nreditors;\n\nnvincingMalice or re\ntute heldand outrage\nnal by caseindifference\nhighly unrea\nrisk of harm\n730has acted wi\nconscious in\nto the health\nand welfare\nothers (statu\nunconstituti\nlaw)\n \nOR ST \u00a7 31\n \n\nwith malice\nothers; or 2\nhas intentio\nwith malice\nits duty to d\nand act in g\nwith its ins\nthe court fi\nthe record a\nof the prese\nthe jury, tha\nevidence be\nreasonable \nthe defenda\nacted inten\nand with m\nengaged in\nlife-threate\nhumans, th\nseparate pr\nconducted \nhas made s\nand awarde\ndamages, m\npunitive da\nany amoun\ndeems appr\nwithout reg\nlimitations \nabove\n \nOK ST T. 2\n \ncklessUpon the m\nousdefendant t\n to areduce the \nsonableany judgme\n andthe paymen\nth adamages en\ndifferenceagainst the \n, safetyif the defen\n ofestablishes\nte helddefendant h\nonal by caseremedial m\nare reasona\nthe circums\n.730prevent reo\nof the cond\ngave rise to\nfor punitive\nin reducing\nof punitive\nunder the p\n\n towards\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 221
+  },
+  "extracted_date": "2025-11-05T02:38:36.103326",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 44,
+      "offset_end": 45,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 103,
+      "offset_end": 104,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 173,
+      "offset_end": 174,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 285,
+      "offset_end": 286,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 560,
+      "offset_end": 561,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:41:25.500087",
+  "summary": "nvincingMalice or re tute heldand outrage nal by caseindifference highly unrea risk of harm 730has acted wi conscious in to the health and welfare others (statu unconstituti law)",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 1263,
+  "compression_ratio": 0.14
+}

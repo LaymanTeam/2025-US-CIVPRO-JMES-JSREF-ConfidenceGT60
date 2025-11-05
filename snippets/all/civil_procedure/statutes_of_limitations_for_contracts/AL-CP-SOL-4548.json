@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-SOL-4548",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "WA STyears\n62A.3-118 \n Action\nreceiv\n \nNo differences to timeEvery\nperiods.upon a\n decree\nother \nshall b\nthe law\nor cou\nor suit\nbe bar\njudgm\nbe inc\n\n action upon a\nent or decree of\nurt of the United\n, or of any state\nitory within the\n States, or of any\nry or possession\n United States\ne the boundaries\nf, or of any\nrritorial court of\nited States: 10\n on an account\nable: 6 years\n action or suit\n judgment or\n rendered in any\nstate or country\ne barred, if by\ns of such state\nntry such action\n would there\nred, and the\nent or decree\napable of being",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 106
+  },
+  "extracted_date": "2025-11-05T02:38:33.637433",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:47.245555",
+  "summary": "No differences to timeEvery periods.upon a decree other shall b the law or cou or suit be bar judgm be inc",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 546,
+  "compression_ratio": 0.19
+}

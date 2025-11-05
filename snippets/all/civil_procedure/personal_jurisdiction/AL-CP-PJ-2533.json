@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-PJ-2533",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "DE ST TI 13 \u00a7 1920\n \n(a) Except as otherwise\nprovided in section\n16-4602.04, a court\n\nNonePerson\n Repre\nAs a c\n\nal\nsentatives.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:31.291503",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:07.106053",
+  "summary": "(a) Except as otherwise provided in section 16-4602.04, a court",
+  "summary_method": "sumy",
+  "summary_char_count": 63,
+  "original_char_count": 126,
+  "compression_ratio": 0.5
+}

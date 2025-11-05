@@ -1,0 +1,37 @@
+{
+  "snippet_id": "MN-V-GFC-10307",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MN",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The venue of an action may be changed by order of the court: (1) upon written consent of the parties; (2) when it is made to appear on motion that any party has been made a defendant for the purpose of preventing a change of venue; (3) when an impartial trial cannot be had; or (4) when the convenience of witnesses and the ends of justice would be promoted by the change (Minn. Stat.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:40.252443",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:18.870283",
+  "summary": "The venue of an action may be changed by order of the court: (1) upon written consent of the parties; (2) when it is made to appear on motion that any party has been made a defendant for the purpose of preventing a change of venue; (3) when an impartial trial cannot be had; or (4) when the convenience of witnesses and the ends of justice would be promoted by the change (Minn. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 384,
+  "original_char_count": 384,
+  "compression_ratio": 1.0
+}

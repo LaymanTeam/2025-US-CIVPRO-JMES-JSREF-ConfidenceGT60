@@ -1,0 +1,31 @@
+{
+  "snippet_id": "DE-LOA-EOD-9448",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DE",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Action upon real property may be brought any time within 10 years after such disability is removed\n 10 Del.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:39.598248",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.194458",
+  "summary": "Action upon real property may be brought any time within 10 years after such disability is removed 10 Del.",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 107,
+  "compression_ratio": 0.99
+}

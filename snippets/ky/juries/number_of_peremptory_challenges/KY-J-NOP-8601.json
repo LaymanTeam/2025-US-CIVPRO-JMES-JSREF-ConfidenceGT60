@@ -1,0 +1,39 @@
+{
+  "snippet_id": "KY-J-NOP-8601",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KY",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "text": "3 challenges;\nIf additional jurors are called, each side and antagonistic co-party gets an additional 1 challenge \n(Ky. CR Rule 47.03)",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:38.168503",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 123,
+      "offset_end": 130,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:56.357871",
+  "summary": "3 challenges; If additional jurors are called, each side and antagonistic co-party gets an additional 1 challenge (Ky. CR Rule 47.03)",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 134,
+  "compression_ratio": 0.99
+}

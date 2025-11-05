@@ -1,0 +1,33 @@
+{
+  "snippet_id": "NV-V-VTL-10342",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NV",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "Based on the parties\u2019 stipulation, the action may be transferred to another county in the same judicial district (Nev. Rev.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:40.255846",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:19.575438",
+  "summary": "Based on the parties\u2019 stipulation, the action may be transferred to another county in the same judicial district (Nev. Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 123,
+  "original_char_count": 123,
+  "compression_ratio": 1.0
+}

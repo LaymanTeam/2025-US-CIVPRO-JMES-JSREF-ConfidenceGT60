@@ -1,0 +1,119 @@
+{
+  "snippet_id": "AL-CP-DAI-317",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "4:7A Audio-Visua\nDepositions\n \nVA R S CT Rule 4\nInterrogatories To\nParties\n \nWASHINGTON\n \nWA R SUPER\nCT CIV CR 30\nDepositions Upon\nExamination\n \nWA R SUPER CT\nCR 31 Deposition\nUpon Written\nQuestions\n \nWA R SUPER CT\nCIV CR 32 Use of\nDepositions in Co\nProceedings\n \nWA R SUPER CT\nCR 33 Interrogato\nto Parties\n \nWEST VIRGINIA\n \nWV R RCP Rule 3\nDepositions Upon\nExamination\n \nWV R RCP Rule 3\nDepositions Upon\nWritten Questions\n \nWV R RCP Rule 3\nUse Of Deposition\nCourt Proceedings\n \nWV R RCP Rule 3\nInterrogatories to\nParties\n \nWISCONSIN\n \n\nl\n:8\nLeave of court must\nbe obtained if the\nplaintiff seeks to take\na deposition prior\n Oralto the expiration of\n30 days after service\nof the summons and\n CIVcomplaint\ns \nWA R SUPER CT CIV\nCR 30\n \nurt\n CIV\nries\nWith some exceptions,\na party may not seek\n0discovery before the\n Oralparties have conferred\nas required by Rule\n26(d)\n1 \nWV R RCP Rule 30\n \n2\ns in\n3\nAfter commencement\nof the action any party\nmay take the testimony\nof any person including\n\nWithin 15 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nWA R SUPER CT CIV\nCR 31\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nWV R RCP Rule 31\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\n\nForm of presentationNo lim\nof nonstenographicprescr\ntestimony in court \nproceedings is notWA R\nspecifiedCR 33\n  \nWA R SUPER CT CIV\nCR 32\n \nIf deposition is inNo mo\nnonstenographicwithou\nform, the party shall \nprovide the court withWV R\na transcript of the \nportions so offered\n \nWV R RCP Rule 32\n \nForm of presentationNo lim\nof nonstenographicprescr\ntestimony in court \nWI ST\n\nit on number is\nibed\n SUPER CT CIV\nre than 40\nt leave of court\n RCP Rule 33\nit on number is\nibed\n 804.08",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 408
+  },
+  "extracted_date": "2025-11-05T02:38:29.318728",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 41,
+      "offset_end": 47,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 334,
+      "offset_end": 340,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 381,
+      "offset_end": 387,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 434,
+      "offset_end": 440,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 488,
+      "offset_end": 494,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n26(d)",
+      "type": "court_rule",
+      "offset_start": 856,
+      "offset_end": 866,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 879,
+      "offset_end": 886,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1744,
+      "offset_end": 1751,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 2133,
+      "offset_end": 2140,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 2290,
+      "offset_end": 2297,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:39:16.395271",
+  "summary": "l :8 Leave of court must be obtained if the plaintiff seeks to take a deposition prior Oralto the expiration of 30 days after service of the summons and CIVcomplaint s",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 2326,
+  "compression_ratio": 0.07
+}

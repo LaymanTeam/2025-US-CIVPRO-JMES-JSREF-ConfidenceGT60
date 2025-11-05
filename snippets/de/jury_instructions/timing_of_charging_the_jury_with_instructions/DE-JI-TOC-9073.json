@@ -1,0 +1,35 @@
+{
+  "snippet_id": "DE-JI-TOC-9073",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DE",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The court may instruct the jury before or after the arguments are completed and such other times, including prior to the introduction of evidence, as the court may desire (Del.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:39.164368",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.170642",
+  "summary": "The court may instruct the jury before or after the arguments are completed and such other times, including prior to the introduction of evidence, as the court may desire (Del.",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 176,
+  "compression_ratio": 1.0
+}

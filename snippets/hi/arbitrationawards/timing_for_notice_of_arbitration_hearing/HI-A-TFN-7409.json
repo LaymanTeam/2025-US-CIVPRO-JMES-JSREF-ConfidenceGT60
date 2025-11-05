@@ -1,0 +1,39 @@
+{
+  "snippet_id": "HI-A-TFN-7409",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "HI",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "If an arbitrator orders a hearing, the arbitrator shall set a time and place and give not less than 5 days\u2019 notice of the hearing (HRS \u00a7 658A-15)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:37.086357",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 135,
+      "offset_end": 136,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:38.207334",
+  "summary": "If an arbitrator orders a hearing, the arbitrator shall set a time and place and give not less than 5 days\u2019 notice of the hearing (HRS \u00a7 658A-15)",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 145,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3471",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 140,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(b) A court acquiring\njurisdiction under this\nsection also acquires\njurisdiction over the\nrespondent in a suit\naffecting the parent-\nchild relationship.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:31.472482",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:27.722273",
+  "summary": "(b) A court acquiring jurisdiction under this section also acquires jurisdiction over the respondent in a suit affecting the parent- child relationship.",
+  "summary_method": "sumy",
+  "summary_char_count": 152,
+  "original_char_count": 152,
+  "compression_ratio": 1.0
+}

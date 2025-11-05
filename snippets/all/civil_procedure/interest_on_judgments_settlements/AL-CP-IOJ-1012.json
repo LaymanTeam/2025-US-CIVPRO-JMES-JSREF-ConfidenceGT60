@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1012",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "This subsection shall\napply to any action,\nother than a civil action\nbased on tort, filed\non or after July 1,\n1984 and any action\npending before the\ncourt of claims on July\n9, 1984.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:29.780564",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:25.704351",
+  "summary": "This subsection shall apply to any action, other than a civil action based on tort, filed on or after July 1, 1984 and any action pending before the court of claims on July 9, 1984.",
+  "summary_method": "sumy",
+  "summary_char_count": 181,
+  "original_char_count": 181,
+  "compression_ratio": 1.0
+}

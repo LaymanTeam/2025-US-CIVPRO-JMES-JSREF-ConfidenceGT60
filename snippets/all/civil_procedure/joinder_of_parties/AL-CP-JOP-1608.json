@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-1608",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "One or\nmembers of a\nay sue or be\ns representative\n on behalf of\ny if (1) the class\numerous that\nr of all members\nracticable, (2)\nre questions of\n fact common\nclass, (3) the\n or defenses\n representative\n are typical of\nims or defenses\n class, and (4) the\nentative parties\neir counsel will\nand adequately\nt the interests\n class.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:30.507738",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:48.420927",
+  "summary": "One or members of a ay sue or be s representative on behalf of y if (1) the class umerous that r of all members racticable, (2) re questions of fact common class, (3) the or defenses representative are typical of ims or defenses class, and (4) the entative parties eir counsel will and adequately t the interests class.",
+  "summary_method": "sumy",
+  "summary_char_count": 319,
+  "original_char_count": 326,
+  "compression_ratio": 0.98
+}

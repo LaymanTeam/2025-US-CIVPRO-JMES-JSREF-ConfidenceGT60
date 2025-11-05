@@ -1,0 +1,90 @@
+{
+  "snippet_id": "AL-CP-SOL-3981",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "HAWAII\n \nHI ST \u00a7 657-7\nMedical torts;\nlimitation of a\ntime\n \nHI ST \u00a7 657-1\nInfancy, insan\nimprisonment\n \nHI ST \u00a7 657-1\nmore disabilit\n \nHI ST \u00a7 657-1\nExtension by \nfrom State\n \nHI ST \u00a7 657-1\nExtension by \n \nHI ST \u00a7 657-2\nExtension by \nconcealment\n \nHI ST \u00a7 671-1\nby panel requ\nnotice; presen\n\ndemand mus\nthat claimant\njudgment in \n$10,000.00\u201d \nother money \nmay be stated\n \nGA ST \u00a7 9-1\n \nComplaint in\nfiled pursuan\nof limitation \nrecord reques\ncontain alleg\nplaintiff entit\non tolling pro\nand copies of\nfor records, m\nrelease autho\nand evidence\nand receipt o\nrequest.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 99
+  },
+  "extracted_date": "2025-11-05T02:38:32.990625",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 67,
+      "offset_end": 68,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 111,
+      "offset_end": 112,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 142,
+      "offset_end": 143,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 183,
+      "offset_end": 184,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 213,
+      "offset_end": 214,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 255,
+      "offset_end": 256,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 379,
+      "offset_end": 380,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:35.822605",
+  "summary": "Complaint in filed pursuan of limitation record reques contain alleg plaintiff entit on tolling pro and copies of for records, m release autho and evidence and receipt o request.",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 566,
+  "compression_ratio": 0.31
+}

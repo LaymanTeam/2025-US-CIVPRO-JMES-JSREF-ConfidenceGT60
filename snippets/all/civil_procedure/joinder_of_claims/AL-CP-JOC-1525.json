@@ -1,0 +1,96 @@
+{
+  "snippet_id": "AL-CP-JOC-1525",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "MAINE\n \nME R RCP Rule 1\nJoinder of Claims \nRemedies\n \nMARYLAND\n \nMD R RCP CIR C\nRule 2-303 Form o\npleadings\n \nMASSACHUSET\n \nMA ST RCP Rule\nJoinder of Claims \nRemedies\n \nMICHIGAN\n \nMI ST 600.1641\nVenue; joinder of\ncauses of action,\nseparation; tort act\n \nMI ST 600.5739\nJoinder of claims a\ncounterclaims for\n\nA party asserting a\nclaim may join as many\n8claims as the party has\nandagainst the opposing\nparty\n \nME R RCP Rule 18\n \nA party may state as\nmany separate claims\nTor defenses as the\nfparty has, regardless of\nconsistency\n \nMD R RCP CIR CT\nRule 2-303\n \nTSA party asserting a\nclaim may join as many\n 18claims as the party has\nandagainst the opposing\nparty\n \nMA ST RCP Rule 18\n \nRule outlines types of\nclaims that a party may\njoin with other claims,\nand types of claims that\na party must join with\nionsother claims\n \nMI R RCP MCR 2.203\nnd \n\nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nME R RCP Rule 18\n \nNone\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nMA ST RCP Rule 18\n \nNone\n \n\nNoneNone\n  \nNoneNone\n  \nNoneNone\n  \nIf causes of actionSumm\nare joined, venue isto reco\nproper in any countyof rea\nin which either cause \nof action, if sued uponMI ST\nseparately, could have \nbeen commencedCases\nand tried; however,of clai\nif one of the causespendin\nof action is based onand ar\n\nary proceedings\nver possession\nl property\n 600.5739\n in the court\nms with cases\ng in other courts\nising out of the",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "could"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 325
+  },
+  "extracted_date": "2025-11-05T02:38:30.453942",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 17,
+      "offset_end": 23,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 80,
+      "offset_end": 86,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 417,
+      "offset_end": 424,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 545,
+      "offset_end": 551,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 672,
+      "offset_end": 679,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1123,
+      "offset_end": 1130,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1420,
+      "offset_end": 1427,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:35.251437",
+  "summary": "If causes of actionSumm are joined, venue isto reco proper in any countyof rea in which either cause of action, if sued uponMI ST separately, could have been commencedCases and tried; however,of clai if one of the causespendin of action is based onand ar",
+  "summary_method": "sumy",
+  "summary_char_count": 254,
+  "original_char_count": 1846,
+  "compression_ratio": 0.14
+}

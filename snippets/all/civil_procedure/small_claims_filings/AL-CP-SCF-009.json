@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SCF-009",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "In a\n; in such a case, the reviewing \ng fees required for small claim\ndings, motions, and counterc\nisdiction, notice requirements,\nFiling RequirementsFiling\nfor Additionalfor Ap\nPleadings, MotionsTrans\nand Counterclaims\nThe defendant shallA judg\nfile a short and plainappea\nreply showing whatcourt \ndefendant admits,a notic\nwhat he denies andthe of\nwhy he denies it; thisof the\nreply shall be called ancourt \nanswer, shall be fileddays f\nwithin the deadlinethe jud\nset forth at Rule \"F,\"furnis\nand the form of answercash a\nappearing in thecosts i\nappendix to these rulessmall \nshall be sufficient; if aaffida\ndefendant has a claimhardsh\nagainst a plaintiff, he\n\ncedure within an\n parties.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 107
+  },
+  "extracted_date": "2025-11-05T02:38:29.010256",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:10.232526",
+  "summary": "In a ; in such a case, the reviewing g fees required for small claim dings, motions, and counterc isdiction, notice requirements, Filing RequirementsFiling for Additionalfor Ap Pleadings, MotionsTrans and Counterclaims The defendant shallA judg file a short and plainappea reply showing whatcourt defendant admits,a notic what he denies andthe of why he denies it; thisof the reply shall be called ancourt answer, shall be fileddays f within the deadlinethe jud set forth at Rule \"F,\"furnis and the form of answercash a appearing in thecosts i appendix to these rulessmall shall be sufficient; if aaffida defendant has a claimhardsh against a plaintiff, he",
+  "summary_method": "sumy",
+  "summary_char_count": 656,
+  "original_char_count": 688,
+  "compression_ratio": 0.95
+}

@@ -1,0 +1,103 @@
+{
+  "snippet_id": "AL-CP-JOP-1620",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Joinder of person \ncross-party\n \nCA CIV PRO \u00a7\n762.040 Orders; jo\nof additional partie\ntitle report\n \nCA CIV PRO \u00a7\n872.510 Joinder o\ndefendants\n \nCA CIV PRO \u00a7\n872.520 Names an\nnature of interest\nunknown; stateme\ncomplaint; orders\n \nCA CIV PRO \u00a7\n1250.210 Plaintiff\nperson seeking to \nproperty\n \nCA CIV PRO \u00a7\n1250.230 Person\nclaiming legal or\nequitable interest;\ndefendant\n \nCA CIV PRO \u00a7 12\nOrder to arbitrate\ncontroversy; petiti\ndetermination of c\n \nCA CIV PRO \u00a7 14\nAction by state;\ncourt; commencem\nof action; petition;\norder to show\ncause; publication\njurisdiction; proba\ndistribution; joind\nof parties and caus\nof action; direction\nfor administration \npublic administrat\n \nCA CORP \u00a7 1770\nClass action by\nmember\n \nCA FAM \u00a7 2021\nJoinder; interested\n\nasthat the disposition\nof the action in his\nabsence may (i) as a\npractical matter impair\ninderor impede his ability\ns;to protect that interest\nor (ii) leave any of the\npersons already parties\nsubject to a substantial\nfrisk of incurring\ndouble, multiple, or\notherwise inconsistent\nobligations by reason\ndof his claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 172
+  },
+  "extracted_date": "2025-11-05T02:38:30.509598",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 44,
+      "offset_end": 45,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 112,
+      "offset_end": 113,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 156,
+      "offset_end": 157,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 242,
+      "offset_end": 243,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 304,
+      "offset_end": 305,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 383,
+      "offset_end": 384,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 459,
+      "offset_end": 460,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 682,
+      "offset_end": 683,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 721,
+      "offset_end": 722,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:48.645556",
+  "summary": "asthat the disposition of the action in his absence may (i) as a practical matter impair inderor impede his ability s;to protect that interest or (ii) leave any of the persons already parties subject to a substantial frisk of incurring double, multiple, or otherwise inconsistent obligations by reason dof his claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 327,
+  "original_char_count": 1076,
+  "compression_ratio": 0.3
+}

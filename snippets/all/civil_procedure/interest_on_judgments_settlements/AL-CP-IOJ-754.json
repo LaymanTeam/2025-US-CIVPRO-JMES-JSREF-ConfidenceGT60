@@ -1,0 +1,113 @@
+{
+  "snippet_id": "AL-CP-IOJ-754",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Interest on judgme\n \nGA ST \u00a7 7-4-12.1\nInterest on arreara\non court orders,\ndecrees, or judgme\nrendered pursuant\nTitle 19; reduction\nor waiver of amou\nowed; installment \n \nGA ST \u00a7 9-12-10\nJudgment for princ\nand interest\n \nGA ST \u00a7 15-13-11\nof rule absolute\n \nGA ST \u00a7 32-3-19\nVerdict; moulding\ndecree; final judgm\ninterest\n \nGA ST \u00a7 34-9-107\nRate of interest up\nappeal\n \nGA ST \u00a7 44-3-8 C\nliability\n \nGA ST \u00a7 48-6-76\nProcedure for\nprotesting intangib\nrecording tax; pay\nof tax under protes\nspecial escrow fun\n \nGA ST \u00a7 49-4-147\nAbility of departm\nto obtain interest a\nliability for interes\n \nGA ST \u00a7 50-21-30\nPunitive or exemp\ndamages or interes\nprior to judgment \nbe included in awa\n \nGA ST \u00a7 50-21-31\nInterest on judgme\n \nGA ST \u00a7 51-12-14\nInterest on unliqui\ndamages\n\nntsthat may supersede\nit, on the day the\njudgment is entered\ngesplus 3%; judgment\nneed not specifically\nntsreflect entitlement to\n topostjudgment interest;\napplies to all civil\nntactions filed on or after\nplansJuly 1, 2003.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 166
+  },
+  "extracted_date": "2025-11-05T02:38:29.750718",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 27,
+      "offset_end": 28,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 177,
+      "offset_end": 178,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 227,
+      "offset_end": 228,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 263,
+      "offset_end": 264,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 328,
+      "offset_end": 329,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 374,
+      "offset_end": 375,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 403,
+      "offset_end": 404,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 513,
+      "offset_end": 514,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 594,
+      "offset_end": 595,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 688,
+      "offset_end": 689,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 726,
+      "offset_end": 727,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:26.788436",
+  "summary": "Interest on arreara on court orders, decrees, or judgme rendered pursuant Title 19; reduction or waiver of amou owed; installment",
+  "summary_method": "sumy",
+  "summary_char_count": 129,
+  "original_char_count": 989,
+  "compression_ratio": 0.13
+}

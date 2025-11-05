@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-J-COV-8404",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AL",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "Examination may be conducted by the parties or their attorneys or by the court, which may be supplemented by the parties (Ala. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:38.147553",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:23.978252",
+  "summary": "Examination may be conducted by the parties or their attorneys or by the court, which may be supplemented by the parties (Ala. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 134,
+  "original_char_count": 134,
+  "compression_ratio": 1.0
+}

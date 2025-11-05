@@ -1,0 +1,13 @@
+{
+  "state": "MI",
+  "domain": "Service of Process",
+  "subdomain": "Bonds/ Expungement",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/mi/service_of_process/bonds__expungement/MI-SOP-BE-10089.json"
+    }
+  ]
+}

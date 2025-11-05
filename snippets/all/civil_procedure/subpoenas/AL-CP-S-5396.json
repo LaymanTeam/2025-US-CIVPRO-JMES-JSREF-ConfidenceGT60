@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5396",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "An entry\nting a fine has\nect of a judgment\nor of this state\nt the witness or\n, and it may be\ned against his\n or property.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:34.140569",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.496450",
+  "summary": "An entry ting a fine has ect of a judgment or of this state t the witness or , and it may be ed against his or property.",
+  "summary_method": "sumy",
+  "summary_char_count": 120,
+  "original_char_count": 121,
+  "compression_ratio": 0.99
+}

@@ -1,0 +1,12 @@
+{
+  "state": "MI",
+  "domain": "Class Action",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/mi/class_action/class_actions_maintenance_based_on_particular_issues.json"
+    }
+  ]
+}

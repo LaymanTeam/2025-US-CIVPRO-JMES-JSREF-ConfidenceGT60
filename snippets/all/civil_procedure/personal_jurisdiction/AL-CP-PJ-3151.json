@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3151",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 104,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "If service\nof the summons cannot\nbe effected by personal\ndelivery thereof within\nthe city of New York\nso as to acquire in\npersonam jurisdiction\nof a corporation\nor unincorporated\nassociation, such\ncorporation or\nassociation shall be\ndeemed a non-resident\nof the city of New York\nfor purposes of this\nsection.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:31.408686",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:20.276631",
+  "summary": "If service of the summons cannot be effected by personal delivery thereof within the city of New York so as to acquire in personam jurisdiction of a corporation or unincorporated association, such corporation or association shall be deemed a non-resident of the city of New York for purposes of this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 308,
+  "original_char_count": 308,
+  "compression_ratio": 1.0
+}

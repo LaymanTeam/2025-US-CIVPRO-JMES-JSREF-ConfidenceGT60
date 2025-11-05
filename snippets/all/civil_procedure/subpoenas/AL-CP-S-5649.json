@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5649",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 107,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "889.24 to 889.243, may\nissue subpoenas to the\nsubscribing witnesses\n\nUpon timely motion,\ncourt may quash or\nmodify subpoena\nif unreasonable or\noppressive or may\ncondition denial of\nmotion on advancement\nof costs of producing;\nnotice of third-party\nsubpoena for discovery\nshall be provided to\nall parties at least 10\ndays before scheduled\ndeposition to preserve\ntheir right to object\n \nWI ST 805.07\n \n\nThe fees of witnessesIf any\nand interpreters areto atte\nprescribed in s. 814.67.shall f\n withou\nWI ST 885.05excuse\n shall b\nExcept whenaggrie\nsubpoenaed on behalfdamag\nof the state, no personby suc\nis required to attendbe rec\nas a witness in anyaction\ncivil action, matterin cas\nor proceeding unlessfailure\nwitness fees are paidbefore\nor tendered, in cash oran atta\nby check, share draftsuch w\nor other draft, to theit for t\nperson for one day'sand al\nattendance and forInexcu\ntravel.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 142
+  },
+  "extracted_date": "2025-11-05T02:38:34.180215",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.026577",
+  "summary": "The fees of witnessesIf any and interpreters areto atte prescribed in s. 814.67.shall f withou WI ST 885.05excuse shall b Except whenaggrie subpoenaed on behalfdamag of the state, no personby suc is required to attendbe rec as a witness in anyaction civil action, matterin cas or proceeding unlessfailure witness fees are paidbefore or tendered, in cash oran atta by check, share draftsuch w or other draft, to theit for t person for one day'sand al attendance and forInexcu travel.",
+  "summary_method": "sumy",
+  "summary_char_count": 482,
+  "original_char_count": 885,
+  "compression_ratio": 0.54
+}

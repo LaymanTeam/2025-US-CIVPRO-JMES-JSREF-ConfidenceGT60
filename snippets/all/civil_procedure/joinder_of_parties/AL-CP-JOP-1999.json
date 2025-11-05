@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-1999",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(c) Joinder of parties\nnot united in interest--\nNames of omitted\npersons and reasons\nfor nonjoinder to\nbe pleaded.--In any\npleading in which\nrelief is asked, the\npleader shall set forth\nthe names, if known to\nhim, of persons who\nought to be parties if\ncomplete relief is to\nbe accorded between\nthose already parties,\nbut who are not joined,\nand shall state why they\nare omitted.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 67
+  },
+  "extracted_date": "2025-11-05T02:38:30.573534",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:56.299141",
+  "summary": "(c) Joinder of parties not united in interest-- Names of omitted persons and reasons for nonjoinder to be pleaded.--In any pleading in which relief is asked, the pleader shall set forth the names, if known to him, of persons who ought to be parties if complete relief is to be accorded between those already parties, but who are not joined, and shall state why they are omitted.",
+  "summary_method": "sumy",
+  "summary_char_count": 378,
+  "original_char_count": 378,
+  "compression_ratio": 1.0
+}

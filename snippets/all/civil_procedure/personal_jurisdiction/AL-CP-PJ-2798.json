@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2798",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A court\nof another state does\nnot have jurisdiction\nunder paragraph A or\na court of the home\nstate of the child has\ndeclined to exercise\njurisdiction on the\nground that this State\nis the more appropriate\nforum under section\n1751 or 1752 and:\n(1) The child and the\nchild's parents, or the\nchild and at least one\nparent or a person\nacting as a parent, have\na significant connection\nwith this State other\nthan mere physical\npresence; and (2)\nSubstantial evidence\nis available in this\n\nCreditors.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 87
+  },
+  "extracted_date": "2025-11-05T02:38:31.336514",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:13.403688",
+  "summary": "A court of another state does not have jurisdiction under paragraph A or a court of the home state of the child has declined to exercise jurisdiction on the ground that this State is the more appropriate forum under section 1751 or 1752 and: (1) The child and the child's parents, or the child and at least one parent or a person acting as a parent, have a significant connection with this State other than mere physical presence; and (2) Substantial evidence is available in this",
+  "summary_method": "sumy",
+  "summary_char_count": 480,
+  "original_char_count": 492,
+  "compression_ratio": 0.98
+}

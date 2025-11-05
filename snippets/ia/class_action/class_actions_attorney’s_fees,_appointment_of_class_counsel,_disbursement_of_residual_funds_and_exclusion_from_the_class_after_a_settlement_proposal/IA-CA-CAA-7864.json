@@ -1,0 +1,38 @@
+{
+  "snippet_id": "IA-CA-CAA-7864",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Attorney\u2019s Fees: If by law a defendant or defendant class is entitled to attorney's fees from a plaintiff class, only representative parties and those members of the class who have appeared individually are liable for those fees; if a plaintiff is entitled to attorney's fees from a defendant class, the court may apportion the fees among the members of the class; the court may order reasonable attorney's fees and litigation expenses of the class to be paid to a prevailing class (Iowa R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:37.561923",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:46.238180",
+  "summary": "Attorney\u2019s Fees: If by law a defendant or defendant class is entitled to attorney's fees from a plaintiff class, only representative parties and those members of the class who have appeared individually are liable for those fees; if a plaintiff is entitled to attorney's fees from a defendant class, the court may apportion the fees among the members of the class; the court may order reasonable attorney's fees and litigation expenses of the class to be paid to a prevailing class (Iowa R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 495,
+  "original_char_count": 495,
+  "compression_ratio": 1.0
+}

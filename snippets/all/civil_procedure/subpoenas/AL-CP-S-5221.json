@@ -1,0 +1,61 @@
+{
+  "snippet_id": "AL-CP-S-5221",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NEBRASKA\n \nNE ST \u00a7 25-1223 \nsubpoena; deposit\nsubpoena; issuanc\nstatement required\nwhom served; form\n \nNE ST \u00a7 25-1224\nSubpoena; to who\ndirected; productio\nof documents,\ninformation, or tan\nthings; Supreme C\npowers\n \nNE ST \u00a7 25-1227\nWitnesses in civil\ncases; compulsory\nattendance; distanc\nrequired to travel; \nand expenses allow\n \nNE ST \u00a7 25-1228 \nsubpoena; witness\nreturn; cost\n \n\nthe subpoena and the\nsheriff must serve it\naccordingly and, for\nthat purpose, may\nbreak into the building\nor vessel where the\nwitness is concealed.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 82
+  },
+  "extracted_date": "2025-11-05T02:38:34.114847",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 109,
+      "offset_end": 110,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 223,
+      "offset_end": 224,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 338,
+      "offset_end": 339,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:00.091940",
+  "summary": "Subpoena; to who directed; productio of documents, information, or tan things; Supreme C powers",
+  "summary_method": "sumy",
+  "summary_char_count": 95,
+  "original_char_count": 530,
+  "compression_ratio": 0.18
+}

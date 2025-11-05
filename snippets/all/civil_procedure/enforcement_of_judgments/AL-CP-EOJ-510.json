@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-EOJ-510",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "Special\nexecutions or orders of\nsale shall be levied and\nexecuted as the court\ndetermines\n \nKS ST 60-2401\n \nA lien shall be created\non the property of the\ndefendant by the levy\nof the attachment;\nor by service of the\n\n is not \nKS ST 60-2403execu\n any ga\nprocee\nenforc\nprocee\nprocee\nexecu\nwithin\nthe da\nof any\nany co\nthis st\njudgm\nof the\nmunic\nstate, \nyears \nany or\njudgm\nyears \nbetwe\nlast re\nfiled o\nprocee\non the\nthe tim\nanothe\naffida\nexecu\non it, \ninclud\nand fe\nbecom\nshall c\na lien \nof the\nwhen \nbecom\ntwo ye\nthe du\nof the\nthe jud\nwhen \nso\n \nKS ST\n \nAn execution may beAction\nissued upon a judgmentmust b\nat any time until thewithin\ncollection of it isperiod\nbarred by the statute\n\nfiled or if\ntion, including\nrnishment\nding, support\nement\nding or\nding in aid of\ntion, is not issued,\n five years from\nte of the entry\n judgment in\nurt of record in\nate, including\nents in favor\n state or any\nipality in the\nor within five\nfrom the date of\nder reviving the\nent or, if five\nhave intervened\nen the date of the\nnewal affidavit\nr execution\ndings undertaken\n judgment and\ne of filing\nr renewal\nvit or undertaking\ntion proceedings\nthe judgment,\ning court costs\nes therein shall\ne dormant, and\nease to operate as\non the real estate\n judgment debtor;\na judgment\nes dormant for\nars, it shall be\nty of the clerk\n court to release\ngment of record\nrequested to do\n 60-2403\n on judgment\ne commenced\n 15 years, which\n is computed",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 267
+  },
+  "extracted_date": "2025-11-05T02:38:29.518179",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:20.728926",
+  "summary": "An execution may beAction issued upon a judgmentmust b at any time until thewithin collection of it isperiod barred by the statute",
+  "summary_method": "sumy",
+  "summary_char_count": 130,
+  "original_char_count": 1415,
+  "compression_ratio": 0.09
+}

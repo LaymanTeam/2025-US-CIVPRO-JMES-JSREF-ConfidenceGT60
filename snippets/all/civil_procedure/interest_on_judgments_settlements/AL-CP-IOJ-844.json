@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-844",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(3) On and\nafter July 1, 1996, it\nshall be presumed that\napplying interest at the\nrate of 10% per annum\nwill result in the correct\ntotal of interest accrued\non any judgments,\nregardless of when the\njudgments accrued,\narising from a person\u2019s\nduty to support another\nperson.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "will"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:29.763130",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.767481",
+  "summary": "(3) On and after July 1, 1996, it shall be presumed that applying interest at the rate of 10% per annum will result in the correct total of interest accrued on any judgments, regardless of when the judgments accrued, arising from a person\u2019s duty to support another person.",
+  "summary_method": "sumy",
+  "summary_char_count": 272,
+  "original_char_count": 272,
+  "compression_ratio": 1.0
+}

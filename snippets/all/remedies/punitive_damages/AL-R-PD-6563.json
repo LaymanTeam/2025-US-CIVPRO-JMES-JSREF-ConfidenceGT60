@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-R-PD-6563",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "Punitive dama\n \nMAINE\n \nME ST T. 5 \u00a7\nProcedure in S\nCourt\n \nME ST T. 5 \u00a7\nLimitations on\nattorneys' fees\ndamages; proc\n \nME ST T. 5 \u00a7\nRemedies for \ntrafficking\n \n\nleading to\n damages\nClear and co\nevidence\n884 \nKY ST \u00a7 411\n \n184\nunitive\nf of\nges\n186\nf punitive\n187\nond\nion of\nting any\nppeal;\nn of limit\nted or\nNot specified\n \n3546LA C.C.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 67
+  },
+  "extracted_date": "2025-11-05T02:38:36.086945",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 35,
+      "offset_end": 36,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 71,
+      "offset_end": 72,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 131,
+      "offset_end": 132,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 215,
+      "offset_end": 216,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:24.681873",
+  "summary": "184 unitive f of ges 186 f punitive 187 ond ion of ting any ppeal; n of limit ted or Not specified",
+  "summary_method": "sumy",
+  "summary_char_count": 98,
+  "original_char_count": 335,
+  "compression_ratio": 0.29
+}

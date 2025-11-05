@@ -1,0 +1,13 @@
+{
+  "state": "KS",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ks/adr/intervention/KS-A-I-7054.json"
+    }
+  ]
+}

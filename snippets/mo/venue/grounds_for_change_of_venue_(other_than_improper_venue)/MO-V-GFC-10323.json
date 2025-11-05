@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MO-V-GFC-10323",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MO",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "Ct. R. 51.04)\nA change of venue shall be ordered in an action triable by jury that is pending in a county having 75,000 or less inhabitants (Mo.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:40.253780",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:23.433838",
+  "summary": "Ct. R. 51.04) A change of venue shall be ordered in an action triable by jury that is pending in a county having 75,000 or less inhabitants (Mo.",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 144,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,16 @@
+{
+  "state": "TN",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tn/juries/jury_size_and_verdict_requirements/TN-J-JS&-8889.json"
+    },
+    {
+      "$ref": "../../snippets/tn/juries/jury_size_and_verdict_requirements/TN-J-JS&-8890.json"
+    }
+  ]
+}

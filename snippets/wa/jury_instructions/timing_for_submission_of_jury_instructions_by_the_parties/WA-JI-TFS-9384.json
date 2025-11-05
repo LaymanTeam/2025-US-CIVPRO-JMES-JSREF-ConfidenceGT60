@@ -1,0 +1,35 @@
+{
+  "snippet_id": "WA-JI-TFS-9384",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "Proposed instructions upon questions of law developed by the evidence, which could not reasonably be anticipated, may be submitted at any time before the court has instructed the jury (Wash. CR 51)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "could",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:39.195341",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:40.782260",
+  "summary": "Proposed instructions upon questions of law developed by the evidence, which could not reasonably be anticipated, may be submitted at any time before the court has instructed the jury (Wash. CR 51)",
+  "summary_method": "sumy",
+  "summary_char_count": 197,
+  "original_char_count": 197,
+  "compression_ratio": 1.0
+}

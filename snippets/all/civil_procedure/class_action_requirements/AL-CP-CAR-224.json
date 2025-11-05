@@ -1,0 +1,142 @@
+{
+  "snippet_id": "AL-CP-CAR-224",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "SOUTH DAKOTA\n \nSD ST \u00a7 15-6-19(\nPersons to be joine\nfeasible\n \nSD ST \u00a7 15-6-19(\nDetermination by \nwhenever joinder \nfeasible\n \nSD ST \u00a7 15-6-19(\nPleading reasons f\nnonjoinder\n \nSD ST \u00a7 15-6-19(\nException of class\nactions\n \nSD ST \u00a7 15-6-23(\nPrerequisites to a c\naction\n \nSD ST \u00a7 15-6-23(\nClass actions\nmaintainable\n \nSD ST \u00a7 15-6-23(\nDetermination by \nwhether class actio\n\nor fact common to\nthe class, the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the\nclass, the representative\nparties will fairly and\nadequately protect the\ninterests of the class,\nand in cases in which\nthe relief primarily\nsought is not injunctive\nor declaratory with\nrespect to the class as\na whole, the amount in\ncontroversy exceeds\none hundred dollars\nfor each member of the\nclass\n \nSC R RCP Rule 23\n \nOne or more members\nof a class may sue or be\na)sued as representative\nd ifparties on behalf of\nall only if: the class\nis so numerous that\nb)joinder of all members\ncourtis impracticable; there\nnotare questions of law\nor fact common to\nthe class; the claims\nc)or defenses of the\norrepresentative parties\nare typical of the claims\nor defenses of the\nd)class; the representative\nparties will fairly and\nadequately protect\nthe interests of the\na)class; and the suit is not\nlassagainst this state for the\nrecovery of a tax\n \nb)SD ST \u00a7 15-6-23(a)\n \nc)\norder\nn\n\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nSD ST \u00a7 15-6-23(b)\n \n\nsuch manner as it maydirects\ndirect of a proposed \nsettlement, of entrySC R \nof judgment, or any \nother proceedings in\nthe action including\nnotice to the absent\npersons that they may\ncome in and present\nclaims and defenses if\nthey so desire\n \nSC R RCP Rule 23\n \nThe court shall directA clas\nto the members of thenot be\nclass the best noticecompr\npracticable underthe ap\nthe circumstances,court,\nconsistent with thepropo\ndue process of law,compr\nincluding individualgiven \nnotice to all membersof the\nwho can be identifiedmanne\nthrough reasonabledirects\neffort \n SD ST\nSD ST \u00a7 15-6-23(c) \n \n\nRCP Rule 23\ns action shall\n dismissed or\nomised without\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such\nr as the court\n \u00a7 15-6-23(e)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "will",
+      "may",
+      "shall",
+      "can",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 420
+  },
+  "extracted_date": "2025-11-05T02:38:29.217620",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 69,
+      "offset_end": 70,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 133,
+      "offset_end": 134,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 182,
+      "offset_end": 183,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 228,
+      "offset_end": 229,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 275,
+      "offset_end": 276,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 321,
+      "offset_end": 322,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 810,
+      "offset_end": 817,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1347,
+      "offset_end": 1348,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1691,
+      "offset_end": 1692,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1959,
+      "offset_end": 1966,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2281,
+      "offset_end": 2282,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2302,
+      "offset_end": 2309,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2465,
+      "offset_end": 2466,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:39:14.113138",
+  "summary": "such manner as it maydirects direct of a proposed settlement, of entrySC R of judgment, or any other proceedings in the action including notice to the absent persons that they may come in and present claims and defenses if they so desire",
+  "summary_method": "sumy",
+  "summary_char_count": 237,
+  "original_char_count": 2477,
+  "compression_ratio": 0.1
+}

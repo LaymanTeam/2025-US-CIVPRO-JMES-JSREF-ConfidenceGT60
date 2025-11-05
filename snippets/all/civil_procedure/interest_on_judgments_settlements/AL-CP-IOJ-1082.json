@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1082",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The State\nCourt Administrator\nshall distribute notice\nof such rate and any\nchanges to it to all\nNebraska judges\nto be in effect two\nweeks after the date\nthe auction price\nis published by the\nSecretary of the\nTreasury of the United\nStates.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:29.789757",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:32.586730",
+  "summary": "The State Court Administrator shall distribute notice of such rate and any changes to it to all Nebraska judges to be in effect two weeks after the date the auction price is published by the Secretary of the Treasury of the United States.",
+  "summary_method": "sumy",
+  "summary_char_count": 238,
+  "original_char_count": 238,
+  "compression_ratio": 1.0
+}

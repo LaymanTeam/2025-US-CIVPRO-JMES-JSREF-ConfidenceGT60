@@ -1,0 +1,81 @@
+{
+  "snippet_id": "AL-R-PD-6544",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "GEORGIA\n \nGA ST \u00a7 51-1\nAggravation\n \nGA ST \u00a7 51-1\nPunitive dama\n \nGA ST \u00a7 51-1\nDamages for i\npeace, happin\nfeelings\n \n\nClear and co\nevidence\n2-5 \nGA ST \u00a7 51-\n \n2-5.1\nges\n2-6\nnjury to\ness, or\n\nnvincingWillful misc\nmalice, frau\nwantonness,\n12-5.1oppression, \nentire want \nwhich woul\nthe presump\nconscious in\nto conseque\n \nGA ST \u00a7 51\n \n\nsubsequent\ndamages; in\na jury to co\nawarding s\npunitive da\nthe court sh\nspecific fin\nfact in the r\nsupport its \nin addition,\nmay consid\nthe defenda\ncourse of c\nceased; any\npunitive da\nawards mu\nby the amo\nearlier puni\nawards ren\nor federal c\n \nFL ST \u00a7 76\n \nonduct,(a) In a tort\nd,which the c\naction arise\nor thatproduct liab\nof careshall be no\nd raiseregarding t\ntion ofwhich may\ndifferenceas punitive\nncesonly one aw\npunitive da\n-12-5.1may be rec\na court in th\nfrom a defe\nany act or o\nif the cause\narises from\nliability, re\nthe number\nof action w\narise from \nor omission\ntort case in\ncause of ac\nnot arise fr\nliability, if \nthat the def\nacted, or fa\nact, with th\nintent to ca\nor that the d\n\n punitive\n permitting\nnsider\nubsequent\nmages,\nall make\ndings of\necord to\nconclusion;\n the court\ner whether\nnt's act or\nonduct has\n subsequent\nmage\nst be reduced\nunt of any\ntive damage\ndered in state\nourt\n8.73\n case in\nause of\ns from\nility, there\n limitation\nhe amount\n be awarded\n damages;\nard of\nmages\novered in\nis state\nndant for\nmission\n of action\n product\ngardless of\n of causes\nhich may\nsuch act\n; (b) in a\n which the\ntion does\nom product\nit is found\nendant\niled to\ne specific\nuse harm,\nefendant",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 287
+  },
+  "extracted_date": "2025-11-05T02:38:36.082846",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 43,
+      "offset_end": 44,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 72,
+      "offset_end": 73,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 152,
+      "offset_end": 153,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 326,
+      "offset_end": 327,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 584,
+      "offset_end": 585,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:41:24.328694",
+  "summary": "punitive permitting nsider ubsequent mages, all make dings of ecord to conclusion; the court er whether nt's act or onduct has subsequent mage st be reduced unt of any tive damage dered in state ourt 8.73 case in ause of s from ility, there limitation he amount be awarded damages; ard of mages overed in is state ndant for mission of action product gardless of of causes hich may such act ; (b) in a which the tion does om product it is found endant iled to e specific use harm, efendant",
+  "summary_method": "sumy",
+  "summary_char_count": 488,
+  "original_char_count": 1527,
+  "compression_ratio": 0.32
+}

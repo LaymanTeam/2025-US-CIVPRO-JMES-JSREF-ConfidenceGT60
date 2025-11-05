@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-SCF-039",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "The plaintiff, or\nrepresentative, shall\nstate the nature and\namount of the claim\non the writ in concise,\nuntechnical form\nand, if the claim\nseeks collection of a\nconsumer debt, shall\nstate the basis upon\nwhich the plaintiff\nclaims that the statute\nof limitations has not\nexpired\n \nCT R SUPER CT CIV\nSec.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:29.020601",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:09.929448",
+  "summary": "The plaintiff, or representative, shall state the nature and amount of the claim on the writ in concise, untechnical form and, if the claim seeks collection of a consumer debt, shall state the basis upon which the plaintiff claims that the statute of limitations has not expired",
+  "summary_method": "sumy",
+  "summary_char_count": 278,
+  "original_char_count": 303,
+  "compression_ratio": 0.92
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-2698",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 50,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "KS ST 23-36,201\n \n(a) Except as\notherwise provided in\nK.S.A 38-1351 and\namendments thereto, a\ncourt of this state has\njurisdiction to make an\ninitial child-custody\ndetermination only\nif: (1) This state is\nthe home state of the\nchild on the date of\nthe commencement\nof the proceeding, or\nwas the home state\nof the child within\nsix months before the\ncommencement of the\nproceeding and the\nchild is absent from\nthis state but a parent\nor person acting as a\nparent continues to live\nin this state; (2) a court\nof another state does\nnot have jurisdiction\nunder paragraph (1),\nor a court of the home\nstate of the child has\n\nperson\nan atto\nsucces\na pow\ngovern\nis sub\njurisdi\nstate w\nmatter\nand tr\nthe att\nsucces\nthis st\na resid\nor affe\nthis st\n \nKS ST\n \nFiduci\nduly a\nother \nmay s\nany co\nin his \nof fidu\nmanne\nlike re\nnonres\nbe sue\n \nKS ST\n \n\n who acts as\nrney in fact or\nsor pursuant to\ner of attorney\ned by this act\nject to personal\nction in this\nith respect to\ns relating to acts\nansactions of\norney in fact or\nsor performed in\nate, performed for\nent of this state\ncting property in\nate.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 210
+  },
+  "extracted_date": "2025-11-05T02:38:31.320536",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:10.282697",
+  "summary": "who acts as rney in fact or sor pursuant to er of attorney ed by this act ject to personal ction in this ith respect to s relating to acts ansactions of orney in fact or sor performed in ate, performed for ent of this state cting property in ate.",
+  "summary_method": "sumy",
+  "summary_char_count": 246,
+  "original_char_count": 1083,
+  "compression_ratio": 0.23
+}

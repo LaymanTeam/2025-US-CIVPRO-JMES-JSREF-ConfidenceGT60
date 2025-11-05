@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3168",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 106,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "An STruste\nCorporation shall fileBenef\nwith the Department,By ac\non a form prescribedtrustee\nby the Secretary, thehaving\nagreement of eachplace \nnonresident shareholderin this\nof the corporation (i)movin\nto file a return andplace \nmake timely paymentto this\nof all taxes imposedsubmi\n\nn Personal\nsentatives.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:31.412986",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:20.567247",
+  "summary": "An STruste Corporation shall fileBenef with the Department,By ac on a form prescribedtrustee by the Secretary, thehaving agreement of eachplace nonresident shareholderin this of the corporation (i)movin to file a return andplace make timely paymentto this of all taxes imposedsubmi",
+  "summary_method": "sumy",
+  "summary_char_count": 281,
+  "original_char_count": 307,
+  "compression_ratio": 0.92
+}

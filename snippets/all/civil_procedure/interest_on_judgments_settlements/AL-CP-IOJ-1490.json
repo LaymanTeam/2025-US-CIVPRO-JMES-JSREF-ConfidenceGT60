@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1490",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 119,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "\u00a7 2112\n \nLegal rate of interest on\njudgment rendered in\nany court is 6 percent\nper annum\n \n18 G.C.A.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:29.842659",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:46.172053",
+  "summary": "Legal rate of interest on judgment rendered in any court is 6 percent per annum",
+  "summary_method": "sumy",
+  "summary_char_count": 79,
+  "original_char_count": 100,
+  "compression_ratio": 0.79
+}

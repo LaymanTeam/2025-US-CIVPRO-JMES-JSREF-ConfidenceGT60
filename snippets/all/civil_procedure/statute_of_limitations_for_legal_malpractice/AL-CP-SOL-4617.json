@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4617",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "(b) \nafter the dat\nor omission\nbasis for the\n \nMI ST 600.5\n \neviewCommencem\ned withaction must \nactionsix years for\nessionalbased on co\nror other obli\nAffidavitexpress or im\ned byfor which no\norney andlimitation pe\nts of caseprescribed; \nviewed byaction based\nlified todetaining, o\nnion andpersonal pro\nial that \n\nlegingmalpractice\nis two yearswho is mem\novided inlicensed pr\nte.holds hims\nout to be lic\n805professiona\nnot accrue \nr legalperson ceas\nagainstplaintiff in \nat-lawor pseudop\n shallcapacity co\nencedmatters giv\nver of theto malpract\n earlier: (a)without reg\non of theplaintiff dis\neriod ofor otherwis\nnder thisknowledge\nSix years \ne of the actMI ST 600\n that is the \n claim.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 106
+  },
+  "extracted_date": "2025-11-05T02:38:33.855207",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:48.776529",
+  "summary": "legingmalpractice is two yearswho is mem ovided inlicensed pr te.holds hims out to be lic 805professiona not accrue r legalperson ceas againstplaintiff in at-lawor pseudop shallcapacity co encedmatters giv ver of theto malpract earlier: (a)without reg on of theplaintiff dis eriod ofor otherwis nder thisknowledge Six years e of the actMI ST 600 that is the claim.",
+  "summary_method": "sumy",
+  "summary_char_count": 364,
+  "original_char_count": 686,
+  "compression_ratio": 0.53
+}

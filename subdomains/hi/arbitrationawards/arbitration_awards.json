@@ -1,0 +1,13 @@
+{
+  "state": "HI",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/hi/arbitrationawards/arbitration_awards/HI-A-AA-7410.json"
+    }
+  ]
+}

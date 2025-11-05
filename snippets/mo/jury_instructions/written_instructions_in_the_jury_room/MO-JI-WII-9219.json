@@ -1,0 +1,41 @@
+{
+  "snippet_id": "MO-JI-WII-9219",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MO",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "All instructions given shall be carried by the jury to their room (\u00a7 510.300 R.S.Mo.)",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:39.179133",
+  "citations": [
+    {
+      "text": "UnknownCitation('(\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 66,
+      "offset_end": 68,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:23.183749",
+  "summary": "All instructions given shall be carried by the jury to their room (\u00a7 510.300 R.S.Mo.)",
+  "summary_method": "sumy",
+  "summary_char_count": 85,
+  "original_char_count": 85,
+  "compression_ratio": 1.0
+}

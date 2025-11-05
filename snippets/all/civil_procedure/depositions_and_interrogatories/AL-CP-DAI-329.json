@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-DAI-329",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "App.V, \u00a7\n28.1\n \n\nForm of presentationNo lim\nof nonstenographicprescr\ntestimony in court \nproceedings is notGU ST\nspecifiedRCP R\n  \nGU ST SUPER CT\nRCP Rule 32\n \nForm of presentationNo lim\nof nonstenographicprescr\ntestimony in court \nproceedings is not32A L\nspecified30.1\n  \n32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:29.320802",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 150,
+      "offset_end": 157,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:16.708033",
+  "summary": "Form of presentationNo lim of nonstenographicprescr testimony in court proceedings is notGU ST specifiedRCP R",
+  "summary_method": "sumy",
+  "summary_char_count": 109,
+  "original_char_count": 285,
+  "compression_ratio": 0.38
+}

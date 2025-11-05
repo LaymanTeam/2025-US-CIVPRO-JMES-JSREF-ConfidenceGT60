@@ -1,0 +1,157 @@
+{
+  "snippet_id": "AL-T-PL-6740",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "ARIZONA\n \nAZ ST \u00a7 12-681\nDefinitions\n \nAZ ST \u00a7 12-682\nLimitation\n \nAZ ST \u00a7 12-683\nAffirmative defens\n \nAZ ST \u00a7 12-684\nIndemnification; te\nof defense; execut\n \nAZ ST \u00a7 12-685\nContents of compl\namount of recover\n \nAZ ST \u00a7 12-686\nInadmissible evide\n \nAZ ST \u00a7 12-687\nReasonable remed\nmeasures; cause\nof action; punitive\ndamages\n \nAZ ST \u00a7 12-688 D\nto warn; food prod\n \nAZ ST \u00a7 12-689\nExemption from\npunitive or exemp\ndamages; applicab\ndefinitions\n \nAZ ST \u00a7 12-701 D\nexemplary or puni\ndamages; definitio\n \nAZ ST \u00a7 12-714\nActions against\nfirearm manufactu\nprohibition; findin\ndefinitions\n\n \nA political subdivision\nof this state shall\nnot commence, in\nany Arizona court, a\ncivil action against\na manufacturer\nor seller of a\n\u201cqualified product\u201d (a\nnondefective\nesfirearm, nondefective\nammunition, or a\ncomponent part thereof,\nnderas defined herein, that\nionhas been shipped or\ntransported in interstate\nor foreign commerce)\naint;or a trade association,\nyfor damages resulting\nfrom the criminal or\nunlawful misuse of a\nncequalified product by a\nthird party\n \nialAZ ST \u00a7 12-714\n \nCivil liability action\nfor damages or other\nrelief resulting from the\nutycriminal or unlawful\nuctsmisuse of a firearm,\nammunition, or a\ncomponent part thereof\nas defined herein\nlary(\u201cqualified product\u201d) is\nility;prohibited\n \nAZ ST \u00a7 12-721\nrugs; \ntive\nn\nrers;\ngs;\n\nof the donor\n \nAK ST \u00a7 17.20.345\n \nNone\n \n\nin a ci\ncrimin\nor an a\nprocee\n \nAK ST\n \nProduct liabilityA pers\naction means anyan ana\naction brought againstthe do\na manufacturer ornot su\nseller of a productcrimin\nfor damages forany in\nbodily injury, deaththat re\nor property damagemakin\ncaused by or resultinggift\nfrom manufacturer, \nconstruction, design,AZ ST\nformula, installation, \npreparation, assembly,\ntesting, packaging\nlabeling, sale, use or\nconsumption of any\nproduct, the failure to\nwarn or protect against\na danger or hazard in\nthe use of misuse of the\nproduct or the failure\nto provide proper\ninstructions for the use\nor consumption of any\nproduct\n \nAZ ST \u00a7 12-681\n \n\nvil action, a\nal prosecution,\ndministrative\nding\n \u00a7 13.52.243\non who makes\ntomical gift and\nnor's estate are\nbject to civil or\nal liability for\njury or damage\nsults from the\ng or use of the\n \u00a7 36-856",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 357
+  },
+  "extracted_date": "2025-11-05T02:38:36.358856",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 45,
+      "offset_end": 46,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 73,
+      "offset_end": 74,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 109,
+      "offset_end": 110,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 165,
+      "offset_end": 166,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 218,
+      "offset_end": 219,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 254,
+      "offset_end": 255,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 332,
+      "offset_end": 333,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 370,
+      "offset_end": 371,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 450,
+      "offset_end": 451,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 506,
+      "offset_end": 507,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1059,
+      "offset_end": 1060,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1301,
+      "offset_end": 1302,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1356,
+      "offset_end": 1357,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1999,
+      "offset_end": 2000,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2061,
+      "offset_end": 2062,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2202,
+      "offset_end": 2203,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 17,
+  "last_updated": "2025-11-05T02:41:28.046877",
+  "summary": "Civil liability action for damages or other relief resulting from the utycriminal or unlawful uctsmisuse of a firearm, ammunition, or a component part thereof as defined herein lary(\u201cqualified product\u201d) is ility;prohibited",
+  "summary_method": "sumy",
+  "summary_char_count": 222,
+  "original_char_count": 2210,
+  "compression_ratio": 0.1
+}

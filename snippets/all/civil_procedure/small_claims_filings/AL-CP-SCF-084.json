@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-SCF-084",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "NH R\n4.9\n \nThe general rules ofThe g\npractice and procedurepractic\nin the Special Civilin the \nPart, including thePart, i\nprovisions of R. 1:40-6,provis\nshall apply to the Smallshall a\nClaims SectionClaim\n  \nNJ R LAW DIV CIVNJ R L\nPT R. 6:11PT R.\n  \nNoneAppea\n court \ndistric\ndays o\nfinal o\n \nNM S\n \n\nent, whichever is\n DIST CT Rule\neneral rules of\ne and procedure\nSpecial Civil\nncluding the\nions of R. 1:40-6,\npply to the Small\ns Section\nAW DIV CIV\n 6:11\nl from magistrate\nmust be taken to\nt court within 15\nf judgment or\nrder\nT \u00a7 35-13-1",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 100
+  },
+  "extracted_date": "2025-11-05T02:38:29.046325",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 530,
+      "offset_end": 531,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:11.904939",
+  "summary": "The general rules ofThe g practice and procedurepractic in the Special Civilin the Part, including thePart, i provisions of R. 1:40-6,provis shall apply to the Smallshall a Claims SectionClaim",
+  "summary_method": "sumy",
+  "summary_char_count": 192,
+  "original_char_count": 539,
+  "compression_ratio": 0.36
+}

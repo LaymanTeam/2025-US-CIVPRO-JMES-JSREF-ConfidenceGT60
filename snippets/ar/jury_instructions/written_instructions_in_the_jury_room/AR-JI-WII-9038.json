@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AR-JI-WII-9038",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AR",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "A typewritten copy of the instructions must be given to the jury prior to deliberation (A.C.A.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:39.160763",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:00.062785",
+  "summary": "A typewritten copy of the instructions must be given to the jury prior to deliberation (A.C.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 94,
+  "original_char_count": 94,
+  "compression_ratio": 1.0
+}

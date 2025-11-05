@@ -1,0 +1,13 @@
+{
+  "state": "SC",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/sc/juries/conduct_of_voir_dire/SC-J-COV-8856.json"
+    }
+  ]
+}

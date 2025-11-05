@@ -1,0 +1,39 @@
+{
+  "snippet_id": "IA-N-SCF-9734",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Must reduce the economic impact of the rule on small businesses using specified methods as discussed in regulatory analysis, if legal and feasible(Iowa Code \u00a7 17A.4A; 000 IAC 0.X; 11 IAC 6.6)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:39.785592",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 157,
+      "offset_end": 158,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:01.608776",
+  "summary": "Must reduce the economic impact of the rule on small businesses using specified methods as discussed in regulatory analysis, if legal and feasible(Iowa Code \u00a7 17A.4A; 000 IAC 0.X; 11 IAC 6.6)",
+  "summary_method": "sumy",
+  "summary_char_count": 191,
+  "original_char_count": 191,
+  "compression_ratio": 1.0
+}

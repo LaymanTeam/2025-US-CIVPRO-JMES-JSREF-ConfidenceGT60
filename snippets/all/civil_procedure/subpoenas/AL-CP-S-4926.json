@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-S-4926",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "HI ST \u00a7 622-56\n \nWitnesses in civilA witn\nactions in districtsubpo\ncourt or magistratesto the \ndivision thereof arethe su\nentitled to receiveall dam\nsuch witness fees andmay s\ntravel expenses asfailure\ndetermined by the trialattend\ncourt pursuant to theand da\nIdaho Rules of Civilrecove\nProcedure.action\n  \nID ST \u00a7 9-1601ID ST\n  \n\ness disobeying a\nena also forfeits\nparty aggrieved\nm of $100, and\nages which he\nustain by the\n of a witness to\n, which forfeiture\nmages may be\nred in a civil\n.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 83
+  },
+  "extracted_date": "2025-11-05T02:38:34.072493",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 313,
+      "offset_end": 314,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:54.288855",
+  "summary": "ess disobeying a ena also forfeits party aggrieved m of $100, and ages which he ustain by the of a witness to , which forfeiture mages may be red in a civil .",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 490,
+  "compression_ratio": 0.32
+}

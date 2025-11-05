@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5518",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If \nsuch fees and mileageDisob\nbe not paid or waived,subpo\nthe witness shall notto be s\nbe obliged to obeyanswe\nthe subpoena.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:34.158451",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:05.436712",
+  "summary": "If such fees and mileageDisob be not paid or waived,subpo the witness shall notto be s be obliged to obeyanswe the subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 124,
+  "original_char_count": 125,
+  "compression_ratio": 0.99
+}

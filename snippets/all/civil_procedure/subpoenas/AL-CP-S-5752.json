@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5752",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 116,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "App.V, \u00a7\n40.8\n \nSEvery subpoena must:\nstate the name of the\ny ofcourt from which it\nis issued; state the\ntitle of the action, the\nilityname of the court in\ningwhich it is pending,\nand its civil action\nnumber; command each\nest ofperson to whom it is\ndirected to attend and\ntestify and produce\ndesignated documents,\nsselectronically stored\ninformation, or tangible\nthings in person's\npossession, custody,\nessor control or permit\ninspection of premises;\nand set out text of\nsubsections (c) and\ns(d).",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 82
+  },
+  "extracted_date": "2025-11-05T02:38:34.192949",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:09.799766",
+  "summary": "SEvery subpoena must: state the name of the y ofcourt from which it is issued; state the title of the action, the ilityname of the court in ingwhich it is pending, and its civil action number; command each est ofperson to whom it is directed to attend and testify and produce designated documents, sselectronically stored information, or tangible things in person's possession, custody, essor control or permit inspection of premises; and set out text of subsections (c) and s(d).",
+  "summary_method": "sumy",
+  "summary_char_count": 480,
+  "original_char_count": 496,
+  "compression_ratio": 0.97
+}

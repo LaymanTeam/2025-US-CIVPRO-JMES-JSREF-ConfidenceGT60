@@ -1,0 +1,99 @@
+{
+  "snippet_id": "AL-CP-PJ-2995",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 83,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "NEBRASKA\n \nNE ST \u00a7 8-1112\nRegistrant; subject\npersonal jurisdictio\n \nNE ST \u00a7 8-1733\nService of process\n \nNE ST \u00a7 25-536\nJurisdiction over a\nperson\n \nNE ST \u00a7 29-417.0\nFresh pursuit; inte\npursuit; liability;\npersonal jurisdictio\n \nNE ST \u00a7 30-3505\nForm and effect of\nreceipt and accept\nby custodial truste\njurisdiction\n \nNE ST \u00a7 42-705 B\nfor jurisdiction ov\nnonresident\n \nNE ST \u00a7 42-706\nContinuing person\njurisdiction\n \nNE ST \u00a7 42-727\nLimited immunity\npetitioner\n \nNE ST \u00a7 43-1234\nAppearance and li\nimmunity\n\nA court may exercise\npersonal jurisdiction\nover a person: (1) Who\n toacts directly or by an\nnagent, as to a cause of\naction arising from the\nperson: (a) Transacting\nany business in this\nstate; (b) Contracting\nto supply services or\nthings in this state;\n(c) Causing tortious\ninjury by an act or\n1omission in this state;\nrstate(d) Causing tortious\ninjury in this state by\nnan act or omission\noutside this state if the\nperson regularly does\nor solicits business,\nanceengages in any other\ne;persistent course of\nconduct, or derives\nsubstantial revenue\nasisfrom goods used or\nerconsumed or services\nrendered, in this state;\n(e) Having an interest\nin, using, or possessing\nalreal property in this\nstate; or (f) Contracting\nto insure any person,\nproperty, or risk located\n ofwithin this state at the\ntime of contracting;\nor (2) Who has any\nother contact with or\nmitedmaintains any other\nrelation to this state to\n\njurisdictional basis\nfor making a child\ncustody determination\nby a court of this\nstate.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 246
+  },
+  "extracted_date": "2025-11-05T02:38:31.378681",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 75,
+      "offset_end": 76,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 111,
+      "offset_end": 112,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 155,
+      "offset_end": 156,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 235,
+      "offset_end": 236,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 324,
+      "offset_end": 325,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 375,
+      "offset_end": 376,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 423,
+      "offset_end": 424,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 468,
+      "offset_end": 469,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:16.607718",
+  "summary": "jurisdictional basis for making a child custody determination by a court of this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 87,
+  "original_char_count": 1500,
+  "compression_ratio": 0.06
+}

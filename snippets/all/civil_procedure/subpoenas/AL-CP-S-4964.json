@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-S-4964",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "IA ST \u00a7 622.66\n \nA party or an attorney\nresponsible for the\nissuance and service\nof a subpoena must\navoid undue burden\nor expense; person\ncommanded to produce\nneed not appear unless\ncommanded; and\nperson may object\n \nIA R 1.1701\n \n\nattendance\n \nIN ST 33-37-10-3\n \nWitnesses shall receiveFor a \n$10 for each full day'sa valid\nattendance, and $5withou\nfor each attendancecause \nless than a full day,for a r\nand mileage expensesafter a\npursuant to sectiondelinq\n602.1509 for eacha cont\nmile actually traveled.subjec\nWitness fees to beagains\nreceived by an inmate,The d\nwhile in the custodyliable \nof the departmentwhom\nof corrections, shallwas su\nbe applied eitherconseq\ntoward payment of anydelinq\nrestitution owed by theadditio\ninmate or to the crime \nvictim compensationIA ST\nprogram established in \nsections 915.80 throughIn add\n915.94.remed\n an act\nIA ST \u00a7 622.69own r\n duly s\nNo peace officer whoto app\nreceives a regulartestim\nsalary, or any otherparty \npublic official shall,party's\nin any case, receivea cont\nfees as a witness forcause \ntestifying in regarddelinq\nto any matter coming \nto the officer's orIA ST\nofficial's knowledge \nin the discharge of theCourt \nofficer's or official'scontem\nofficial duties in suchfails w\ncase in a court in theexcuse\ncounty of the officer'ssubpo\nor official's residence, \nexcept police officersIA R 1\nwho are called as \nwitnesses when not on\nduty.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 216
+  },
+  "extracted_date": "2025-11-05T02:38:34.078592",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 857,
+      "offset_end": 858,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:54.826589",
+  "summary": "Witnesses shall receiveFor a $10 for each full day'sa valid attendance, and $5withou for each attendancecause less than a full day,for a r and mileage expensesafter a pursuant to sectiondelinq 602.1509 for eacha cont mile actually traveled.subjec Witness fees to beagains received by an inmate,The d while in the custodyliable of the departmentwhom of corrections, shallwas su be applied eitherconseq toward payment of anydelinq restitution owed by theadditio inmate or to the crime victim compensationIA ST program established in sections 915.80 throughIn add 915.94.remed an act IA ST \u00a7 622.69own r duly s No peace officer whoto app receives a regulartestim salary, or any otherparty public official shall,party's in any case, receivea cont fees as a witness forcause testifying in regarddelinq to any matter coming to the officer's orIA ST official's knowledge in the discharge of theCourt officer's or official'scontem official duties in suchfails w case in a court in theexcuse county of the officer'ssubpo or official's residence, except police officersIA R 1 who are called as witnesses when not on duty.",
+  "summary_method": "sumy",
+  "summary_char_count": 1111,
+  "original_char_count": 1389,
+  "compression_ratio": 0.8
+}

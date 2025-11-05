@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AZ-CA-CAA-7787",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "AZ",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Class Counsel: Unless a statute provides otherwise, a court that certifies a class must appoint class counsel (Ariz. R. Civ.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:37.549880",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:37.645066",
+  "summary": "Class Counsel: Unless a statute provides otherwise, a court that certifies a class must appoint class counsel (Ariz. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 124,
+  "original_char_count": 124,
+  "compression_ratio": 1.0
+}

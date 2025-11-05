@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-JOP-1759",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "IA R 1.222 Transf\ninterest\n \nIA R 1.223 Incapa\npending action\n \nIA R 1.224\nNonabatement in c\nof guardianship\n \nIA R 1.226 Office\nrepresentatives\n \nIA R 1.231 Action\njoined\n \nIA R 1.232 Multip\nplaintiffs\n \nIA R 1.233 Permis\njoinder of defenda\n \nIA R 1.234 Necess\nparties; joinder\n \nIA R 1.235 Parties\npartly interested\n \nIA R 1.236 Remed\nmisjoinder\n \nIA R 1.237 Depen\nremedies joined\n \nIA R 1.261\nCommencement o\nclass action\n \nKANSAS\n \nKS ST 24-703 Joi\nin petition\n \nKS ST 23-37,205\nNotice; opportunit\nbe heard; joinder\n \nKS ST 60-213\nCounterclaims and\ncross-claims\n \nKS ST 60-217 Par\ncapacity\n\ner of\ncity\nase\nrs;\ns\nle\nsive\nnts\nary\ny for\ndent\nf a\nWhenever a\n\"contingently\nndernecessary\" person, as\nhereafter defined, is\nsubject to service of\nprocess, he shall be\ny tojoined as a party in\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 137
+  },
+  "extracted_date": "2025-11-05T02:38:30.534423",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.154916",
+  "summary": "er of city ase rs; s le sive nts ary y for dent f a Whenever a \"contingently ndernecessary\" person, as hereafter defined, is subject to service of process, he shall be y tojoined as a party in the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 204,
+  "original_char_count": 798,
+  "compression_ratio": 0.26
+}

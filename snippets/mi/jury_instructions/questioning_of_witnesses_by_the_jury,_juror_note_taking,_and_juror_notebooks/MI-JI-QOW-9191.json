@@ -1,0 +1,36 @@
+{
+  "snippet_id": "MI-JI-QOW-9191",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MI",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "The court may permit the jurors to ask questions of witnesses; court may permit the jurors to take notes regarding the evidence presented in court; the court may authorize or require counsel to provide the jurors with a reference document or notebook (MCR 2.513)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:39.176529",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:44.294874",
+  "summary": "The court may permit the jurors to ask questions of witnesses; court may permit the jurors to take notes regarding the evidence presented in court; the court may authorize or require counsel to provide the jurors with a reference document or notebook (MCR 2.513)",
+  "summary_method": "sumy",
+  "summary_char_count": 262,
+  "original_char_count": 262,
+  "compression_ratio": 1.0
+}

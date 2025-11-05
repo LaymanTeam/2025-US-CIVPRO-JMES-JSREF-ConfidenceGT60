@@ -1,0 +1,84 @@
+{
+  "snippet_id": "AL-T-PL-6803",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "NEW YORK\n \nNY CPLR \u00a7 1602\nApplication\n \nNY INS \u00a7 107\nDefinitions of term\nof general use in th\nchapter\n \nNY INS \u00a7 5902\nDefinitions\n \nNY PUB HEALTH\n580 Construction\n \nNY PUB HEALTH\n4306 Rights and d\nat death\n \n\nNone\n \ns\nis\n \u00a7\n \u00a7\nuties\n\nNone\n \n\ncompo\nshall n\nany im\nof any\ndoctri\ntort lia\nnot be\nthe tra\nhepati\nimmu\nvirus i\nplasm\nblood \nhuman\nor any\nthereo\n \nNM S\n \nIn context of insurance,A pers\nproduct liabilitygood f\nmeans liability ofwith t\ninsured for damagesarticle\nfor personal injury,anatom\ndeath, or propertyof ano\ndamage, where liabilityliable \nis based on negligence,in any\nimplied warrantysubjec\nor strict liability,in any\narising out of design,procee\ninspection, testing, orher ac\nmanufacturing defect, \nor any other defect inNY PU\na product, or is based4306\non failure to warn, or \nto properly instruct in\nuse of product or for\nany liability for damage\narising out of handling\nor use of product\nmanufactured, sold,\nhandled, or distributed\nby insured or work\ncompleted by or on\nbehalf of insured\n \nNY INS \u00a7 107\n \nProduct liability does\nnot include liability of\nany person for damages\nif product involved was\nin possession of such\n\nnent thereof\not give rise to\nplied warranties\n type, and the\nne of strict\nbility shall\n applicable to\nnsmission of\ntis or human\nnodeficiency\nn the blood,\na, blood products,\nderivatives,\n tissue or organs\n component\nf\nT 24-10-5\non who acts in\naith in accord\nhe terms of this\n or with the\nical gift laws\nther state, is not\nfor damages\n civil action or\nt to prosecution\n criminal\nding for his or\nt\nB HEALTH \u00a7",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 270
+  },
+  "extracted_date": "2025-11-05T02:38:36.382099",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 19,
+      "offset_end": 20,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 47,
+      "offset_end": 48,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 111,
+      "offset_end": 112,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 222,
+      "offset_end": 223,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 225,
+      "offset_end": 226,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1016,
+      "offset_end": 1017,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1546,
+      "offset_end": 1547,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:29.586253",
+  "summary": "compo shall n any im of any doctri tort lia not be the tra hepati immu virus i plasm blood human or any thereo",
+  "summary_method": "sumy",
+  "summary_char_count": 110,
+  "original_char_count": 1547,
+  "compression_ratio": 0.07
+}

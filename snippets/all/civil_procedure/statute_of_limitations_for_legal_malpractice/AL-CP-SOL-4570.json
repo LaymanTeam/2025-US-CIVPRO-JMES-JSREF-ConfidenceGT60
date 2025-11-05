@@ -1,0 +1,97 @@
+{
+  "snippet_id": "AL-CP-SOL-4570",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "Disability dur\neffect on limit\nperiod\n \nCA CIV PRO\nInjunction aga\ncommenceme\naction; effect \nlimitation per\n \nCA CIV PRO\nCoexisting dis\neffect on limit\nperiod\n \nCA CIV PRO\nWaiver of stat\nlimitations; ef\nperiod; renew\n \nCOLORADO\n \nCO ST \u00a7 13-2\nActions again\nlicensed profe\nand acupunctu\ncertificate of r\nrequired\n \nCO ST \u00a7 13-8\nGeneral limita\nactions\u2014two \n \nCO ST \u00a7 13-8\nWhen a cause\naccrues\n \nCO ST \u00a7 13-8\nAbsence or\nconcealment o\nsubject to suit\n \nCO ST \u00a7 13-8\nStatute begins\nwhen\n \nCO ST \u00a7 13-8\nRemoval of d\neffect\n \nCONNECTIC\n \n\ning war;\nation\n \u00a7 356\ninst\nnt of\non\niod\n \u00a7 358\nabilities;\nation\n \u00a7 360.5\nute of\nfective\nal\nCertificate of\nreview must \n0-602within 60 day\nstservice of co\nssionalsalleging prof\nrists--negligence.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 125
+  },
+  "extracted_date": "2025-11-05T02:38:33.843974",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 236,
+      "offset_end": 237,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 320,
+      "offset_end": 321,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 363,
+      "offset_end": 364,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 399,
+      "offset_end": 400,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 455,
+      "offset_end": 456,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 490,
+      "offset_end": 491,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 548,
+      "offset_end": 549,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 573,
+      "offset_end": 574,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 597,
+      "offset_end": 598,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:47.746347",
+  "summary": "ing war; ation \u00a7 356 inst nt of on iod \u00a7 358 abilities; ation \u00a7 360.5 ute of fective al Certificate of review must 0-602within 60 day stservice of co ssionalsalleging prof rists--negligence.",
+  "summary_method": "sumy",
+  "summary_char_count": 190,
+  "original_char_count": 726,
+  "compression_ratio": 0.26
+}

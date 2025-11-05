@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-CAR-252",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "App.V, \u00a720.5\n20.3 \n \nThe court shall directThe cl\nto the members of theor def\nclass the best noticecertifi\npracticable undera class\nthe circumstances,to be c\nconsistent with thepurpo\ndue process of law,may b\nincluding individualvolunt\nnotice to all membersor com\nwho can be identifiedonly w\nthrough reasonableapprov\neffort \n VI ST\nVI ST FRCP Rule 23 \n \n\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such\nr as the court\n.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "can",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 79
+  },
+  "extracted_date": "2025-11-05T02:38:29.229005",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a720.5', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 12,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 342,
+      "offset_end": 349,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:14.797617",
+  "summary": "The court shall directThe cl to the members of theor def class the best noticecertifi practicable undera class the circumstances,to be c consistent with thepurpo due process of law,may b including individualvolunt notice to all membersor com who can be identifiedonly w through reasonableapprov effort",
+  "summary_method": "sumy",
+  "summary_char_count": 301,
+  "original_char_count": 471,
+  "compression_ratio": 0.64
+}

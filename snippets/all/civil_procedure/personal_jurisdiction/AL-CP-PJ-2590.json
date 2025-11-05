@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-2590",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "In a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal of\nthis state may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator if: (1) The\nindividual is personally\nserved with process\nwithin Georgia; (2)\nThe individual submits\nto the jurisdiction of\nGeorgia by consent,\nby entering a general\nappearance, or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\npersonal jurisdiction;\n(3) The individual\nresided with the child\nin Georgia; (4) The\nindividual resided in\nGeorgia and provided\nprenatal expenses or\nsupport for the child;\n(5) The child resides in\nGeorgia as a result of\nthe acts or directives\nof the individual; (6)\nThe individual engaged\nin sexual intercourse\nin Georgia and the\nchild may have been\nconceived by that act\nof intercourse; (7) The\nindividual asserted\nparentage in the\nputative father registry\nmaintained in this state\nby the Department of\nHuman Services; or\n(8) There is any other\nbasis consistent with\nthe Constitutions of\nGeorgia and the United\nStates for the exercise\nof personal jurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 182
+  },
+  "extracted_date": "2025-11-05T02:38:31.301543",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:08.117866",
+  "summary": "In a proceeding to establish, enforce, or modify a support order or to determine parentage, a tribunal of this state may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if: (1) The individual is personally served with process within Georgia; (2) The individual submits to the jurisdiction of Georgia by consent, by entering a general appearance, or by filing a responsive document having the effect of waiving any contest to personal jurisdiction; (3) The individual resided with the child in Georgia; (4) The individual resided in Georgia and provided prenatal expenses or support for the child; (5) The child resides in Georgia as a result of the acts or directives of the individual; (6) The individual engaged in sexual intercourse in Georgia and the child may have been conceived by that act of intercourse; (7) The individual asserted parentage in the putative father registry maintained in this state by the Department of Human Services; or (8) There is any other basis consistent with the Constitutions of Georgia and the United States for the exercise of personal jurisdiction.",
+  "summary_method": "sumy",
+  "summary_char_count": 1143,
+  "original_char_count": 1143,
+  "compression_ratio": 1.0
+}

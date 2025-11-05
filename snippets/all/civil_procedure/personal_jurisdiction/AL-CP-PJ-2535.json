@@ -1,0 +1,101 @@
+{
+  "snippet_id": "AL-CP-PJ-2535",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Personal jurisdicti\nbased upon enduri\nrelationship\n \nDC CODE \u00a7 13-4\nPersonal jurisdicti\nbased upon condu\n \nDC CODE \u00a7\n16-4601.08\nAppearance and li\nimmunity\n \nDC CODE \u00a7\n16-4602.01 Initial\nchild-custody\njurisdiction\n \nDC CODE \u00a7 19-11\nForm and effect of\nreceipt and accept\nby custodial truste\njurisdiction\n \nDC CODE \u00a7 20-5\nConditions of\nappointment\n \nDC CODE \u00a7 21-3\nScope and jurisdic\n \nDC CODE \u00a7 46-3\nBases for jurisdict\nover nonresident\n \nDC CODE \u00a7 46-3\nDuration of person\njurisdiction\n \nDC CODE \u00a7 46-3\nLimited immunity\npetitioner\n \n\nonperson, who acts\nngdirectly or by an\nagent, as to a claim\nfor relief arising\n23from the person's\non-- (1) transacting\nctany business in the\nDistrict of Columbia;\n(2) contracting to\nsupply services in the\nmitedDistrict of Columbia;\n(3) causing tortious\ninjury in the District\nof Columbia by an\nact or omission in the\nDistrict of Columbia;\n(4) causing tortious\ninjury in the District of\n04Columbia by an act or\nomission outside the\nanceDistrict of Columbia\ne;if he regularly does\nor solicits business,\nengages in any other\n01persistent course of\nconduct, or derives\nsubstantial revenue\nfrom goods used or\n02consumed, or services\ntionrendered, in the District\nof Columbia; (5)\n52.01having an interest in,\nionusing, or possessing\nreal property in the\nDistrict of Columbia;\n52.02(6) contracting to\nalinsure or act as surety\nfor or on any person,\nproperty, or risk,\n53.14contract, obligation,\n ofor agreement located,\nexecuted, or to be\nperformed within the\nDistrict of Columbia at\nthe time of contracting,\nunless the parties\notherwise provide in\nwriting; or (7) marital\nor parent and child\nrelationship in the\nDistrict of Columbia\nif: (A) the plaintiff\nresides in the District\nof Columbia at the\n\njurisdiction to make an\ninitial child-custody\ndetermination only\nif: (1) The District is\nthe home state of the\nchild on the date of the\ncommencement of the\nproceeding, or was the\nhome state of the child\nwithin 6 months before\nthe commencement\nof the proceeding and\nthe child is absent\nfrom the District, but\na parent or person\nacting as a parent\ncontinues to live in the\nDistrict; (2) A court\nof another state does\nnot have jurisdiction\nunder paragraph (1)\nof this subsection, or\na court of the home\nstate of the child has\ndeclined to exercise\njurisdiction on the\nground that the District\nis the more appropriate\nforum under sections\n16-4602.07 or\n16-4602.08, and: (A)\nThe child and the\nchild's parents, or the\nchild and at least one\nparent or a person\nacting as a parent, have\na significant connection\nwith the District other\nthan mere physical\npresence; and (B)\nSubstantial evidence\nis available in the\nDistrict concerning the\nchild's care, protection,\ntraining, and personal\nrelationships; (3)\nAll courts having\njurisdiction under\nparagraph (1) or (2) of\nthis subsection have\ndeclined to exercise\njurisdiction on the\nground that a court of\nthe District is the more\n\nrepres\nin a su\nor uns\nadmin\nfile (a\nof acc\nduties\n(b) an\nand (c\nconsen\njurisdi\naction\nDistric\nagains\nrepres\nservic\neffecte\nrules o\nsuch r\naddres\nthe pr\nor, in \nnonres\nrepres\nto the \nsectio\n \nDC C\n \nCusto\ndesign\nunder \nsubjec\njurisdi\nDistric\nany m\nthe cu\n \nDC C\n \n\nentative, whether\npervised\nupervised\nistration, shall\n) a statement\neptance of the\n of the office,\ny required bond,\n) a written\nt to personal\nction in any\n brought in the\nt of Columbia\nt such personal\nentative, where\ne of process is\nd pursuant to the\nf the Court at\nepresentative's\ns shown in\noceedings\nthe case of a\nident personal\nentative, pursuant\nprovisions of\nn 20-303(b)(7).",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 591
+  },
+  "extracted_date": "2025-11-05T02:38:31.292905",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 61,
+      "offset_end": 62,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 115,
+      "offset_end": 116,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 165,
+      "offset_end": 166,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 223,
+      "offset_end": 224,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 312,
+      "offset_end": 313,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 355,
+      "offset_end": 356,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 391,
+      "offset_end": 392,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 445,
+      "offset_end": 446,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 494,
+      "offset_end": 495,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:07.128987",
+  "summary": "entative, whether pervised upervised istration, shall ) a statement eptance of the of the office, y required bond, ) a written t to personal ction in any brought in the t of Columbia t such personal entative, where e of process is d pursuant to the f the Court at epresentative's s shown in oceedings the case of a ident personal entative, pursuant provisions of n 20-303(b)(7).",
+  "summary_method": "sumy",
+  "summary_char_count": 378,
+  "original_char_count": 3539,
+  "compression_ratio": 0.11
+}

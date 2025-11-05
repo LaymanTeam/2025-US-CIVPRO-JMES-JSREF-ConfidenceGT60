@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MN-LOA-EOD-9512",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MN",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Disability suspends limitations period; however, such period, except in the case of infancy, shall not be extended for more than 5 years, nor in any case for more than 1 year after the disability ceases\nMinn. Stat.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:39.602833",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:18.676035",
+  "summary": "Disability suspends limitations period; however, such period, except in the case of infancy, shall not be extended for more than 5 years, nor in any case for more than 1 year after the disability ceases Minn. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 214,
+  "original_char_count": 214,
+  "compression_ratio": 1.0
+}

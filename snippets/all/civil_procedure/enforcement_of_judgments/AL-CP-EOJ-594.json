@@ -1,0 +1,74 @@
+{
+  "snippet_id": "AL-CP-EOJ-594",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 49,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "SOUTH DAKOTA\n \nSD ST \u00a7 15-2-6\nActions on state\njudgments and sea\ninstruments\n \nSD ST \u00a7 15-6-69\nExecution\n \nSD ST \u00a7 15-16-1\nJudgment for\npossession or dam\n\nrse\nions;\nthe\nonis\ntions\nior\n0\ntes\nl\nvy,\nIn circuit court, process\nto enforce a judgment\nfor the payment of\nmoney shall be a writ\nledof execution, unless the\ncourt directs otherwise;\nprocedure on execution\nin proceedings\nsupplementary to and\nin aid of a judgment,\nand in proceedings on\nand in aid of execution\nagesshall be in accordance\n\nThe entry and\ndocketing of an\naffidavit of renewal\nof a judgment shall\noperate to continue the\nlien of the judgment\nto the extent of the\nbalance due on the\njudgment as shown\nby the affidavit on all\nreal property, except\nthe homestead, of the\njudgment debtor or\n\n20 yearsAn ex\n upon t\nSD ST \u00a7 15-2-6as ren\n same \nJudgment is lien onwith t\nreal property owned byand ef\nperson against whomrenew\njudgment is renderedupon t\nwhen it is docketedorigin\nwith clerk of circuitand en\ncourt; lasts for ten yearsof suc\n all oth\nSD ST \u00a7 15-16-7the en\n\necution may issue\nhe judgment\newed under the\nconditions and\nhe same force\nfect within such\nal period as\nhe judgment\nally rendered\ntered at the date\nh renewal, and\ner remedies for\nforcement of",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 220
+  },
+  "extracted_date": "2025-11-05T02:38:29.547789",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 85,
+      "offset_end": 86,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 113,
+      "offset_end": 114,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 783,
+      "offset_end": 784,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1014,
+      "offset_end": 1015,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:23.369870",
+  "summary": "20 yearsAn ex upon t SD ST \u00a7 15-2-6as ren same Judgment is lien onwith t real property owned byand ef person against whomrenew judgment is renderedupon t when it is docketedorigin with clerk of circuitand en court; lasts for ten yearsof suc all oth SD ST \u00a7 15-16-7the en",
+  "summary_method": "sumy",
+  "summary_char_count": 270,
+  "original_char_count": 1222,
+  "compression_ratio": 0.22
+}

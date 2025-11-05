@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4466",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "2041\nAction must be br\nwithin one year\n \nLA C.C.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 10
+  },
+  "extracted_date": "2025-11-05T02:38:33.606937",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.432163",
+  "summary": "2041 Action must be br within one year",
+  "summary_method": "sumy",
+  "summary_char_count": 38,
+  "original_char_count": 48,
+  "compression_ratio": 0.79
+}

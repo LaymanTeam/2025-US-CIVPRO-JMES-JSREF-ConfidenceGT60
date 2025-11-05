@@ -1,0 +1,41 @@
+{
+  "snippet_id": "KY-A-ADR-7060",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KY",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "A hearing officer may convene and conduct a prehearing conference upon reasonable notice to all parties to explore mediation possibilities\n(KRS \u00a7 13B.070)",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:36.747549",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 144,
+      "offset_end": 145,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:02.539876",
+  "summary": "A hearing officer may convene and conduct a prehearing conference upon reasonable notice to all parties to explore mediation possibilities",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 154,
+  "compression_ratio": 0.9
+}

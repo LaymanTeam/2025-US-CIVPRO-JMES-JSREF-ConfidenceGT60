@@ -1,0 +1,74 @@
+{
+  "snippet_id": "CA-JI-S&R-9040",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Jury Instructions",
+  "subdomain": "Statutes & Regulations",
+  "text": "Cal Code Civ Proc \u00a7\u00a7 607 through 619\nCal Rules of Court, Rule 2.1030 through 2.1036\nCal Rules of Court, Rule 2.1050 through 2.1058\nCal Rules of Court, Rule 3.1560\nCal Rules of Court, Rule 10.58\nCal Rules of Court, Rule 3.1580",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:39.161050",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 18,
+      "offset_end": 20,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 57,
+      "offset_end": 63,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 104,
+      "offset_end": 110,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 151,
+      "offset_end": 157,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 10",
+      "type": "court_rule",
+      "offset_start": 183,
+      "offset_end": 190,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 214,
+      "offset_end": 220,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:41:55.156992",
+  "summary": "Cal Code Civ Proc \u00a7\u00a7 607 through 619 Cal Rules of Court, Rule 2.1030 through 2.1036 Cal Rules of Court, Rule 2.1050 through 2.1058 Cal Rules of Court, Rule 3.1560 Cal Rules of Court, Rule 10.58 Cal Rules of Court, Rule 3.1580",
+  "summary_method": "sumy",
+  "summary_char_count": 225,
+  "original_char_count": 225,
+  "compression_ratio": 1.0
+}

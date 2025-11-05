@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4567",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "AZ ST \u00a7 12\n \n\n a contractNone\nust be \n within\n.10.053\njury to\nther \u201cnot\nntract\nifically\nerwise\u201d\nmenced\nears of\nuse of\n.10.070\n beNone\n and \nithin two\nhe cause of\nes, and not\nan action\no another\n-542",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:33.842060",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:47.656270",
+  "summary": "a contractNone ust be within .10.053 jury to ther \u201cnot ntract ifically erwise\u201d menced ears of use of .10.070 beNone and ithin two he cause of es, and not an action o another -542",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 198,
+  "compression_ratio": 0.9
+}

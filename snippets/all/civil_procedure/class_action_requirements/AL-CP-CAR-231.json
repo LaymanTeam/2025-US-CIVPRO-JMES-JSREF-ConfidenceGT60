@@ -1,0 +1,110 @@
+{
+  "snippet_id": "AL-CP-CAR-231",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "CT CIV CR 23.1\nDerivative Actions\nShareholders\n \nWA R SUPER\nCT CIV CR 23.2\nActions Relating\nto Unincorporated\nAssociations\n \nWEST VIRGINIA\n \nWV ST \u00a7 29-19-1\nPrivate actions and\nclass actions\n \nWV R RCP Rule 1\nJoinder of Persons\nNeeded for Just\nAdjudication\n \nWV R RCP Rule 2\nClass Actions\n \nWV R RCP Rule 2\nDerivative Actions\nShareholders\n \nWV R RCP Rule\n23.2 Actions Rela\nto Unincorporated\nAssociations\n \nWISCONSIN\n \nWI ST 426.110 Cl\nactions; injunction\ndeclaratory relief\n \nWI ST 803.03 Join\nof persons needed\nfor just and compl\nadjudication\n \nWI ST 803.08 Cla\nactions\n \n\nrepresentative parties\n byare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nWA R SUPER CT CIV\nCR 23\n \nThe prerequisites for\na member or members\n5ato sue or be sued on\nbehalf of the class\nare: the class is so\nnumerous that joinder\n9of all members is\nimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\n3or defenses of the\nrepresentative parties\nare typical of the claims\n3.1or defenses of the class;\n byand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\nting \nWV R RCP Rule 23\n \nOne or more members\nof a class may sue or be\nasssued as representative\ns;parties on behalf of all\nmembers only if the\ncourt finds: the class\nderis so numerous that\njoinder of all members\neteis impracticable; there\nare questions of law\nor fact common to\nssthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\n\nthe fair and efficient\nadjudication of the\ncontroversy\n \nWA R SUPER CT CIV\nCR 23\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nWV R RCP Rule 23\n \nA class action may\nbe maintained if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nfairly and efficiently\nadjudicating of the\ncontroversy\n \nWI ST 803.08\n \n\neffortWA R\n CR 23\nWA R SUPER CT CIV \nCR 23\n \nThe court shall directA clas\nto the members of thenot be\nclass the best noticecompr\npracticable underthe ap\nthe circumstances,court,\nconsistent with thepropo\ndue process of law,compr\nincluding individualgiven \nnotice to all membersof the\nwho can be identifiedmanne\nthrough reasonabledirects\neffort \n WV R\nWV R RCP Rule 23 \n \nThe court must directThe cl\nto class membersdefens\nthe best notice thatclass m\nis practicable undervolunt\nthe circumstances,or com\nincluding individualonly w\nnotice to all membersapprov\nwho can be identified \nthrough reasonableWI ST\neffort \n \nWI ST 803.08\n \n\n SUPER CT CIV\ns action shall\n dismissed or\nomised without\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such\nr as the court\n RCP Rule 23\naims, issues, or\nes of a certified\nay be settled,\narily dismissed,\npromised\nith the court's\nal\n 803.08",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "will",
+      "may",
+      "will",
+      "may",
+      "shall",
+      "can",
+      "must",
+      "can",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 553
+  },
+  "extracted_date": "2025-11-05T02:38:29.223960",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 147,
+      "offset_end": 148,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 202,
+      "offset_end": 208,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 268,
+      "offset_end": 274,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 300,
+      "offset_end": 306,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 350,
+      "offset_end": 357,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1211,
+      "offset_end": 1218,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2041,
+      "offset_end": 2048,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2737,
+      "offset_end": 2744,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 3180,
+      "offset_end": 3187,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:14.280046",
+  "summary": "The court shall directA clas to the members of thenot be class the best noticecompr practicable underthe ap the circumstances,court, consistent with thepropo due process of law,compr including individualgiven notice to all membersof the who can be identifiedmanne through reasonabledirects effort",
+  "summary_method": "sumy",
+  "summary_char_count": 296,
+  "original_char_count": 3290,
+  "compression_ratio": 0.09
+}

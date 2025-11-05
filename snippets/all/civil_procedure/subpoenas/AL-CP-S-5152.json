@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5152",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "onsMS ST \u00a7 11-25-13\n \nThe judge or chancellor\nmay issue or order\nonssubpoenas for\nwitnesses and compel\ntheir attendance, as\ns;a circuit court could\nin term time, and fine\nwitnesses or others for\n5contempt.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "could"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:34.104029",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 9,
+      "offset_end": 10,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:59.079922",
+  "summary": "The judge or chancellor may issue or order onssubpoenas for witnesses and compel their attendance, as s;a circuit court could in term time, and fine witnesses or others for 5contempt.",
+  "summary_method": "sumy",
+  "summary_char_count": 183,
+  "original_char_count": 205,
+  "compression_ratio": 0.89
+}

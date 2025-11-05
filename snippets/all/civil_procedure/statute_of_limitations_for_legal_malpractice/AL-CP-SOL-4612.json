@@ -1,0 +1,106 @@
+{
+  "snippet_id": "AL-CP-SOL-4612",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "Limitation ex\ncases of fraud\n \nME ST T. 14 \nDefendant ou\nState when ac\ncommenced; i\n \nMARYLAND\n \nMD CTS & JU\n\u00a7 5-101 Civil \n \nMD CTS & JU\n\u00a7 5-201 Perso\ndisabilities\n \nMD CTS & JU\n\u00a7 5-203 Fraud\nactions\n \nMD CTS & JU\n\u00a7 5-205 Perso\npresent in Sta\n \nMASSACHU\n \nMA ST 260 \u00a7\ntort or contrac\nfor malpractic\nmistake\n \nMA ST 260 \u00a7\nand incapacita\npersons\n \nMA ST 260 \u00a7\nCitizens of en\ncountry; suspe\nlimitation\n \nMA ST 260 \u00a7\nNonresident d\nsuspension of\n \nMA ST 260 \u00a7\n12 Fraudulent\nconcealment;\ncommenceme\nlimitations\n \n\ntended in\n\u00a7 866\nt of\ntion\nnsolvency\nNone\n \nD PRO\nactions\nD PRO\nns with\nD PRO\nulent\nD PRO\nns not\nte\nSETTSNone\n \n 4 Certain\nt actions\ne, error or\n 7 Minors\nted\n 8\nemy\nnsion of\n 9\nefendant;\n limitation\nnt of\n\nrise to injury\notherwise pr\nas statute of\nmay be tolle\nlaws.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 151
+  },
+  "extracted_date": "2025-11-05T02:38:33.853599",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 109,
+      "offset_end": 110,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 138,
+      "offset_end": 139,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 179,
+      "offset_end": 180,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 215,
+      "offset_end": 216,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 267,
+      "offset_end": 268,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 320,
+      "offset_end": 321,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 357,
+      "offset_end": 358,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 412,
+      "offset_end": 413,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 454,
+      "offset_end": 455,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 519,
+      "offset_end": 520,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:48.682881",
+  "summary": "4 Certain t actions e, error or 7 Minors ted 8 emy nsion of 9 efendant; limitation nt of",
+  "summary_method": "sumy",
+  "summary_char_count": 88,
+  "original_char_count": 775,
+  "compression_ratio": 0.11
+}

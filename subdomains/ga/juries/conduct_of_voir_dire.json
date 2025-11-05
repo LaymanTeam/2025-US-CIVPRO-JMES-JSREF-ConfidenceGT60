@@ -1,0 +1,13 @@
+{
+  "state": "GA",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ga/juries/conduct_of_voir_dire/GA-J-COV-8509.json"
+    }
+  ]
+}

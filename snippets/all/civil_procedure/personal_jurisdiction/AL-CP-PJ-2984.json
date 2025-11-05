@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-2984",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 79,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "In addition\nto other grounds for\njurisdiction provided\nby the law of this state,\na court of this state\nhaving jurisdiction\nof the subject matter\nhas jurisdiction over a\nperson served pursuant\nto the Montana Rules\nof Civil Procedure\nor other applicable\nprovisions of law in\nan action brought\nby the receiver of a\ndomestic insurer or an\nalien insurer domiciled\nin this state: (1) if\nthe person served\nis obligated to the\ninsurer in any way\nas an incident to any\nagency or brokerage\narrangement that may\nexist or has existed\nbetween the insurer and\nthe insurance producer\nor broker in any",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 103
+  },
+  "extracted_date": "2025-11-05T02:38:31.375065",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.075881",
+  "summary": "In addition to other grounds for jurisdiction provided by the law of this state, a court of this state having jurisdiction of the subject matter has jurisdiction over a person served pursuant to the Montana Rules of Civil Procedure or other applicable provisions of law in an action brought by the receiver of a domestic insurer or an alien insurer domiciled in this state: (1) if the person served is obligated to the insurer in any way as an incident to any agency or brokerage arrangement that may exist or has existed between the insurer and the insurance producer or broker in any",
+  "summary_method": "sumy",
+  "summary_char_count": 585,
+  "original_char_count": 585,
+  "compression_ratio": 1.0
+}

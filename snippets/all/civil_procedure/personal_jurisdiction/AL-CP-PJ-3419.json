@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-PJ-3419",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 133,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "In additionthe co\nto any other methodregard\nprovided by statute,involv\npersonal jurisdictionWith r\nover a creditor mayinteres\nbe acquired in a civilbenefi\naction or proceedinghaving\ninstituted in a court byplace \nthe service of processin this\nin the manner providedto the \nby this section.of the\n State r\nSC ST \u00a7 37-1-203matter\n trust.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:31.456020",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 311,
+      "offset_end": 312,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:26.105621",
+  "summary": "In additionthe co to any other methodregard provided by statute,involv personal jurisdictionWith r over a creditor mayinteres be acquired in a civilbenefi action or proceedinghaving instituted in a court byplace the service of processin this in the manner providedto the by this section.of the State r SC ST \u00a7 37-1-203matter trust.",
+  "summary_method": "sumy",
+  "summary_char_count": 331,
+  "original_char_count": 335,
+  "compression_ratio": 0.99
+}

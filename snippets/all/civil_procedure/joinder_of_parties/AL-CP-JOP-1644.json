@@ -1,0 +1,123 @@
+{
+  "snippet_id": "AL-CP-JOP-1644",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "for a deceased join\ncontractor\n \nCT ST \u00a7 52-101\nJoinder of interest\npersons as plaintif\n \nCT ST \u00a7 52-102\nJoinder of persons\nwith interest adver\nto plaintiff and of\nnecessary persons\n \nCT ST \u00a7 52-104\nJoinder of plaintiff\nconsolidation of ca\n \nCT ST \u00a7 52-107\nAdditional parties \nbe summoned in\n \nCT ST \u00a7 52-108\nNonjoinder and\nmisjoinder of parti\n \nCT R SUPER CT \n\u00a7 9-3 Joinder of Pa\nand Actions; Inter\nPersons as Plaintif\n \nCT R SUPER CT\nCIV \u00a7 9-4 --Joinde\nPlaintiffs in One A\n \nCT R SUPER CT\nCIV \u00a7 9-6 --Intere\nPersons as Defend\n \nCT R SUPER CT \n\u00a7 9-7 Class Action\nPrerequisites to Cl\nActions\n \nCT R SUPER CT \n\u00a7 9-8 --Class Actio\nMaintainable\n \nCT R SUPER CT \n\u00a7 9-13 Persons Lia\non Same Instrume\n \nCT R SUPER CT \n\u00a7 9-18 Addition or\nSubstitution of Par\n\ntthe court if that person\nis necessary for a\ncomplete determination\nor settlement of any\nedquestion involved\nfstherein; provided no\nperson who is immune\nfrom liability shall be\nmade a defendant in the\nsecontroversy.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 174
+  },
+  "extracted_date": "2025-11-05T02:38:30.514469",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 39,
+      "offset_end": 40,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 96,
+      "offset_end": 97,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 190,
+      "offset_end": 191,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 248,
+      "offset_end": 249,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 300,
+      "offset_end": 301,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 361,
+      "offset_end": 362,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 440,
+      "offset_end": 441,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 495,
+      "offset_end": 496,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 545,
+      "offset_end": 546,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 609,
+      "offset_end": 610,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 659,
+      "offset_end": 660,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 712,
+      "offset_end": 713,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:39:49.066833",
+  "summary": "tthe court if that person is necessary for a complete determination or settlement of any edquestion involved fstherein; provided no person who is immune from liability shall be made a defendant in the secontroversy.",
+  "summary_method": "sumy",
+  "summary_char_count": 215,
+  "original_char_count": 967,
+  "compression_ratio": 0.22
+}

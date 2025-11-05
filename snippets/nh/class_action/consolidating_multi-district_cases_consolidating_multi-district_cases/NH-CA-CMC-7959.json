@@ -1,0 +1,33 @@
+{
+  "snippet_id": "NH-CA-CMC-7959",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NH",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "Whenever a motion is filed in any county requesting the transfer of an action there pending to another county for trial with an action there pending, arising out of the same transaction or event or involving common issues of law, and/or fact, the Presiding Justice may, after notice to all parties and hearing, make such order for consolidation in any one of the counties in which the actions are pending as justice and convenience requires (N.H. Super.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:37.572086",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:38.548332",
+  "summary": "Whenever a motion is filed in any county requesting the transfer of an action there pending to another county for trial with an action there pending, arising out of the same transaction or event or involving common issues of law, and/or fact, the Presiding Justice may, after notice to all parties and hearing, make such order for consolidation in any one of the counties in which the actions are pending as justice and convenience requires (N.H. Super.",
+  "summary_method": "sumy",
+  "summary_char_count": 453,
+  "original_char_count": 453,
+  "compression_ratio": 1.0
+}

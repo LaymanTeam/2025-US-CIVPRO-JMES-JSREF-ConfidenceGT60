@@ -1,0 +1,52 @@
+{
+  "snippet_id": "AL-CP-S-4787",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AZ ST RCP Rule 45\n \nAny person\nsubpoenaed to appear\nbefore any court of\nrecord of this state, or\njustice of the peace, to\ngive evidence in any\ncase brought before the\ncourt or justice shall\nattend each and every\nterm, or from time to\ntime, until the case is\ndecided, or until the\n\nWitnesses shall beWhen\nallowed compensationto atte\nas follows: (1) Forto a su\nattendance beforeintenti\nany circuit court,servic\narbitration, auditor,by con\ncommissioner, or otherotherw\npersons in civil cases,may is\n$5.00 per day.arresti\n the wi\nAR ST \u00a7 16-43-801court \n place \n\n a witness fails\nnd in obedience\nbpoena or\nonally evades the\ne of a subpoena\ncealment or\nise, the court\nsue a warrant for\nng and bringing\ntness before the\nat a time and\nto be fixed in",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 130
+  },
+  "extracted_date": "2025-11-05T02:38:34.045085",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 532,
+      "offset_end": 533,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:52.086680",
+  "summary": "Witnesses shall beWhen allowed compensationto atte as follows: (1) Forto a su attendance beforeintenti any circuit court,servic arbitration, auditor,by con commissioner, or otherotherw persons in civil cases,may is $5.00 per day.arresti the wi AR ST \u00a7 16-43-801court place",
+  "summary_method": "sumy",
+  "summary_char_count": 272,
+  "original_char_count": 742,
+  "compression_ratio": 0.37
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5345",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "(2) A command\nto produce evidence\nmay be joined with a\ncommand to appear\nat trial or hearing or\nat a deposition, or\nany subpoena may be\nissued separately.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:34.133268",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.636045",
+  "summary": "(2) A command to produce evidence may be joined with a command to appear at trial or hearing or at a deposition, or any subpoena may be issued separately.",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 154,
+  "compression_ratio": 1.0
+}

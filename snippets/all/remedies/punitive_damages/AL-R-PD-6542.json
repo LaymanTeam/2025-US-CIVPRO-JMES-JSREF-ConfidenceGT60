@@ -1,0 +1,101 @@
+{
+  "snippet_id": "AL-R-PD-6542",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "Punitive dama\nburden of pro\n \nFL ST \u00a7 768.7\nPunitive dama\nlimitation\n \nFL ST \u00a7 768.7\nBonds in class\nlimitations\n \nFL ST \u00a7 768.7\nPunitive dama\nexceptions; lim\n \nFL ST \u00a7 768.7\nPunitive dama\nexceptions for\nintoxication\n \nFL ST \u00a7 768.7\nPunitive dama\napplication in\narbitration\n \nFL ST \u00a7 768.7\nItemized verd\n \nFL ST \u00a7 768.7\nof judgment a\ndemand for ju\n \nFL ST \u00a7 772.1\ncause of actio\n \n\nges;\nof\n3\nges;\n33\n actions;\n35\nges;\nitation\n36\nges;\n37\nges;\n7\nict\n9 Offer\nnd\ndgment\n04 Civil\nn\n\nprovisions \nsection; or \nsum of $50\nwhere the f\ndetermines\nwrongful c\nproven und\nsection was\nsolely by u\nfinancial ga\ndetermines\nunreasonab\nnature of th\ntogether wi\nlikelihood o\nresulting fr\nconduct, w\nknown by t\nagent, direc\nor other pe\nresponsible\npolicy deci\nbehalf of th\nit may awa\nof punitive\nnot to exce\ngreater of: \ntimes the a\nof compens\ndamages aw\neach claima\nthereto, con\nwith the rem\nprovisions \nsection; or \nof $2 millio\nwhere the f\ndetermines\nthe time of\nthe defenda\na specific i\nharm the cl\ndetermines\ndefendant's\ndid in fact h\nclaimant, th\nbe no cap o\ndamages; (\nsubsection \nintended to\nan appropri\nfrom exerc\njurisdiction\nFL ST \u00a7 76\n\nof this\n2. the\n0,000; (b)\nact finder\n that the\nonduct\ner this\n motivated\nnreasonable\nin and\n that the\nly dangerous\ne conduct,\nth the high\nf injury\nom the\nas actually\nhe managing\ntor, officer,\nrson\n for making\nsions on\ne defendant,\nrd an amount\n damages\ned the\n1. four\nmount\natory\narded to\nnt entitled\nsistent\naining\nof this\n2. the sum\nn; (c)\nact finder\n that at\n injury\nnt had\nntent to\naimant and\n that the\n conduct\narm the\nere shall\nn punitive\nd) this\nis not\n prohibit\nate court\nising its\n under\n8.74",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 307
+  },
+  "extracted_date": "2025-11-05T02:38:36.081715",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 36,
+      "offset_end": 37,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 77,
+      "offset_end": 78,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 120,
+      "offset_end": 121,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 166,
+      "offset_end": 167,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 224,
+      "offset_end": 225,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 281,
+      "offset_end": 282,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 311,
+      "offset_end": 312,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 355,
+      "offset_end": 356,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1121,
+      "offset_end": 1122,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:41:24.266900",
+  "summary": "of this 2. the 0,000; (b) act finder that the onduct er this motivated nreasonable in and that the ly dangerous e conduct, th the high f injury om the as actually he managing tor, officer, rson for making sions on e defendant, rd an amount damages ed the 1. four mount atory arded to nt entitled sistent aining of this 2. the sum n; (c) act finder that at injury nt had ntent to aimant and that the conduct arm the ere shall n punitive d) this is not prohibit ate court ising its under 8.74",
+  "summary_method": "sumy",
+  "summary_char_count": 490,
+  "original_char_count": 1628,
+  "compression_ratio": 0.3
+}

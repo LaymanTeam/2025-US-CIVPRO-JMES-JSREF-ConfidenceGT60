@@ -1,0 +1,60 @@
+{
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain_count": 17,
+  "total_snippets": 3151,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/all/civil_procedure/class_action_requirements.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/depositions_and_interrogatories.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/electronic_discovery.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/enforcement_of_judgments.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/interest_on_judgments_settlements.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/joinder_of_claims.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/joinder_of_parties.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/personal_jurisdiction.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/qualification_of_expert_witnesses.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/requests_for_summary_judgment.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/selection_of_jurors.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/small_claims_filings.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/statute_of_limitations_for_legal_malpractice.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/statute_of_limitations_for_medical_malpractice.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/statutes_of_limitations_for_contracts.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/statutes_of_limitations_for_intentional_torts.json"
+    },
+    {
+      "$ref": "../../subdomains/all/civil_procedure/subpoenas.json"
+    }
+  ]
+}

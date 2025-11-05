@@ -1,0 +1,40 @@
+{
+  "state": "AL",
+  "state_code": "AL",
+  "domain_count": 10,
+  "subdomain_count": 19,
+  "total_snippets": 19,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/al/adr.json"
+    },
+    {
+      "$ref": "../domains/al/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/al/class_action.json"
+    },
+    {
+      "$ref": "../domains/al/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/al/juries.json"
+    },
+    {
+      "$ref": "../domains/al/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/al/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/al/notice.json"
+    },
+    {
+      "$ref": "../domains/al/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/al/venue.json"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "snippet_id": "AL-CP-SOL-4428",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "created by statute;\nyear limitation\n \nAZ ST \u00a7 12-543 O\ndebt; stated or ope\naccount; relief on\nground of fraud or\nmistake; three yea\nlimitation\n \nAZ ST \u00a7 12-548\nContract in writing\nfor debt; six year\nlimitation; choice \nlaw\n \nAZ ST \u00a7 12-550\nGeneral limitation\n \nAZ ST \u00a7 47-2725\nStatute of limitatio\ncontracts for sale\n \nAZ ST \u00a7 47-2A50\nStatute of limitatio\n(Leases)\n \nAZ ST \u00a7 47-3118\nStatute of Limitati\n(Negotiable\nInstruments)\n \nAZ ST \u00a7 47-4111\nStatute of limitatio\n(Bank Deposits an\nCollections)\n \nAZ ST \u00a7 47\u20135115\nStatute of Limitati\n(Letters of Credit)\n \nARKANSAS\n \nAR ST \u00a7 16-56-10\nThree-year time pe\n \nAR ST \u00a7 16-56-11\nWritten obligation\nduties, and rights\n \nAR ST \u00a7 16-56-11\nJudgments\n \n\n one\nral\nn\nr\nof\nns in\n6\nns\nons\nns\nd\nons\n3 years\n \n5\nriod\n1\ns,\n4\n\nOther breaches not\nspecifically provided\nfor: 4 years\n \n5 years\n \n\nwritin\nstate: \n \nCredit\nyears\n \nNegotiableAction\nInstruments:10 yea\n  \n1)Note payable at aAll ac\ndefinite time: 5 yearsupon a\nafter due date;obliga\n not un\n2)Note payable onin wri\ndemand: an action tosuch a\nenforce the obligationupon t\nof a party to paydecree\nthe note must beof rec\n\ng executed in this\n6 years\n card debt: 6\n on judgements:\nrs\ntions founded\nny contract,\ntion, or liability\nder seal and not\nting, excepting\ns are brought\nhe judgment or\n of some court\nord of the United",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 228
+  },
+  "extracted_date": "2025-11-05T02:38:33.585371",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 44,
+      "offset_end": 45,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 151,
+      "offset_end": 152,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 231,
+      "offset_end": 232,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 267,
+      "offset_end": 268,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 325,
+      "offset_end": 326,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 373,
+      "offset_end": 374,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 436,
+      "offset_end": 437,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 506,
+      "offset_end": 507,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 575,
+      "offset_end": 576,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 613,
+      "offset_end": 614,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 670,
+      "offset_end": 671,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:40:44.735311",
+  "summary": "debt; stated or ope account; relief on ground of fraud or mistake; three yea limitation",
+  "summary_method": "sumy",
+  "summary_char_count": 87,
+  "original_char_count": 1310,
+  "compression_ratio": 0.07
+}

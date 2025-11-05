@@ -1,0 +1,43 @@
+{
+  "snippet_id": "KY-J-COV-8600",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KY",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "Examination may be conducted by the parties, or their attorneys, or by the court, which may be supplemented by the parties or their attorneys (Ky. CR Rule 47.01)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:38.168401",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 150,
+      "offset_end": 157,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:56.263432",
+  "summary": "Examination may be conducted by the parties, or their attorneys, or by the court, which may be supplemented by the parties or their attorneys (Ky. CR Rule 47.01)",
+  "summary_method": "sumy",
+  "summary_char_count": 161,
+  "original_char_count": 161,
+  "compression_ratio": 1.0
+}

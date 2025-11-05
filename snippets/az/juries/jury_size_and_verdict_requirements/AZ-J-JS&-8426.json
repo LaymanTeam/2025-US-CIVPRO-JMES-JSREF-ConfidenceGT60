@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AZ-J-JS&-8426",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AZ",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "A jury shall consist of 8 persons and the concurrence of all but 2 are necessary to render a verdict; the parties may consent to try the case with or receive a verdict concurred in by a lesser number of jurors \n(A.R.S.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:38.150548",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:43.135774",
+  "summary": "A jury shall consist of 8 persons and the concurrence of all but 2 are necessary to render a verdict; the parties may consent to try the case with or receive a verdict concurred in by a lesser number of jurors",
+  "summary_method": "sumy",
+  "summary_char_count": 209,
+  "original_char_count": 218,
+  "compression_ratio": 0.96
+}

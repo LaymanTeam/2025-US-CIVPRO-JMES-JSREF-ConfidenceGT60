@@ -1,0 +1,32 @@
+{
+  "snippet_id": "PA-A-IOM-7640",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "PA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "An arbitrator or an arbitration organization acting in that capacity is immune from civil liability to the same extent as a judge of a court of this Commonwealth acting in a judicial capacity\n42 Pa.C.S.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:37.109702",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:24.564434",
+  "summary": "An arbitrator or an arbitration organization acting in that capacity is immune from civil liability to the same extent as a judge of a court of this Commonwealth acting in a judicial capacity 42 Pa.C.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 202,
+  "original_char_count": 202,
+  "compression_ratio": 1.0
+}

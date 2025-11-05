@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1498",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 122,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "\u00a7 1539 P\njudgment and judg\ninterest\n \n\nRico shall pay such\ndifference and interest\nthereon, as provided in\nthis section, chargeable\nto any funds in the\nCommonwealth\nTreasury not otherwise\nappropriated.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:29.844543",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:46.419310",
+  "summary": "Rico shall pay such difference and interest thereon, as provided in this section, chargeable to any funds in the Commonwealth Treasury not otherwise appropriated.",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 201,
+  "compression_ratio": 0.81
+}

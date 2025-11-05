@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-A-TFN-7296",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "AL",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "Arbitrators\u2019 duty to appoint time and place for hearing and making of award and must give parties 3 days\u2019 notice of hearing (Code of Ala. \u00a7 6-6-4)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:37.072865",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 138,
+      "offset_end": 139,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:05.634520",
+  "summary": "Arbitrators\u2019 duty to appoint time and place for hearing and making of award and must give parties 3 days\u2019 notice of hearing (Code of Ala. \u00a7 6-6-4)",
+  "summary_method": "sumy",
+  "summary_char_count": 146,
+  "original_char_count": 146,
+  "compression_ratio": 1.0
+}

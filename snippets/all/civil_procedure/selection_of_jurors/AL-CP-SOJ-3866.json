@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-SOJ-3866",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "This pr\nwas abolished by\ndeliberations on t\nThis table covers\ndoes not address t\njury box, random\npostponement of \nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST \u00a7 12-16-14\nProcedure general\n \nAL ST \u00a7 12-16-14\nAlternate juror\nselection and\nqualification\n\n50 STATE STATU\nT\n of the Federal Rules of Civil\n or may itself do so.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:32.884669",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 198,
+      "offset_end": 199,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:33.779443",
+  "summary": "This pr was abolished by deliberations on t This table covers does not address t jury box, random postponement of Jurisdiction and Relevant Law",
+  "summary_method": "sumy",
+  "summary_char_count": 143,
+  "original_char_count": 323,
+  "compression_ratio": 0.44
+}

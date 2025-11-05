@@ -1,0 +1,31 @@
+{
+  "snippet_id": "FL-A-TFN-7386",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "If an arbitrator orders a hearing, the arbitrator shall give at least 5 days\u2019 notice of the hearing (Fla. Stat.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:37.083811",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:33.406303",
+  "summary": "If an arbitrator orders a hearing, the arbitrator shall give at least 5 days\u2019 notice of the hearing (Fla. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 111,
+  "compression_ratio": 1.0
+}

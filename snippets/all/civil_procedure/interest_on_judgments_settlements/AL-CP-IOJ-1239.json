@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1239",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 84,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "NC ST \u00a7 40A-53\n \nA judgment or award\non a foreign-money\n\n(a) Except as provided\nin subsection (b) of this\nsection, recovery of\nprejudgment or pre-\naward interest and the\nrate of interest to be\napplied in the action or\ndistribution proceeding\nshall be determined\nby the substantive law\ngoverning the right\nto recovery under the\nconflict of laws rules\nof this State.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:29.807687",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:40.130038",
+  "summary": "(a) Except as provided in subsection (b) of this section, recovery of prejudgment or pre- award interest and the rate of interest to be applied in the action or distribution proceeding shall be determined by the substantive law governing the right to recovery under the conflict of laws rules of this State.",
+  "summary_method": "sumy",
+  "summary_char_count": 307,
+  "original_char_count": 364,
+  "compression_ratio": 0.84
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "MT-J-TTD-8709",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MT",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded not later than 14 days after service of the last pleading; party waives a jury trial unless its demand is properly served and filed \n(Title 25, Ch.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:38.178909",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:47.337785",
+  "summary": "A jury trial must be demanded not later than 14 days after service of the last pleading; party waives a jury trial unless its demand is properly served and filed (Title 25, Ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 177,
+  "compression_ratio": 0.99
+}

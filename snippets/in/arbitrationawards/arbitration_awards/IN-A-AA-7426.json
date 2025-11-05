@@ -1,0 +1,31 @@
+{
+  "snippet_id": "IN-A-AA-7426",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "IN",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "An award shall be made within the time fixed by the agreement or, if not fixed, or, if not agreed upon, within a reasonable time (Burns Ind.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:37.088060",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.671261",
+  "summary": "An award shall be made within the time fixed by the agreement or, if not fixed, or, if not agreed upon, within a reasonable time (Burns Ind.",
+  "summary_method": "sumy",
+  "summary_char_count": 140,
+  "original_char_count": 140,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "TN-A-PSO-7228",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "The administrative judge or hearing officer, at appropriate stages of the proceedings, shall give all parties full opportunity to file objections\n(Tenn. Code Ann.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:36.764628",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:04.035696",
+  "summary": "The administrative judge or hearing officer, at appropriate stages of the proceedings, shall give all parties full opportunity to file objections (Tenn. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 162,
+  "compression_ratio": 1.0
+}

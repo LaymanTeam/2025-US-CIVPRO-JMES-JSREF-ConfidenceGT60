@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4476",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "3471\n \n\n1)Note payable at aAn ac\ndefinite time: 5 yearslent: 3\nafter due date; \n An ac\n2)Note payable onarrear\ndemand: an action toannuit\nenforce the obligation \nof a party to payAn ac\nthe note must bethe rec\ncommenced within 5compe\nyears after the demand.servic\nIf no demand forinclud\npayment is made toof sala\nthe maker, an actioncomm\nto enforce the noteprofes\nis barred if neitherand em\nprincipal nor interest onpublic\nthe note has been paidpassag\nfor a continuous periodlodgin\nof 5 years;years\n  \n3)Unaccepted drafts:Action\nan action to enforce the10 yea\nobligation of a party \nto an unaccepted draft\nto pay the draft must\nbe commenced within\n3 years after dishonor\nof the draft or 5 years\nafter the date of the\ndraft, whichever period\nexpires first;\n \n4)Certified checks,\nteller's checks, cashier's\nchecks, traveler's\nchecks: within 3\nyears of demand for\npayment;\n \n5)Certificate of deposit:\nwithin 5 years of\ndemand for payment;\n \n6)Accepted drafts: 5\nyears if payable at a\ndefinite time, or 5 years\nif obligation is payable\non demand;\n \n7)Money had and\nreceived, Breach of\nWarranty, and other\n\ntion on money\n years\ntion for\nages of rent and\nies: 3 years\ntion for\novery of\nnsation for\nes rendered,\ning payment\nries, wages,\nissions,\nsional fees, fees\noluments of\n officials, freight,\ne, money,\ng, and board: 3\n on a judgement:\nrs",
+  "confidence_scores": {
+    "actionable": 0.69,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 222
+  },
+  "extracted_date": "2025-11-05T02:38:33.609221",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.589256",
+  "summary": "1)Note payable at aAn ac definite time: 5 yearslent: 3 after due date; An ac 2)Note payable onarrear demand: an action toannuit enforce the obligation of a party to payAn ac the note must bethe rec commenced within 5compe years after the demand.servic If no demand forinclud payment is made toof sala the maker, an actioncomm to enforce the noteprofes is barred if neitherand em principal nor interest onpublic the note has been paidpassag for a continuous periodlodgin of 5 years;years",
+  "summary_method": "sumy",
+  "summary_char_count": 486,
+  "original_char_count": 1334,
+  "compression_ratio": 0.36
+}

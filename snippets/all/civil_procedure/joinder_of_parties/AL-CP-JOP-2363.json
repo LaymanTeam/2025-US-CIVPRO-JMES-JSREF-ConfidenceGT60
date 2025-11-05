@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-2363",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 105,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "shall be dismissed from\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 6
+  },
+  "extracted_date": "2025-11-05T02:38:30.627527",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:03.677282",
+  "summary": "shall be dismissed from the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 35,
+  "original_char_count": 35,
+  "compression_ratio": 1.0
+}

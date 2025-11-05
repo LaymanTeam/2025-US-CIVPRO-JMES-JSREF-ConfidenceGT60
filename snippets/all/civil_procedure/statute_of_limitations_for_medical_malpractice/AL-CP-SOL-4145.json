@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-SOL-4145",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "If p\nhas requested\nof plaintiff\u2019s \nby defendant\nrecords have\nproduced, the\nhas ninety da\nreceipt of rec\nto file certific\nInstead of ce\nplaintiff may\n\n thatof patient, th\neview andmust be bro\nattorneyone year fro\ned thatearlier of, da\nsis existsdiscovery of\nementor date of di\nttorneyof facts whi\nainreasonably l\ndue todiscovery of\nration \nperiod,NY CPLR \u00a7\nte \necuted\nand\nntaining\nultation\nust be\ninety\nvice of\n attorney\n unable\nuired\n then\nst be\nch details\nmade at\n) good\ns with\nerent\nhat none of\ned would\nultation.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 90
+  },
+  "extracted_date": "2025-11-05T02:38:33.022735",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 354,
+      "offset_end": 355,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:39.468525",
+  "summary": "thatof patient, th eview andmust be bro attorneyone year fro ed thatearlier of, da sis existsdiscovery of ementor date of di ttorneyof facts whi ainreasonably l due todiscovery of ration period,NY CPLR \u00a7 te ecuted and ntaining ultation ust be inety vice of attorney unable uired then st be ch details made at ) good s with erent hat none of ed would ultation.",
+  "summary_method": "sumy",
+  "summary_char_count": 359,
+  "original_char_count": 515,
+  "compression_ratio": 0.7
+}

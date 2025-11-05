@@ -1,0 +1,41 @@
+{
+  "snippet_id": "MO-A-AA-7513",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "MO",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "An award shall be made within the time fixed by the agreement or, if not so fixed, within such time as the court orders (\u00a7 435.385 R.S.Mo.)",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:37.098089",
+  "citations": [
+    {
+      "text": "UnknownCitation('(\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 120,
+      "offset_end": 122,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:18.935316",
+  "summary": "An award shall be made within the time fixed by the agreement or, if not so fixed, within such time as the court orders (\u00a7 435.385 R.S.Mo.)",
+  "summary_method": "sumy",
+  "summary_char_count": 139,
+  "original_char_count": 139,
+  "compression_ratio": 1.0
+}

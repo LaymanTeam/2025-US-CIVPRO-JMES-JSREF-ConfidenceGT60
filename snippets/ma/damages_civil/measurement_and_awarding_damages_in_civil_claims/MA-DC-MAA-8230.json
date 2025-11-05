@@ -1,0 +1,41 @@
+{
+  "snippet_id": "MA-DC-MAA-8230",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MA",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "231, \u00a7 13B)\nClaim for damages alleging medical malpractice by or against a person or party, the total amount of damages for pain and suffering, loss of companionship, embarrassment and other items of general damages, shall not exceed $500,000 (ALM GL ch.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:37.872308",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 5,
+      "offset_end": 6,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:07.609816",
+  "summary": "Claim for damages alleging medical malpractice by or against a person or party, the total amount of damages for pain and suffering, loss of companionship, embarrassment and other items of general damages, shall not exceed $500,000 (ALM GL ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 242,
+  "original_char_count": 254,
+  "compression_ratio": 0.95
+}

@@ -1,0 +1,90 @@
+{
+  "snippet_id": "AL-T-PL-6797",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "Actions against\nfirearms or ammun\nmanufacturers,\ndistributors, or dea\nstanding\n \nMS ST \u00a7 11-7-13\nWrongful death\n \nMS ST \u00a7 41-39-13\nImmunity\n \nMS ST \u00a7 41-41-1\nBlood banking as\nservice; maximum\nusable life span fo\nhuman blood\n \nMS ST \u00a7 43-13-50\nHealth care\nprofessional defin\ncriminal and civil\nimmunity\n \nMS ST \u00a7 45-9-55\nEmployee parking\nemployer liability\n \nMISSOURI\n \nMO ST 67.138\nLiability of politic\nsubdivisions for ce\nfrivolous actions\n \nMO ST 194.285\nImmunity from\nliability, when\n \nMO ST 196.981\nImmunity from civ\ncriminal liability, w\n \nMO ST 537.115\nFood donation or\ndistribution, limite\nliability, when\n \nMO ST 537.595\nCitation--definitio\nimmunity from lia\nfor claims relating\nweight gain or obe\n\nabatement, injunctive\nitionrelief or any other\nrelief resulting\nlers;from the lawful\ndesign, manufacture,\ndistribution to the\npublic shall be\nexclusively reserved to\nthe state\n5 \nMS ST \u00a7 11-1-67\n \nr\n7\ned;\n lots;\nAny county, city,\ntown, village or other\npolitical subdivision\nalfound to have filed\nrtaina frivolous action\nagainst any firearms\nor ammunition\nmanufacturer, trade\nassociation or dealer,\nshall be liable for all\ncosts, attorneys' fees\nand other sanctions\nil oras the court finds\nhennecessary to prevent\nsuch future actions by\nthe plaintiff or entities\nsimilarly situated\nd \nMO ST 67.138\n \nns--\nbility\n to\nsity,\n\nA good faith donor of\ncanned, perishable,\nor shelf stable food,\nwhich complies with\nchapter 196 at the time\nit was donated and\nwhich is fit for human\nconsumption at the\ntime it is donated, to\na bona fide charitable\nor not-for-profit\norganization for free\ndistribution, shall not\nbe subject to criminal\nor civil liability arising\nfrom an injury or death\ndue to the condition\nof such food unless\nsuch injury or death\nis a direct result\nof the negligence,\nrecklessness, or\nintentional misconduct\nof such donor\n \n\ntakes \nperfor\noperat\nremov\nsubsta\nfrom t\nor refu\nand an\nunkno\ncarry \nof the\nto the \nSectio\nthroug\nshall n\ndamag\naction\nhim fo\n \nMS ST\n \nThe term productsA pers\nliability claim meansin acc\na claim or portion ofsectio\na claim in which the194.29\nplaintiff seeks relief inapplic\nthe form of damagesgift la\non a theory that thethat is\ndefendant is strictlywith t\nliable for such damagessectio\n 194.29\nMO ST 537.760withou\n and in\ndo so \nfor the\ncivil a\nor adm\nprocee\n \nMO S\n \n\npossession of,\nms surgical\nions upon,\nes tissue,\nnces or parts\nhe human body,\nses such a gift,\ny person who\nwingly fails to\nout the wishes\n donor according\nprovisions of\nns 41-39-101\nh 41-39-149\not be liable for\nes in a civil\n brought against\nr that act\n \u00a7 41-39-135\non that acts\nordance with\nns 194.210 to\n4 or with the\nable anatomical\nw of another state\n not inconsistent\nhe provisions of\nns 194.210 to\n4 or attempts\nt negligence\n good faith to\nis not liable\n act in any\nction, criminal,\ninistrative\nding\nT 194.285",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 472
+  },
+  "extracted_date": "2025-11-05T02:38:36.377619",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 87,
+      "offset_end": 88,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 120,
+      "offset_end": 121,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 148,
+      "offset_end": 149,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 232,
+      "offset_end": 233,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 310,
+      "offset_end": 311,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 892,
+      "offset_end": 893,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2566,
+      "offset_end": 2567,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:29.434987",
+  "summary": "A good faith donor of canned, perishable, or shelf stable food, which complies with chapter 196 at the time it was donated and which is fit for human consumption at the time it is donated, to a bona fide charitable or not-for-profit organization for free distribution, shall not be subject to criminal or civil liability arising from an injury or death due to the condition of such food unless such injury or death is a direct result of the negligence, recklessness, or intentional misconduct of such donor",
+  "summary_method": "sumy",
+  "summary_char_count": 506,
+  "original_char_count": 2827,
+  "compression_ratio": 0.18
+}

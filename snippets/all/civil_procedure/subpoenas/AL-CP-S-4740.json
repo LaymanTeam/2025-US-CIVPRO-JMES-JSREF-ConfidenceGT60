@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-4740",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "No subpoena\nshall issue for a witness\nresiding more than\n100 miles from the\nplace of trial, computed\nby the route usually\ntraveled, unless the\nperson requesting\nthe subpoena makes\naffidavit that the\npersonal attendance of\nthe witness is necessary\nto a proper decision\nof the case and that\nthe deposition of the\nwitness would be\ninsufficient for that\npurpose, and the fact\nthat such affidavit has\nbeen made must be\n\nor his attorney, or shall\nfile in the said office\nhis affidavit that the\nsaid paper is not in\nhis power, custody,\npossession or control\nand that it was not at\nthe time of serving\nsaid subpoena, then\nsuch delivery and\nfiling of the paper so\nsought as aforesaid or\nof such affidavit shall\nbe considered a full and\ncomplete compliance\nwith the requirements\nof such subpoena duces\ntecum.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall",
+      "would",
+      "must",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 140
+  },
+  "extracted_date": "2025-11-05T02:38:34.037616",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:51.216626",
+  "summary": "or his attorney, or shall file in the said office his affidavit that the said paper is not in his power, custody, possession or control and that it was not at the time of serving said subpoena, then such delivery and filing of the paper so sought as aforesaid or of such affidavit shall be considered a full and complete compliance with the requirements of such subpoena duces tecum.",
+  "summary_method": "sumy",
+  "summary_char_count": 383,
+  "original_char_count": 798,
+  "compression_ratio": 0.48
+}

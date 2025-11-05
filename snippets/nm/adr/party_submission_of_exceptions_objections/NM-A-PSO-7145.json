@@ -1,0 +1,41 @@
+{
+  "snippet_id": "NM-A-PSO-7145",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NM",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "\u00a7 12-8-11)\nUnless otherwise ordered by the commission or presiding officer exceptions may be filed by staff or by any party within 13 days after the recommended decision is issued\n(1.2.2.37 NMAC)",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:36.755891",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:47.978874",
+  "summary": "\u00a7 12-8-11) Unless otherwise ordered by the commission or presiding officer exceptions may be filed by staff or by any party within 13 days after the recommended decision is issued",
+  "summary_method": "sumy",
+  "summary_char_count": 179,
+  "original_char_count": 195,
+  "compression_ratio": 0.92
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-2915",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "This section\n1applies if, in person or\nionthrough an agent, the\nforeign corporation or\nnonresident individual:\n2(a) owns, uses, or\nalpossesses any real\nor personal property\nsituated in this state;\n4or (b) transacts any\n ofbusiness within the\nstate; or (c) commits\nany act in Minnesota\n1causing injury or\nyproperty damage; or\n(d) commits any act\noutside Minnesota\n1causing injury or\nproperty damage in\nlMinnesota, subject\nto the following\nexceptions when no\ncopejurisdiction shall be\nfound: (1) Minnesota\nhas no substantial\ninterest in providing\na forum; or (2) the\nanceburden placed on the\ne,defendant by being\nbrought under the\nstate's jurisdiction\nwould violate fairness\nonand substantial justice.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "would"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 106
+  },
+  "extracted_date": "2025-11-05T02:38:31.359826",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:15.559301",
+  "summary": "This section 1applies if, in person or ionthrough an agent, the foreign corporation or nonresident individual: 2(a) owns, uses, or alpossesses any real or personal property situated in this state; 4or (b) transacts any ofbusiness within the state; or (c) commits any act in Minnesota 1causing injury or yproperty damage; or (d) commits any act outside Minnesota 1causing injury or property damage in lMinnesota, subject to the following exceptions when no copejurisdiction shall be found: (1) Minnesota has no substantial interest in providing a forum; or (2) the anceburden placed on the e,defendant by being brought under the state's jurisdiction would violate fairness onand substantial justice.",
+  "summary_method": "sumy",
+  "summary_char_count": 698,
+  "original_char_count": 699,
+  "compression_ratio": 1.0
+}

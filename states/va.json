@@ -1,0 +1,34 @@
+{
+  "state": "VA",
+  "state_code": "VA",
+  "domain_count": 8,
+  "subdomain_count": 12,
+  "total_snippets": 12,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/va/adr.json"
+    },
+    {
+      "$ref": "../domains/va/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/va/class_action.json"
+    },
+    {
+      "$ref": "../domains/va/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/va/juries.json"
+    },
+    {
+      "$ref": "../domains/va/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/va/notice.json"
+    },
+    {
+      "$ref": "../domains/va/venue.json"
+    }
+  ]
+}

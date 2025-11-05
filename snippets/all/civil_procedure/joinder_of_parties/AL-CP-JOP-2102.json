@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-JOP-2102",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(d) A plaintiff\nwho asserts a cause\nof action ex contractu\nmay join as defendants\nall or any one or more\npersons alleged to be\nliable to the plaintiff\non or by reason of\nthe breach of the\ncontractual obligation\nsued upon, regardless\nof the capacities in\nwhich such persons\nare respectively\nliable or whether\n\nparty plaintiff by Ruleparties\n2228 shall be barred byof all \nfailing to join therein ifa class\nthe defendant has givenif (1) t\nsuch person such noticenumer\nof the pendency of theof all \naction as the court byimpra\nlocal rule or specialare qu\norder shall direct.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 100
+  },
+  "extracted_date": "2025-11-05T02:38:30.587298",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.308252",
+  "summary": "party plaintiff by Ruleparties 2228 shall be barred byof all failing to join therein ifa class the defendant has givenif (1) t such person such noticenumer of the pendency of theof all action as the court byimpra local rule or specialare qu order shall direct.",
+  "summary_method": "sumy",
+  "summary_char_count": 260,
+  "original_char_count": 571,
+  "compression_ratio": 0.46
+}

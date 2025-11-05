@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-SCF-002",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "While some state\nalready existing c\nclaims court's jur\nIn most jurisdicti\nclaims proceeding\nBy electing to fil\nlimits of the cour\nright to an appeal\nmay provide that,\ndamages in exces\nThis table covers\nrequirements to c\nrequirements for \nand judgments fo\nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST \u00a7 12-19-71\nCircuit and distric\ncourt filing fee --\nAmount\n \nAL R SM CL Rule\nC Beginning and\nDefending the Cas\n \nAL R SM CL Rule\nAppeals\n \n\n50 STATE STATU\nT\ns have established small claim\nourt.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 87
+  },
+  "extracted_date": "2025-11-05T02:38:29.008952",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 301,
+      "offset_end": 302,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:10.114735",
+  "summary": "While some state already existing c claims court's jur In most jurisdicti claims proceeding By electing to fil limits of the cour right to an appeal may provide that, damages in exces This table covers requirements to c requirements for and judgments fo Jurisdiction and Relevant Law",
+  "summary_method": "sumy",
+  "summary_char_count": 283,
+  "original_char_count": 493,
+  "compression_ratio": 0.57
+}

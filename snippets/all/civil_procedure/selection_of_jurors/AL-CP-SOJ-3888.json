@@ -1,0 +1,173 @@
+{
+  "snippet_id": "AL-CP-SOJ-3888",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "FL ST RCP Rule 1\nTrial Jury\n \nFL ST RCP Form\n1.983 Prospective \nQuestionnaire\n \nFL ST RCP Form\n1.984 Juror Voir D\nQuestionnaire\n \nGEORGIA\n \nGA ST \u00a7 9-11-47\nJurors\n \nGA ST \u00a7 15-12-12\nPanels, how made\nstriking jurors\n \nGA R UNIF SUPE\nCT Rule 10.1 Voir\n \nGA R UNIF SUPE\nCT Rule 11 Select\nOf Juries\n \nHAWAII\n \nHI ST \u00a7 635-29\nChallenging\nperemptorily\n \nHI R RCP Rule 47\nJurors\n \n\nright to examine jurors\n.431and the court may\nask such questions of\nthe jurors as it deems\nnecessary\nJuror \nFL ST RCP Rule 1.431\n \nire\nThe parties, their\nattorneys and the court\nmay ask questions of\nthe jurors\n \n2GA R UNIF SUPER\n;CT Rule 10.1\n \nR\n Dire\nR\nion\nThe parties, their\nattorneys and/or\nthe court may ask\nquestions of the jurors\n \nHI R RCP Rule 47\n \n\nchallenges per party,\nbut when the number\nof parties on opposite\nsides is unequal, the\nopposing parties\nare entitled to the\nsame aggregate\nnumber of peremptory\nchallenges; the\nadditional peremptory\nchallenges accruing\nto multiple parties on\nthe opposing side shall\nbe divided equally\namong them; any\nadditional peremptory\nchallenges not capable\nof equal division shall\nbe exercised separately\nor jointly as determined\nby the court\n \nFL ST RCP Rule 1.431\n \n1 peremptory challenge\nper side\n \nGA R UNIF SUPER\nCT Rule 11\n \n3 peremptory\nchallenges per side, but\nthe court may allow\nmore\n \nHI R RCP Rule 47\n \n\naddressed to the courtimpan\noutside the hearing ofalterna\nthe jury in a manner \nselected by the courtFL ST\n  \nFL ST RCP Rule 1.431\n \nThe parties or their1 or 2\nattorneys may strikemay b\nalternately, with the \nplaintiff exercising theGA ST\nfirst strike \n \nGA ST \u00a7 15-12-122\n \nNoneUp to \n be imp\nalterna\n \nHI R R\n \n\neled to sit as\nte jurors\n RCP Rule 1.431\n alternate jurors\ne impaneled\n \u00a7 9-11-47\n6 jurors may\naneled to sit as\nte jurors\nCP Rule 47",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 315
+  },
+  "extracted_date": "2025-11-05T02:38:32.889858",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 146,
+      "offset_end": 147,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 171,
+      "offset_end": 172,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 10",
+      "type": "court_rule",
+      "offset_start": 235,
+      "offset_end": 242,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 11",
+      "type": "court_rule",
+      "offset_start": 270,
+      "offset_end": 277,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 312,
+      "offset_end": 313,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 357,
+      "offset_end": 364,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 493,
+      "offset_end": 499,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 10",
+      "type": "court_rule",
+      "offset_start": 608,
+      "offset_end": 615,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 723,
+      "offset_end": 730,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1177,
+      "offset_end": 1183,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 11",
+      "type": "court_rule",
+      "offset_start": 1243,
+      "offset_end": 1250,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1327,
+      "offset_end": 1334,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1458,
+      "offset_end": 1464,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1599,
+      "offset_end": 1600,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1682,
+      "offset_end": 1688,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1724,
+      "offset_end": 1725,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1777,
+      "offset_end": 1784,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 18,
+  "last_updated": "2025-11-05T02:40:34.119628",
+  "summary": "addressed to the courtimpan outside the hearing ofalterna the jury in a manner selected by the courtFL ST",
+  "summary_method": "sumy",
+  "summary_char_count": 105,
+  "original_char_count": 1784,
+  "compression_ratio": 0.06
+}

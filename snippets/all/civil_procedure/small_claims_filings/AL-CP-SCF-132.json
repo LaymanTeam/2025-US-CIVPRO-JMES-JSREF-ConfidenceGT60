@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SCF-132",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "The applicable\nprovisions of the\nGuam Rules of Civil\nProcedure relating to\ncounterclaims is hereby\nmade applicable to the\nSmall Claims Division\nof the Superior Court\nexcept as herein\nprovided in this Rule.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:29.068093",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:35.529080",
+  "summary": "The applicable provisions of the Guam Rules of Civil Procedure relating to counterclaims is hereby made applicable to the Small Claims Division of the Superior Court except as herein provided in this Rule.",
+  "summary_method": "sumy",
+  "summary_char_count": 205,
+  "original_char_count": 205,
+  "compression_ratio": 1.0
+}

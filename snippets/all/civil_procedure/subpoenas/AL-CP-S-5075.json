@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5075",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "No subpoena\nshall issue to compel\nthe attendance of\nsuch a witness who\nresides and is employed\noutside the parish and\nmore than twenty-\nfive miles from the\ncourthouse where the",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:34.092172",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:57.491651",
+  "summary": "No subpoena shall issue to compel the attendance of such a witness who resides and is employed outside the parish and more than twenty- five miles from the courthouse where the",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 176,
+  "compression_ratio": 1.0
+}

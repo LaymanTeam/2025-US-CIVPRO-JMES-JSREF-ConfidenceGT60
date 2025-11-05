@@ -1,0 +1,112 @@
+{
+  "snippet_id": "AL-CP-RFS-3826",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "ees\nWithin a reasonable\ntime prior to the\nCPdate of trial to allow\nessufficient time for the\nhenopposing party to file a\nd; Byresponse and affidavits,\nn;depositions or other\nentdocumentary evidence\nand to permit the court\nreasonable time to\nCPdispose of the motion\nary \nNM R DIST CT RCP\nRule 1-056\nT \nnt\n Rule\now\ned\nAny time after issue\nhas been joined;\n11provided however,\nthat the court may set\na date after which no\n12such motion may be\nrymade, such date being\nno earlier than 30 days\nafter the filing of the\nnote of issue; if no such\nrydate is set by the court,\nfsuch motion shall be\nmade no later than one\nhundred twenty days\nafter the filing of the\nnote of issue, except\nwith leave of court on\ngood cause shown\n \nNY CPLR Rule 3212\n \nNAAt any time after\nthe expiration of\n1,30 days from the\nandcommencement of\nndthe action or after\n\nWithin a reasonable\ntime prior to the\ndate of trial to allow\nsufficient time for the\nopposing party to file a\nresponse and affidavits,\ndepositions or other\ndocumentary evidence\nand to permit the court\nreasonable time to\ndispose of the motion\n \nNM R DIST CT RCP\nRule 1-056\n \nAny time after issue\nhas been joined;\nprovided however,\nthat the court may set\na date after which no\nsuch motion may be\nmade, such date being\nno earlier than 30 days\nafter the filing of the\nnote of issue; if no such\ndate is set by the court,\nsuch motion shall be\nmade no later than one\nhundred twenty days\nafter the filing of the\nnote of issue, except\nwith leave of court on\ngood cause shown\n \nNY CPLR Rule 3212\n \nAt any time\n \nNC ST RCP \u00a7 1A-1,\nRule 56\n \n\nA party opposing theA wri\nmotion shall, withinmemo\nfifteen (15) days aftercontai\nservice of the motion,concis\nsubmit to the court athe rea\nwritten memorandumof the\ncontaining a short,list of\nconcise statementupon\nof the reasons in \nopposition to theNM R\nmotion with authorities;Rule 1\nmoving party may, \nwithin 15 days\nafter the service of\nsuch memorandum,\nsubmit a written reply\nmemorandum\n \nNM R DIST CT RCP\nRule 1-056\n \nNoneNo req\n docum\nadditio\n \nNY C\n \nThe motion shall beNo req\nserved at least 10 daysdocum\nbefore the time fixedadditio\nfor the hearing; adverse \nparty may serve\n\ntten\nrandum\nning a short,\ne statement of\nsons in support\n motion with a\n authorities relied\n DIST CT RCP\n-056\nuirement of\nentation in\nn to affidavits\nPLR Rule 3212\nuirement of\nentation in\nn to affidavits",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 426
+  },
+  "extracted_date": "2025-11-05T02:38:32.786953",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 287,
+      "offset_end": 293,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3212",
+      "type": "court_rule",
+      "offset_start": 727,
+      "offset_end": 736,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1099,
+      "offset_end": 1105,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3212",
+      "type": "court_rule",
+      "offset_start": 1514,
+      "offset_end": 1523,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1550,
+      "offset_end": 1551,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1558,
+      "offset_end": 1565,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1847,
+      "offset_end": 1853,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1979,
+      "offset_end": 1985,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3212",
+      "type": "court_rule",
+      "offset_start": 2308,
+      "offset_end": 2317,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:33.031647",
+  "summary": "tten randum ning a short, e statement of sons in support motion with a authorities relied",
+  "summary_method": "sumy",
+  "summary_char_count": 89,
+  "original_char_count": 2357,
+  "compression_ratio": 0.04
+}

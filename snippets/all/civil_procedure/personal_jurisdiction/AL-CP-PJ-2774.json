@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2774",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "In addition to\nthe provisions of\nSubsection A, a court\nof this state may\nexercise personal\njurisdiction over a\nnonresident on any\nbasis consistent with\nthe constitution of\nthis state and of the\nConstitution of the\nUnited States.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:31.331505",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:12.974511",
+  "summary": "In addition to the provisions of Subsection A, a court of this state may exercise personal jurisdiction over a nonresident on any basis consistent with the constitution of this state and of the Constitution of the United States.",
+  "summary_method": "sumy",
+  "summary_char_count": 228,
+  "original_char_count": 228,
+  "compression_ratio": 1.0
+}

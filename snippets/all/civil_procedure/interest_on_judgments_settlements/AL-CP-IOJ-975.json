@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-975",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "However,\nthe rate after the date\njudgment is entered\nshall not exceed either\nof the following: (a)\nSeven percent per\nyear compounded\nannually for a period\nof time between the\ndate judgment is\nentered and the date\nof satisfaction of the\njudgment that elapses\nbefore June 1, 1980.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:29.776569",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:31.910885",
+  "summary": "However, the rate after the date judgment is entered shall not exceed either of the following: (a) Seven percent per year compounded annually for a period of time between the date judgment is entered and the date of satisfaction of the judgment that elapses before June 1, 1980.",
+  "summary_method": "sumy",
+  "summary_char_count": 278,
+  "original_char_count": 278,
+  "compression_ratio": 1.0
+}

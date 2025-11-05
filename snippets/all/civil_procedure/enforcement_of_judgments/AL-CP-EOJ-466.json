@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-EOJ-466",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "The writ of attachment\nshall include the\n7.5following information:\nal(a) The date of issuance\nof the writ.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:29.502230",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:19.688861",
+  "summary": "The writ of attachment shall include the 7.5following information: al(a) The date of issuance of the writ.",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 106,
+  "compression_ratio": 1.0
+}

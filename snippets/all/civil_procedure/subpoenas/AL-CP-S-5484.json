@@ -1,0 +1,83 @@
+{
+  "snippet_id": "AL-CP-S-5484",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 84,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "RHODE ISLAND\n \nRI ST \u00a7 9-17-1 Fo\nsubpoena\n \nRI ST \u00a7 9-17-2\nSubpoenas by cou\nclerks and district \njudges\n \nRI ST \u00a7 9-17-3\nSubpoenas issued \nother officials\n \nRI ST \u00a7 9-17-4 Se\nof subpoena\n \nRI ST \u00a7 9-17-5\nDuty to attend wh\nsubpoenaed\n \nRI ST \u00a7 9-17-5.1\nSubpoena for\nproduction of\ndocumentary evide\n \nRI ST \u00a7 9-17-6 Te\nof fees to certain\nwitnesses not requ\n \n\nClerks of court and\njudges of the district\nrm ofcourt may issue\nsubpoenas to witnesses\nin all cases pending in\ntheir own or any other\nrtcourt.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 91
+  },
+  "extracted_date": "2025-11-05T02:38:34.152503",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 50,
+      "offset_end": 51,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 112,
+      "offset_end": 113,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 163,
+      "offset_end": 164,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 195,
+      "offset_end": 196,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 241,
+      "offset_end": 242,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 305,
+      "offset_end": 306,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:06.492285",
+  "summary": "Clerks of court and judges of the district rm ofcourt may issue subpoenas to witnesses in all cases pending in their own or any other rtcourt.",
+  "summary_method": "sumy",
+  "summary_char_count": 142,
+  "original_char_count": 500,
+  "compression_ratio": 0.28
+}

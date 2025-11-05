@@ -1,0 +1,98 @@
+{
+  "snippet_id": "AL-CP-EOJ-595",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 50,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "of personal proper\n \nSD ST \u00a7 15-16-2\nDelivery of posses\nto purchaser in\njudgment for sale \nreal property\n \nSD ST \u00a7 15-16-3\nInterest added to\nmoney judgment\n \nSD ST \u00a7 15-16-5\nDocketing of circu\ncourt money judgm\nwith clerk of court\n \nSD ST \u00a7 15-16-6\nEntry and indexing\njudgments in judg\ndocket--Contents o\nentries\n \nSD ST \u00a7 15-16-7 L\nof docketed judgm\non real property w\ncounty--Duration \nlien\n \nSD ST \u00a7 15-16-9\nTranscript and\ndocketing of\nmagistrate's judgm\nLien on real prope\nDocketing in other\ncounties\n \nSD ST \u00a7 15-16-10\nDocket entry as to\njudgment stayed\npending appeal--L\nsuspended\n \nSD ST \u00a7 15-16-11\nAssignment of\njudgment--Docket\nentry\n \nSD ST \u00a7 15-16-12\nLeave of court req\nfor action on judgm\nEt seq.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 121
+  },
+  "extracted_date": "2025-11-05T02:38:29.548187",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 27,
+      "offset_end": 28,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 113,
+      "offset_end": 114,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 164,
+      "offset_end": 165,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 321,
+      "offset_end": 322,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 401,
+      "offset_end": 402,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 513,
+      "offset_end": 514,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 595,
+      "offset_end": 596,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 651,
+      "offset_end": 652,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:22.698010",
+  "summary": "of docketed judgm on real property w county--Duration lien",
+  "summary_method": "sumy",
+  "summary_char_count": 58,
+  "original_char_count": 708,
+  "compression_ratio": 0.08
+}

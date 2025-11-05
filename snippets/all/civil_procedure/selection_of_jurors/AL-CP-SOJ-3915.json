@@ -1,0 +1,93 @@
+{
+  "snippet_id": "AL-CP-SOJ-3915",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "\u00a7 187\nChallenges\n \n28 U.S.C.A., FRC\nRule 47 Selecting\nJurors\n \n\n CIV\nThe court may permit\nthe parties or their\naattorneys to conduct\nrthe examination or\nses;may itself conduct the\nexamination\n \nWV R RCP Rule 47\n7 \nThe court shall conduct\nthe examination, but\nrsthe parties or their\nattorneys shall be\nallowed to supplement\nsuch examination\n \nWI ST 805.08\n \nThe attorneys, or a\npro se party, shall be\n7entitled to conduct\nrthe examination of\nprospective jurors,\nbut such examination\nshall be under the\nsupervision and\ncontrol of the judge,\nand the judge may\nconduct such further\nexamination as the\njudge deems proper\n \nWY R RCP Rule 47\n \nThe court may permit\nthe parties or their\n0attorneys to conduct\nthe examination, or\ncourt may conduct\nPexamination, allowing\nparties or their\nattorneys to make\nfurther inquiry court\nconsiders proper\n\n2 peremptory\nchallenges per side,\nbut where there are\nmultiple parties, the\ncourt may allow\nadditional peremptory\nchallenges\n \nWV R RCP Rule 47\n \n3 peremptory\nchallenges per side,\nbut where there are\nmultiple parties, the\ncourt may allow\nadditional peremptory\nchallenges\n \nWI ST 805.08\n \n3 peremptory\nchallenges per party,\nbut where there are\nmultiple parties the\ncourt may allow\nadditional peremptory\nchallenges and permit\nthem to be exercised\nseparately or jointly\n \nWY R RCP Rule 47\n \n3 peremptory\nchallenges per side,\nbut court may permit\nadditional challenges\n \n28 U.S.C.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 225
+  },
+  "extracted_date": "2025-11-05T02:38:32.902077",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 36,
+      "offset_end": 43,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 203,
+      "offset_end": 210,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 627,
+      "offset_end": 634,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 973,
+      "offset_end": 980,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1315,
+      "offset_end": 1322,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:34.565639",
+  "summary": "3 peremptory challenges per party, but where there are multiple parties the court may allow additional peremptory challenges and permit them to be exercised separately or jointly",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 1415,
+  "compression_ratio": 0.13
+}

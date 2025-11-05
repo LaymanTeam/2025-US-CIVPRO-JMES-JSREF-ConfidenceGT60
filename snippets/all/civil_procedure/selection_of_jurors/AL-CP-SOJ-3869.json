@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOJ-3869",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "federal and state statutes and r\nhe qualifications of a person to\n selection of jurors, duration \njury service.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:32.884933",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:33.852067",
+  "summary": "federal and state statutes and r he qualifications of a person to selection of jurors, duration jury service.",
+  "summary_method": "sumy",
+  "summary_char_count": 109,
+  "original_char_count": 111,
+  "compression_ratio": 0.98
+}

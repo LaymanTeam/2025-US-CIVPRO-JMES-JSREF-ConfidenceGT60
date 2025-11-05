@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-5227",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NE ST \u00a7 25-1227\n \nA witness shall not\nbe liable to be sued\nin a county in which\nhe does not reside,\nby being served with\na summons in such\ncounty, while going,\nreturning or attending\nin obedience to a\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:34.115642",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:01.753891",
+  "summary": "A witness shall not be liable to be sued in a county in which he does not reside, by being served with a summons in such county, while going, returning or attending in obedience to a subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 192,
+  "original_char_count": 210,
+  "compression_ratio": 0.91
+}

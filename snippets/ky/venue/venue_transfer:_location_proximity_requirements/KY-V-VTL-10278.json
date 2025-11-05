@@ -1,0 +1,49 @@
+{
+  "snippet_id": "KY-V-VTL-10278",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KY",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "A change of venue shall be made to the Circuit Court of the adjacent county most convenient to the parties, their witnesses and their attorneys, and to which there is no valid objection\n(KRS \u00a7 452.050) \nAlso applicable to district courts (KRS \u00a7 452.700)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:40.249876",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 191,
+      "offset_end": 192,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 243,
+      "offset_end": 244,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:08.018538",
+  "summary": "A change of venue shall be made to the Circuit Court of the adjacent county most convenient to the parties, their witnesses and their attorneys, and to which there is no valid objection",
+  "summary_method": "sumy",
+  "summary_char_count": 185,
+  "original_char_count": 253,
+  "compression_ratio": 0.73
+}

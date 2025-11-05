@@ -1,0 +1,158 @@
+{
+  "snippet_id": "AL-CP-EOJ-499",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "HI ST \u00a7 651-38 A\nwrits\n \nHI ST \u00a7 651-39\nAvailable in all cir\n \nHI ST \u00a7 651-40 St\njudge; effect, Et se\n \nHI ST \u00a7 657-5\nDomestic judgmen\nand decrees\n \nIDAHO\n \nID ST \u00a7 10-1110\nFiling transcript of\njudgments--Lien\nacquired\n \nID ST \u00a7 10-1111\nOrders renewing\njudgment--Lien\n \nID ST \u00a7 11-101 Ti\nwithin which exec\nmay issue--Stay\npending dispositio\nmotions\n \nID ST \u00a7 11-102 Fo\nof writ\n \nID ST \u00a7 11-103 Ti\nwhen returnable--\nRecord in executio\nbook--Continuous\nexecution or\ngarnishment for ch\nsupport\n \nID ST \u00a7 11-104\nEnforcement of\njudgment by execu\n \nID ST \u00a7 11-105\nExecution after ten\nyears\n \nID ST \u00a7 11-106\nExecution after de\n \n\nlias\ncuits\nay by\nq.\nts\nThe writ of execution\nmust be issued in the\nname of the people,\nsealed with the seal\nof the court, and\nsubscribed by the clerk,\nand be directed to the\nsheriff, and it must\nintelligently refer to\nthe judgment, stating\nthe court, the county\nmewhere the judgment\nutionroll is filed, and if it be\nfor money, the amount\nn ofthereof, and the amount\nactually due thereon,\nand if made payable\nrmin a specified kind of\nmoney, or currency,\nthe execution must\nmealso state the kind of\nmoney or currency in\nnwhich the judgment is\npayable; if it be against\nthe property of the\nildjudgment debtor, it\nmust require the sheriff\nto satisfy the judgment,\nwith interest, out of\nthe personal property\ntionof such debtor, and\nif sufficient personal\nproperty cannot be\nfound, then out of his\nreal property; or if the\njudgment be a lien\nupon real property, then\nathout of the real property\nbelonging to him on the\nday when the judgment\n\nA transcript or abstract\nof any judgment or\ndecree of any court of\nthis state or any court\nof the United States\nthe enforcement of\nwhich has not been\nstayed as provided by\nlaw, if rendered within\nthis state, certified\nby the clerk having\ncustody thereof, may\nbe recorded with the\nrecorder of any county\nof this state, who shall\nimmediately record\nand docket the same\nas by law provided,\nand from the time\nof such recording,\nand not before, the\njudgment so recorded\nbecomes a lien upon\nall real property of the\njudgment debtor in the\ncounty, not exempt\nfrom execution, owned\nby him at the time or\nacquired afterwards at\nany time prior to the\nexpiration of the lien\n \nID ST \u00a7 10-1110\n \n\n5 yearsIn all \n for the\nID ST \u00a7 11-101money\n may b\ncarried\nafter t\n(5) ye\nof its e\nthe co\nor by \npurpo\nsupple\n \nID ST\n \nMay r\nlien pr\n \nID ST\n \n\ncases other than\n recovery of\n the judgment\ne enforced or\n into execution\nhe lapse of five\nars from the date\nntry, by leave of\nurt, upon motion,\njudgment for that\nse, founded upon\nmental pleadings\n \u00a7 11-105\nenew judgment\nior to expiration\n \u00a7 10-1111",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "must",
+      "must",
+      "must",
+      "may",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 480
+  },
+  "extracted_date": "2025-11-05T02:38:29.513507",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 31,
+      "offset_end": 32,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 69,
+      "offset_end": 70,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 110,
+      "offset_end": 111,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 163,
+      "offset_end": 164,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 227,
+      "offset_end": 228,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 276,
+      "offset_end": 277,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 357,
+      "offset_end": 358,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 385,
+      "offset_end": 386,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 499,
+      "offset_end": 500,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 549,
+      "offset_end": 550,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 592,
+      "offset_end": 593,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2232,
+      "offset_end": 2233,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2275,
+      "offset_end": 2276,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2588,
+      "offset_end": 2589,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2630,
+      "offset_end": 2631,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:39:20.432521",
+  "summary": "ID ST \u00a7 11-103 Ti when returnable-- Record in executio book--Continuous execution or garnishment for ch support",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 2639,
+  "compression_ratio": 0.04
+}

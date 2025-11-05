@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-JOP-2049",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "OH ST RCP Rule 19\n \nA person who is\nsubject to service of\n3process shall be joined\nas a party in the action\nif: 1.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:30.580486",
+  "citations": [
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:57.289617",
+  "summary": "A person who is subject to service of 3process shall be joined as a party in the action if: 1.",
+  "summary_method": "sumy",
+  "summary_char_count": 94,
+  "original_char_count": 114,
+  "compression_ratio": 0.82
+}

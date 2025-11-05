@@ -1,0 +1,97 @@
+{
+  "snippet_id": "AL-CP-SCF-080",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "NEVADA\n \nNV ST 4.063\nAdditional fees;\nImposition; dispos\nof proceeds for su\nof programs for di\nresolution\n \nNV ST 4.071\nAdditional fees\nto offset costs of\nproviding pro bon\nprograms and free\nlegal services to ce\nvictims\n \nNV ST 4.075\nAdditional fees\nin certain smaller\ncounties; Impositio\ndisposition of proc\n \nNV ST J CTS RCP\nRule 88 Action Fo\nSmall Claims\n \nNV ST J CTS RCP\nRule 98 Appeals--\nSmall Claims\n \nNV ST J CTS RCP\nRule 100 Appeal\nBond--Small Claim\n \nNEW HAMPSHIR\n \nNH ST \u00a7 490:26-a\nCourt Fees and Fin\nCredit Card Paym\n \nNH ST \u00a7 503:1 Sm\nClaim Defined\n \nNH ST \u00a7 503:2\nProcedure Establis\n \n\n$5 to $10 in county of\n100,000 population or\nmore; additional fees\nmay be imposed\nition \npportNV ST 4.063\nspute \nAdditional filing fees\n \nNV ST 4.071\n \nIn county of population\noless than 100,000, not\nmore than $10 filing\nrtainfee, in addition to other\nfees required by law\n \nNV ST 4.075\n \nn;\needs\nr\ns\nESmall Claims Entry and\nCounterclaim, $5,000\nor less (including set-\nes;off, recoupment, cross-\nentsclaims and third-party\nclaims): $80\nall \nSmall Claims Entry and\nCounterclaim, $5,001\nto $10,000 (including\nhedset-off, recoupment,\n\nIn all cases for the\nrecovery of money\nonly, where the amount\nclaimed does not\nexceed the statutory\nlimit set for a small\nclaim action, the\naction shall be deemed\ncommenced when\nany person appears\nbefore any justice or\nclerk and executes an\naffidavit substantially\nin the form set forth in\nRule 89, and the justice\ncourt shall proceed as\nprovided in these rules\n \nNV ST J CTS RCP\nRule 88\n \nSmall claim cases shall\nbe filed electronically\nas required under the\nNew Hampshire Circuit\nCourt Electronic Filing\nPilot Rules unless an\nexemption to electronic\nfiling as allowed under\nthe Rules is requested\nand granted.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 296
+  },
+  "extracted_date": "2025-11-05T02:38:29.044714",
+  "citations": [
+    {
+      "text": "Rule 88",
+      "type": "court_rule",
+      "offset_start": 327,
+      "offset_end": 334,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 98",
+      "type": "court_rule",
+      "offset_start": 376,
+      "offset_end": 383,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 100",
+      "type": "court_rule",
+      "offset_start": 425,
+      "offset_end": 433,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 482,
+      "offset_end": 483,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 537,
+      "offset_end": 538,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 570,
+      "offset_end": 571,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 89",
+      "type": "court_rule",
+      "offset_start": 1423,
+      "offset_end": 1430,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 88",
+      "type": "court_rule",
+      "offset_start": 1513,
+      "offset_end": 1520,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:11.784035",
+  "summary": "Additional fees to offset costs of providing pro bon programs and free legal services to ce victims",
+  "summary_method": "sumy",
+  "summary_char_count": 99,
+  "original_char_count": 1744,
+  "compression_ratio": 0.06
+}

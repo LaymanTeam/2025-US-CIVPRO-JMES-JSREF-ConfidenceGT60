@@ -1,0 +1,16 @@
+{
+  "state": "FL",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/fl/venue/venue_transfer:_location_proximity_requirements/FL-V-VTL-10224.json"
+    },
+    {
+      "$ref": "../../snippets/fl/venue/venue_transfer:_location_proximity_requirements/FL-V-VTL-10225.json"
+    }
+  ]
+}

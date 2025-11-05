@@ -1,0 +1,43 @@
+{
+  "snippet_id": "MN-J-JS&-8664",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MN",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "I, \u00a7 4)\nA jury shall consist of 6 to 12 members; the verdict shall be unanimous unless the parties otherwise stipulate (Minn. R. Civ.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:38.174940",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 3,
+      "offset_end": 4,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:39.403470",
+  "summary": "A jury shall consist of 6 to 12 members; the verdict shall be unanimous unless the parties otherwise stipulate (Minn. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 125,
+  "original_char_count": 133,
+  "compression_ratio": 0.94
+}

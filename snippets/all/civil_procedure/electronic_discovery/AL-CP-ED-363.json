@@ -1,0 +1,142 @@
+{
+  "snippet_id": "AL-CP-ED-363",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "CT Rule 5.4 Early\nPlanning Conferen\nand Discovery Pla\n \nGA R USDCTSD \n26 Discovery\n \nHAWAII\n \nHI R RCP Rule 26\nGeneral Provision\nGoverning Discov\n \nHI R RCP Rule\n34 Production\nof Documents,\nElectronically Stor\nInformation and\nTangible Things a\nEntry Upon Land \nInspection and Oth\nPurposes\n \nHI R RCP Rule 37\nFailure to Make\nor Cooperate in\nDiscovery; Sanctio\n \nHI R DIST CT RC\nRule 34 Productio\nDocuments and Th\nand Entry Upon L\nfor Inspection and\nOther Purposes\n \nIDAHO\n \nID ST \u00a7 39-8706 S\npending motion to\ndismiss\n \nID R RCP Rule 26\nGeneral provision\ngoverning discove\n\nce\nn\nLR\nNone\n \ns\nery\ned\nnd\nfor\ner\nns\nP\nn of\nings\nand\nNone\n \ntay\ns\nry\n\nand related issues\n \nGA R USDCTSD Rule\n26\n \nParty must provide\nto all other parties\na copy--or a\ndescription by category\nand location--of\nall documents,\nelectronically stored\ninformation, and\ntangible things that\nthe disclosing party\nhas in its possession,\ncustody, or control that\nmay be used to support\nthe disclosing party's\nclaims or defenses,\nunless the use would be\nsolely for impeachment\n \nHI R RCP Rule 26\n \nParty may request\nproduction of\ncomputer/electronic\nrecordings\n \nHI R DIST CT RCP\nRule 34\n \nRequesting party must\nspecifically request\nproduction of electronic\ndata and specify form\nor manner of delivery\n \nID R RCP Rule 34\n \n\nrecord\nand ta\nthat ar\nor con\nand th\nto the \nas if th\nsubjec\nreques\nof doc\noppos\nTitle 9\n \nGA ST\n \nA party need notAbsen\nprovide discoverycircum\nof electronicallycourt \nstored informationsancti\nfrom sources that theRules \nparty identifies as notfailing\nreasonably accessibleelectro\nbecause of undueinform\nburden or expenseresult \n good-\nHI R RCP Rule 26of an e\n inform\n \nHI R R\n \nA party need notDurin\nprovide discoveryany st\nof electronicallyunless\nstored informationordere\nfrom sources that theany pa\nparty identifies as notwith a\nreasonably accessibleof the\nbecause of unduecontai\nburden or costcompl\n\ned or stored data,\nngible objects\ne in the custody\ntrol of such party\nat are relevant\nallegations,\ney were the\nt of a continuing\nt for production\numents from an\ning party under\n \u00a7 26-2-435\nt exceptional\nstances, a\nmay not impose\nons under these\non a party for\n to provide\nnically stored\nation lost as a\nof the routine,\nfaith operation\nlectronic\nation system\nCP Rule 37\ng the pendency of\nay of discovery,\n otherwise\nd by the court,\nrty to the action\nctual notice\n allegations\nned in the\naint shall treat",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "would",
+      "may",
+      "must",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 405
+  },
+  "extracted_date": "2025-11-05T02:38:29.387963",
+  "citations": [
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 3,
+      "offset_end": 9,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 103,
+      "offset_end": 110,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n34",
+      "type": "court_rule",
+      "offset_start": 157,
+      "offset_end": 164,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 300,
+      "offset_end": 307,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 377,
+      "offset_end": 384,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 479,
+      "offset_end": 480,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 528,
+      "offset_end": 535,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n26",
+      "type": "court_rule",
+      "offset_start": 677,
+      "offset_end": 684,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 1049,
+      "offset_end": 1056,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 1141,
+      "offset_end": 1148,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 1274,
+      "offset_end": 1281,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26o",
+      "type": "court_rule",
+      "offset_start": 1630,
+      "offset_end": 1638,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2067,
+      "offset_end": 2068,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 2250,
+      "offset_end": 2257,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:39:17.418782",
+  "summary": "HI R RCP Rule 34 Production of Documents, Electronically Stor Information and Tangible Things a Entry Upon Land Inspection and Oth Purposes",
+  "summary_method": "sumy",
+  "summary_char_count": 139,
+  "original_char_count": 2391,
+  "compression_ratio": 0.06
+}

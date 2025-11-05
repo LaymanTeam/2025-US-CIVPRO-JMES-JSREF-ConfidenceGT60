@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-IOJ-1015",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(4) If a bona fide,\nreasonable written\noffer of settlement in\na civil action based\non tort is made by\nthe party against\nwhom the judgment is\nsubsequently rendered,\nthe court shall order\nthat interest shall not\nbe allowed beyond the",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:29.780967",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:25.781313",
+  "summary": "(4) If a bona fide, reasonable written offer of settlement in a civil action based on tort is made by the party against whom the judgment is subsequently rendered, the court shall order that interest shall not be allowed beyond the",
+  "summary_method": "sumy",
+  "summary_char_count": 231,
+  "original_char_count": 231,
+  "compression_ratio": 1.0
+}

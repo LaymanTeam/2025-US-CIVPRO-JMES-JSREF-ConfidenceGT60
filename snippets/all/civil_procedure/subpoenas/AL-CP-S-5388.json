@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5388",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A person\ncommanded to produce\nunder divisions (A)\n(1)(b)(ii), (iii), (iv), or\n(v) of this rule may,\nwithin fourteen days\nafter service of the\nsubpoena or before\nthe time specified for\ncompliance if such time\nis less than fourteen\ndays after service,\nserve upon the party\nor attorney designated\nin the subpoena\nwritten objections to\nproduction.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:34.139370",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.381257",
+  "summary": "A person commanded to produce under divisions (A) (1)(b)(ii), (iii), (iv), or (v) of this rule may, within fourteen days after service of the subpoena or before the time specified for compliance if such time is less than fourteen days after service, serve upon the party or attorney designated in the subpoena written objections to production.",
+  "summary_method": "sumy",
+  "summary_char_count": 343,
+  "original_char_count": 343,
+  "compression_ratio": 1.0
+}

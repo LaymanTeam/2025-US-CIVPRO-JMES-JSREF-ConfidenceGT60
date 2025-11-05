@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-R-PD-6707",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "2120\nJudgments \nmunicipalit\n 14 \n21 L.P.R.A\nnd bad \nropriationSuits again\netCommonw\n \n \u00a7 413732 L.P.R.A\n \nand\nbs\n \u00a7 1900b\n\nmplained\n provides,\n construed\n for damages\nve in nature,\nStates shall\nr actual\natory\neasured by\nry injuries\nom such\n persons\ny, for whose\naction was\n lieu thereof\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:36.117803",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 87,
+      "offset_end": 88,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 114,
+      "offset_end": 115,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:27.476092",
+  "summary": "mplained provides, construed for damages ve in nature, States shall r actual atory easured by ry injuries om such persons y, for whose action was lieu thereof .",
+  "summary_method": "sumy",
+  "summary_char_count": 160,
+  "original_char_count": 288,
+  "compression_ratio": 0.56
+}

@@ -1,0 +1,123 @@
+{
+  "snippet_id": "AL-CP-ED-401",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "In\nre Electronic Filin\nProcedures\n \nNY R UNIF TRIA\nCTS \u00a7 202.5-b\nElectronic Filing\nin Supreme Court;\nConsensual Progra\n \nNY R UNIF TRIA\nCTS \u00a7 202.12\nPreliminary Confe\n \nNY R UNIF TRIA\nCTS \u00a7 202.70 Rul\nof the Commercia\nDivision of the\nSupreme Court\n\nelectronically stored\ninformation\n \nes;NM R DIST CT RCP\nRule 1-045\n \nNM R DIST CT RCP\nCPRule 1-045.1\nl \ning\nCP\ntion\nUpon\nn and\nCP\n;\nCP\nena\nCP\nstate\nNone\n \ng\nL\nm\nL\nrence\nL\nes\nl\n\npretrial conference\nshall include provisions\nfor discovery of\nelectronically stored\ninformation\n \nNM R DIST CT RCP\nRule 1-016\n \nParty may obtain\nelectronically stored\ninformation\n \nNM R DIST CT RCP\nRule 1-026\n \nIf party does not\nspecify form, it must be\nproduced in form that\nis reasonably usable\n \nNM R DIST CT RCP\nRule 1-034\n \nParties may stipulate\nto use of electronic\ndiscovery\n \nNY R UNIF TRIAL\nCTS \u00a7 202.5-b\n \nPrior to preliminary\nconference in\nCommercial Division,\ncounsel shall confer on\nelectronic discovery\nissues\n \nNY R UNIF TRIAL\nCTS \u00a7 202.70\n \nIn U.S. District Court\nfor Southern and\nEastern Districts,\nproduction of electronic\nmaterial shall be\n\nto request forprovis\nelectronically stored \ninformationNM R\n Rule 1\nNM R DIST CT RCP \nRule 1-034\n \nNoneWhere\n reason\ninclud\ndiscov\nprior t\nconfer\nwith r\nanticip\ndiscov\nFurthe\nall par\nat the \nconfer\nsuffici\nmatter\nclients\nsystem\ncompe\nrelatin\ndiscov\nmay b\nrepres\n\nion\n DIST CT RCP\n-037\n a case is\nably likely to\ne electronic\nery counsel shall,\no the preliminary\nence, confer\negard to any\nated electronic\nery issues.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "must",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 259
+  },
+  "extracted_date": "2025-11-05T02:38:29.398099",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 55,
+      "offset_end": 56,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 140,
+      "offset_end": 141,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 188,
+      "offset_end": 189,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 305,
+      "offset_end": 311,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 541,
+      "offset_end": 547,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 624,
+      "offset_end": 630,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 742,
+      "offset_end": 748,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 830,
+      "offset_end": 831,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 972,
+      "offset_end": 973,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1147,
+      "offset_end": 1153,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1172,
+      "offset_end": 1178,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:18.202382",
+  "summary": "pretrial conference shall include provisions for discovery of electronically stored information",
+  "summary_method": "sumy",
+  "summary_char_count": 95,
+  "original_char_count": 1500,
+  "compression_ratio": 0.06
+}

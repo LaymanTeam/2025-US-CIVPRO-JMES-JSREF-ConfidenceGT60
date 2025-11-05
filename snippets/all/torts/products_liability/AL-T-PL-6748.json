@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-T-PL-6748",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "proof\n4\n4.5\nions--\n5\nis\n04\nod\nply\nte\n6\nns\nrers\ncts\n7\nns\nrers,\nf\ng\n8\njury\nns on\nA product seller shall\nnot be liable for harm\nthat would not have\noccurred but for the\nfact that his product\nairwas altered or modified\nicesby a third party\n \nCT ST \u00a7 52-572p\n \n\nNone\n \n\nProduct liability claimA pers\nincludes all claims orin acc\nactions brought forsectio\npersonal injury, death19a-28\nor property damagesinclus\ncaused by manufacture,applic\nassembly, installation,gift la\ntesting, warnings,state, \ninstructions, marketing,good f\npackaging or labelingshall n\nof any productthe ac\n crimin\n\non that acts\nordance with\nns 14-42 and\n9 to 19a-289v,\nive, or with the\nable anatomical\nw of another\nor attempts in\naith to do so,\not be liable for\nt in a civil action,\nal prosecution",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "would"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 133
+  },
+  "extracted_date": "2025-11-05T02:38:36.361811",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 244,
+      "offset_end": 245,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:28.213770",
+  "summary": "Product liability claimA pers includes all claims orin acc actions brought forsectio personal injury, death19a-28 or property damagesinclus caused by manufacture,applic assembly, installation,gift la testing, warnings,state, instructions, marketing,good f packaging or labelingshall n of any productthe ac crimin",
+  "summary_method": "sumy",
+  "summary_char_count": 312,
+  "original_char_count": 763,
+  "compression_ratio": 0.41
+}

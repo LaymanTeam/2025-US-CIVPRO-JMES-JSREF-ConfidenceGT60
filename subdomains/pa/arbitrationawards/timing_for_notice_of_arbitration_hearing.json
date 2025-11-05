@@ -1,0 +1,16 @@
+{
+  "state": "PA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/pa/arbitrationawards/timing_for_notice_of_arbitration_hearing/PA-A-TFN-7634.json"
+    },
+    {
+      "$ref": "../../snippets/pa/arbitrationawards/timing_for_notice_of_arbitration_hearing/PA-A-TFN-7635.json"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "state": "AZ",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/az/class_action/class_actions_maintenance_based_on_particular_issues/AZ-CA-CAM-7786.json"
+    }
+  ]
+}

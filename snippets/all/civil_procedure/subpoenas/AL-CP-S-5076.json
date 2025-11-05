@@ -1,0 +1,69 @@
+{
+  "snippet_id": "AL-CP-S-5076",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MAINE\n \nME ST T. 16 \u00a7\n101 Subpoenas for\nwitnesses\n \nME ST T. 16 \u00a7 10\nFailure of witness \nappear; contempt;\nliability\n \nME ST T. 16 \u00a7 25\nFees of witnesses\n \nME ST T. 16 \u00a7 25\nWitness not obliga\nunless fees paid or\ntendered\n \nME R RCP Rule 4\nSubpoena\n \n\nThe clerks of the\nseveral courts and\nnotaries public may\nissue subpoenas for\nwitnesses to attend\nbefore any court\n2or before persons\ntoauthorized to examine\nwitnesses, to give\nevidence concerning\nany pending matter.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:34.092636",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 20,
+      "offset_end": 21,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 64,
+      "offset_end": 65,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 131,
+      "offset_end": 132,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 168,
+      "offset_end": 169,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 232,
+      "offset_end": 238,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:57.516173",
+  "summary": "The clerks of the several courts and notaries public may issue subpoenas for witnesses to attend before any court 2or before persons toauthorized to examine witnesses, to give evidence concerning any pending matter.",
+  "summary_method": "sumy",
+  "summary_char_count": 215,
+  "original_char_count": 466,
+  "compression_ratio": 0.46
+}

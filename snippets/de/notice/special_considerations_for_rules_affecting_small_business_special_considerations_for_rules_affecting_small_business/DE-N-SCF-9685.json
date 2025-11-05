@@ -1,0 +1,39 @@
+{
+  "snippet_id": "DE-N-SCF-9685",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "DE",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "C. \u00a7 10404A)Must use specified methods to reduce the additional costs, where applicable, lawful, feasible, and desirable(29 Del.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:39.780874",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 3,
+      "offset_end": 4,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:17.812465",
+  "summary": "C. \u00a7 10404A)Must use specified methods to reduce the additional costs, where applicable, lawful, feasible, and desirable(29 Del.",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 128,
+  "compression_ratio": 1.0
+}

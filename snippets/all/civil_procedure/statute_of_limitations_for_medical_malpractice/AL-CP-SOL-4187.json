@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4187",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": ", omission \n unlessOR ST \u00a7 12\nmmenced \n, deceit\ng\nn, in\ntion may\nithin\nom\n fraud,\nsleading\nn or within\nom date\nasonably\n been made.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:33.029482",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 25,
+      "offset_end": 26,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:40.380686",
+  "summary": ", omission unlessOR ST \u00a7 12 mmenced , deceit g n, in tion may ithin om fraud, sleading n or within om date asonably been made.",
+  "summary_method": "sumy",
+  "summary_char_count": 126,
+  "original_char_count": 131,
+  "compression_ratio": 0.96
+}

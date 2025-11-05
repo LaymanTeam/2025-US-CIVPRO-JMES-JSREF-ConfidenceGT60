@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-929",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "This\nsection does not affect\npost-judgment interest\nimposed by section\n1602-C. Prejudgment\ninterest may not be\nadded to the judgment\namount in determining\nthe sum upon which\npost-judgment interest\naccrues.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:29.771253",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:30.780768",
+  "summary": "This section does not affect post-judgment interest imposed by section 1602-C. Prejudgment interest may not be added to the judgment amount in determining the sum upon which post-judgment interest accrues.",
+  "summary_method": "sumy",
+  "summary_char_count": 205,
+  "original_char_count": 205,
+  "compression_ratio": 1.0
+}

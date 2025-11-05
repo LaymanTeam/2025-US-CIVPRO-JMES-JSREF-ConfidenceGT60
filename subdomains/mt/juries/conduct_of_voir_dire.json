@@ -1,0 +1,13 @@
+{
+  "state": "MT",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/mt/juries/conduct_of_voir_dire/MT-J-COV-8702.json"
+    }
+  ]
+}

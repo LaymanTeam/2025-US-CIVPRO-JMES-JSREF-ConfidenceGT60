@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-JOP-1629",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Counterclaim And\nCross Claim\n \nCO ST RCP Rule \nParties Plaintiff A\nDefendant; Capaci\n \nCO ST RCP Rule \nJoinder Of Person\nNeeded For Just\nAdjudication\n \nCO ST RCP Rule \nPermissive Joinde\nParties\n \nCO ST RCP Rule\n21 Misjoinder And\nNonjoinder Of Par\n \nCO ST RCP Rule \nClass Actions\n \n\nthat the disposition\nof the action in his\nabsence may: (A) As a\n17practical matter impair\nndor impede his ability\ntyto protect that interest\nor (B) leave any of the\n19persons already parties\nssubject to a substantial\nrisk of incurring\ndouble, multiple, or\notherwise inconsistent\n20obligations by reason\nr Ofof his claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 100
+  },
+  "extracted_date": "2025-11-05T02:38:30.511174",
+  "citations": [
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 206,
+      "offset_end": 213,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:48.809719",
+  "summary": "that the disposition of the action in his absence may: (A) As a 17practical matter impair ndor impede his ability tyto protect that interest or (B) leave any of the 19persons already parties ssubject to a substantial risk of incurring double, multiple, or otherwise inconsistent 20obligations by reason r Ofof his claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 331,
+  "original_char_count": 613,
+  "compression_ratio": 0.54
+}

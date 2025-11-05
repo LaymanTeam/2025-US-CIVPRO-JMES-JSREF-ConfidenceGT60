@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-CAR-155",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": ", including more\nssal or\nromise\ns action shall\n dismissed or\nomised without\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such\nr as the court\nRCP Rule 23",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:29.184190",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 190,
+      "offset_end": 197,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:37.032548",
+  "summary": ", including more ssal or romise s action shall dismissed or omised without proval of the and notice of the sed dismissal or omise shall be to all members class in such r as the court RCP Rule 23",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 197,
+  "compression_ratio": 0.98
+}

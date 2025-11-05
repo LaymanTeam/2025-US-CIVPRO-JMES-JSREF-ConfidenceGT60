@@ -1,0 +1,90 @@
+{
+  "snippet_id": "AL-CP-SOL-4575",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "Actions for ac\non simple or i\ncontracts\n \nCT ST \u00a7 52-5\nfounded upon\n \nCT ST \u00a7 52-5\non oral contra\nbrought withi\nyears\n \nCT ST \u00a7 52-5\nLimitation of \nfor injury to p\nor property ca\nnegligence, m\nor malpractice\n \nCT ST \u00a7 52-5\nLimitation of \nagainst attorn\nconnection wi\ncertificates or\nand title searc\n \nCT ST \u00a7 52-5\nWhen defenda\nabsence from \nexcluded\n \nCT ST \u00a7 52-5\nFraudulent co\nof cause of ac\n \nDELAWARE\n \nDE ST TI 10 \nActions subje\nyear limitation\n \nDE ST TI 10 \nSavings for in\npersons under\n \n\ncount or\nmplied\n77 Action\n a tort\n81 Action\nct to be\nn three\n84\naction\nerson\nused by\nisconduct\n84b\nactions\neys in\nth title\n opinions\nhes\n90\nnt's\nstate to be\n95\nncealment\ntion\nNone\n \n\u00a7 8106\nct to 3-\n\u00a7 8116\nfants or\n disability\n\nmust be com\nwithin six y\nthe right of \naccrues.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 150
+  },
+  "extracted_date": "2025-11-05T02:38:33.845297",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 48,
+      "offset_end": 49,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 76,
+      "offset_end": 77,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 126,
+      "offset_end": 127,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 216,
+      "offset_end": 217,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 307,
+      "offset_end": 308,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 358,
+      "offset_end": 359,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 679,
+      "offset_end": 680,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 695,
+      "offset_end": 696,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:47.878212",
+  "summary": "Limitation of against attorn connection wi certificates or and title searc",
+  "summary_method": "sumy",
+  "summary_char_count": 74,
+  "original_char_count": 771,
+  "compression_ratio": 0.1
+}

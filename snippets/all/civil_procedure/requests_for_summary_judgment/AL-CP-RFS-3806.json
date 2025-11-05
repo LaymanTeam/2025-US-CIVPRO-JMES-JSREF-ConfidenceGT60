@@ -1,0 +1,70 @@
+{
+  "snippet_id": "AL-CP-RFS-3806",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Procedure\n \nIL R S CT Rule 19\nSummary Judgme\nMultiple Issues\n \nINDIANA\n \nIN ST 4-21.5-3-23\nSummary judgmen\n \nIN ST TRIAL P R\n12 Defenses and\nObjections -- Whe\nHow presented -- \nPleading or Motio\nMotion for Judgm\non the Pleadings\n \nIN ST TRIAL P R\n56 Summary Judg\n \nIOWA\n \nIA R 1.981 On wh\nclaims\n \nIA R 1.982 On mo\nin other cases\n \nIA R 1.983 Proced\n \n\n2\nnts--\nAt any time after\nthe expiration of\n20 days from the\ntcommencement of\nthe action or after\nuleservice of a motion for\nsummary judgment by\nn andthe adverse party\nBy \nn --IN ST TRIAL P Rule\nent56\n \nule\nment\nAt any time after the\nappearance day or after\natthe filing of a motion\nfor summary judgment\nby the adverse party\ntion \nIA R 1.981\n \nure\n\nAt any time\n \nIN ST TRIAL P Rule\n56\n \nAt any time\n \nIA R 1.981\n \n\nThe motion and anyNo req\nsupporting affidavitsdocum\nshall be served inadditio\naccordance with the \nprovisions of Rule 5;IN ST\nadverse party shall56\nhave 30 days after \nservice of the motion\nto serve a response\nand any opposing\naffidavits; however,\nupon motion of any\nparty made no later\nthan 10 days after the\nresponse was filed or\ndue, the court shall\nconduct a hearing on\nthe motion which shall\nbe held not less than 10\ndays after the time for\nfiling the response; for\ncause found, the Court\nmay alter any time\nlimit set forth in this\nrule upon motion made\nwithin the applicable\ntime limit\n \nIN ST TRIAL P Rule\n56\n \nThe motion shall beA sep\nfiled not less thanconcis\n60 days prior to thethe ma\ndate the case is set forto whi\ntrial, unless otherwiseparty \nordered by the court;no gen\nany party resistingtried\nthe motion shall file \na resistance within 15IA R 1\ndays, unless otherwise \nordered by the court,\nfrom the time when a\ncopy of the motion has\nbeen served; time fixed\nfor hearing or nonoral\n\nuirement of\nentation in\nn to affidavits\n TRIAL P Rule\narate, short and\ne statement of\nterial facts as\nch the moving\ncontends there is\nuine issue to be\n.981",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 358
+  },
+  "extracted_date": "2025-11-05T02:38:32.776890",
+  "citations": [
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 22,
+      "offset_end": 29,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 730,
+      "offset_end": 737,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 881,
+      "offset_end": 887,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 1376,
+      "offset_end": 1383,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:32.700544",
+  "summary": "2 nts-- At any time after the expiration of 20 days from the tcommencement of the action or after uleservice of a motion for summary judgment by n andthe adverse party By n --IN ST TRIAL P Rule ent56",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 1923,
+  "compression_ratio": 0.1
+}

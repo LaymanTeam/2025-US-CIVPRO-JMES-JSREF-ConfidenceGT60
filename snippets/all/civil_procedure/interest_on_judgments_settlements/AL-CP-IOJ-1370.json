@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-IOJ-1370",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 103,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "SOUTH CAROLI\n \nSC ST \u00a7 15-78-12\nLimitation on liab\nprohibition agains\nrecovery of punitiv\nexemplary damage\nprejudgment intere\nsignature of attorn\npleadings, motions\nother papers\n \nSC ST \u00a7 34-31-20\nLegal rate of intere\n \nSOUTH DAKOTA\n \nSD ST \u00a7 21-1-13.1\nInterest on damage\nPrejudgment intere\nRetroactive applic\n \n\nNA(B) A money decree\nor judgment of a court\n0enrolled or entered\nility;must draw interest\ntaccording to law.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 64
+  },
+  "extracted_date": "2025-11-05T02:38:29.826778",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 186,
+      "offset_end": 187,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 241,
+      "offset_end": 242,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:43.099688",
+  "summary": "Limitation on liab prohibition agains recovery of punitiv exemplary damage prejudgment intere signature of attorn pleadings, motions other papers",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 421,
+  "compression_ratio": 0.34
+}

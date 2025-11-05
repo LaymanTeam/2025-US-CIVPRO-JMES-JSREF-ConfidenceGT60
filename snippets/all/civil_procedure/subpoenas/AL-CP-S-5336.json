@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5336",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "8-44.1,\nto appear for the sole\npurpose of producing\ncertain records in the\ncustodian's custody, the\ncustodian subpoenaed\nmay, in lieu of personal\nappearance, tender to\n\nin a ci\nspecia\nwhile \nremain\nreturn\nplace \nrequir\narrest,\nto the \nof this\nabsolu\ncontem\nif any,\nsubpo\nor by \nwas d\n \nNY C\n \nGenerally, a witnessFailur\nunder subpoena towithou\ntestify before the courtexcuse\nshall be entitled tosubpo\nreceive $5 per day, orthe pe\nfraction thereof, duringdeeme\nhis attendance, whichof cou\nmust be certified toany pa\nthe clerk of superioradequ\ncourt.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 88
+  },
+  "extracted_date": "2025-11-05T02:38:34.132302",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.493302",
+  "summary": "Generally, a witnessFailur under subpoena towithou testify before the courtexcuse shall be entitled tosubpo receive $5 per day, orthe pe fraction thereof, duringdeeme his attendance, whichof cou must be certified toany pa the clerk of superioradequ court.",
+  "summary_method": "sumy",
+  "summary_char_count": 255,
+  "original_char_count": 548,
+  "compression_ratio": 0.47
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-5588",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 97,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "VT R RCP Rule 45\n \n\ncourt \nhas be\non a p\nsuch p\nobeye\nthe co\nmittim\nattend\n \nVT ST\n \nFailur\nwithou\nexcuse\nsubpo\nthat pe\ndeeme\nof the\nthe su\nAdequ\nfailure\nwhen \npurpo\na nonp\nor pro\nnot wi\nprovid\nof sub\n(A).",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:34.170015",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:06.582098",
+  "summary": "Failur withou excuse subpo that pe deeme of the the su Adequ failure when purpo a nonp or pro not wi provid of sub",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 205,
+  "compression_ratio": 0.56
+}

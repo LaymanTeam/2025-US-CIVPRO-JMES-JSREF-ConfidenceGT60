@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5229",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Mileageor her\nshall be computed atoffice\nthe rate provided inhis or \nsection 81-1176.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:34.115895",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.206224",
+  "summary": "Mileageor her shall be computed atoffice the rate provided inhis or section 81-1176.",
+  "summary_method": "sumy",
+  "summary_char_count": 84,
+  "original_char_count": 85,
+  "compression_ratio": 0.99
+}

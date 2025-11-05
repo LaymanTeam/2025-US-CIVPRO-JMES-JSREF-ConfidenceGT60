@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-JOP-1606",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "All persons\nmay be joined in one\naction as defendants\nif there is asserted\nagainst them jointly,\nseverally, or in the\nalternative, any right to\nrelief in respect of or\narising out of the same\ntransaction, occurrence,\nor series of transactions\nor occurrences and if\nany question of law\nor fact common to all\ndefendants will arise in\n\nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nthe de\nundes\nconce\nlitigat\nin the \nforum\ndifficu\nbe enc\nmanag\naction\n \nAZ ST\n \nMisjoinder of parties(a) Pre\nis not ground forClass \ndismissal of an action.more \nParties may be droppedclass m\nor added by order ofsued a\nthe court on motion ofparties\nany party or on its ownall onl\ninitiative at any stageis so n\nof the action and uponjoinde\nsuch terms as are just.is imp\nAny claim against athere a\nparty may be severedlaw or\nand proceeded withto the \nseparately.claims\n of the\nAR R RCP Rule 21parties\n the cla\nof the\nrepres\nand th\nfairly \nprotec\nof the\nAction\nAn ac\nmainta\nclass a\nprereq\nsubdiv\n\ners of the class in\ndually controlling\nosecution or\ne of separate\ns; (B) the extent\nture of any\nion concerning\nntroversy already\nenced by or\nt members\n class; (C)\nsirability or\nirability of\nntrating the\nion of the claims\nparticular\n; (D) the\nlties likely to\nountered in the\nement of a class\n.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "will",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 236
+  },
+  "extracted_date": "2025-11-05T02:38:30.507549",
+  "citations": [
+    {
+      "text": "Rule 21p",
+      "type": "court_rule",
+      "offset_start": 891,
+      "offset_end": 899,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:48.384946",
+  "summary": "All persons may be joined in one action as defendants if there is asserted against them jointly, severally, or in the alternative, any right to relief in respect of or arising out of the same transaction, occurrence, or series of transactions or occurrences and if any question of law or fact common to all defendants will arise in",
+  "summary_method": "sumy",
+  "summary_char_count": 331,
+  "original_char_count": 1293,
+  "compression_ratio": 0.26
+}

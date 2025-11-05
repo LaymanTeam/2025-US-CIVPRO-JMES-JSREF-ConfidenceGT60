@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1379",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 104,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "If necessary, special\ninterrogatories shall be\nsubmitted to the jury.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 10
+  },
+  "extracted_date": "2025-11-05T02:38:29.827759",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:43.237828",
+  "summary": "If necessary, special interrogatories shall be submitted to the jury.",
+  "summary_method": "sumy",
+  "summary_char_count": 69,
+  "original_char_count": 69,
+  "compression_ratio": 1.0
+}

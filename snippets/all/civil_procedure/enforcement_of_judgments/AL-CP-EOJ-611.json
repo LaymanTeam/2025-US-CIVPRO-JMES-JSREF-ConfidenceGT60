@@ -1,0 +1,90 @@
+{
+  "snippet_id": "AL-CP-EOJ-611",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "What writs may no\nissue\n \nVA ST \u00a7 8.01-468\nExecutions agains\ncorporations\n \nVA ST \u00a7 8.01-469\nExecutions on join\njudgments\n \nVA ST \u00a7 8.01-470\nWrits on judgment\nspecific property\n \nVA ST \u00a7 8.01-471\nTime period for is\nwrits of possession\nin unlawful entry\nand detainer; when\nreturnable\n \nVA ST \u00a7 8.01-472\nWrits on judgment\npersonal property\n \nVA ST \u00a7 8.01-473\nJudgment for bene\nof other person tha\nplaintiff; remedies\nsuch person\n \nVA ST \u00a7 8.01-474\nWhat writ of fieri \nto command\n \nVA ST \u00a7 8.01-475\nSubsequent execu\nEt seq.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 89
+  },
+  "extracted_date": "2025-11-05T02:38:29.553414",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 32,
+      "offset_end": 33,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 82,
+      "offset_end": 83,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 130,
+      "offset_end": 131,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 185,
+      "offset_end": 186,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 291,
+      "offset_end": 292,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 346,
+      "offset_end": 347,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 435,
+      "offset_end": 436,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 485,
+      "offset_end": 486,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:23.393558",
+  "summary": "Time period for is writs of possession in unlawful entry and detainer; when returnable",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 520,
+  "compression_ratio": 0.17
+}

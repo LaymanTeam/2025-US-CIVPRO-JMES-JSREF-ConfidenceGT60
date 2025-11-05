@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-EOJ-490",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "Prothonotary to\nenter Supreme Co\njudgment\n \nDE ST TI 10 \u00a7 47\nEffect of Supreme\nCourt judgment\n \nDE ST TI 10 \u00a7 47\nTime limitation\nof judgment lien;\nextension of time, \nseq.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:29.507632",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 56,
+      "offset_end": 57,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 108,
+      "offset_end": 109,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:20.142717",
+  "summary": "Prothonotary to enter Supreme Co judgment",
+  "summary_method": "sumy",
+  "summary_char_count": 41,
+  "original_char_count": 171,
+  "compression_ratio": 0.24
+}

@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-SCF-122",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "1-21-201 through\n1-21-205 if the state,\nany governmental\nentity, any natural\nperson, corporation,\npartnership, association\nor other organization\nappears before any\ncircuit court and\nexecutes an affidavit\nreciting the full address\nof the defendant, the\nnature of the claim, the\namount due and stating\nthat demand has been\nmade and payment\nrefused\n \nWY ST \u00a7 1-21-202\n \nThe claimant shall\nprepare the affidavit\nas set forth, or at his\nrequest the circuit\njudge shall draft it for\nhim; when the affidavit\nis executed by the\nclaimant the court shall\nfile the same and have\n\nthe case of more than\none defendant, any\ncross complaint by\none defendant against\nanother who has\nappeared shall be made\nor filed on the return\ndate or any adjourned\ndate\n \nWI ST 799.20\n \nNo formal pleadingNone\nother than the claim \nand notice is necessary\n \nWY ST \u00a7 1-21-205",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 142
+  },
+  "extracted_date": "2025-11-05T02:38:29.066453",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 354,
+      "offset_end": 355,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 834,
+      "offset_end": 835,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:12.895299",
+  "summary": "1-21-201 through 1-21-205 if the state, any governmental entity, any natural person, corporation, partnership, association or other organization appears before any circuit court and executes an affidavit reciting the full address of the defendant, the nature of the claim, the amount due and stating that demand has been made and payment refused",
+  "summary_method": "sumy",
+  "summary_char_count": 345,
+  "original_char_count": 844,
+  "compression_ratio": 0.41
+}

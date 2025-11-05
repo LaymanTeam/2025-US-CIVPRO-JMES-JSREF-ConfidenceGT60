@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3263",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 116,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(3)\nAll courts having\njurisdiction under\ndivision (A)(1) or (2)\n\nsuch insurer, person,\nor agent and shall be\nits agreement that\nservice of any lawful\nsubpoena, notice,\norder, or process is\nof the same legal\nforce and validity as\npersonal service of\nthe subpoena, notice,\norder, or process in this\nstate upon the insurer,\nperson, or agent.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:31.430291",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:23.150268",
+  "summary": "such insurer, person, or agent and shall be its agreement that service of any lawful subpoena, notice, order, or process is of the same legal force and validity as personal service of the subpoena, notice, order, or process in this state upon the insurer, person, or agent.",
+  "summary_method": "sumy",
+  "summary_char_count": 273,
+  "original_char_count": 338,
+  "compression_ratio": 0.81
+}

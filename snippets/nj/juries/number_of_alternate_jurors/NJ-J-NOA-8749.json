@@ -1,0 +1,39 @@
+{
+  "snippet_id": "NJ-J-NOA-8749",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "Juries",
+  "subdomain": "Number of Alternate Jurors",
+  "text": "\u00a7 2B:23-3; N.J. Court Rules, R. 1:8-2)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 7
+  },
+  "extracted_date": "2025-11-05T02:38:38.182151",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:49.268474",
+  "summary": "\u00a7 2B:23-3; N.J. Court Rules, R. 1:8-2)",
+  "summary_method": "sumy",
+  "summary_char_count": 38,
+  "original_char_count": 38,
+  "compression_ratio": 1.0
+}

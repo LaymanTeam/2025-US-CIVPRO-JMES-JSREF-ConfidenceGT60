@@ -1,0 +1,71 @@
+{
+  "snippet_id": "AL-CP-ED-389",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "of\nNone\n \n6\nes;\n6\ns\nery\n4\nents,\nred\nr\nd,\n\nAny party may\nserve on any other\nparty a request to\nproduce and permit\nthe requesting party\nor its representative\nto inspect, copy,\ntest, or sample the\nfollowing items in\nthe responding party's\npossession, custody,\nor control: Any\ndesignated documents\nor electronically\nstored information\nincluding writings,\ndrawings, graphs,\ncharts, photographs,\nsound recordings,\nimages, electronic\nrecords, and other data\nor compilations from\nwhich information\ncan be obtained either\ndirectly or indirectly\nor, if necessary, after\ntranslation by the\nresponding party into\nreasonably usable form\n \nMO R RCP Rule 58.01\n \nJudge enters scheduling\norder that may\ninclude provisions for\ndisclosure or discovery\nof electronically stored\ninformation\n \nMT R RCP Rule 16\n \nCourt may direct\nattorneys to appear\nbefore it if a motion\nincludes issues\nrelating to discovery\nof electronically\nstored information;\ncourt shall then enters\norder establishing\nplan for resolution\nof issues relating to\n\nMO R USDCTED L.R.of the\n3.01contai\n petitio\nall doc\ncompi\nelectro\nor stor\ntangib\nare in \ncontro\nthat ar\nallega\nwere t\na cont\nfor pro\ndocum\noppos\nthe M\ncivil p\n \nMO S\n \nParty need notAbsen\nprovide discovery ofcircum\nelectronically storedmay n\ninformation fromsancti\nsources party identifiesprodu\nas not reasonablystored\naccessible due to undueas resu\nburden or costgood-\n  \nMT R RCP Rule 26MT R\n  \n\n allegations\nned in the\nn shall treat\numents, data\nlations, including\nnically recorded\ned data, and\nle objects that\nthe custody or\nl of such party\ne relevant to the\ntions as if they\nhe subject of\ninuing request\nduction of\nents from an\ning party under\nissouri rules of\nrocedure\nT 537.595\nt exceptional\nstances, court\not impose\nons for failing to\nce electronically\n information lost\nlt of routine,\nfaith operations\n RCP Rule 37",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "can",
+      "may",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 294
+  },
+  "extracted_date": "2025-11-05T02:38:29.394863",
+  "citations": [
+    {
+      "text": "Rule 58",
+      "type": "court_rule",
+      "offset_start": 635,
+      "offset_end": 642,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 782,
+      "offset_end": 789,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26M",
+      "type": "court_rule",
+      "offset_start": 1395,
+      "offset_end": 1403,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 1829,
+      "offset_end": 1836,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:17.956613",
+  "summary": "t exceptional stances, court ot impose ons for failing to ce electronically information lost lt of routine, faith operations RCP Rule 37",
+  "summary_method": "sumy",
+  "summary_char_count": 136,
+  "original_char_count": 1836,
+  "compression_ratio": 0.07
+}

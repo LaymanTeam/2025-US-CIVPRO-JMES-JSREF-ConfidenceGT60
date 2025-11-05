@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SCF-119",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "(a); for all other\nservices of the clerk in\na small claims action,\nthe clerk shall collect\nthe fees prescribed in\ns. 814.61; if any party\nfiles a demand for a\njury trial in any action\nunder ch.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:29.065764",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:12.822528",
+  "summary": "(a); for all other services of the clerk in a small claims action, the clerk shall collect the fees prescribed in s. 814.61; if any party files a demand for a jury trial in any action under ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 193,
+  "original_char_count": 193,
+  "compression_ratio": 1.0
+}

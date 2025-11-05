@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-4862",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The\nCourt shall enforce\nthis duty and impose\nupon the party or\nattorney in breach of\nthis duty an appropriate\nsanction, which may\ninclude, but is not\nlimited to, lost earnings\nand a reasonable\nattorney's fee.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:34.060651",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.222315",
+  "summary": "The Court shall enforce this duty and impose upon the party or attorney in breach of this duty an appropriate sanction, which may include, but is not limited to, lost earnings and a reasonable attorney's fee.",
+  "summary_method": "sumy",
+  "summary_char_count": 208,
+  "original_char_count": 208,
+  "compression_ratio": 1.0
+}

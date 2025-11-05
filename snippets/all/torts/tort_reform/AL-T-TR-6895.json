@@ -1,0 +1,68 @@
+{
+  "snippet_id": "AL-T-TR-6895",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "MA ST 231 \u00a7 60H\nLimitation of dam\nfor pain and suffer\n \nMA ST 231C \u00a7 2\nTransfers of struct\nsettlement paymen\nrights\n \nMICHIGAN\n \nMI ST 500.3135\nTort liability for\nnoneconomic loss\ncaused by ownersh\nmaintenance, or us\nmotor vehicle; per\nliability; action for\ndamages; procedu\nand limitations\n \nMI ST 600.1483\nMedical malpracti\nactions; damages f\nnoneconomic loss\nlimitations; itemiz\nand calculation of\ndamages\n \nMI ST 600.2925a\nContribution betw\ntort-feasors\n \nMI ST 600.2925b\nPro rata shares of\ntortfeasors\n \nMI ST 600.2946a\nProduct liability\nactions; nonecono\ndamages, limitatio\napplication of\nlimitations; itemiz\nand calculation of\ndamages\n \nMI ST 600.2947\nProduct liability\nactions; alterations\nmisuse, awareness\nof risk; warnings;\ninherently harmful\ncharacteristics; lia\n\nages\ning\nured\nt\nThe calculation of\nfuture damages for\ntypes of future damages\ndescribed in subsection\n(1)(b) shall be based\nip,on the costs and losses\ne ofduring the period of\nsonaltime the plaintiff will\nsustain those costs and\nrelosses\n \nMI ST 600.6305\n \nceLimit on liability of\noraccountants\n; \nationMI ST 600.2962\n \neen\nmic\nns;\nation\n,\nbility\n\nNone\n \n\nshall reduce the amountof com\nof the awardembar\n other \nMA ST 231 \u00a7 60Gdamag\n  \nMA S\n \nWith exceptions,In an a\nretailers (seller otherliabili\nthan manufacturer) areamoun\nnot liablenonec\n not ex\nMI ST 600.2947unless\n produ\nthe pe\nperma\nbodily\nwhich\namoun\nnonec\nnot ex\n \nMI ST\n \n\npanionship,\nrassment, and\nitems of general\nes\nT 231 \u00a7 60H\nction for product\nty, the total\nt of damages for\nonomic loss shall\nceed $280,000\n the defect in the\nct caused either\nrson\u2019s death or\nnent loss of vital\n function, in\n case the total\nt of damages for\nonomic loss shall\nceed $500,000\n 600.2946a",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "will",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 270
+  },
+  "extracted_date": "2025-11-05T02:38:36.623791",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 67,
+      "offset_end": 68,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1198,
+      "offset_end": 1199,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1462,
+      "offset_end": 1463,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:34.144509",
+  "summary": "With exceptions,In an a retailers (seller otherliabili than manufacturer) areamoun not liablenonec not ex MI ST 600.2947unless produ the pe perma bodily which amoun nonec not ex",
+  "summary_method": "sumy",
+  "summary_char_count": 177,
+  "original_char_count": 1709,
+  "compression_ratio": 0.1
+}

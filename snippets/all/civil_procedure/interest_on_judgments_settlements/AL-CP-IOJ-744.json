@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-IOJ-744",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The\ncourt or arbitrator shall\nincrease or decrease the\namount of prejudgment\nor pre-award interest\notherwise payable in\na judgment or award\nin foreign money to\nthe extent required by\nthe law of the District\ngoverning a failure to\nmake or accept an offer\nof settlement or an\noffer of judgment, or to\nthe extent required by\nthe law of the District\ngoverning conduct by\na party or its attorney\ncausing undue delay or\nexpense.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:29.749289",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:26.565150",
+  "summary": "The court or arbitrator shall increase or decrease the amount of prejudgment or pre-award interest otherwise payable in a judgment or award in foreign money to the extent required by the law of the District governing a failure to make or accept an offer of settlement or an offer of judgment, or to the extent required by the law of the District governing conduct by a party or its attorney causing undue delay or expense.",
+  "summary_method": "sumy",
+  "summary_char_count": 422,
+  "original_char_count": 422,
+  "compression_ratio": 1.0
+}

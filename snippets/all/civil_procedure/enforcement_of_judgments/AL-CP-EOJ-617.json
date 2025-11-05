@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-EOJ-617",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "In\nsuch docket there shall\nbe stated, in separate\ncolumns: (a) The\nnames in full of the\nplaintiff or plaintiffs,\nand the defendant or\ndefendants, as they are\nstated in such abstract,\nand if it appear by\nsuch abstract that\nthe defendants were\nsued as partners, their\npartnership name as\nwell as their individual\nnames shall be stated;\n(b) the amount of the\njudgment and of the\ncosts, stating each\nseparately; (c) the\nvalue of any specific\nproperty recovered by\nthe judgment, and the\ndamages (if any) for\nits detention; (d) the\n\n10 yearsWhere\n within\nWV ST \u00a7 38-3-18execu\n issued\nof retu\nexecu\nthere w\nan uns\n \nWV S\n \n\n execution issues\n ten years, other\ntions may be\n within ten years\nrn day of last\ntion on which\nas no return or\natisfied return\nT \u00a7 38-3-18",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 136
+  },
+  "extracted_date": "2025-11-05T02:38:29.555589",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 555,
+      "offset_end": 556,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 747,
+      "offset_end": 748,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:23.597538",
+  "summary": "10 yearsWhere within WV ST \u00a7 38-3-18execu issued of retu execu there w an uns",
+  "summary_method": "sumy",
+  "summary_char_count": 77,
+  "original_char_count": 756,
+  "compression_ratio": 0.1
+}

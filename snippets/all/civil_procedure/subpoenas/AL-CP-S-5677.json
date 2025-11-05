@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5677",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nsubpoena may specify\nthe form or forms in\nwhich electronically\nstored information\nis to be produced.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:34.184160",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.561477",
+  "summary": "subpoena may specify the form or forms in which electronically stored information is to be produced.",
+  "summary_method": "sumy",
+  "summary_char_count": 100,
+  "original_char_count": 102,
+  "compression_ratio": 0.98
+}

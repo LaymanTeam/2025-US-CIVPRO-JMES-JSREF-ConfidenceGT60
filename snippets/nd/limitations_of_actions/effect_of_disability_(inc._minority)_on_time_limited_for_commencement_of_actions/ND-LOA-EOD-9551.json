@@ -1,0 +1,32 @@
+{
+  "snippet_id": "ND-LOA-EOD-9551",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "The time of such disability is not a part of the time limited for the commencement of the action; however, the period within which the action must be brought cannot be extended more than 5 years by any such disability except infancy, nor can it be extended in any case longer than 1 year after disability ceases\nN.D.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "can"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:39.605881",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:59.175101",
+  "summary": "The time of such disability is not a part of the time limited for the commencement of the action; however, the period within which the action must be brought cannot be extended more than 5 years by any such disability except infancy, nor can it be extended in any case longer than 1 year after disability ceases",
+  "summary_method": "sumy",
+  "summary_char_count": 311,
+  "original_char_count": 316,
+  "compression_ratio": 0.98
+}

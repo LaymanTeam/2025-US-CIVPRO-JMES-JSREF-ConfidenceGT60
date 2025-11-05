@@ -1,0 +1,44 @@
+{
+  "snippet_id": "NH-A-IOM-7549",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "NH",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "No mediator, arbitrator, or other neutral party involved in dispute resolution under contract with the New Hampshire judicial branch shall be held liable for civil damages for any aspect of judicial branch dispute resolution processes, unless such person acted willfully (RSA 490-E:5)\nAn arbitrator selected to serve and serving under New Hampshire Superior Court Rule 33 shall have immunity consistent with RSA 490-E:5 (N.H. Super.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "mediator"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:37.101501",
+  "citations": [
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 364,
+      "offset_end": 371,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:10.480675",
+  "summary": "No mediator, arbitrator, or other neutral party involved in dispute resolution under contract with the New Hampshire judicial branch shall be held liable for civil damages for any aspect of judicial branch dispute resolution processes, unless such person acted willfully (RSA 490-E:5) An arbitrator selected to serve and serving under New Hampshire Superior Court Rule 33 shall have immunity consistent with RSA 490-E:5 (N.H. Super.",
+  "summary_method": "sumy",
+  "summary_char_count": 432,
+  "original_char_count": 432,
+  "compression_ratio": 1.0
+}

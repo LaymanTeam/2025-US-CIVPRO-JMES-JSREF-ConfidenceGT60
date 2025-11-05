@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-V-LOT-10179",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AL",
+  "domain": "Venue",
+  "subdomain": "Limitations on the Number of Venue Changes and Contractual Choices of Venue",
+  "text": "The same party can only have the venue changed once (Code of Ala. \u00a7 6-3-20)\nAny agreement or stipulation, whereby the prescribed venue is proposed to be altered or changed so that actions may be commenced contrary to the law, is void (Code of Ala. \u00a7 6-3-1)",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "can",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:40.240099",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 66,
+      "offset_end": 67,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 248,
+      "offset_end": 249,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:32.629998",
+  "summary": "The same party can only have the venue changed once (Code of Ala. \u00a7 6-3-20) Any agreement or stipulation, whereby the prescribed venue is proposed to be altered or changed so that actions may be commenced contrary to the law, is void (Code of Ala. \u00a7 6-3-1)",
+  "summary_method": "sumy",
+  "summary_char_count": 256,
+  "original_char_count": 256,
+  "compression_ratio": 1.0
+}

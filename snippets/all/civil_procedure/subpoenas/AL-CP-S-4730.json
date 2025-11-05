@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-4730",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The power to issue\nriate circumstances, is punisha\nedience to the requirements of \nntly with the service of a subp\ning the issuance of subpoenas\nresponsibilities and privileges,\nr than the court or parties in c\nsubpoenas for depositions.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:34.036038",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.562263",
+  "summary": "The power to issue riate circumstances, is punisha edience to the requirements of ntly with the service of a subp ing the issuance of subpoenas responsibilities and privileges, r than the court or parties in c subpoenas for depositions.",
+  "summary_method": "sumy",
+  "summary_char_count": 236,
+  "original_char_count": 237,
+  "compression_ratio": 1.0
+}

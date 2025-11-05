@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-EOJ-472",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "(b)costs a\nAll enforcementjudgm\nprocedures pursuant \nto the judgment orCA C\nto a writ or order683.03\nissued pursuant to the \njudgment shall cease.The ju\n(c) Any lien createdmay r\nby an enforcementby fili\nprocedure pursuantfor ren\njudgm\n\noney judgment is\nle in installments,\n-year period of\neability runs as\nh installment\nhe date the\nment becomes\nd runs as to\nrom the date the\nre added to the\nent\nIV PRO \u00a7\n0\ndgment creditor\nenew a judgment\nng an application\newal of the\nent with the court",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 88
+  },
+  "extracted_date": "2025-11-05T02:38:29.502913",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 403,
+      "offset_end": 404,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:19.813819",
+  "summary": "0 dgment creditor enew a judgment ng an application ewal of the ent with the court",
+  "summary_method": "sumy",
+  "summary_char_count": 82,
+  "original_char_count": 487,
+  "compression_ratio": 0.17
+}

@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-JOP-2226",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "VA ST \u00a7 8.01-5\n \nMisjoinder of parties(a) Pre\nis not ground forClass \ndismissal of an action.more \nParties may be droppedclass m\nor added by order ofsued a\nthe court on motion ofparties\nany party or of its ownall onl\ninitiative at any stageis so n\nof the action and onjoinde\nsuch terms as are just.is imp\nAny claim against athere a\nparty may be severedlaw or\nand proceeded withto the \nseparately.claims\n of the\nWA R SUPER CT CIVparties\nCR 21the cla\n of the\nthe rep\nparties\nadequ\nthe int\nclass.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 90
+  },
+  "extracted_date": "2025-11-05T02:38:30.608196",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:01.084654",
+  "summary": "Misjoinder of parties(a) Pre is not ground forClass dismissal of an action.more Parties may be droppedclass m or added by order ofsued a the court on motion ofparties any party or of its ownall onl initiative at any stageis so n of the action and onjoinde such terms as are just.is imp Any claim against athere a party may be severedlaw or and proceeded withto the separately.claims of the WA R SUPER CT CIVparties CR 21the cla of the the rep parties adequ the int class.",
+  "summary_method": "sumy",
+  "summary_char_count": 471,
+  "original_char_count": 493,
+  "compression_ratio": 0.96
+}

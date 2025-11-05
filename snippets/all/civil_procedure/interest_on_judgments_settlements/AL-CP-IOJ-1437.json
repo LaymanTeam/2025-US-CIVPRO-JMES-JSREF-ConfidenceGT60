@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-IOJ-1437",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 113,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "WEST VIRGINIA\n \nWV ST \u00a7 56-6-31\nInterest on judgme\ndecree\n \n\nshall date back to and\nshall accrue from the\ndate the verdict was\nrendered.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:29.836117",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 22,
+      "offset_end": 23,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:44.585161",
+  "summary": "Interest on judgme decree",
+  "summary_method": "sumy",
+  "summary_char_count": 25,
+  "original_char_count": 136,
+  "compression_ratio": 0.18
+}

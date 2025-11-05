@@ -1,0 +1,52 @@
+{
+  "snippet_id": "AL-R-PD-6585",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "When\n \nMONTANA\n \nMT ST 27-1-2\nInterest on tor\n \nMT ST 27-1-2\nPunitive dama\nwhen allowed\nlimitation\n \nMT ST 27-1-2\nPunitive dama\nliability--proo\n \nMT ST 27-1-2\nExemplary da\ninhumane inju\nanimals\n \nMT ST 30-14\nDamages\n \nNEBRASKA\n \nNE ST \u00a7 81-8\nIndemnificatio\nstate officials \nemployees; w\nAttorney Gen\nduties; report\n \nNEVADA\n \nNV ST 42.005\nExemplary an\npunitive dama\ngeneral; limita\non amount of \ndetermination\nsubsequent pr\n \nNV ST 42.007\nExemplary an\ndamages: Lim\non liability by\nfor wrongful a\nemployee; exc\n \n\nClear and co\nevidence\n10 \ntsMT ST 27-1-\n \n20\nges--\n--\n21\nges--\nf--award\n22\nmages for\nries to\n-404\nNone\n \n,239.05\nn of\nand\nhen;\neral;\nClear and co\nevidence\n \ndNV ST 42.00\nges: In \ntions\naward;\n in\noceeding\nd punitive\nitations\n employer\nct of\neption\n\nnvincingActual fraud\nmalice\n \n221MT ST 27-1\n \nInhumane in\nanimals, com\nwillfully or \nnegligence i\nof humanity\n \nMT ST 27-1\n \nWillful and \nmisappropri\ntrade secret\n \nMT ST 30-1\n \nNone\n \nnvincingOppression,\nmalice, expr\nimplied\n5 \nNV ST 42.0\n \n\n or actualShall not ex\nmillion or 3\ndefendant's\n-221whichever \ndoes not lim\njuries todamages th\nmittedawarded in\nby grosslawsuits\nn disregard \nMT ST 27-\n \n-222\nmalicious\nation of\n4-404\nApproval o\nneeded to m\npayment fo\ndamages ou\nState Self-I\nIndemnific\n \nNE ST \u00a7 81\n \n fraud orShall not ex\ness orthree times\nof compens\ndamages aw\n05plaintiff if t\nof compens\ndamages is\nor more; or\nhundred tho\ndollars if th\ncompensato\nawarded to\nis less than\nthe limitati\nthe amount\naward of ex\nor punitive\nprescribed \n\nceed $10\n% of a\n net worth,\nis less;\nit punitive\nat may be\n class action\n1-220\nf legislature\nake\nr punitive\nt of\nnsured\nation Fund\n-8,239.05\nceed: (a)\n the amount\natory\narded to the\nhe amount\natory\n $100,000\n (b) three\nusand\ne amount of\nry damages\n the plaintiff\n $100,000;\nons on\n of an\nemplary\n damages\nabove",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 307
+  },
+  "extracted_date": "2025-11-05T02:38:36.096608",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 235,
+      "offset_end": 236,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1267,
+      "offset_end": 1268,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:25.187383",
+  "summary": "-222 malicious ation of 4-404 Approval o needed to m payment fo damages ou State Self-I Indemnific",
+  "summary_method": "sumy",
+  "summary_char_count": 98,
+  "original_char_count": 1819,
+  "compression_ratio": 0.05
+}

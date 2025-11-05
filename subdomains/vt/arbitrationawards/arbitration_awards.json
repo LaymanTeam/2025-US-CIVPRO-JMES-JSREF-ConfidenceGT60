@@ -1,0 +1,16 @@
+{
+  "state": "VT",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/vt/arbitrationawards/arbitration_awards/VT-A-AA-7723.json"
+    },
+    {
+      "$ref": "../../snippets/vt/arbitrationawards/arbitration_awards/VT-A-AA-7724.json"
+    }
+  ]
+}

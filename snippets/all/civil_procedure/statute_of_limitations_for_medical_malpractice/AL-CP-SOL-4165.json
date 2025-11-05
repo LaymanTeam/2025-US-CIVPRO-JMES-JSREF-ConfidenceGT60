@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4165",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Actionexpiration o\ndical claimlimitation p\ncommencedaction may\nur yearsagainst def\nnce of actwithin one \n on whicheighty days\ned exceptis provided\nn does \n personsOH ST \u00a7 2\nf minority \nd mind.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:33.026591",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 169,
+      "offset_end": 170,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:43.456356",
+  "summary": "Actionexpiration o dical claimlimitation p commencedaction may ur yearsagainst def nce of actwithin one on whicheighty days ed exceptis provided n does personsOH ST \u00a7 2 f minority d mind.",
+  "summary_method": "sumy",
+  "summary_char_count": 187,
+  "original_char_count": 192,
+  "compression_ratio": 0.97
+}

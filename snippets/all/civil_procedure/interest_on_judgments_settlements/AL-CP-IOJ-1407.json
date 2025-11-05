@@ -1,0 +1,74 @@
+{
+  "snippet_id": "AL-CP-IOJ-1407",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 108,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "VERMONT\n \nVT ST T. 12 \u00a7\n2903 Duration and\neffectiveness\n \nVT R RCP Rule 5\nJudgments; Costs\n \nVT R RAP Rule 3\nInterest On Judgm\n \nVIRGINIA\n \nVA ST \u00a7 6.1-330.5\nJudgment rate of\ninterest\n \nVA ST \u00a7 8.01-382\nVerdict, judgment \ndecree to fix perio\nwhich interest beg\nfinal order; judgm\ndecree for interest\n \nVA ST \u00a7 8.01-465\nPrejudgment and\njudgment interest\n \n\nshall be deposited\nin accordance with\nSection 63A-8-301.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 69
+  },
+  "extracted_date": "2025-11-05T02:38:29.831560",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 22,
+      "offset_end": 23,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 67,
+      "offset_end": 73,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 102,
+      "offset_end": 108,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 146,
+      "offset_end": 147,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 192,
+      "offset_end": 193,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 308,
+      "offset_end": 309,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:43.829857",
+  "summary": "Verdict, judgment decree to fix perio which interest beg final order; judgm decree for interest",
+  "summary_method": "sumy",
+  "summary_char_count": 95,
+  "original_char_count": 412,
+  "compression_ratio": 0.23
+}

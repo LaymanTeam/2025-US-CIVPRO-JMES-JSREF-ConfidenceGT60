@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-ED-440",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "WASHINGTON\n \nWA R SUPER CT\nCIV CR 26 Gener\nProvisions Govern\nDiscovery\n \nWA R SUPER CT\nCIV CR 34 Produ\nof Documents,\nElectronically Stor\nInformation, and\nThings or Entry O\nLand for Inspectio\nOther Purposes\n \nWEST VIRGINIA\n \nNone\n \n\nDiscovery materials\nincludes electronic data\n \nalWA R SUPER CT CIV\ningCR 26\n \nction\ned\nnto\nn and\nNone\n \n\nParties may by\nwritten stipulation\nalter procedures for\ndiscovery, including of\nelectronically stored\ninformation\n \nVA R S CT Rule 4:4\n \nAny party may serve\non any other party\na request within the\nscope of Rule 26(b) to\nproduce and permit the\nrequesting party, or the\nparty's representative,\nto inspect, copy, test,\nphotograph, record,\nmeasure, or sample\nthe following items\nin the responding\nparty's possession,\ncustody, or control: any\ndesignated documents,\nelectronically stored\ninformation, or\nthings- including\nwritings, drawings,\ngraphs, charts,\nphotographs, sound\nrecordings, images,\nand other data or data\ncompilations -stored\nin any medium from\nwhich information\ncan be obtained, either\ndirectly or, if necessary,\nafter translation or\nconversion by the\nresponding party into a\nreasonably usable form\n \nWA R SUPER CT CIV\nCR 34\n \nNone\n \n\nrecord\nand su\npapers\nso con\nplaced\naccess\nprovis\nexami\nsame\n \nVA ST\n \nThe responseNone\nto a request for \nelectronically stored\ninformation may\nstate an objection\nto a requested\nform for producing\nelectronically stored\ninformation.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "can",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 217
+  },
+  "extracted_date": "2025-11-05T02:38:29.409808",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 463,
+      "offset_end": 469,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26(b)",
+      "type": "court_rule",
+      "offset_start": 543,
+      "offset_end": 553,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:19.057912",
+  "summary": "CIV CR 34 Produ of Documents, Electronically Stor Information, and Things or Entry O Land for Inspectio Other Purposes",
+  "summary_method": "sumy",
+  "summary_char_count": 118,
+  "original_char_count": 1412,
+  "compression_ratio": 0.08
+}

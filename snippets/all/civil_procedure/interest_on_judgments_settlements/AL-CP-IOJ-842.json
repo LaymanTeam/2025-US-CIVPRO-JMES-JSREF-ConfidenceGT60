@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-842",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The\nsecretary of state shall\npublish notice of the\ninterest rate provided\nby this subsection\n(e) (1) not later than\nthe second issue of\nthe Kansas register\npublished in July of\neach year.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:29.762927",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.728388",
+  "summary": "The secretary of state shall publish notice of the interest rate provided by this subsection (e) (1) not later than the second issue of the Kansas register published in July of each year.",
+  "summary_method": "sumy",
+  "summary_char_count": 187,
+  "original_char_count": 187,
+  "compression_ratio": 1.0
+}

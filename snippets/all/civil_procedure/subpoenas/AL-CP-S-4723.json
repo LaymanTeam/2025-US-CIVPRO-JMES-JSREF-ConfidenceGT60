@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-S-4723",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A \"subpoena\" is \nthe Federal Rules\nis directed to do t\nstored informatio\nA subpoena duce\nmandate issued in\nIt is the duty of a\nlegal power, enfo\nGenerally, a perso\nbe punished for c\nThis table covers\nincluding the cou\ninvolved, and con\nThis table does n\nas government ag\nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST \u00a7 12-19-13\nAttendance and\nmileage fees gener\nlimitations in same\nand when attendin\nmore than one cas\n \nAL ST \u00a7 12-21-2\nProduction of boo\netc., generally -- B\nresident nonparties\nfailure to comply\n \n\n50 STATE STATU\nT\na command to appear at a cert\n of Civil Procedure, every sub\nhe following at a specified tim\nn, or tangible things in that pers\ns tecum should designate spec\n the named court, traditionally\n person on whom a duly issu\nrceable by contempt.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 138
+  },
+  "extracted_date": "2025-11-05T02:38:34.035119",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 317,
+      "offset_end": 318,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 426,
+      "offset_end": 427,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:35.466001",
+  "summary": "a command to appear at a cert of Civil Procedure, every sub he following at a specified tim n, or tangible things in that pers s tecum should designate spec the named court, traditionally person on whom a duly issu rceable by contempt.",
+  "summary_method": "sumy",
+  "summary_char_count": 235,
+  "original_char_count": 771,
+  "compression_ratio": 0.3
+}

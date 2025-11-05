@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AR-CA-CAI-7790",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "AR",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Interlocutory Appeals of Class Certification",
+  "text": "An appeal may be taken from a circuit court to the Arkansas Supreme Court from an order granting or denying a motion to certify a case as a class action (Ark.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:37.550454",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:32.919321",
+  "summary": "An appeal may be taken from a circuit court to the Arkansas Supreme Court from an order granting or denying a motion to certify a case as a class action (Ark.",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 158,
+  "compression_ratio": 1.0
+}

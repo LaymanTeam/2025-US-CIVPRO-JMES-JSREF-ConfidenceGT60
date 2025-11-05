@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-S-5154",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MS ST \u00a7 11-43-39\n \nThe first process, in all\ncivil actions, and in all\ncourts, to compel the\nattendance of a witness,\nshall be a subpoena,\nthe procedural aspects\nof which shall be\n\nin default thereof he\nshall be fined by the\ncourt not more than\n$500, and a scire facias\nshall issue thereon,\nrequiring him to appear\nat the next term of the\ncourt, to show cause\nwhy the fine should\nnot be made absolute.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "should"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:34.104306",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:59.111549",
+  "summary": "The first process, in all civil actions, and in all courts, to compel the attendance of a witness, shall be a subpoena, the procedural aspects of which shall be",
+  "summary_method": "sumy",
+  "summary_char_count": 160,
+  "original_char_count": 401,
+  "compression_ratio": 0.4
+}

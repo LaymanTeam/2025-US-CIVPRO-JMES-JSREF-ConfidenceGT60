@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2107",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "The court in itsmay o\ndiscretion may proceedadditio\nin the action althoughany pe\nsuch person has notor not\nbeen made a partyaction\nif jurisdiction over(1) so\nthe person cannot bethe pla\nobtained and the personof acti\nis not an indispensableover t\nparty to the action.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:30.587718",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.419826",
+  "summary": "The court in itsmay o discretion may proceedadditio in the action althoughany pe such person has notor not been made a partyaction if jurisdiction over(1) so the person cannot bethe pla obtained and the personof acti is not an indispensableover t party to the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 267,
+  "original_char_count": 267,
+  "compression_ratio": 1.0
+}

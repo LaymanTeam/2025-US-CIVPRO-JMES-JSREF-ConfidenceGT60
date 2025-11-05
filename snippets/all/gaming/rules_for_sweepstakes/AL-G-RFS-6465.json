@@ -1,0 +1,80 @@
+{
+  "snippet_id": "AL-G-RFS-6465",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "TENNESSEE\n \nTN ST \u00a7\n47-18-120\nPromotions or\ninducements\nto sell goods,\nservices or other\nproducts\n \n\nprize, if any, that\nhas been awarded\nto the individual;\nand (2) if the\nindividual has\nbeen awarded a\nprize, delivers\nto the individual\nthe prize or the\nitem selected by\nthe individual\npursuant to \u00a7\n37-32-10 if\nthe prize is not\navailable\n \nSD ST \u00a7 37-32-9\n \nAlternatives\nwhen prize is not\navailable\n \nSD ST \u00a7\n37-32-10\n \nChapter not\napplicable to a\ntransaction made\nby a merchant\nwho operates\nan established\nbusiness that has\na fixed permanent\nlocation and\nwho displays or\noffers consumer\ngoods or services\nfor sale on a\ncontinuing basis\n \nSD ST \u00a7\n37-32-18\n \nWith respectNo\nto sweepstakes \nprizes and prize\nnotification, no\npayment may\nbe required;\nthe form and\ncontent of prize\nnotice specified;\na sponsor who\n\nneUnfair or\ndeceptive acts\nor practices\ninvolving\nsweepstakes\nset forth; it\nis unlawful\nto require the\nconsumer or\nperson to incur\n\ngreater, as a\nresult of such\nact or practice;\nin addition, the\nindividual may\ncollect the court\ncosts and attorney\nfees expended to\nbring an action\nunder this section\n \nSD ST \u00a7\n37-32-14\n \nNoneN\n  \n\none",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 192
+  },
+  "extracted_date": "2025-11-05T02:38:35.974019",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 18,
+      "offset_end": 19,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 297,
+      "offset_end": 298,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 346,
+      "offset_end": 347,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 407,
+      "offset_end": 408,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 645,
+      "offset_end": 646,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1118,
+      "offset_end": 1119,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:41:22.922628",
+  "summary": "Chapter not applicable to a transaction made by a merchant who operates an established business that has a fixed permanent location and who displays or offers consumer goods or services for sale on a continuing basis",
+  "summary_method": "sumy",
+  "summary_char_count": 216,
+  "original_char_count": 1144,
+  "compression_ratio": 0.19
+}

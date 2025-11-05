@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5285",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 64,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The testimony\nof a party who could\n.be subpoenaed may be\ncecompelled by a notice\ns;in lieu of subpoena\nserved upon the party's\nattorney demanding\nthat the attorney\nproduce the client at\n.trial.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "could",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:34.124648",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.342435",
+  "summary": "The testimony of a party who could .be subpoenaed may be cecompelled by a notice s;in lieu of subpoena served upon the party's attorney demanding that the attorney produce the client at .trial.",
+  "summary_method": "sumy",
+  "summary_char_count": 193,
+  "original_char_count": 193,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-JOP-2347",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 103,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "which\npractic\ndispos\ninteres\nmemb\nto the \nsubsta\nimped\nprotec\nor (b) \noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\nas a w\ncourt \nquesti\nfact co\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\nmatter\nthe fin\n(1) Th\nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nthe de\nor und\nof con\nthe lit\nthe cla\nparticu\n\n would as a\nal matter be\nitive of the\nts of the other\ners not parties\nadjudications or\nntially impair or\ne their ability to\nt their interests;\nthe party\ning the class\nted or refused\non grounds\nlly applicable\nclass, thereby\ng appropriate\nnjunctive relief\nresponding\natory relief with\nt to the class\nhole; or (c) the\nfinds that the\nons of law or\nmmon to the\ners of the class\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 175
+  },
+  "extracted_date": "2025-11-05T02:38:30.625473",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:03.406493",
+  "summary": "which practic dispos interes memb to the substa imped protec or (b) oppos has ac to act genera to the makin final i or cor declar respec as a w court questi fact co memb predom questi indivi and th is sup availa the fai adjudi contro matter the fin (1) Th memb indivi the pr defens action and na litigat the co comm agains of the the de or und of con the lit the cla particu",
+  "summary_method": "sumy",
+  "summary_char_count": 374,
+  "original_char_count": 887,
+  "compression_ratio": 0.42
+}

@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-PJ-2454",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "AR ST \u00a7 9-19-201\n \nPerson designated\nas custodian under\nTransfers to Minors Act\nis subject to personal\njurisdiction in state\nwith regard to any\nmatter relating to\ncustodianship\n \nAR ST \u00a7 9-26-202\n \n(a) Except as otherwise\nprovided in Section\n3424, a court of this\nstate has jurisdiction\nto make an initial child\ncustody determination\nonly if any of the\nfollowing are true:\n(1) This state is the\nhome state of the\nchild on the date of\nthe commencement\nof the proceeding, or\nwas the home state\nof the child within\nsix months before the\n\njurisdiction of the\ncounty where the\nact was committed\nfor disciplinary\nproceedings in the\nsame manner as if he\nwere a member of the\nBar of Arkansas.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 121
+  },
+  "extracted_date": "2025-11-05T02:38:31.276152",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 185,
+      "offset_end": 186,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:05.748067",
+  "summary": "jurisdiction of the county where the act was committed for disciplinary proceedings in the same manner as if he were a member of the Bar of Arkansas.",
+  "summary_method": "sumy",
+  "summary_char_count": 149,
+  "original_char_count": 684,
+  "compression_ratio": 0.22
+}

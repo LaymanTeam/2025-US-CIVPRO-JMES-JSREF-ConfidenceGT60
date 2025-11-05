@@ -1,0 +1,39 @@
+{
+  "snippet_id": "IN-V-GFC-10258",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IN",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court/judge shall change the venue of an action upon the application of either party, made upon affidavit showing that: (1) the judge has been engaged as counsel in the cause before the judge's election or appointment or is otherwise interested in the cause; (2) the judge is of kin to either party; (3) the opposite party has an undue influence over the citizens of the county, or an odium attaches to the applicant or to the applicant's cause of action or defense, on account of local prejudice; (4) the county is a party to the suit; (5) showing to the satisfaction of the court that the convenience of witnesses and the ends of justice would be promoted by the change; (6) the judge is a material witness for the party applying for the change; or (7) either party makes and files an affidavit of the bias, prejudice, or interest of the judge (Burns Ind.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 155
+  },
+  "extracted_date": "2025-11-05T02:38:40.247739",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:07.727535",
+  "summary": "The court/judge shall change the venue of an action upon the application of either party, made upon affidavit showing that: (1) the judge has been engaged as counsel in the cause before the judge's election or appointment or is otherwise interested in the cause; (2) the judge is of kin to either party; (3) the opposite party has an undue influence over the citizens of the county, or an odium attaches to the applicant or to the applicant's cause of action or defense, on account of local prejudice; (4) the county is a party to the suit; (5) showing to the satisfaction of the court that the convenience of witnesses and the ends of justice would be promoted by the change; (6) the judge is a material witness for the party applying for the change; or (7) either party makes and files an affidavit of the bias, prejudice, or interest of the judge (Burns Ind.",
+  "summary_method": "sumy",
+  "summary_char_count": 861,
+  "original_char_count": 861,
+  "compression_ratio": 1.0
+}

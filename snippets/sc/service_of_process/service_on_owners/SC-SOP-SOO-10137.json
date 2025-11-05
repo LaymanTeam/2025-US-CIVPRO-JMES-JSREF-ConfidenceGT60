@@ -1,0 +1,31 @@
+{
+  "snippet_id": "SC-SOP-SOO-10137",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "SC",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "text": "A notice of lis pendens is not effective unless followed by publication or service on defendant(s) within 60 days of filing\nS.C. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:40.119612",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:50.900492",
+  "summary": "A notice of lis pendens is not effective unless followed by publication or service on defendant(s) within 60 days of filing S.C. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 138,
+  "compression_ratio": 1.0
+}

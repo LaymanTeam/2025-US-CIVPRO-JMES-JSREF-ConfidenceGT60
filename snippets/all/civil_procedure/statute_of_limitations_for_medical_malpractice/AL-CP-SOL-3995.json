@@ -1,0 +1,114 @@
+{
+  "snippet_id": "AL-CP-SOL-3995",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "limitation--Cl\nthe office of t\nExtension of t\n \nID ST \u00a7 5-229\nof defendant f\n \nID ST \u00a7 5-230\nunder disabili\nOther than for\nproperty\n \nID ST \u00a7 5-232\ntime of war\n \nID ST \u00a7 5-234\nstayed by inju\nstatute\n \nID ST \u00a7 5-236\nCoexisting dis\n \nID ST \u00a7 6-100\nHearing panel\nfor prelitigatio\nconsideration \nmedical malp\nclaims--Proce\n \nID ST \u00a7 6-100\nof limitation p\nduring penden\nproceedings\n \nID ST \u00a7 6-100\nother court pr\nin interest of h\nbefore panel\n \nILLINOIS\n \nIL ST CH 735\n5/13-208 Abs\nState\n \nIL ST CH 735\n5/13-211 Min\npersons under\ndisability\n\nosure ofID ST \u00a7 6-10\nhe clerk-- \nime\n Absence\nrom state\n Persons\nties--\n real\n Aliens in\n Action\nnction or\nabilities\n1\nn\nof\nractice\ndure\n5 Tolling\neriods\ncy of\n6 Stay of\noceedings\nearing\nIn action bas\ncontract, tort\n \u00a7otherwise, fo\nence fromor death caus\nmedical malp\nplaintiff\u2019s att\n \u00a7or plaintiff if\nors andmust file an a\n legalattached to o\nall copies of \n\n01inadvertent,\nor unintentio\nplacement a\nof foreign o\nin body of p\ndue to profe\nmalpractice \ninjury has b\nfraudulently\nknowingly c\nfrom injured\nalleged wro\nat time of w\nact, neglect,\nwas in profe\nrelationship\ninjured pers\ncause of act\ndoes not acc\nuntil injured\nknows of in\nreasonably s\nknown of in\ncontinuing p\nrelationship\nhealth care p\ninjured pers\nextend the li\nperiod.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 228
+  },
+  "extracted_date": "2025-11-05T02:38:32.993725",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 54,
+      "offset_end": 55,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 85,
+      "offset_end": 86,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 140,
+      "offset_end": 141,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 168,
+      "offset_end": 169,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 207,
+      "offset_end": 208,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 238,
+      "offset_end": 239,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 327,
+      "offset_end": 328,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 385,
+      "offset_end": 386,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 551,
+      "offset_end": 552,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7otherwise,', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 754,
+      "offset_end": 765,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7or', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 822,
+      "offset_end": 825,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:40:36.134221",
+  "summary": "osure ofID ST \u00a7 6-10 he clerk-- ime Absence rom state Persons ties-- real Aliens in Action nction or abilities 1 n of ractice dure 5 Tolling eriods cy of 6 Stay of oceedings earing In action bas contract, tort \u00a7otherwise, fo ence fromor death caus medical malp plaintiff\u2019s att \u00a7or plaintiff if ors andmust file an a legalattached to o all copies of",
+  "summary_method": "sumy",
+  "summary_char_count": 348,
+  "original_char_count": 1270,
+  "compression_ratio": 0.27
+}

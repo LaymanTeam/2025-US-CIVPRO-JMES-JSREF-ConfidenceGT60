@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-EOJ-525",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "3499\nPersonal action\n \n\nAt the request of a\njudgment creditor,\n51the clerk shall issue\ntriala writ bearing his\nurtsignature, the seal of\nthe court, and the date,\nand directing the sheriff\nof the parish where\nthe judgment is to be\nexecuted to enforce it\nin the manner set forth\nin the writ; concurrent\n53writs may be directed\nto sheriffs of several\nparishes\n \n54LA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 64
+  },
+  "extracted_date": "2025-11-05T02:38:29.520689",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:21.042320",
+  "summary": "At the request of a judgment creditor, 51the clerk shall issue triala writ bearing his urtsignature, the seal of the court, and the date, and directing the sheriff of the parish where the judgment is to be executed to enforce it in the manner set forth in the writ; concurrent 53writs may be directed to sheriffs of several parishes",
+  "summary_method": "sumy",
+  "summary_char_count": 332,
+  "original_char_count": 370,
+  "compression_ratio": 0.9
+}

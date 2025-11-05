@@ -1,0 +1,72 @@
+{
+  "snippet_id": "AL-CP-SOL-4488",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Contracts or acts o\nfiduciaries\n \nMA ST 106 \u00a7 2-72\nStatute of Limitati\nin Contracts For S\n \nMA ST 106 \u00a7 2A-\nStatute of Limitati\n(Leases)\n \nMA ST 106 \u00a7\n3-118 Statute of\nLimitations (Nego\nInstruments)\n \nMA ST 106 \u00a7 4-11\nStatute of Limitati\n(Bank Deposits an\nCollections)\n \nMA ST 106 \u00a7 5-11\nStatute of Limitati\n(Letters of Credit)\n \nMICHIGAN\n \nMI ST 600.5807\nBreach of contract\n \nMI ST 600.5809\nNoncontractual mo\nobligations; period\nlimitations\n \nMI ST 600.5813 O\nPersonal Actions\n \nMI ST 440.2725\nStatute of limitatio\nin contracts for sal\ncontractual reducti\naccrual, tolling\n \nMI ST 440.2956\nStatute of limitatio\n(Leases)\n \nMI ST 440.3118\nStatute of Limitati\n(Negotiable\nInstruments)\n \n\nf\n5\nons\nale\n506\nons\ntiable\n1\nons\nd\n5\nons\n6 years\n \nney\n of\nther\nns\ne,\non;\nns\nons\n\n6 years\n \n\ncomm\nwithin\n \nAn ac\nany co\nact do\ndone b\nacting\nadmin\nlegal r\nof the\ndeceas\nshall b\nwithin\nif mad\nany pe\ntrustee\nconser\nbroug\nyears\n \nNo differences to timeDebt C\nperiods.years\n  \nThe p\nlimita\nfor an\nupon a\nor dec\nin a co\nof this\ncourt \nUnited\nanothe\nUnited\ntime o\nof the\ndecree\nlimita\nfor an\nupon a\ndecree\ncourt \nthis st\nstate, \nof the\njudgm\n \n\nenced only\n one year\ntion founded on\nntract made or\nne, if made or\ny any person\n as the executor,\nistrator or other\nepresentative\n estate of a\ned person,\ne brought\n one year, or,\ne or done by\nrson acting as\n, guardian or\nvator, shall be\nht within two\nollection: 6\neriod of\ntions is 10 years\n action founded\n judgment\nree rendered\nurt of record\n state, or in a\nof record of the\n States or of\nr state of the\n States, from the\nf the rendition\n judgment or\n.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 293
+  },
+  "extracted_date": "2025-11-05T02:38:33.614598",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 44,
+      "offset_end": 45,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 102,
+      "offset_end": 103,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 149,
+      "offset_end": 150,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 211,
+      "offset_end": 212,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 281,
+      "offset_end": 282,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:45.816974",
+  "summary": "Statute of limitatio in contracts for sal contractual reducti accrual, tolling",
+  "summary_method": "sumy",
+  "summary_char_count": 78,
+  "original_char_count": 1579,
+  "compression_ratio": 0.05
+}

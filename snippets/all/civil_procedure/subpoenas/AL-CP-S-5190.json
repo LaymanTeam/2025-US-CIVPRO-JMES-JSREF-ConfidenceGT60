@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5190",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Associate circuit j\nmay order witness\nattached, when\n \nMO ST 491.350\nPenalty for failure\nobey subpoena wi\nexcuse\n \nMO ST 491.370 C\nof surplus witness\npaid by whom\n \nMONTANA\n \nMT ST 26-2-101\nSubpoena defined\n \nMT ST 26-2-102\nIssuance of subpoe\n \nMT ST 26-2-103\nService of subpoen\nconcealed witness\n \nMT ST 26-2-104\nDisobedience--how\npunished\n \nMT ST 26-2-105\nDisobedience--civ\ndamages\n \nMT ST 26-2-106\nWarrant to arrest a\nbring in disobedie\nwitness\n \nMT ST 26-2-111 T\nduring which subp\nis effective\n \nMT ST 26-2-301\nWitness required\nto attend when\nsubpoenaed\n \nMT ST 26-2-302\nWitness required t\nanswer questions\n \n\nudge\n to\nthout\nost\nes\nEvery subpoena shall:\n(A) state the name of\nthe court from which\nit is issued; and (B)\nstate the title of the\naction, the name of\nnathe court in which it is\npending, and its civil\naction number; and (C)\na oncommand each person\nto whom it is directed\nto attend and give\ntestimony or to produce\nand permit inspection,\ncopying, testing or\nsampling of designated\nbooks, documents,\nilelectronically stored\ninformation or\ntangible things in the\npossession, custody or\nndcontrol of that person;\nntto permit inspection of\npremises, at a time and\nplace therein specified;\nimeand (D) set forth text\noenaof subparagraphs (c)\nand (d) of rule.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 207
+  },
+  "extracted_date": "2025-11-05T02:38:34.110142",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.636555",
+  "summary": "udge to thout ost es Every subpoena shall: (A) state the name of the court from which it is issued; and (B) state the title of the action, the name of nathe court in which it is pending, and its civil action number; and (C) a oncommand each person to whom it is directed to attend and give testimony or to produce and permit inspection, copying, testing or sampling of designated books, documents, ilelectronically stored information or tangible things in the possession, custody or ndcontrol of that person; ntto permit inspection of premises, at a time and place therein specified; imeand (D) set forth text oenaof subparagraphs (c) and (d) of rule.",
+  "summary_method": "sumy",
+  "summary_char_count": 651,
+  "original_char_count": 1266,
+  "compression_ratio": 0.51
+}

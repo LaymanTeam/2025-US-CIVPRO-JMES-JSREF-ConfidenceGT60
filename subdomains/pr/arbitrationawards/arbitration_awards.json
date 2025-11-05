@@ -1,0 +1,13 @@
+{
+  "state": "PR",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/pr/arbitrationawards/arbitration_awards/PR-A-AA-7646.json"
+    }
+  ]
+}

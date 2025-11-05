@@ -1,0 +1,78 @@
+{
+  "snippet_id": "AL-CP-SOL-4352",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/14 - Statutes of Limitations for Intentional Torts.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Intentional Torts",
+  "text": "other than medical\ndental or podiatric\nmalpractice; to ann\na marriage on the\nground of fraud\n \nNY CPLR \u00a7 214-g\nCertain child sexu\nabuse cases\n \nNY CPLR \u00a7 215\nActions to be\ncommenced within\none year: against\nsheriff, coroner\nor constable; for\nescape of prisoner\nfor assault, battery\nfalse imprisonmen\nmalicious\nprosecution, libel o\nslander; for violati\nof right of privacy\nfor penalty given\nto informer; on\narbitration award\n \nNORTH CAROLI\n \nNC ST \u00a7 1-52 Thr\nyears\n \nNC ST \u00a7 1-54 One\nyear\n \nNORTH DAKOTA\n \nND ST \u00a7 28-01-16\nActions having six\nyear limitations\n \nND ST 28-01-18\nActions having tw\nyear limitations\n \nND ST \u00a7 28-01-25\nLimitation on actio\nalleging childhood\nsexual abuse\n \n\n,\nul\nal\n;\n,\nt,\nr\non\n;\nNA3 years\n \neeSex offense against\na minor: within 2\nyears of criminal\nconviction\n \n2 years\n \nChildhood sexual\n-abuse: Within 21\nyears after the\npotential claim\naccrued, but if the\no-plaintiff was under\n15 when the act\noccurred, the period\n.1of limitation will not\nnsbegin to run until the\nplaintiff reaches 15\nyears of age.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 176
+  },
+  "extracted_date": "2025-11-05T02:38:33.501575",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 103,
+      "offset_end": 104,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 152,
+      "offset_end": 153,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 447,
+      "offset_end": 448,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 472,
+      "offset_end": 473,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 511,
+      "offset_end": 512,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 618,
+      "offset_end": 619,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:43.244331",
+  "summary": "Actions to be commenced within one year: against sheriff, coroner or constable; for escape of prisoner for assault, battery false imprisonmen malicious prosecution, libel o slander; for violati of right of privacy for penalty given to informer; on arbitration award",
+  "summary_method": "sumy",
+  "summary_char_count": 265,
+  "original_char_count": 1029,
+  "compression_ratio": 0.26
+}

@@ -1,0 +1,105 @@
+{
+  "snippet_id": "AL-CP-ED-390",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "37 Failure to Mak\nDiscovery; Sanctio\n \nNEBRASKA\n \nNE R DISC \u00a7\n6-334 Production\nof Documents,\nElectronically Stor\nInformation, and\nThings and Entry \nLand for Inspectio\nOther Purposes\n \nNE R DISC \u00a7 6-33\nDiscovery From a\nNonparty Without\nDeposition\n \nNEVADA\n \n\ne\nns\n\"Electronically\nstored information\"\nincludes writings,\ndrawings, graphs,\ncharts, photographs,\nedsound recordings,\nimages, and other data\nUponthat can be translated\nn andinto reasonably usable\nform\n \n4(A)NE R DISC \u00a7 6-334\n \n a\nNone\n \n\ninformation\n \nMT R RCP Rule 26\n \nA party may serve\non any other party a\nrequest to produce\nand permit the\nrequesting party or\nits representative to\ninspect, copy, test, or\nsample the following\nitems in the responding\nparty's possession,\ncustody, or control: any\ndesignated documents\nor electronically-stored\ninformation--including\nwritings, drawings,\ngraphs, charts,\nphotographs, sound\nrecordings, images,\nand other data or data\ncompilations--stored\nin any medium from\nwhich information\ncan be obtained either\ndirectly or, if necessary,\nafter translation by the\nresponding party into a\nreasonably usable form\n \nMT R RCP Rule 34\n \nParty may request\nelectronically stored\ninformation, and may\nspecify form in which\nit is to be produced\n \nNE R DISC \u00a7 6-334\n \nDiscovery from non-\nparty by subpoena\nwithout a deposition\n \nNE R DISC \u00a7 6-334(A)\n \nExcept as exempted by\nRule 16.1(a)(1)(B) or\n\nParty may object toNone\nrequest for production \n \nNE R DISC \u00a7 6-334\n \nA party need notIf elec\nprovide discoveryinform\n\ntronically stored\nation that should",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "can",
+      "may",
+      "can",
+      "may",
+      "may",
+      "may",
+      "should"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 232
+  },
+  "extracted_date": "2025-11-05T02:38:29.395465",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 60,
+      "offset_end": 61,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 194,
+      "offset_end": 195,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 476,
+      "offset_end": 477,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 520,
+      "offset_end": 527,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 1117,
+      "offset_end": 1124,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1243,
+      "offset_end": 1244,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1324,
+      "offset_end": 1325,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 1359,
+      "offset_end": 1366,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1442,
+      "offset_end": 1443,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:17.976096",
+  "summary": "e ns \"Electronically stored information\" includes writings, drawings, graphs, charts, photographs, edsound recordings, images, and other data Uponthat can be translated n andinto reasonably usable form",
+  "summary_method": "sumy",
+  "summary_char_count": 201,
+  "original_char_count": 1536,
+  "compression_ratio": 0.13
+}

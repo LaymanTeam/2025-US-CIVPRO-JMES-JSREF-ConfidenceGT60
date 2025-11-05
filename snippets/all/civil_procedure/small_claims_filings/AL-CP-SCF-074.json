@@ -1,0 +1,128 @@
+{
+  "snippet_id": "AL-CP-SCF-074",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "Rule 506 Fees;\naffidavit in lieu of\n \nMN ST GEN\nPRAC Rule 507\nStatement of claim\ncounterclaim; cont\nverification\n \nMN ST GEN PRA\nRule 509 Counterc\n \nMN ST GEN PRA\nRule 510 Counterc\nin excess of court'\njurisdiction\n \nMN ST GEN PRA\nRule 521 Remova\n(appeal) to district\ncourt\n \nMN ST GEN PRA\nRule 525 Appeal f\ndistrict court\n \nMISSISSIPPI\n \nMS ST \u00a7 9-11-9 C\njurisdiction; mone\ninterest\n \nMS ST \u00a7 9-11-10\nCivil jurisdiction;\nprerequisite; penal\n \nMS ST \u00a7 25-7-25\nJustice court fees\n \nMS R UNIF\nJUSTICE CT Rule\nCommencement o\nCivil Action\n \nMS R UNIF\nJUSTICE CT Rule\n16 Counterclaims \nSetoffs\n \nMS R UNIF JUST\nCT Rule 27 Civil\nAppeals from Just\nCourt\n\n fees\n and\nents;\nC\nlaim\nC\nlaim\ns\nC\nl\nC\nrom\nLegally required court\ncosts must be deposited\nivilwith court\ntary \nMS ST \u00a7 9-11-10\n \n$25 to file, $5 per\ndefendant if more than\ntiesone\n \nMS ST \u00a7 25-7-25\n \n 12\nf\nand\nICE\nice\n\nA civil action is\ncommenced by filing\nthe complaint with the\ncourt.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 171
+  },
+  "extracted_date": "2025-11-05T02:38:29.040436",
+  "citations": [
+    {
+      "text": "Rule 506",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 8,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 507",
+      "type": "court_rule",
+      "offset_start": 53,
+      "offset_end": 61,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 509",
+      "type": "court_rule",
+      "offset_start": 129,
+      "offset_end": 137,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 510",
+      "type": "court_rule",
+      "offset_start": 163,
+      "offset_end": 171,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 521",
+      "type": "court_rule",
+      "offset_start": 230,
+      "offset_end": 238,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 525",
+      "type": "court_rule",
+      "offset_start": 289,
+      "offset_end": 297,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 344,
+      "offset_end": 345,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 391,
+      "offset_end": 392,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 449,
+      "offset_end": 450,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n16",
+      "type": "court_rule",
+      "offset_start": 557,
+      "offset_end": 564,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 27",
+      "type": "court_rule",
+      "offset_start": 608,
+      "offset_end": 615,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 764,
+      "offset_end": 765,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 835,
+      "offset_end": 836,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:11.604956",
+  "summary": "PRAC Rule 507 Statement of claim counterclaim; cont verification",
+  "summary_method": "sumy",
+  "summary_char_count": 64,
+  "original_char_count": 933,
+  "compression_ratio": 0.07
+}

@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-ED-387",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "45\n \nParties may obtain\ndiscovery of\nelectronically stored\ninformation\n \nMO R RCP Rule 56.01\n\nA respondingNone\nparty may object \nto production of\nelectronically stored\ninformation that is not\nreasonably accessible\nbecause of undue\nburden or cost\n \nMS R RCP Rule 34\n \nIn U.S. District CourtDurin\nfor Eastern District,any st\nparty need not discloseunder \nelectronically storedand un\ninformation in moreordere\nthan one formany pa\n\ng the pendency of\nay of discovery\nthis subsection\nless otherwise\nd by the court,\nrty to the action",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 82
+  },
+  "extracted_date": "2025-11-05T02:38:29.393990",
+  "citations": [
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 82,
+      "offset_end": 89,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 257,
+      "offset_end": 264,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:17.905491",
+  "summary": "A respondingNone party may object to production of electronically stored information that is not reasonably accessible because of undue burden or cost",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 526,
+  "compression_ratio": 0.29
+}

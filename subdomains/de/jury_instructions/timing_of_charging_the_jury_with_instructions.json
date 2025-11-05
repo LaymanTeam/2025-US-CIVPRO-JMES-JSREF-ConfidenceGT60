@@ -1,0 +1,13 @@
+{
+  "state": "DE",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/de/jury_instructions/timing_of_charging_the_jury_with_instructions/DE-JI-TOC-9073.json"
+    }
+  ]
+}

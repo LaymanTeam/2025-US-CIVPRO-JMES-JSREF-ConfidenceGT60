@@ -1,0 +1,31 @@
+{
+  "snippet_id": "SD-A-IOM-7666",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "SD",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "No member of the health services arbitration panel nor the arbitration officer shall be liable in damages for any action taken or recommendation made by such panel member or arbitration officer acting within his official capacity as a member of the health services arbitration panel or as the arbitration officer (S.D.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:37.112061",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:51.122571",
+  "summary": "No member of the health services arbitration panel nor the arbitration officer shall be liable in damages for any action taken or recommendation made by such panel member or arbitration officer acting within his official capacity as a member of the health services arbitration panel or as the arbitration officer (S.D.",
+  "summary_method": "sumy",
+  "summary_char_count": 318,
+  "original_char_count": 318,
+  "compression_ratio": 1.0
+}

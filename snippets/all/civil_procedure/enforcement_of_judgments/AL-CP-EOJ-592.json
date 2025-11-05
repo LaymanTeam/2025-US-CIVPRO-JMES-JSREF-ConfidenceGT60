@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-EOJ-592",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 48,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "Such amount\nshall be stated, with\n0interest thereon, and the\nptcosts of the judgment;\nrnotwithstanding the\nofissue and collection\nof such execution the\n0judgment shall remain\n realas security for the\n teninstallments thereafter\nto become due, and\nwhenever any further\n0installments become\ndue execution may, in\nlike manner, be issued\nfor the collection and\nenforcement of such\n0installments\ny \nSC ST \u00a7 15-35-380\n \n0\ns of\n for\n0\nncy\ness\n0\n0\n in\nces\n\nthe judgment roll\n \nSC ST \u00a7 15-35-370",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:29.546976",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 400,
+      "offset_end": 401,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 475,
+      "offset_end": 476,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:22.644020",
+  "summary": "Such amount shall be stated, with 0interest thereon, and the ptcosts of the judgment; rnotwithstanding the ofissue and collection of such execution the 0judgment shall remain realas security for the teninstallments thereafter to become due, and whenever any further 0installments become due execution may, in like manner, be issued for the collection and enforcement of such 0installments y",
+  "summary_method": "sumy",
+  "summary_char_count": 390,
+  "original_char_count": 486,
+  "compression_ratio": 0.8
+}

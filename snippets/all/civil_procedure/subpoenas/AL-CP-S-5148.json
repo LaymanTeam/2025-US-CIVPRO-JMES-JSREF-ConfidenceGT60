@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-S-5148",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 50,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MS ST \u00a7 9-5-85\n \nEvery witness\nsubpoenaed in any\ncivil case shall attend,\nfrom day to day, and\nfrom term to term\nwithout further notice,\nuntil discharged by the\ncourt or by the party\nat whose instance he\n\nIf a civil suit shall beIf it be\nsettled in vacation,proper\nnotice thereof shall beappea\ngiven to the witnessesparty, \nsubpoenaed to appear.return\nIf such notice is notexecu\ngiven, they shall beto app\nentitled to the samean atta\ncompensation for theirmay f\nsubsequent attendancewhen \nin pursuance of thecontem\nsubpoena as if the suitbefore\nhad not been settled.refuse\n court \nMS ST \u00a7 13-3-107witnes\n the co\nExcept when excused \nby the court upon aMS ST\n\n necessary or\n to enforce the\nrance of the\nthe court, on the\n of the process\nted and failure\near, may issue\nchment, and\nine the party\nbrought in for a\npt.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 141
+  },
+  "extracted_date": "2025-11-05T02:38:34.103212",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 587,
+      "offset_end": 588,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:59.017404",
+  "summary": "If a civil suit shall beIf it be settled in vacation,proper notice thereof shall beappea given to the witnessesparty, subpoenaed to appear.return If such notice is notexecu given, they shall beto app entitled to the samean atta compensation for theirmay f subsequent attendancewhen in pursuance of thecontem subpoena as if the suitbefore had not been settled.refuse court MS ST \u00a7 13-3-107witnes the co Except when excused by the court upon aMS ST",
+  "summary_method": "sumy",
+  "summary_char_count": 446,
+  "original_char_count": 813,
+  "compression_ratio": 0.55
+}

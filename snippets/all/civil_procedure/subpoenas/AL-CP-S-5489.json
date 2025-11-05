@@ -1,0 +1,91 @@
+{
+  "snippet_id": "AL-CP-S-5489",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 84,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 5903\n \nFee for one day's\nattendance and round\ntrip mileage shall be\ntendered upon demand\nat time of service of\nsubpoena\n \nPA ST RCP Rule 234.2\n \nIf person's attendanceThe co\nis commanded, personany w\nissuing subpoenasumm\nmust tender to personmay c\nsubpoenaed fees forattend\none day's attendanceattach\nand mileage allowed byher no\nlawand or\n to pay\nRI R RCP Rule 14attach\n comm\nCosts on depositionscorrec\n until t\nRI ST \u00a7 9-22-21are pa\n  \nWitness fees allowedRI ST\nwhere certificate filed \nafter judgmentEvery\n does n\nRI ST \u00a7 9-22-15accord\n of the\nTaxation by clerkhas no\n excuse\nRI ST \u00a7 9-22-17nonap\n be liab\nCosts for writtenthe ag\nevidenceall dam\n in con\nRI ST \u00a7 9-22-18defaul\n  \n\nurt before which\nitness is duly\noned to appear\nompel his or her\nance by writ of\nment, fine him or\nt exceeding $20,\nder him or her\n the costs of the\nment and to be\nitted to the adult\ntional institutions\nhe fine and costs\nid.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 160
+  },
+  "extracted_date": "2025-11-05T02:38:34.153477",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 234",
+      "type": "court_rule",
+      "offset_start": 134,
+      "offset_end": 142,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 14a",
+      "type": "court_rule",
+      "offset_start": 359,
+      "offset_end": 367,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 421,
+      "offset_end": 422,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 525,
+      "offset_end": 526,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 587,
+      "offset_end": 588,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 665,
+      "offset_end": 666,
+      "method": "eyecite"
+    },
+    {
+      "text": "IdCitation('id.', metadata=IdCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "idcitation",
+      "offset_start": 905,
+      "offset_end": 908,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:41:04.992768",
+  "summary": "Fee for one day's attendance and round trip mileage shall be tendered upon demand at time of service of subpoena",
+  "summary_method": "sumy",
+  "summary_char_count": 112,
+  "original_char_count": 908,
+  "compression_ratio": 0.12
+}

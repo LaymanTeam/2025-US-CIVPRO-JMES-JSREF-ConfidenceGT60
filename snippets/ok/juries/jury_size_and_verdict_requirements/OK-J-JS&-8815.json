@@ -1,0 +1,36 @@
+{
+  "snippet_id": "OK-J-JS&-8815",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OK",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "Juries for cases involving more than $10,000 shall consist of 12 persons and all other juries shall consist of 6; however, the parties may agree on a lesser number;\n3/4 of the jurors concurring may render a verdict\n (Okl.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:38.187572",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:39.845955",
+  "summary": "Juries for cases involving more than $10,000 shall consist of 12 persons and all other juries shall consist of 6; however, the parties may agree on a lesser number; 3/4 of the jurors concurring may render a verdict (Okl.",
+  "summary_method": "sumy",
+  "summary_char_count": 220,
+  "original_char_count": 221,
+  "compression_ratio": 1.0
+}

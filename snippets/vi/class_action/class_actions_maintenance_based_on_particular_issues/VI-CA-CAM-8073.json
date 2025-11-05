@@ -1,0 +1,31 @@
+{
+  "snippet_id": "VI-CA-CAM-8073",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "VI",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "text": "When appropriate, an action may be maintained as a class action with respect to particular issues (V.I.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:37.584385",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:52.438404",
+  "summary": "When appropriate, an action may be maintained as a class action with respect to particular issues (V.I.",
+  "summary_method": "sumy",
+  "summary_char_count": 103,
+  "original_char_count": 103,
+  "compression_ratio": 1.0
+}

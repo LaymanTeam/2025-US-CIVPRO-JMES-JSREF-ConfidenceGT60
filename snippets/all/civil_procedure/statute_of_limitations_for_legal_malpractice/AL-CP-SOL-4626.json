@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4626",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "MO ST 516\n \nAction again\nlicensed in M\nor paralegal\nintern emplo\nattorney alle\nperson\u2019s pro\nnegligent ac\nor omission\npractice mu\nbrought with\nafter plaintif\nor reasonabl\nhave discov\nact, error, or\nwhichever o\nbut action m\ncommenced\nyears from d\nerror, or om\n \nMT ST 27-2\n \n\n rights\not based\nand not\nt forth in\n.120\nst attorneyNone\nontana \n or legal\nyed by\nging the\nfessional\nt or error\n in person\u2019s\nst be\nin 3 years\nf discovers\ny should\nered the\n omission,\nccurs last,\nay not be\n after 10\nate of act,\nission.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 95
+  },
+  "extracted_date": "2025-11-05T02:38:33.857227",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:48.998842",
+  "summary": "Action again licensed in M or paralegal intern emplo attorney alle person\u2019s pro negligent ac or omission practice mu brought with after plaintif or reasonabl have discov act, error, or whichever o but action m commenced years from d error, or om",
+  "summary_method": "sumy",
+  "summary_char_count": 245,
+  "original_char_count": 508,
+  "compression_ratio": 0.48
+}

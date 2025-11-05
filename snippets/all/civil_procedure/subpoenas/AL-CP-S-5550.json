@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5550",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 92,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nperson must produce\ndocuments as they are\nkept in the usual course\nof business or must\norganize and label them\nto correspond with\nthe categories in the\n\nA fine may not beFailur\nimposed, nor a personwithou\nserved with a subpoenaexcuse\nattached, for failuresubpo\nto comply with athat pe\nsubpoena without proofdeeme\nby affidavit of thethe co\nparty requesting thethe su\nsubpoena or the party'sor a di\nattorney of record thatcounty\nall fees due the witnesssubpo\nby law were paid ormay b\ntendered.fine o\n both.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:34.163928",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:05.968645",
+  "summary": "A fine may not beFailur imposed, nor a personwithou served with a subpoenaexcuse attached, for failuresubpo to comply with athat pe subpoena without proofdeeme by affidavit of thethe co party requesting thethe su subpoena or the party'sor a di attorney of record thatcounty all fees due the witnesssubpo by law were paid ormay b tendered.fine o both.",
+  "summary_method": "sumy",
+  "summary_char_count": 350,
+  "original_char_count": 506,
+  "compression_ratio": 0.69
+}

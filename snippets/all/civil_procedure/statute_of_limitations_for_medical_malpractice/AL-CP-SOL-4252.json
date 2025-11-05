@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4252",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "L\n discoversperiod shal\ny shouldduring any \nered injury,health care\nn may behas commi\n more thancollusion b\ner date ofor misrepre\ncrucial fact\ninjury.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:33.042051",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:41.830899",
+  "summary": "discoversperiod shal y shouldduring any ered injury,health care n may behas commi more thancollusion b er date ofor misrepre crucial fact injury.",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 150,
+  "compression_ratio": 0.97
+}

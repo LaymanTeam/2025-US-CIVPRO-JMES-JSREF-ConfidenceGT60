@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3610",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 159,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "In any\naction claiming injury\nto person or property\nwithin or without this\nstate arising out of\nan act or omission\nwithin this state by the\ndefendant.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:31.501342",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:27.826712",
+  "summary": "In any action claiming injury to person or property within or without this state arising out of an act or omission within this state by the defendant.",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 150,
+  "compression_ratio": 1.0
+}

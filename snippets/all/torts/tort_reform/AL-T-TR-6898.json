@@ -1,0 +1,97 @@
+{
+  "snippet_id": "AL-T-TR-6898",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Punitive damages\n \nMN ST \u00a7 549.25\nFuture damages;\npayment\n \nMN ST \u00a7 604.02\nApportionment of\ndamages\n \nMISSISSIPPI\n \nMS ST \u00a7 11-1-60\nMedical malpracti\nlimitation on\nnoneconomic dam\n \nMS ST \u00a7 11-1-65\nPunitive damages\n \nMS ST \u00a7 11-57-7\nTransfer of payme\nrights; conditions\n \nMS ST \u00a7 85-5-7 Jo\ntort-feasors; nature\nliability\n \nMISSOURI\n \nMO ST 105.711 L\nexpense fund crea\nofficers, employee\nagencies, certain\nhealth care provid\ncovered, procedur\nrules regarding\ncontract procedure\nand documentation\ncare--certain claim\nlimitations--funds \ntransferable to gen\nrevenue\u2014rules\n \nMO ST 227.663\nLimitation of Liab\n \nMO ST 407.1062\nStructured settlem\n\nNone\n \nce;\nages\nnt\nint\n of\nThe court may require\nthat future damages\negalbe paid in whole or\nted--in part in periodic or\ns,installment payments\nif the total award of\nersdamages exceeds\ne--$100,000\n \nsMO ST 538.220\n of \ns,\nnot\neral\nility\nent\n\nPunitive damages may\nbe awarded if claimant\nproves by clear and\nconvincing evidence\nthat the defendant acted\nwith actual malice,\ngross negligence which\nevidences a willful,\nwanton or reckless\ndisregard for the safety\nof others, or committed\nactual fraud\n \nMS ST \u00a7 11-1-65\n \nAn award of punitive\ndamages against a\nhealth care provider\nshall be made only\nupon a showing by\na plaintiff that the\nhealth care provider\ndemonstrated willful,\nwanton or malicious\nmisconduct with\nrespect to his actions\nwhich were found to\nhave injured or caused\nor contributed to cause\nthe damages claimed\nby the petition\n \nMO ST 538.210\n \n\nNoneNonec\n means\npecun\narising\npain, s\ninconv\nanguis\nemotio\nloss o\ncompa\nloss o\nbystan\nphysic\ndisfigu\nreputa\nembar\nof enj\nhedon\n \nMS ST\n \nNoneAn aw\n nonec\nin exc\nprovid\nbe red\ncourt \namoun\n \nMO S\n \n\nonomic damages\n subjective non-\niary damages\n from death,\nuffering,\nenience, mental\nh, worry,\nnal distress,\nf society and\nnionship,\nf consortium,\nder injury,\nal impairment,\nrement, injury to\ntion, humiliation,\nrassment, loss\noyment of life,\nic damages\n \u00a7 11-1-60\nard of\nonomic damages\ness of the limit\ned herein shall\nuced by the\nto the maximum\nt\nT 538.215",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 328
+  },
+  "extracted_date": "2025-11-05T02:38:36.625295",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 25,
+      "offset_end": 26,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 66,
+      "offset_end": 67,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 122,
+      "offset_end": 123,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 188,
+      "offset_end": 189,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 223,
+      "offset_end": 224,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 278,
+      "offset_end": 279,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1145,
+      "offset_end": 1146,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1951,
+      "offset_end": 1952,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:41:31.502845",
+  "summary": "ce; ages nt int of The court may require that future damages egalbe paid in whole or ted--in part in periodic or s,installment payments if the total award of ersdamages exceeds e--$100,000",
+  "summary_method": "sumy",
+  "summary_char_count": 188,
+  "original_char_count": 2054,
+  "compression_ratio": 0.09
+}

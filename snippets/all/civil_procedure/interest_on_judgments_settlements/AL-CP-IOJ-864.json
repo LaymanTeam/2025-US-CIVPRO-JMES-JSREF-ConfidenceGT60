@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-864",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Provided, that when a\nclaim for unliquidated\ndamages is reduced\nto judgment, such\njudgment may bear\nless interest than\ntwelve percent (12%)\nif the court rendering\nsuch judgment, after\na hearing on that\nquestion, is satisfied\nthat the rate of interest\nshould be less than\ntwelve percent (12%).",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "should"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:29.765023",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.219377",
+  "summary": "Provided, that when a claim for unliquidated damages is reduced to judgment, such judgment may bear less interest than twelve percent (12%) if the court rendering such judgment, after a hearing on that question, is satisfied that the rate of interest should be less than twelve percent (12%).",
+  "summary_method": "sumy",
+  "summary_char_count": 292,
+  "original_char_count": 292,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,58 @@
+{
+  "snippet_id": "AL-CP-EOJ-596",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 50,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "tyor rule; in aid of a\njudgment or execution,\nthe judgment creditor,\nsionor his successor in\ninterest when that\nofinterest appears of\nrecord, may obtain\ndiscovery from any\nperson, including the\njudgment debtor in the\nmanner provided in\nthese rules\n \nitSD ST \u00a7 15-6-69\nent \ns\n of\nment\nf\nien\nent\nithin\nof\nent--\nrty--\nien\nuired\nent,\n\nwhere the same is\ndocketed which he\nor they may have\nat the time of such\ndocketing or may\nacquire subsequently\nin such county, for a\nperiod of ten years\nfrom the time of the\ndocketing of such\naffidavit; filing of a\ncertified copy of such\naffidavit of renewal\nand the docket entries\nthereon in a county\nwherein a transcript of\nthe original judgment\nwas docketed likewise\nshall continue and\nextend the lien of\nthe judgment in such\ncounty\n \nSD ST \u00a7 15-16-35\n \n\nto the \nsuch r\n \nSD ST\n \n\nenforcement of\nenewed judgment\n \u00a7 15-16-35",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 153
+  },
+  "extracted_date": "2025-11-05T02:38:29.548618",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 258,
+      "offset_end": 259,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 775,
+      "offset_end": 776,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 847,
+      "offset_end": 848,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:22.725679",
+  "summary": "tyor rule; in aid of a judgment or execution, the judgment creditor, sionor his successor in interest when that ofinterest appears of record, may obtain discovery from any person, including the judgment debtor in the manner provided in these rules",
+  "summary_method": "sumy",
+  "summary_char_count": 247,
+  "original_char_count": 857,
+  "compression_ratio": 0.29
+}

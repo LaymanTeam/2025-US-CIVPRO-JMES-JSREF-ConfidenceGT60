@@ -1,0 +1,144 @@
+{
+  "snippet_id": "AL-CP-QOE-3769",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "Provision of exper\nwitness\n \nNM R REV Rule\n11-604 Interpreter\n \nNM R REV Rule\n11-702 Testimony\nExpert Witnesses\n \nNM R REV Rule\n11-707 Polygraph\nExaminations\n \nNEW YORK\n \nNY R UNIF TRIA\nCTS \u00a7 202.18\nTestimony of Cou\nAppointed Expert\nWitness in Matrim\nAction or Proceed\n \nNORTH CAROLI\n \nNC ST \u00a7 90-157.2\nChiropractor as ex\nwitness\n \nNC ST EV \u00a7 8C-1\nRule 604 Interpret\n \nNC ST EV \u00a7 8C-1\nRule 702 Testimon\nexperts\n \n\ntrequired to cooperate\nwith patient in retaining\nphysician qualified\nin field of medicine\ninvolved\n \nNM ST \u00a7 41-5-23\n By \nNo; a witness\nqualified as expert\nby knowledge, skill,\nexperience, training, or\neducation may testify\nthereto in form of\nopinion or otherwise\n \nNM R REV Rule\n11-702\n \nNone\n \nL\nrt-\nonial\ning\nNAYes\n \nNC ST EV \u00a7 8C-1,\npertRule 702\n \n,\ners\n,\ny by\n\nNone\n \nYes, a majority of his\nor her professional time\nin the year immediately\npreceding the alleged\noccurrence\n \nNC ST EV \u00a7 8C-1,\nRule 702\n \n\nNoneIn ma\n or pro\nwithou\nappoin\npsych\nsocial\napprop\ngive te\nrespec\nvisitat\nappoin\napprai\nother \nto giv\nequita\ndistrib\n \nNY R\nCTS \u00a7\n \nNoneNone\n  \n\ntrimonial action\nceeding tried\nt jury, court may\nt psychiatrist,\nologist, or\n worker or other\nriate expert to\nstimony with\nt to custody or\nion, and may\nt accountant,\nser, actuary or\nappropriate expert\ne testimony on\nble distribution or\nutive award\n UNIF TRIAL\n 202.18",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 231
+  },
+  "extracted_date": "2025-11-05T02:38:32.708322",
+  "citations": [
+    {
+      "text": "Rule\n11",
+      "type": "court_rule",
+      "offset_start": 38,
+      "offset_end": 45,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n11",
+      "type": "court_rule",
+      "offset_start": 73,
+      "offset_end": 80,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n11",
+      "type": "court_rule",
+      "offset_start": 123,
+      "offset_end": 130,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 190,
+      "offset_end": 191,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 292,
+      "offset_end": 293,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 341,
+      "offset_end": 342,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 604",
+      "type": "court_rule",
+      "offset_start": 348,
+      "offset_end": 356,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 378,
+      "offset_end": 379,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 702",
+      "type": "court_rule",
+      "offset_start": 385,
+      "offset_end": 393,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 521,
+      "offset_end": 522,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n11",
+      "type": "court_rule",
+      "offset_start": 689,
+      "offset_end": 696,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 743,
+      "offset_end": 744,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 903,
+      "offset_end": 904,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 702",
+      "type": "court_rule",
+      "offset_start": 911,
+      "offset_end": 919,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1052,
+      "offset_end": 1053,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 15,
+  "last_updated": "2025-11-05T02:40:32.533442",
+  "summary": "By No; a witness qualified as expert by knowledge, skill, experience, training, or education may testify thereto in form of opinion or otherwise",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 1336,
+  "compression_ratio": 0.11
+}

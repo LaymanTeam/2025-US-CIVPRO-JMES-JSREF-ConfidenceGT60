@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3211",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 111,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The\nplaintiff was a resident\nof this State when the\nevent occurred out of\nwhich the claim arose;\nor b.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:31.420809",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:21.340958",
+  "summary": "The plaintiff was a resident of this State when the event occurred out of which the claim arose; or b.",
+  "summary_method": "sumy",
+  "summary_char_count": 102,
+  "original_char_count": 102,
+  "compression_ratio": 1.0
+}

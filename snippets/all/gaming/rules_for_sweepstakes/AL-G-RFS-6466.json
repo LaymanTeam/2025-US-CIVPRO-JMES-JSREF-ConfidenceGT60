@@ -1,0 +1,131 @@
+{
+  "snippet_id": "AL-G-RFS-6466",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "47-18-124\nPrizes; prohibited\npractices; notice;\ndistribution;\nliability;\napplication;\nviolation\n \nTEXAS\n \nTX AL BEV \u00a7\n102.07 Prohibited\nDealings With\nRetailer or\nConsumer\n \nTX AL BEV\n\u00a7 108.061\nSweepstakes\nPromotions\nAuthorized\n \nTX BUS &\nCOM \u00a7 621.053\nProhibited Acts\nRelating to Gifts\n \nTX BUS &\nCOM \u00a7 622.001\nDefinitions\n \nTX BUS & COM\n\u00a7 622.002 Acts\nConstituting\n\na person that\nthe person has\nbeen awarded\na prize shall,\nnot later than\nthirty (30) days\nafter making the\nrepresentation,\nprovide the\nperson with\nthe prize, or\nwith a voucher,\ncertificate, or\nalternative;\nexemptions\n \nTN ST \u00a7\n47-18-124\n \n\"Sweepstakes\"No\nis a contest that \nawards one or\nmore prizes based\non chance or the\nrandom selection\nof entries\n \nTX BUS & COM\n\u00a7 622.001\n \nGift offers,\ngenerally:\n\u201csweepstakes\"\nor words or\nphrases of similar\nmeaning may\nnot be used that\nimply that the\nrespondent is\nbeing solicited to\nenter or has won\na contest\n \nTX BUS & COM\n\u00a7 621.053\n\nobligation,\nexcluding\nnominal postage\ncosts, in order to\ndetermine which\nif any, prize or\ntravel service\nthe consumer or\nperson is offered\nor will receive,\nor to continue to\nremain eligible \nreceive any priz\nor travel service\nand acceptance\nof an offer is no\nvalid and bindin\non the consume\nunless all of\nthe disclosures\nrequired have\nbeen made;\nexceptions\n \nTN ST \u00a7\n47-18-120\n \nneNone\n \n\n,\nto\ne\n;\nt\ng\nr\nAttorney generalW\nmay bring civilt\nactionb\n s\nTX BUS & COMp\n\u00a7 622.201p\n f\nCivil Penaltyr\nallowedp\n a\nTX BUS & COMe\n\u00a7 622.202p\n w\nLiability forb\nproviding namesm\nor addresses useda\nin prohibiteds\nsweepstakesp\n  \nTX BUS & COMT\n\u00a7 622.2031\n  \nInjunctive andW\nother relieft\n b\ns\n\nith respect\no alcoholic\neverages,\nweepstakes\nermitted but a\nurchase or entry\nee may not be\nequired of any\nerson to enter\n sweepstakes\nvent, and a\nerson affiliated\nith the alcoholic\neverage industry\nay not receive\n prize from a\nweepstakes\nromotion\nX AL BEV \u00a7\n02.07\nith respect\no alcoholic\neverages,\nweepstakes",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "will",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 326
+  },
+  "extracted_date": "2025-11-05T02:38:35.974813",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 116,
+      "offset_end": 117,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 183,
+      "offset_end": 184,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 242,
+      "offset_end": 243,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 301,
+      "offset_end": 302,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 338,
+      "offset_end": 339,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 591,
+      "offset_end": 592,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 732,
+      "offset_end": 733,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 932,
+      "offset_end": 933,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1308,
+      "offset_end": 1309,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1407,
+      "offset_end": 1408,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1462,
+      "offset_end": 1463,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1572,
+      "offset_end": 1573,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1878,
+      "offset_end": 1879,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:41:22.943260",
+  "summary": "Gift offers, generally: \u201csweepstakes\" or words or phrases of similar meaning may not be used that imply that the respondent is being solicited to enter or has won a contest",
+  "summary_method": "sumy",
+  "summary_char_count": 172,
+  "original_char_count": 1930,
+  "compression_ratio": 0.09
+}

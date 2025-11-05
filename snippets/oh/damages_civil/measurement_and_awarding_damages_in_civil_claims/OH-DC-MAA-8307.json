@@ -1,0 +1,31 @@
+{
+  "snippet_id": "OH-DC-MAA-8307",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OH",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "The amount of compensatory damages that represents damages for noneconomic loss that is recoverable in a tort action under this section to recover damages for injury or loss to person or property shall not exceed the greater of $250,000 or an amount that is equal to three times the economic loss (ORC Ann.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:37.881256",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:35.923635",
+  "summary": "The amount of compensatory damages that represents damages for noneconomic loss that is recoverable in a tort action under this section to recover damages for injury or loss to person or property shall not exceed the greater of $250,000 or an amount that is equal to three times the economic loss (ORC Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 306,
+  "original_char_count": 306,
+  "compression_ratio": 1.0
+}

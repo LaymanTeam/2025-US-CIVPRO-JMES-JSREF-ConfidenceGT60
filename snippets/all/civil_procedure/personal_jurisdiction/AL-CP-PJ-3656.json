@@ -1,0 +1,106 @@
+{
+  "snippet_id": "AL-CP-PJ-3656",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 165,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "WYOMING\n \nWY ST \u00a7 5-1-107\nPersonal jurisdicti\nservice of process\noutside state\n \nWY ST \u00a7 12-2-20\nOut-of-state shipm\nof manufactured\nwine; license; fees\nrestrictions; condit\n \nWY ST \u00a7 14-2-60\nProcedure for\nrescission or chall\n \nWY ST \u00a7 14-2-80\nPersonal jurisdicti\n \nWY ST \u00a7 20-4-14\nBasis for jurisdicti\nover nonresident\n \nWY ST \u00a7 20-4-14\nContinuing exclus\njurisdiction\n \nWY ST \u00a7 20-4-16\nLimited immunity\npetitioner\n \nWY ST \u00a7 20-5-20\nAppearance and li\nimmunity\n \nWY ST \u00a7 20-5-30\nInitial child custod\njurisdiction\n \nWY ST \u00a7 34-13-1\nScope and jurisdic\n \n\n \nA Wyoming court may\nexercise jurisdiction\non any basis not\non;inconsistent with the\nWyoming or United\nStates constitution.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 104
+  },
+  "extracted_date": "2025-11-05T02:38:31.506630",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 87,
+      "offset_end": 88,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 181,
+      "offset_end": 182,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 233,
+      "offset_end": 234,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 271,
+      "offset_end": 272,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 327,
+      "offset_end": 328,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 376,
+      "offset_end": 377,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 422,
+      "offset_end": 423,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 467,
+      "offset_end": 468,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 519,
+      "offset_end": 520,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:30.074771",
+  "summary": "Out-of-state shipm of manufactured wine; license; fees restrictions; condit",
+  "summary_method": "sumy",
+  "summary_char_count": 75,
+  "original_char_count": 675,
+  "compression_ratio": 0.11
+}

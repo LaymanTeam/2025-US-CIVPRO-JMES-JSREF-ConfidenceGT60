@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2670",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The\nindividual engaged\nin sexual intercourse\nin this state and the\nchild may have been\nconceived by that act\nof intercourse.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:31.316180",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:09.861727",
+  "summary": "The individual engaged in sexual intercourse in this state and the child may have been conceived by that act of intercourse.",
+  "summary_method": "sumy",
+  "summary_char_count": 124,
+  "original_char_count": 124,
+  "compression_ratio": 1.0
+}

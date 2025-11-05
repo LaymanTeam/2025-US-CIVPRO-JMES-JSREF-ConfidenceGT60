@@ -1,0 +1,37 @@
+{
+  "state": "WA",
+  "state_code": "WA",
+  "domain_count": 9,
+  "subdomain_count": 17,
+  "total_snippets": 21,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/wa/adr.json"
+    },
+    {
+      "$ref": "../domains/wa/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/wa/class_action.json"
+    },
+    {
+      "$ref": "../domains/wa/juries.json"
+    },
+    {
+      "$ref": "../domains/wa/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/wa/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/wa/notice.json"
+    },
+    {
+      "$ref": "../domains/wa/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/wa/venue.json"
+    }
+  ]
+}

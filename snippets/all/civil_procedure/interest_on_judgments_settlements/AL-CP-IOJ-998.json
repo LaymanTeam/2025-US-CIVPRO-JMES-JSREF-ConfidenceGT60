@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-998",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(13)\nExcept as otherwise\nprovided in subsection\n(1), if a bona fide,\nreasonable written offer\nof settlement in a civil\naction based on tort is\nmade by a plaintiff for\nwhom the judgment is\nsubsequently rendered\nand that offer is\nrejected and the offer is\nfiled with the court, the\ncourt shall order that\ninterest be calculated\nfrom the date of the\nrejection of the offer to\nthe date of satisfaction\nof the judgment at a\nrate of interest equal\nto 2% plus the rate\nof interest calculated\nunder subsection (8).",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 91
+  },
+  "extracted_date": "2025-11-05T02:38:29.779292",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:32.448456",
+  "summary": "(13) Except as otherwise provided in subsection (1), if a bona fide, reasonable written offer of settlement in a civil action based on tort is made by a plaintiff for whom the judgment is subsequently rendered and that offer is rejected and the offer is filed with the court, the court shall order that interest be calculated from the date of the rejection of the offer to the date of satisfaction of the judgment at a rate of interest equal to 2% plus the rate of interest calculated under subsection (8).",
+  "summary_method": "sumy",
+  "summary_char_count": 506,
+  "original_char_count": 506,
+  "compression_ratio": 1.0
+}

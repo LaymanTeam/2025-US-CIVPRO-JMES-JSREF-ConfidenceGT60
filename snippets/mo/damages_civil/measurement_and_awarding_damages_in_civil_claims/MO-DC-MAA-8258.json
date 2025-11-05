@@ -1,0 +1,42 @@
+{
+  "snippet_id": "MO-DC-MAA-8258",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MO",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "In all cases of interlocutory judgments not provided for in sections 511.130 and 511.140, the plaintiff may, if he demand it, have a jury to assess his damages (\u00a7 511.150 R.S.Mo.)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:37.874862",
+  "citations": [
+    {
+      "text": "UnknownCitation('(\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 160,
+      "offset_end": 162,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:44.670145",
+  "summary": "In all cases of interlocutory judgments not provided for in sections 511.130 and 511.140, the plaintiff may, if he demand it, have a jury to assess his damages (\u00a7 511.150 R.S.Mo.)",
+  "summary_method": "sumy",
+  "summary_char_count": 179,
+  "original_char_count": 179,
+  "compression_ratio": 1.0
+}

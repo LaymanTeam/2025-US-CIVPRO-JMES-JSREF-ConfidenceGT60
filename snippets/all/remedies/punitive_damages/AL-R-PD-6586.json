@@ -1,0 +1,113 @@
+{
+  "snippet_id": "AL-R-PD-6586",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "Exemplary an\ndamages: Inju\nby operation o\nafter consump\nalcohol or con\nsubstance\n \nNEW HAMP\n \nNH ST \u00a7 350-\nDamages\n \nNH ST \u00a7 359-\nCivil Liability\nWillful Nonco\n \nNH ST \u00a7 359-\nDamages\n \nNH ST \u00a7 507:\nPunitive Dam\nOutlawed\n \nNH ST \u00a7 507-\nof Liability\n \nNH ST \u00a7 570-\nRecovery of C\nDamages Aut\n \n\nd punitive\nry caused\nf vehicle\ntion of\ntrolled\nSHIRENot specified\n \nB:3NH ST \u00a7 507\n \nB:16\n for\nmpliance\nD:11\n16\nages\nB:4 Limit\nA:11\nivil\nhorized\n\nWillful and \nmisappropri\n:16trade secret\n \nNH ST \u00a7 35\n \nCourt may a\npunitive dam\nin consumer\nreporting ca\n \nNH ST \u00a7 35\n \nNo punitive\nagainst gove\nunit for bod\npersonal inj\nproperty dam\n \nNH ST \u00a7 50\n \nPunitive dam\nfor wiretapp\neavesdroppi\n\naction brou\n(a) a manuf\ndistributor \na defective\n(b) an insur\nin bad faith\nits obligatio\nprovide ins\ncoverage; (\nfor violatin\nfederal law\ndiscriminat\npractices, i\nprovides fo\nof exempla\npunitive da\nexcess of th\nprescribed \n1; (d) a per\ndamages or\ncaused by t\ndisposal or\na toxic, rad\nhazardous m\nwaste; or (e\nfor defama\n \nNV ST 42.\n \nmaliciousNot specifi\nation of \nNH ST \u00a7 5\n \n0-B:3\nllow\nages\n credit\nse\n9-B:16\n damages\nrnmental\nily injury,\nury or\nage\n7-B:4\nages\ning or\nng\n\nght against:\nacturer,\nor seller of\n product;\ner who acts\n regarding\nns to\nurance\nc) a person\ng a state or\n prohibiting\nory housing\nf the law\nr a remedy\nry or\nmages in\ne limitations\nin subsection\nson for\n an injury\nhe emission,\n spilling of\nioactive or\naterial or\n) a person\ntion\n005\ned\n07:16",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 267
+  },
+  "extracted_date": "2025-11-05T02:38:36.097310",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 100,
+      "offset_end": 101,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 123,
+      "offset_end": 124,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 168,
+      "offset_end": 169,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 191,
+      "offset_end": 192,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 228,
+      "offset_end": 229,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 256,
+      "offset_end": 257,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 369,
+      "offset_end": 370,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 487,
+      "offset_end": 488,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 552,
+      "offset_end": 553,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 631,
+      "offset_end": 632,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1048,
+      "offset_end": 1049,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:41:25.206502",
+  "summary": "action brou (a) a manuf distributor a defective (b) an insur in bad faith its obligatio provide ins coverage; ( for violatin federal law discriminat practices, i provides fo of exempla punitive da excess of th prescribed 1; (d) a per damages or caused by t disposal or a toxic, rad hazardous m waste; or (e for defama",
+  "summary_method": "sumy",
+  "summary_char_count": 317,
+  "original_char_count": 1442,
+  "compression_ratio": 0.22
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5407",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 75,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If such\noes not require\ntness to be\niately brought,\ny give bond for a\nxed by the court\nmon pleas or the\nwhich issued the\nena, with surety,\n appearance,\n sum shall be\ned on the back of\nit, except that, if\n is so endorsed,\nl be $100.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:34.141916",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.647573",
+  "summary": "If such oes not require tness to be iately brought, y give bond for a xed by the court mon pleas or the which issued the ena, with surety, appearance, sum shall be ed on the back of it, except that, if is so endorsed, l be $100.",
+  "summary_method": "sumy",
+  "summary_char_count": 228,
+  "original_char_count": 231,
+  "compression_ratio": 0.99
+}

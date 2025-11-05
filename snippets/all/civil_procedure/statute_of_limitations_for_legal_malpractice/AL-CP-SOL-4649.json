@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4649",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "05.11\njury toNone\nther not \nntract\nrwise\nmust be\n within two\nccrual of\n action.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:33.863484",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:49.544433",
+  "summary": "05.11 jury toNone ther not ntract rwise must be within two ccrual of action.",
+  "summary_method": "sumy",
+  "summary_char_count": 76,
+  "original_char_count": 79,
+  "compression_ratio": 0.96
+}

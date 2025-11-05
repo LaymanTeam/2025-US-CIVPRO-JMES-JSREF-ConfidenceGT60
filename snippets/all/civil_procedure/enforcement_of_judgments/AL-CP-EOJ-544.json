@@ -1,0 +1,85 @@
+{
+  "snippet_id": "AL-CP-EOJ-544",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "MS ST \u00a7 11-9-141\nas waiver of errors\n \nMS ST \u00a7 11-9-143\ntrial\n \nMS ST \u00a7 11-9-145\nMultiple cases for\njury\n \nMS ST \u00a7 11-9-147\nJuror not appearin\nfines\n \nMS ST \u00a7 11-25-23\nEnforcement of\njudgment for plain\n \nMS ST \u00a7 15-1-47\nJudgment lien\n \nMISSOURI\n \nMO ST 511.280\nSpecific performan\nof judgment\n \nMO ST 511.290\nIssuance of writs o\npossession by cou\n \nMO ST 511.300\nEffect of judgmen\nconveyance\n \nMO ST 511.310\nDamages in lieu\nof performance of\njudgment\n \nMO ST 511.320 C\nof judgment decre\nconveyance record\neffect of failure to\nrecord\n \nMO ST 511.330\nExceptions to sect\n511.320\n \nMO ST 511.340\nPerformance of\njudgment, enforce\n\n Stay\n Jury\n same\ng,\ntiff\nThe court may issue\na writ of possession,\nif necessary, to the\ncesheriff of the proper\ncounty, to put the party\nentitled into possession\nof such real or personal\nfproperty, or may\nrtproceed by attachment\nor sequestration\n \nt forMO ST 511.290\n \nWhen a judgment\nrequires the\nperformance of any\nother act than the\npayment of money,\na certified copy of\nopythe judgment may\neingbe served upon\ned--the party against\nwhom it is given,\nand his obedience\nthereto required; if\nhe neglect or refuse,\nionhe may be punished\nby the court as for\na contempt, by fine\nor imprisonment, or\nboth, and, if necessary,\nment\n\nThe court may issue\na writ of possession,\nif necessary, to the\nsheriff of the proper\ncounty, to put the party\nentitled into possession\nof such real or personal\nproperty, or may\nproceed by attachment\nor sequestration\n \nMO ST 511.290\n \n\n10 yearsThe p\n legal r\nMO ST 511.360may, a\n ten ye\nscire f\njudgm\n \nMO S\n \n\nlaintiff or his\nepresentative\nt any time within\nars, sue out a\nacias to revive a\nent and lien\nT 511.370",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 293
+  },
+  "extracted_date": "2025-11-05T02:38:29.530850",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 45,
+      "offset_end": 46,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 70,
+      "offset_end": 71,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 113,
+      "offset_end": 114,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 157,
+      "offset_end": 158,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 210,
+      "offset_end": 211,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:21.532422",
+  "summary": "When a judgment requires the performance of any other act than the payment of money, a certified copy of opythe judgment may eingbe served upon ed--the party against whom it is given, and his obedience thereto required; if he neglect or refuse, ionhe may be punished by the court as for a contempt, by fine or imprisonment, or both, and, if necessary, ment",
+  "summary_method": "sumy",
+  "summary_char_count": 356,
+  "original_char_count": 1666,
+  "compression_ratio": 0.21
+}

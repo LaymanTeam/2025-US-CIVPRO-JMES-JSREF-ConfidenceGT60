@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-3946",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "ght by or on\nerson under\nefined in\n81-101 may\nced within\n set forth in\n81-103\n-80-102.5",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:32.979497",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.070327",
+  "summary": "ght by or on erson under efined in 81-101 may ced within set forth in 81-103 -80-102.5",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 87,
+  "compression_ratio": 0.99
+}

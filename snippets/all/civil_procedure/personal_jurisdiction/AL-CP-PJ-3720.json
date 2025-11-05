@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-3720",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 174,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 414 Li\nimmunity of petiti\n \n\nSA court may exercise\npersonal jurisdiction\nover a person\nndomiciled in, organized\nunder the laws of,\nor maintaining his\nonor its principal place\nngof business in, this\nterritory as to any claim\nfor relief.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:31.518997",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:30.935623",
+  "summary": "SA court may exercise personal jurisdiction over a person ndomiciled in, organized under the laws of, or maintaining his onor its principal place ngof business in, this territory as to any claim for relief.",
+  "summary_method": "sumy",
+  "summary_char_count": 206,
+  "original_char_count": 237,
+  "compression_ratio": 0.87
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AZ-J-TTD-8431",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AZ",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A right to trial by jury is waived by filing a written stipulation, not later than 30 days before the schedule trial (Ariz. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:38.151679",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:43.213296",
+  "summary": "A right to trial by jury is waived by filing a written stipulation, not later than 30 days before the schedule trial (Ariz. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 131,
+  "original_char_count": 131,
+  "compression_ratio": 1.0
+}

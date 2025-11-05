@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-866",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "KY ST \u00a7 360.040\n \nThe judgment rendered\ntherein shall include,\nas part of the just\ndecompensation awarded,\ninterest at the rate of\nfive per centum per\natesannum on the amount\nfinally awarded as of\n\nNone\n \n\nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:29.765179",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:29.253855",
+  "summary": "The judgment rendered therein shall include, as part of the just decompensation awarded, interest at the rate of five per centum per atesannum on the amount finally awarded as of",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 214,
+  "compression_ratio": 0.83
+}

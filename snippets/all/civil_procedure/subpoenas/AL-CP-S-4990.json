@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-4990",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A person\ncommanded to produce\nand permit inspection,\ncopying, testing or\nsampling may, within\n14 days after service of\nthe subpoena or before\nthe time specified for\ncompliance if such\ntime is less than 14\ndays after service,\nserve upon the party or\nattorney designated in\nthe subpoena written\nobjection to producing\nany or all designated\nmaterials or inspection\nof the premises\nor to producing\nelectronically stored\ninformation in form\nor forms requested.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:34.082049",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:55.179233",
+  "summary": "A person commanded to produce and permit inspection, copying, testing or sampling may, within 14 days after service of the subpoena or before the time specified for compliance if such time is less than 14 days after service, serve upon the party or attorney designated in the subpoena written objection to producing any or all designated materials or inspection of the premises or to producing electronically stored information in form or forms requested.",
+  "summary_method": "sumy",
+  "summary_char_count": 455,
+  "original_char_count": 455,
+  "compression_ratio": 1.0
+}

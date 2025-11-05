@@ -1,0 +1,35 @@
+{
+  "snippet_id": "ND-JI-WII-9278",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "Written jury instructions must be provided to the jury for use during deliberations; the court may order that oral instructions be transcribed and provided to the jury for use during deliberations (N.D.R.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:39.184849",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:59.152900",
+  "summary": "Written jury instructions must be provided to the jury for use during deliberations; the court may order that oral instructions be transcribed and provided to the jury for use during deliberations (N.D.R.",
+  "summary_method": "sumy",
+  "summary_char_count": 204,
+  "original_char_count": 204,
+  "compression_ratio": 1.0
+}

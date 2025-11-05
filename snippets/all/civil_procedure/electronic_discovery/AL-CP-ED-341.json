@@ -1,0 +1,137 @@
+{
+  "snippet_id": "AL-CP-ED-341",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Duty of Disclosure\n \nAK R RCP Rule 3\nInterrogatories to\nParties\n \nAK R RCP Rule\n34 Production\nof Documents,\nElectronically Stor\nInformation, and\nThings, and Entry\nUpon Land for\nInspection and Oth\nPurposes\n \nARIZONA\n \nAZ ST RCP Rule\n16 Scheduling and\nManagement of\nActions\n \nAZ ST RCP Rule \nPrompt Disclosure\nInformation\n \nAZ ST RCP Rule\n33 Interrogatories \nParties\n \nAZ ST RCP Rule \nProducing Docum\nElectronically Stor\nInformation, and\nTangible Things, o\nEntering Onto Lan\nfor Inspection and\nOther Purposes\n \nAZ ST RCP Rule\n37 Failure to Mak\nDisclosures or\nto Cooperate in\nDiscovery; Sanctio\n \nAZ ST RFLP Rule\nGeneral Provision\nGoverning Discov\n \nARKANSAS\n \n\n3\ned\ner\nNone\n \n26.1\n of\nto\n34\nents,\ned\nr\nd,\ne\nns\n 51\ns\nery\n\"Electronic\" relates\nto technology\n\nproduce business\nrecords, including\nelectronically stored\ninformation\n \nAK R RCP Rule 33\n \nParty may request\nelectronically stored\ninformation\n \nAK R RCP Rule 34\n \nIn non-medical\nmalpractice cases,\nelectronic discovery\nis addressed at pretrial\nconference\n \nAZ ST RCP Rule 16\n \nParty must promptly\ndisclose list of relevant\ndocuments, including\nelectronically stored\ninformation\n \nAZ ST RCP Rule 26.1\n \nInterrogatory may be\nanswered by producing\nbusiness records,\nincluding electronically\nstored information\n \nAZ ST RCP Rule 33\n \nParty may request\naccess to electronically\nstored information\n \nAZ ST RCP Rule 34\n \nFamily law\n \nAZ ST RFLP Rule 51\n \nParties may agree to,\nor court may order\n\n \nNoneAbsen\n circum\nmay n\nsancti\nprodu\nstored\nas resu\nroutin\n \nAZ ST\n \nParty may objectGener\n not sa\n\nt exceptional\nstances, court\not impose\nons for failing to\nce electronically\n information lost\nlt of good-faith\ne operations\n RCP Rule 37\nally, court may\nnction party",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 269
+  },
+  "extracted_date": "2025-11-05T02:38:29.382401",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 30,
+      "offset_end": 36,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n34",
+      "type": "court_rule",
+      "offset_start": 75,
+      "offset_end": 82,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n16",
+      "type": "court_rule",
+      "offset_start": 227,
+      "offset_end": 234,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n33",
+      "type": "court_rule",
+      "offset_start": 332,
+      "offset_end": 339,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n37",
+      "type": "court_rule",
+      "offset_start": 519,
+      "offset_end": 526,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 835,
+      "offset_end": 842,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 908,
+      "offset_end": 915,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 1021,
+      "offset_end": 1028,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 1144,
+      "offset_end": 1151,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 1273,
+      "offset_end": 1280,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 1357,
+      "offset_end": 1364,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 51",
+      "type": "court_rule",
+      "offset_start": 1391,
+      "offset_end": 1398,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 1674,
+      "offset_end": 1681,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:16.952027",
+  "summary": "AZ ST RCP Rule Producing Docum Electronically Stor Information, and Tangible Things, o Entering Onto Lan for Inspection and Other Purposes",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 1710,
+  "compression_ratio": 0.08
+}

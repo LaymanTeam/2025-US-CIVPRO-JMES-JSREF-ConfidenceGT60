@@ -1,0 +1,34 @@
+{
+  "snippet_id": "IA-J-COV-8580",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The parties have the right to examine the jurors and the court may conduct such examination as it deems proper (Iowa R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:38.166435",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:46.357834",
+  "summary": "The parties have the right to examine the jurors and the court may conduct such examination as it deems proper (Iowa R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 124,
+  "original_char_count": 124,
+  "compression_ratio": 1.0
+}

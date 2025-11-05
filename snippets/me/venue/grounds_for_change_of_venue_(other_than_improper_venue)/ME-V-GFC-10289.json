@@ -1,0 +1,43 @@
+{
+  "snippet_id": "ME-V-GFC-10289",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ME",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "\u00a7 155)\nThe superior court may, in the interests of justice and to secure the speedy trial of an action, or for other good cause, transfer the action to another county; a transfer may also be made pursuant to the consent of all parties, provided that the prior approval of the Chief Justice of the superior court is obtained (14 M.R.S.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:40.251141",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:08.973248",
+  "summary": "\u00a7 155) The superior court may, in the interests of justice and to secure the speedy trial of an action, or for other good cause, transfer the action to another county; a transfer may also be made pursuant to the consent of all parties, provided that the prior approval of the Chief Justice of the superior court is obtained (14 M.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 334,
+  "original_char_count": 334,
+  "compression_ratio": 1.0
+}

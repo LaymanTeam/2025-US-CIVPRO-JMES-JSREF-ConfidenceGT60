@@ -1,0 +1,43 @@
+{
+  "snippet_id": "DC-LOA-EOD-9452",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DC",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Action may be brought within the time limited after the disability is removed, and within 5 years for recovery of real property\nD.C. Code \u00a7 12-302",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:39.598536",
+  "citations": [
+    {
+      "text": "FullLawCitation('D.C. Code \u00a7 12-302', groups={'reporter': 'D.C. Code', 'section': '12-302'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 128,
+      "offset_end": 146,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "D.C. Code",
+        "section": "12-302"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:07.032647",
+  "summary": "Action may be brought within the time limited after the disability is removed, and within 5 years for recovery of real property D.C. Code \u00a7 12-302",
+  "summary_method": "sumy",
+  "summary_char_count": 146,
+  "original_char_count": 146,
+  "compression_ratio": 1.0
+}

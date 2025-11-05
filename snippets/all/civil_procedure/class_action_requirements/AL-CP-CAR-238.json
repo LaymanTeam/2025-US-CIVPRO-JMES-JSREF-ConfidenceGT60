@@ -1,0 +1,91 @@
+{
+  "snippet_id": "AL-CP-CAR-238",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "\u00a7 171\nProtection against \nby class members\n \n\ninterests of the class\n \nWI ST 803.08\n \nThe prerequisites for\na member or members\n9to sue or be sued on\nfbehalf of the class\nare: the class is so\nnumerous that joinder\n3of all members is\nimpracticable; there\nare questions of law\n3.1or fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\ntingare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nWY R RCP Rule 23\n \nThe prerequisites for\na member or members\n4to sue or be sued on\nssbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\nimpracticable; there\nt inare questions of law\nor fact common to\nthe class; the claims\n3or defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\n1and the representative\nparties will fairly and\nadequately protect the\n2interests of the class\nts \n28 U.S.C.A., FRCP\n3Rule 23\nloss \n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nWY R RCP Rule 23\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \n28 U.S.C.A., FRCP\nRule 23\n \n\nThe court shall directThe cl\nto the members of thedefens\nclass the best noticeclass m\npracticable undervolunt\nthe circumstances,or com\nconsistent with theonly w\ndue process of law,approv\nincluding individual \nnotice to all membersWY R\nwho can be identified \nthrough reasonable\neffort\n \nWY R RCP Rule 23\n \nThe court shall directThe cl\nto the members of thedefens\nclass the best noticeclass m\npracticable undervolunt\nthe circumstances,or com\nconsistent with theonly w\ndue process of law,approv\nincluding individual \nnotice to all members28 U.S\nwho can be identifiedRule 2\nthrough reasonable \neffort\n \n28 U.S.C.A., FRCP\nRule 23\n \n\naims, issues, or\nes of a certified\nay be settled,\narily dismissed,\npromised\nith the court's\nal\n RCP Rule 23\naims, issues, or\nes of a certified\nay be settled,\narily dismissed,\npromised\nith the court's\nal\n.C.A., FRCP\n3",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "will",
+      "shall",
+      "can",
+      "shall",
+      "can"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 420
+  },
+  "extracted_date": "2025-11-05T02:38:29.225607",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 520,
+      "offset_end": 527,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1309,
+      "offset_end": 1316,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1646,
+      "offset_end": 1653,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1952,
+      "offset_end": 1959,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2274,
+      "offset_end": 2281,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2385,
+      "offset_end": 2392,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:14.502852",
+  "summary": "The court shall directThe cl to the members of thedefens class the best noticeclass m practicable undervolunt the circumstances,or com consistent with theonly w due process of law,approv including individual notice to all membersWY R who can be identified through reasonable effort",
+  "summary_method": "sumy",
+  "summary_char_count": 281,
+  "original_char_count": 2501,
+  "compression_ratio": 0.11
+}

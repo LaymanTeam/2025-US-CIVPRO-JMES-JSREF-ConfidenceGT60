@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-4887",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "On oral\nrequest of an attorney\nor party and without\npraecipe, the clerk shall\nissue a subpoena for\ntestimony before the\ncourt or a subpoena\nfor the production of\ndocumentary evidence\n\nof the nature of\nthe documents,\ncommunications, or\nthings not produced\nthat is sufficient to\nenable the demanding\nparty to contest the\nclaim.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:34.065818",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.630527",
+  "summary": "of the nature of the documents, communications, or things not produced that is sufficient to enable the demanding party to contest the claim.",
+  "summary_method": "sumy",
+  "summary_char_count": 141,
+  "original_char_count": 325,
+  "compression_ratio": 0.43
+}

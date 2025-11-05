@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4393",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Those are\nand accrual rules that can affe\ne also out of scope.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "can"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:33.577405",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:44.020569",
+  "summary": "Those are and accrual rules that can affe e also out of scope.",
+  "summary_method": "sumy",
+  "summary_char_count": 62,
+  "original_char_count": 62,
+  "compression_ratio": 1.0
+}

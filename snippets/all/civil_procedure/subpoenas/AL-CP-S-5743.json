@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5743",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 115,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 2184\n \n\nNoneFailur\n just ca\nserved\nmay b\ncontem\n \n32A L\n40.10\n \n\ne to obey, without\nuse, a duly\n subpoena\ne regarded as a\npt of court.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:34.191887",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:09.651452",
+  "summary": "e to obey, without use, a duly subpoena e regarded as a pt of court.",
+  "summary_method": "sumy",
+  "summary_char_count": 68,
+  "original_char_count": 136,
+  "compression_ratio": 0.5
+}

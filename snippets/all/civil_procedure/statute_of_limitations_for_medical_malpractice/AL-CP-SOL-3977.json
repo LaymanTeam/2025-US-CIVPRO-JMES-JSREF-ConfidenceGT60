@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-3977",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "GA ST \u00a7 9\n \nMinor who\nfive years o\nhave two y\ndate of min\nbirthday to\n\ns paid all\nes charged\nn, hospital,\nalth care\nr copying,\nand mailing\nd request\nsks that\nmailed to\nson and\necords are\npossible\nlpractice\n health\ner must\nd person\necords or\ng provider\nve custody\nf records\nays of\njured\nquest.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:32.989892",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:35.779960",
+  "summary": "s paid all es charged n, hospital, alth care r copying, and mailing d request sks that mailed to son and ecords are possible lpractice health er must d person ecords or g provider ve custody f records ays of jured quest.",
+  "summary_method": "sumy",
+  "summary_char_count": 220,
+  "original_char_count": 292,
+  "compression_ratio": 0.75
+}

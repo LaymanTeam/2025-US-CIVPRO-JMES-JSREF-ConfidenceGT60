@@ -1,0 +1,76 @@
+{
+  "snippet_id": "AL-CP-SOL-4648",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "concealed\n \nND ST 28-01\nDisabilities ex\nlimitations on\ngenerally--Ex\n \nND ST 28-01\nLimitation in \nwar\n \nND ST 28-01\nLimitation wh\ncommenceme\naction stayed\n \nND ST 28-01\nLimitation for\ncoexisting dis\n \nND ST 28-01\nAbsence from\nlimitations--E\n \nOHIO\n \nOH ST \u00a7 2305\nlimitations for\ncertain action\n \nOH ST \u00a7 2305\nSaving clause\ntime tolled du\nimprisonment\n \nOH ST \u00a7 2305\nDisabilities; to\nstatute of limi\n \nOKLAHOMA\n \nOK ST T. 12 \nLimitation of \nactions\n \nOK ST T. 12 \nPersons under\nin actions othe\nto recover rea\nExceptions--P\ninjury to mino\n\n-25\ntend\n actions\nceptions\n-27\ncase of\n-29\nen\nnt of\n-31\nabilities\n-32\n state tolls\nxception\nNone\n \n.11 Time\n bringing\ns\n.15\n;\nring\n.16\nlling of\ntations\nNone\n \n\u00a7 95\nother\n\u00a7 96\n disability\nr than\nlty--\nersonal\nr\n\nAction for m\nother than fo\ndental, opto\nchiropractic\nbe commenc\none year aft\nof cause of a\n \nOH ST \u00a7 23\n \nAction for in\nrights of ano\nbased on co\nand not othe\nenumerated \ncommenced\nyears after a\nthe cause of\n \nOK ST T. 12\n \n\nalpractice,None\nr medical, \nmetric, or\n claim, must\ned within\ner accrual\nction.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 187
+  },
+  "extracted_date": "2025-11-05T02:38:33.863411",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 256,
+      "offset_end": 257,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 302,
+      "offset_end": 303,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 359,
+      "offset_end": 360,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 697,
+      "offset_end": 698,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 708,
+      "offset_end": 709,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 848,
+      "offset_end": 849,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:49.520661",
+  "summary": "-25 tend actions ceptions -27 case of -29 en nt of -31 abilities -32 state tolls xception None",
+  "summary_method": "sumy",
+  "summary_char_count": 94,
+  "original_char_count": 1053,
+  "compression_ratio": 0.09
+}

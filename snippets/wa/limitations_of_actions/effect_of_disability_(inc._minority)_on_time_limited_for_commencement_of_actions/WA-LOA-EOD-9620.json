@@ -1,0 +1,31 @@
+{
+  "snippet_id": "WA-LOA-EOD-9620",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WA",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "The time of a disability shall not be a part of the time limited for commencement of an action\nRev.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:39.610549",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:15.301265",
+  "summary": "The time of a disability shall not be a part of the time limited for commencement of an action Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 99,
+  "original_char_count": 99,
+  "compression_ratio": 1.0
+}

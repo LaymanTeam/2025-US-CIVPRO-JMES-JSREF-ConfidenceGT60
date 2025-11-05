@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4005",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "rt must\nssion\n health\n contain\nealth\nconcluded\nable and\nasis for\nexists,\n plaintiff,\nealth\ns name,\nent license\nstate of\nitten\ne attached\nr (2)\nnable\nuired\ndue to\nration of\nriod.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:32.996635",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:36.261000",
+  "summary": "rt must ssion health contain ealth concluded able and asis for exists, plaintiff, ealth s name, ent license state of itten e attached r (2) nable uired due to ration of riod.",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 177,
+  "compression_ratio": 0.98
+}

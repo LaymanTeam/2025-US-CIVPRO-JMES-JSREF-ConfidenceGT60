@@ -1,0 +1,35 @@
+{
+  "snippet_id": "WI-J-COV-9000",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WI",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The court shall examine each person who is called as a juror, the parties may supplement the court\u2019s examination (Wis. Stat.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:38.204154",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:53.722315",
+  "summary": "The court shall examine each person who is called as a juror, the parties may supplement the court\u2019s examination (Wis. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 124,
+  "original_char_count": 124,
+  "compression_ratio": 1.0
+}

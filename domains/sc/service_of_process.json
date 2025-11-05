@@ -1,0 +1,12 @@
+{
+  "state": "SC",
+  "domain": "Service of Process",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/sc/service_of_process/service_on_owners.json"
+    }
+  ]
+}

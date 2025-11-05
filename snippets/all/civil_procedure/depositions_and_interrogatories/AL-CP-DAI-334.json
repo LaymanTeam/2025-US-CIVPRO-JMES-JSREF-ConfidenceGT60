@@ -1,0 +1,91 @@
+{
+  "snippet_id": "AL-CP-DAI-334",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "App\n28.1 Notice and se\nof questions, Et se\n \nVIRGIN ISLAND\n \nVI ST FRCP Rule\nDepositions By Or\nExamination\n \nVI ST FRCP Rule\nDepositions By W\nQuestions\n \nVI ST FRCP Rule\nUsing Depositions\nCourt Proceedings\n \nVI ST FRCP Rule\n33 Interrogatories \nParties\n \nEnd of Document\n\n.V, \u00a7\ning,\non\n.V, \u00a7\nand\nn\n.V, \u00a7\nrvice\nq.\nSLeave of court must\nbe obtained if a\n 30party seeks to take a\naldeposition before the\nfiling of a joint case\nconference report, or\n 31before the expiration\nrittenof 10 days after a party\nhas filed a separate\ncase conference report,\n 32unless the notice\n incontains a certification,\nwith supporting\nfacts, that the person\nto be examined is\ntoexpected to leave the\nUnited States and\nbe unavailable for\nexamination in this\ncountry unless deposed\nbefore that time\n \nVI ST FRCP Rule 30\n \n\nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nVI ST FRCP Rule 31\n \n\u00a9 2023 Thoms\n\nIf deposition is inNo mo\nnonstenographic form,withou\nthe party shall also \nprovide the court withVI ST\na transcript of the \nportions so offered\n \nVI ST FRCP Rule 32\n \non Reuters.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 234
+  },
+  "extracted_date": "2025-11-05T02:38:29.321940",
+  "citations": [
+    {
+      "text": "Rule\n33",
+      "type": "court_rule",
+      "offset_start": 219,
+      "offset_end": 226,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 275,
+      "offset_end": 276,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 289,
+      "offset_end": 290,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 301,
+      "offset_end": 302,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 786,
+      "offset_end": 793,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1167,
+      "offset_end": 1174,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 1348,
+      "offset_end": 1355,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:16.783545",
+  "summary": "rvice q. SLeave of court must be obtained if a 30party seeks to take a aldeposition before the filing of a joint case conference report, or 31before the expiration rittenof 10 days after a party has filed a separate case conference report, 32unless the notice incontains a certification, with supporting facts, that the person to be examined is toexpected to leave the United States and be unavailable for examination in this country unless deposed before that time",
+  "summary_method": "sumy",
+  "summary_char_count": 465,
+  "original_char_count": 1369,
+  "compression_ratio": 0.34
+}

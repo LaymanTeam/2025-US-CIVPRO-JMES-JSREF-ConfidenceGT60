@@ -1,0 +1,85 @@
+{
+  "snippet_id": "AL-CP-EOJ-541",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "Judgment for either,\nif the property has not\nbeen delivered, and\na return is claimed\ngin the complaint or\nanswer, may be for\nthe possession or the\nvalue thereof in case\npossession cannot be\ngobtained, and damages\nfor the detention, or the\ntaking and withholding;\nif possession cannot be\narsobtained of the whole\nof such property but\nmay be obtained for\ninpart thereof then the\nparty entitled thereto\nienmay have possession\nof the part which\nmay be obtained and\nrecover the value of the\nremainder or may elect\nto take judgment for the\nvalue of the whole of\nsuch property\n \nMN ST \u00a7 548.04\n \nds of\ninds\n\nEvery judgment\nrequiring the payment\nof money shall be\nentered by the court\nadministrator when\nordered by the court\nand will be docketed by\nthe court administrator\nupon the filing of\nan affidavit; upon a\ntranscript of the docket\nbeing filed with the\ncourt administrator in\nany other county, the\ncourt administrator\nshall also docket\nit; from the time of\ndocketing the judgment\nis a lien, in the amount\nunpaid, upon all real\nproperty in the county\nthen or thereafter\nowned by the judgment\ndebtor, but it is not a\nlien upon registered\nland unless it is also\nrecorded\n \nMN ST \u00a7 548.09\n \n\n10 yearsNo ac\n or dec\nMN ST \u00a7 541.04within\n entry \nMN ST \u00a7 550.01 \n MN S\nJudgment is lien on \ndebtor's land in county\nfor ten years\n \nMN ST \u00a7 548.09\n \n\ntion on judgment\nree unless begun\n ten years after\nof such judgment\nT \u00a7 541.04",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "shall",
+      "will",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 256
+  },
+  "extracted_date": "2025-11-05T02:38:29.528424",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 578,
+      "offset_end": 579,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1174,
+      "offset_end": 1175,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1214,
+      "offset_end": 1215,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1243,
+      "offset_end": 1244,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1326,
+      "offset_end": 1327,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1408,
+      "offset_end": 1409,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:21.475835",
+  "summary": "Judgment is lien on debtor's land in county for ten years",
+  "summary_method": "sumy",
+  "summary_char_count": 57,
+  "original_char_count": 1416,
+  "compression_ratio": 0.04
+}

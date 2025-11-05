@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-S-5095",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MD R RCP CIR CT\nRule 2-510\n \nWhen it appears to the\ncourt at a hearing or\ntrial that the attendance\nor testimony of\nany person or the\nproduction of any\ndocument or tangible\nthing not produced by\nany party is necessary\nfor the purpose of\njustice, the court (a)\nmay order any party to\nproduce the document\nor tangible thing for\ninspection by the court\nor jury, or (b) may\nissue a subpoena for\nthe production of the\nperson, document, or\ntangible thing; and\nin either event the\ncourt may continue\nthe hearing or trial to\nallow compliance with\nthe order or subpoena,\nupon such conditions\nas to time, notice, cost,\nand security as the\ncourt deems proper.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 119
+  },
+  "extracted_date": "2025-11-05T02:38:34.095416",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 16,
+      "offset_end": 22,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:58.011542",
+  "summary": "When it appears to the court at a hearing or trial that the attendance or testimony of any person or the production of any document or tangible thing not produced by any party is necessary for the purpose of justice, the court (a) may order any party to produce the document or tangible thing for inspection by the court or jury, or (b) may issue a subpoena for the production of the person, document, or tangible thing; and in either event the court may continue the hearing or trial to allow compliance with the order or subpoena, upon such conditions as to time, notice, cost, and security as the court deems proper.",
+  "summary_method": "sumy",
+  "summary_char_count": 619,
+  "original_char_count": 648,
+  "compression_ratio": 0.96
+}

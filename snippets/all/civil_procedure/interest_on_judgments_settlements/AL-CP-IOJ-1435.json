@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1435",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 112,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "WA ST 4.56.110\n \nJudgments founded on\nthe tortious conduct of\nthe state of Washington\nor of the political\nsubdivisions, municipal\ncorporations, and\nquasi municipal\ncorporations of the\nstate, whether acting in\ntheir governmental or\nproprietary capacities,\nshall bear interest from\nthe date of entry at\ntwo percentage points\nabove the equivalent\ncoupon issue yield\n(as published by the\nboard of governors\nof the federal reserve\nsystem) of the average\nbill rate for twenty-\nsix week treasury\nbills as determined at\nthe first bill market\nauction conducted\nduring the calendar\nmonth immediately\npreceding the date of\nentry thereof.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 97
+  },
+  "extracted_date": "2025-11-05T02:38:29.835845",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.541095",
+  "summary": "Judgments founded on the tortious conduct of the state of Washington or of the political subdivisions, municipal corporations, and quasi municipal corporations of the state, whether acting in their governmental or proprietary capacities, shall bear interest from the date of entry at two percentage points above the equivalent coupon issue yield (as published by the board of governors of the federal reserve system) of the average bill rate for twenty- six week treasury bills as determined at the first bill market auction conducted during the calendar month immediately preceding the date of entry thereof.",
+  "summary_method": "sumy",
+  "summary_char_count": 609,
+  "original_char_count": 626,
+  "compression_ratio": 0.97
+}

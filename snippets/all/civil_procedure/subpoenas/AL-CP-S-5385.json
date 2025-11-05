@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5385",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "ND ST 31-01-17\n \nIf a witness who isWhen\nsubpoenaed in ana judg\naction before a judge ofcourt \na county court attendswas se\nand is not examined bysubpo\neither party, the costsgive te\nof that witness shallhim in\nbe paid by the partywhich\nordering the subpoena,to req\nunless the adverseto app\nparty, by confessing thethat th\nmatter or otherwise,of tha\n\nust be excused\noena purports\nuire nonparty to\n or produce at\noutside limits of\n5(c)(3)\n RCP Rule 45\n it appears to\ne of a county\nthat a witness\nrved with a\nena to appear and\nstimony before\n any matter in\n he has authority\nuire the witness\near and testify,\ne testimony\nt witness is",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 113
+  },
+  "extracted_date": "2025-11-05T02:38:34.138283",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 443,
+      "offset_end": 450,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:03.325953",
+  "summary": "If a witness who isWhen subpoenaed in ana judg action before a judge ofcourt a county court attendswas se and is not examined bysubpo either party, the costsgive te of that witness shallhim in be paid by the partywhich ordering the subpoena,to req unless the adverseto app party, by confessing thethat th matter or otherwise,of tha",
+  "summary_method": "sumy",
+  "summary_char_count": 331,
+  "original_char_count": 631,
+  "compression_ratio": 0.52
+}

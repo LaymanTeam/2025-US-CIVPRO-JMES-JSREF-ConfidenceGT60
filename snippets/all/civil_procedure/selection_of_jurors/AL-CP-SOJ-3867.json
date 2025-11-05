@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOJ-3867",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "If the cou\nconsiders proper, or must itself\n the number of peremptory ch\ns or prejudice is exposed by v\nchallenged for cause if he or sh\nverse interest in a similar suit\nter all challenges for cause hav\nnsel upon peremptory challeng\n statute varies from jurisdiction\nercising peremptory challenge\nne or more additional jurors \nternate juror is generally exam\n the principal jurors, but, if no\niberate.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 67
+  },
+  "extracted_date": "2025-11-05T02:38:32.884820",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:33.803269",
+  "summary": "If the cou considers proper, or must itself the number of peremptory ch s or prejudice is exposed by v challenged for cause if he or sh verse interest in a similar suit ter all challenges for cause hav nsel upon peremptory challeng statute varies from jurisdiction ercising peremptory challenge ne or more additional jurors ternate juror is generally exam the principal jurors, but, if no iberate.",
+  "summary_method": "sumy",
+  "summary_char_count": 397,
+  "original_char_count": 401,
+  "compression_ratio": 0.99
+}

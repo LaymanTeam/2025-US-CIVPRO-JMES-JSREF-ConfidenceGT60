@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5481",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 83,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A witness who\nattends any matter\nunder subpoena, but\nwho is not called to\ntestify therein, shall\nreceive the same\ncompensation and\nexpenses as if actually\ncalled to testify.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:34.152003",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.887414",
+  "summary": "A witness who attends any matter under subpoena, but who is not called to testify therein, shall receive the same compensation and expenses as if actually called to testify.",
+  "summary_method": "sumy",
+  "summary_char_count": 173,
+  "original_char_count": 173,
+  "compression_ratio": 1.0
+}

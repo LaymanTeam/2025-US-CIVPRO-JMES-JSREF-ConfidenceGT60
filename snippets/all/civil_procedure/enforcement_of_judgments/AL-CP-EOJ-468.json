@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-EOJ-468",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "(c) The\nname and address\nof the plaintiff and\nthe name and last\nknown address of the\ndefendant.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:29.502350",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:19.738521",
+  "summary": "(c) The name and address of the plaintiff and the name and last known address of the defendant.",
+  "summary_method": "sumy",
+  "summary_char_count": 95,
+  "original_char_count": 95,
+  "compression_ratio": 1.0
+}

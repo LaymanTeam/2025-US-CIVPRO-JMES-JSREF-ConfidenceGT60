@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-CP-JOP-2322",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 100,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "GU ST SUPER CT\nRCP Rule 20\n \n\nmanag\naction\n \n28 U.S\nRule 2\n \nMisjoinder of parties(a) Pre\nis not ground fora Clas\ndismissal of the action.or mo\nParties may be droppeda class\nor added by order ofsued a\nthe court on motion ofparties\nany party or on its ownall onl\ninitiative at any stageis so n\nof the action and onjoinde\nsuch terms as are just.is imp\nAny claim against athere a\nparty may be severedlaw or\nand proceeded withto the \nseparately.claims\n of the\nGU ST SUPER CTparties\nRCP Rule 21the cla\n of the\nthe rep\nparties\nadequ\nthe int\nclass.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 101
+  },
+  "extracted_date": "2025-11-05T02:38:30.622539",
+  "citations": [
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 19,
+      "offset_end": 26,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 52,
+      "offset_end": 58,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 21t",
+      "type": "court_rule",
+      "offset_start": 482,
+      "offset_end": 490,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:02.992187",
+  "summary": "Misjoinder of parties(a) Pre is not ground fora Clas dismissal of the action.or mo Parties may be droppeda class or added by order ofsued a the court on motion ofparties any party or on its ownall onl initiative at any stageis so n of the action and onjoinde such terms as are just.is imp Any claim against athere a party may be severedlaw or and proceeded withto the separately.claims of the GU ST SUPER CTparties RCP Rule 21the cla of the the rep parties adequ the int class.",
+  "summary_method": "sumy",
+  "summary_char_count": 477,
+  "original_char_count": 541,
+  "compression_ratio": 0.88
+}

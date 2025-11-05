@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-CP-JOP-2118",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 75,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "RHODE ISLAND\n \nRI ST \u00a7 9-2-16 Jo\nof husband and wi\nplaintiffs\n \nRI ST \u00a7 9-2-17 Jo\nof registered owne\nand operator of mo\nvehicle as defenda\naction for negligen\n \nRI ST \u00a7 15-14.1-1\nNotice--Opportuni\nbe heard--Joinder\n \n\nA person who is\nsubject to service\ninderof process shall be\nfe asjoined as a party in\nthe action if (1) in\nthe person's absence\nindercomplete relief cannot\nrbe accorded among\ntorthose already parties,\nnts inor (2) the person claims\ncean interest relating\nto the subject of the\n7action and is so situated\nty tothat the disposition\nof the action in the\nperson's absence may\n\naction the joining party\nmay file as of course\na praecipe for a writ\nor a complaint.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 119
+  },
+  "extracted_date": "2025-11-05T02:38:30.589985",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 70,
+      "offset_end": 71,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 167,
+      "offset_end": 168,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:58.722767",
+  "summary": "RI ST \u00a7 9-2-17 Jo of registered owne and operator of mo vehicle as defenda action for negligen",
+  "summary_method": "sumy",
+  "summary_char_count": 94,
+  "original_char_count": 675,
+  "compression_ratio": 0.14
+}

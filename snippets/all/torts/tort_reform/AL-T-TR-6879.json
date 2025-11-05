@@ -1,0 +1,95 @@
+{
+  "snippet_id": "AL-T-TR-6879",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "IN ST 34-51-3-2\nNecessity of evide\nof facts\n \nIN ST 34-51-3-3\nRestrictions on jur\ninstructions\n \nIN ST 34-51-3-4\nMaximum award o\ndamages\n \nIN ST 34-51-3-5\nReduction of exce\ndamage award\n \nIN ST 34-51-3-6\nPayment and alloc\nof damages\n \nIOWA\n \nIA ST \u00a7 147.136 S\nof recovery\n \nIA ST \u00a7 624.18\nDesignation and\ncalculation of dam\n \nIA ST \u00a7 668.4 Join\nand several liabilit\n \nIA ST \u00a7 668.14\nEvidence of previo\npayment or future \nof payment\n \nIA ST \u00a7 682.4\nApproval of transf\nof structured settle\npayment rights\n \nIA R 1.275 Attorn\nfees\n \n\nnce\ny\nf\nssive\nation\nIn all personal injury\nactions where the\ncopeplaintiff recovers\na sum of money\nthat, according to\nspecial verdict, is\nintended, in whole\nagesor in part, to address\nthe future damages\ntof the plaintiff, that\nyportion of the judgment\nthat reflects the future\ndamages shall be\nusadjusted by the court\nrightor the finder of fact to\nreflect the present value\nof the sum\n \nersIA ST \u00a7 624.18\nment \nIn an action seeking\ndamages for personal\ney'sinjury, evidence may\nbe presented as to the\nprevious payment or\nfuture right of payment\nof actual economic\nlosses incurred or to be\nincurred by claimant\n \nIA ST \u00a7 668.14\n \n\nNone\n \n\nIn medical malpracticeNone\nactions, in which \nliability is admitted or\nestablished, the damage\naward shall not include\nactual economic losses\nincurred or to be\nincurred in the future\nto the extent that those\nlosses are replaced\nor indemnified by\ninsurance\n \nIA ST \u00a7 147.136",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 246
+  },
+  "extracted_date": "2025-11-05T02:38:36.619896",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 248,
+      "offset_end": 249,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 280,
+      "offset_end": 281,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 332,
+      "offset_end": 333,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 374,
+      "offset_end": 375,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 440,
+      "offset_end": 441,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 927,
+      "offset_end": 928,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1149,
+      "offset_end": 1150,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1433,
+      "offset_end": 1434,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:41:31.191847",
+  "summary": "nce y f ssive ation In all personal injury actions where the copeplaintiff recovers a sum of money that, according to special verdict, is intended, in whole agesor in part, to address the future damages tof the plaintiff, that yportion of the judgment that reflects the future damages shall be usadjusted by the court rightor the finder of fact to reflect the present value of the sum",
+  "summary_method": "sumy",
+  "summary_char_count": 384,
+  "original_char_count": 1442,
+  "compression_ratio": 0.27
+}

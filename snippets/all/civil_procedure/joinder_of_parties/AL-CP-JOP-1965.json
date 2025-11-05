@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-JOP-1965",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "NEW MEXICO\n \nNM ST \u00a7 3-36-4\nMunicipal lien;\nforeclosure; joinde\n\nA person who is\nsubject to service of\nprocess shall be joined\nas a party in the action\nr ofif: (1) in his absence\n\nSURR CTS CIV R.\n4:29-1\n \nAll persons may join in\none action as plaintiffs\nif they assert any\nright to relief jointly,\nseverally, or in the\n\nmakin\nfinal i\nor cor\ndeclar\nrespec\nas a w\ncourt \nquesti\nfact co\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\nfactor\nthe fin\n(A) th\nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nthe de\nundes\nconce\nlitigat\nin the \nforum\ndifficu\nbe enc\nmanag\naction\n \nNJ R S\nSURR\n4:32-1\n \nMisjoinder of partiesPrereq\nis not ground forClass \ndismissal of an action.more \nParties may be droppedclass m\nor added by order ofsued a\n\ng appropriate\nnjunctive relief\nresponding\natory relief with\nt to the class\nhole; or (3) the\nfinds that the\nons of law or\nmmon to the\ners of the class\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 202
+  },
+  "extracted_date": "2025-11-05T02:38:30.568033",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 19,
+      "offset_end": 20,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:55.418492",
+  "summary": "makin final i or cor declar respec as a w court questi fact co memb predom questi indivi and th is sup availa the fai adjudi contro factor the fin (A) th memb indivi the pr defens action and na litigat the co comm agains of the the de undes conce litigat in the forum difficu be enc manag action",
+  "summary_method": "sumy",
+  "summary_char_count": 295,
+  "original_char_count": 1063,
+  "compression_ratio": 0.28
+}

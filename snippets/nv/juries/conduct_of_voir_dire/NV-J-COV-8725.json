@@ -1,0 +1,34 @@
+{
+  "snippet_id": "NV-J-COV-8725",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NV",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The judge shall conduct the initial examination of prospective jurors and the parties or their attorneys are entitled to conduct supplemental examinations (Nev. Rev.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:38.180342",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:42.930336",
+  "summary": "The judge shall conduct the initial examination of prospective jurors and the parties or their attorneys are entitled to conduct supplemental examinations (Nev. Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 165,
+  "original_char_count": 165,
+  "compression_ratio": 1.0
+}

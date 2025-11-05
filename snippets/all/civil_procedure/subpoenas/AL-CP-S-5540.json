@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5540",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 16-15-708\nrovisions of Rule\nthe Rules of Civil\nure shall govern\na clerk or other\nized officer is\ned to issue a\nena in a civil\n circuit court\ne consequences",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:34.162093",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:05.776793",
+  "summary": "\u00a7 16-15-708 rovisions of Rule the Rules of Civil ure shall govern a clerk or other ized officer is ed to issue a ena in a civil circuit court e consequences",
+  "summary_method": "sumy",
+  "summary_char_count": 156,
+  "original_char_count": 157,
+  "compression_ratio": 0.99
+}

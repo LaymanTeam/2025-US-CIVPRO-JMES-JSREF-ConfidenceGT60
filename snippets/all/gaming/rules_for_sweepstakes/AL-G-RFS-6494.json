@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-G-RFS-6494",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "\u00a7\n46104\n\nMail: anP\nindividual whoa\nreceives one ors\nmore mailingsu\nin violation ofa\nsubsection (d)e\nmay, if otherwiseo\npermitted by thep\nelaws or ruleso\nof court of al\n;State, bring ino\nan appropriates\ncourt of thata\nState: (A) anp\nleaction to enjoint\nsuch violation;c\n(B) an actiong\nto recover fore\nsactual monetarys\nloss from such ao\nviolation, or tog\nreceive $500 inw\ndamages for eachb\nsuch violation,o\nlwhichever is(\nngreater; or (C)o\nboth such actionsr\n o\n39 U.S.C.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 79
+  },
+  "extracted_date": "2025-11-05T02:38:35.981827",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:23.674308",
+  "summary": "Mail: anP individual whoa receives one ors more mailingsu in violation ofa subsection (d)e may, if otherwiseo permitted by thep elaws or ruleso of court of al ;State, bring ino an appropriates court of thata State: (A) anp leaction to enjoint such violation;c (B) an actiong to recover fore sactual monetarys loss from such ao violation, or tog receive $500 inw damages for eachb such violation,o lwhichever is( ngreater; or (C)o both such actionsr o",
+  "summary_method": "sumy",
+  "summary_char_count": 450,
+  "original_char_count": 472,
+  "compression_ratio": 0.95
+}

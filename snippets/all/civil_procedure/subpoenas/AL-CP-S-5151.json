@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-5151",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MS ST \u00a7 11-9-115\nlure \nssAt any time after the\nwarrant is issued,\nthe clerk of the\njustice court or the\nssjustice court judge\nto whom the case is\nassigned may, upon\nnt toapplication of either\nparty, issue subpoenas\nfor witnesses, requiring\nthem to attend court\nbefore the justice court\njudge to whom the\nCivilcase is assigned at the\ntime appointed, to give\nevidence on the trial.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 67
+  },
+  "extracted_date": "2025-11-05T02:38:34.103926",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:59.067615",
+  "summary": "lure ssAt any time after the warrant is issued, the clerk of the justice court or the ssjustice court judge to whom the case is assigned may, upon nt toapplication of either party, issue subpoenas for witnesses, requiring them to attend court before the justice court judge to whom the Civilcase is assigned at the time appointed, to give evidence on the trial.",
+  "summary_method": "sumy",
+  "summary_char_count": 361,
+  "original_char_count": 379,
+  "compression_ratio": 0.95
+}

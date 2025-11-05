@@ -1,0 +1,64 @@
+{
+  "snippet_id": "AL-CP-SCF-113",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "A defendant\nis deemed to have\nwaived trial by jury\non a counterclaim\nby asserting the\ncounterclaim under\nthese rules\n \nVT R SM CL PROC\nRule 5\n \nThere shall be noAppea\npleadings in smallappea\nclaims court actionsdistric\nother than the warrant \nand answer, groundsVA ST\nof defense and \ncounterclaims not toMay a\nexceed $5,000record\n  \nVA ST \u00a7 16.1-122.3VA ST\n  \n\nl is same as\nl from general\nt court\n \u00a7 16.1-122.7\nppeal to court of\n \u00a7 16.1-106",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:29.062888",
+  "citations": [
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 135,
+      "offset_end": 141,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 339,
+      "offset_end": 340,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 398,
+      "offset_end": 399,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 430,
+      "offset_end": 431,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:12.667046",
+  "summary": "There shall be noAppea pleadings in smallappea claims court actionsdistric other than the warrant and answer, groundsVA ST of defense and counterclaims not toMay a exceed $5,000record",
+  "summary_method": "sumy",
+  "summary_char_count": 183,
+  "original_char_count": 440,
+  "compression_ratio": 0.42
+}

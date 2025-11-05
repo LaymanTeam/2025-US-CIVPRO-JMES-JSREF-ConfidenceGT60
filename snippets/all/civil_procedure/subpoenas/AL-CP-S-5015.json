@@ -1,0 +1,72 @@
+{
+  "snippet_id": "AL-CP-S-5015",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "KY ST RCP Rule\n45.01\n\nCourt, upon motion,\nmay quash or\nmodify subpoena\nif unreasonable or\noppressive or may\ncondition denial\nof motion upon\nadvancement of\nreasonable cost of\nproducing books,\npapers, documents, or\ntangible things\n \nKY ST RCP Rule\n45.02\n \n\nMileage for witnessesDisob\nis same as that for statesubpo\nemployees in KY ST \u00a7evasio\n44.060it, by \n otherw\nKY ST \u00a7 421.015or rem\n to pre\nExpenses allowed forof a su\nnonresident witnesseshim, o\n attend\nKY ST \u00a7 421.030by a p\n contro\nrefusa\nto ans\nor to s\naffida\n\nedience of a\nena; intentional\nn of a service of\nconcealment, or\nise; concealment\noval of a minor\nvent service\nbpoena upon\nr preventing his\nance as a witness,\nerson having\nl of him; or a\nl to be sworn or\nwer as a witness,\nubscribe an\nvit or deposition",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 138
+  },
+  "extracted_date": "2025-11-05T02:38:34.085431",
+  "citations": [
+    {
+      "text": "Rule\n45",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n45",
+      "type": "court_rule",
+      "offset_start": 241,
+      "offset_end": 248,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7evasio', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 332,
+      "offset_end": 339,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 368,
+      "offset_end": 369,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 462,
+      "offset_end": 463,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:55.564585",
+  "summary": "edience of a ena; intentional n of a service of concealment, or ise; concealment oval of a minor vent service bpoena upon r preventing his ance as a witness, erson having l of him; or a l to be sworn or wer as a witness, ubscribe an vit or deposition",
+  "summary_method": "sumy",
+  "summary_char_count": 250,
+  "original_char_count": 766,
+  "compression_ratio": 0.33
+}

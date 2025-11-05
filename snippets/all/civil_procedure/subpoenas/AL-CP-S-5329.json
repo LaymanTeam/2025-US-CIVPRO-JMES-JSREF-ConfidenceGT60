@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-5329",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Such a warrant\nmitment shall\ny particularly\nuse of the\nitment and, if the\ns is committed\nusing to answer\ntion, the question\ne inserted in the\nt.\nPLR \u00a7 2308\non duly and in\naith subpoenaed\nered to attend, for\nrpose of being\nned, in a case\n his attendance\nwfully be\ned by attachment\ncommitment, is",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:34.131099",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 149,
+      "offset_end": 150,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:02.384232",
+  "summary": "Such a warrant mitment shall y particularly use of the itment and, if the s is committed using to answer tion, the question e inserted in the t.",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 294,
+  "compression_ratio": 0.49
+}

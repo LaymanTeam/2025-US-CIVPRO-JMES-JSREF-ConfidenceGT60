@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-5252",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nperson commanded\nto produce and permit\ninspection and copying\nof designated books,\npapers, documents\nor tangible things, or\ninspection of premises\nneed not appear in\nperson at the place\n\nparty is permittedthat im\nto proceed in formaoffice\npauperis, the fees of thethe us\nwitnesses shall be paidfor wh\nby the county in thewas su\nsame manner as otherThe w\nclaims are paid.also b\n party \nNE ST \u00a7 25-2304damag\n his fai\nhis ref\nto test\n \nNE ST\n \nA subpoena mayEvery\nbe served by anyhas be\nperson who is not afaith, \nparty and is not lesssubpo\nthan 18 years of age.witnes\nService of a subpoenajudge,\nupon a person namedmaste\ntherein shall bein a ca\nmade by delivering adisobe\ncopy thereof to suchthe wi\nperson and, if thebe pun\nperson's attendancecontem\nis commanded, byfrom a\ntendering to thataction\nperson the fees for onethe pla\nday's attendance andnecess\nthe mileage allowedthere, \nby law.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 150
+  },
+  "extracted_date": "2025-11-05T02:38:34.119680",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 393,
+      "offset_end": 394,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:00.705814",
+  "summary": "party is permittedthat im to proceed in formaoffice pauperis, the fees of thethe us witnesses shall be paidfor wh by the county in thewas su same manner as otherThe w claims are paid.also b party NE ST \u00a7 25-2304damag his fai his ref to test",
+  "summary_method": "sumy",
+  "summary_char_count": 240,
+  "original_char_count": 889,
+  "compression_ratio": 0.27
+}

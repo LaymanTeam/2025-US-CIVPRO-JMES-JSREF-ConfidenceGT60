@@ -1,0 +1,13 @@
+{
+  "state": "FL",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/fl/juries/jury_size_and_verdict_requirements/FL-J-JS&-8491.json"
+    }
+  ]
+}

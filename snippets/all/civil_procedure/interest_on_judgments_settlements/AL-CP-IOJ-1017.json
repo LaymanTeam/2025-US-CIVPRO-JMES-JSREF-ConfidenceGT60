@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-1017",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(5)\nExcept as otherwise\nprovided in subsection\n(3), if a bona fide,\nreasonable written\noffer of settlement in\na civil action based\non tort is not made\nby the party against\nwhom the judgment is\nsubsequently rendered,\nor is made and that\noffer is not filed with\nthe court, the court\nshall order that interest\nbe calculated from\nthe date of filing\nthe complaint to the\ndate of satisfaction\nof the judgment.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:29.781281",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.851611",
+  "summary": "(5) Except as otherwise provided in subsection (3), if a bona fide, reasonable written offer of settlement in a civil action based on tort is not made by the party against whom the judgment is subsequently rendered, or is made and that offer is not filed with the court, the court shall order that interest be calculated from the date of filing the complaint to the date of satisfaction of the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 403,
+  "original_char_count": 403,
+  "compression_ratio": 1.0
+}

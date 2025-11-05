@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3025",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 87,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Application for\na license as a\nmortgage banker or\nfor registration as a\nmortgage banker, or\nfor license as mortgage\nloan originator\npursuant to the\nResidential Mortgage\nLicensing Act shall\nconstitute sufficient\ncontact with this state\nfor the exercise of\npersonal jurisdiction\nin any action arising\nunder the act.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:31.385877",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.808458",
+  "summary": "Application for a license as a mortgage banker or for registration as a mortgage banker, or for license as mortgage loan originator pursuant to the Residential Mortgage Licensing Act shall constitute sufficient contact with this state for the exercise of personal jurisdiction in any action arising under the act.",
+  "summary_method": "sumy",
+  "summary_char_count": 313,
+  "original_char_count": 313,
+  "compression_ratio": 1.0
+}

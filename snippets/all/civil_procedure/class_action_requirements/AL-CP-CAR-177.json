@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-CAR-177",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "KS ST 60-223\n \nUpon a determinationAny a\nthat an action may beas a cl\nmaintained as a classnot be\naction, or at any timeor dism\nduring the conduct ofwith t\nthe action, the courtthe co\nin its discretion mayexcuse\norder such notice that\n\naims, issues or\nes of a certified\nay be settled,\narily dismissed\npromised\nith the court's\nal.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:29.197388",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:10.754184",
+  "summary": "aims, issues or es of a certified ay be settled, arily dismissed promised ith the court's al.",
+  "summary_method": "sumy",
+  "summary_char_count": 93,
+  "original_char_count": 329,
+  "compression_ratio": 0.28
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1092",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The\nrate must be adjusted\naccordingly on each\nJanuary 1 and July\n1 thereafter until the\njudgment is satisfied.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:29.790827",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:32.768618",
+  "summary": "The rate must be adjusted accordingly on each January 1 and July 1 thereafter until the judgment is satisfied.",
+  "summary_method": "sumy",
+  "summary_char_count": 110,
+  "original_char_count": 110,
+  "compression_ratio": 1.0
+}

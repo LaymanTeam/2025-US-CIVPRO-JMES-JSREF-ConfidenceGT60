@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1060",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 54,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "All\nsuch judgments and\norders for money shall\nbear a per annum\ninterest rate equal to the\nintended Federal Funds\nRate, as established by\nthe Federal Reserve\nBoard, plus five\npercent, until full\nsatisfaction is made.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:29.786490",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.735048",
+  "summary": "All such judgments and orders for money shall bear a per annum interest rate equal to the intended Federal Funds Rate, as established by the Federal Reserve Board, plus five percent, until full satisfaction is made.",
+  "summary_method": "sumy",
+  "summary_char_count": 215,
+  "original_char_count": 215,
+  "compression_ratio": 1.0
+}

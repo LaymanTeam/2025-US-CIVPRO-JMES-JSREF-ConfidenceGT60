@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5316",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A subpoena\n-to compel production\nof an original record\nor document where\na certified transcript\nor copy is admissible\nixin evidence, or to\nifycompel attendance of\nany person confined\nin penitentiary or jail,\ndshall be issued by the\nna;court.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:34.129357",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.131445",
+  "summary": "A subpoena -to compel production of an original record or document where a certified transcript or copy is admissible ixin evidence, or to ifycompel attendance of any person confined in penitentiary or jail, dshall be issued by the na;court.",
+  "summary_method": "sumy",
+  "summary_char_count": 241,
+  "original_char_count": 241,
+  "compression_ratio": 1.0
+}

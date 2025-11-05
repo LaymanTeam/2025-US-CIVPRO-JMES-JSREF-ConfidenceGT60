@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5032",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If the\nsubpoenaed fails\nply with the\nena, the facts\nth in the written\nent shall be\nas confessed, and\nition the party\nenaed shall be\nt to the penalties",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:34.088112",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.383244",
+  "summary": "If the subpoenaed fails ply with the ena, the facts th in the written ent shall be as confessed, and ition the party enaed shall be t to the penalties",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 150,
+  "compression_ratio": 1.0
+}

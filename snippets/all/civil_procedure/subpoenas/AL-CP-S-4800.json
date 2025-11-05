@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4800",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "An attorney\narat law who is the\nattorney of record in an\nenaaction or proceeding,\nmay sign and issue a\n85.2subpoena to require\nattendance before the\nfcourt in which the\naction or proceeding\nis pending or at the\n85.3trial of an issue therein.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:34.048354",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:55.799906",
+  "summary": "An attorney arat law who is the attorney of record in an enaaction or proceeding, may sign and issue a 85.2subpoena to require attendance before the fcourt in which the action or proceeding is pending or at the 85.3trial of an issue therein.",
+  "summary_method": "sumy",
+  "summary_char_count": 241,
+  "original_char_count": 241,
+  "compression_ratio": 1.0
+}

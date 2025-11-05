@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-2135",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 76,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Action\nAn ac\nmainta\nclass a\nprereq\nsubdiv\nsatisfi\nadditio\nprosec\naction\nindivi\nof the\ncreate\nIncons\nadjudi\nrespec\nmemb\nwhich\nincom\nof con\noppos\n(B) A\nrespec\nmemb\nwhich\npractic\ndispos\ninteres\nmemb\nto the \nsubsta\nimped\nprotec\nor (2) \noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\na who\ncourt \nquesti\nfact co\n\n class, and (4)\nresentative\n will fairly and\nately protect\nerests of the\n(b) Class\ns Maintainable.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 78
+  },
+  "extracted_date": "2025-11-05T02:38:30.592033",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:59.425697",
+  "summary": "respec memb which practic dispos interes memb to the substa imped protec or (2) oppos has ac to act genera to the makin final i or cor declar respec a who court questi fact co",
+  "summary_method": "sumy",
+  "summary_char_count": 175,
+  "original_char_count": 430,
+  "compression_ratio": 0.41
+}

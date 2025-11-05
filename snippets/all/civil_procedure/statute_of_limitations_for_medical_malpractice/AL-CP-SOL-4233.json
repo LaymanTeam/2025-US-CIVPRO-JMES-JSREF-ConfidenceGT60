@@ -1,0 +1,95 @@
+{
+  "snippet_id": "AL-CP-SOL-4233",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Injunction sta\naction\n \nVIRGINIA\n \nVA ST \u00a7 8.01\nSuspension or\nof statute of li\neffect of disab\neffect of death\ninjunction; pr\nof service by \ndismissal, non\nabatement; de\npayment of de\npromises; deb\nin creditors' su\n \nVA ST \u00a7 8.01\nAccrual of rig\naction\n \nVA ST \u00a7 8.01\nBar of expirat\nlimitation per\nonly as affirm\ndefense in res\npleading\n \nVA ST \u00a7 8.01\nPersonal actio\ninjury to perso\nproperty gene\nextension in a\nfor malpractic\nhealth care pr\n \nVA ST \u00a7 8.01\nActions for m\nmalpractice; m\n \nVA ST \u00a7 8.01\nLimitations of\nby confined p\nexhaustion\n \n\nying\nNone\n \n-229\n tolling\nmitations;\nilities;\n;\nevention\ndefendant;\nsuit or\nvise for\nbts; new\nts proved\nits\n-230\nht of\n-235\nion of\niod raised\native\nponsive\n-243\nn for\nn or\nrally;\nctions\ne against\novider\n-243.1\nedical\ninors\n-243.2\n actions\nersons;\n\nAction for p\ninjuries no m\nthe theory o\nmust be com\nwithin two y\ncause of act\n \nVA ST \u00a7 8.0\n \nCause of act\npersonal inj\nagainst heal\nprovider acc\nor after July\nbehalf of pe\nwas a minor\ncause of act\nshall be brou\ntwo years la\nomission on\nclaim is bas\n \nVA ST \u00a7 8.0\n \n\nersonalIf action is \natter whatleaving of a\nf recoveryobject in pa\nmencedthen limitat\nears aftershall be ext\nion accrues.one year fr\nobject is di\n1-243or reasonab\nhave been d\nion forIf plaintiff \nury or deathfrom discov\nth careinjury with\nruing onlimitation p\n 1, 1987 onto fraud, co\nrson whoor intention\n at timemisreprese\nion accruedthen limitat\nght withinshall be ext\nst act orfor one yea\n whichdiscovery o\ned.or from tim\nreasonably\n1-243.1discovered\nis for negli\nto diagnose\ntumor or ca\nhealth care\nunderlying\nomission o\nafter July 1\nthe limitati\nshall be ext\none year fr\ndiagnosis o\ntumor or ca\ncommunica\npatient.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 303
+  },
+  "extracted_date": "2025-11-05T02:38:33.038790",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 41,
+      "offset_end": 42,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 223,
+      "offset_end": 224,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 260,
+      "offset_end": 261,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 344,
+      "offset_end": 345,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 449,
+      "offset_end": 450,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 493,
+      "offset_end": 494,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 877,
+      "offset_end": 878,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1049,
+      "offset_end": 1050,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:41.500565",
+  "summary": "-229 tolling mitations; ilities; ; evention defendant; suit or vise for bts; new ts proved its -230 ht of -235 ion of iod raised ative ponsive -243 n for n or rally; ctions e against ovider -243.1 edical inors -243.2 actions ersons;",
+  "summary_method": "sumy",
+  "summary_char_count": 232,
+  "original_char_count": 1676,
+  "compression_ratio": 0.14
+}

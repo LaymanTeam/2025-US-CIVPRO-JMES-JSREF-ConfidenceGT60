@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-JOC-1537",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "Counsel\nCosts and Expense\n \nPA ST RCP Rule\n1920.32 Joinder\nof Related Claims\nCustody.",
+  "confidence_scores": {
+    "actionable": 0.61,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.7,
+    "modal_verbs": [],
+    "subjects": [
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:30.458822",
+  "citations": [
+    {
+      "text": "Rule\n1920",
+      "type": "court_rule",
+      "offset_start": 38,
+      "offset_end": 47,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:47.396969",
+  "summary": "PA ST RCP Rule 1920.32 Joinder of Related Claims Custody.",
+  "summary_method": "sumy",
+  "summary_char_count": 57,
+  "original_char_count": 85,
+  "compression_ratio": 0.67
+}

@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-PJ-2965",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 77,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "In addition, any\nperson is subject to\nrthe jurisdiction of the\ncourts of this state as\nstateto any claim for relief\narising from the doing\n5personally, through an\nentemployee, or through\nan agent, of any of\nctivethe following acts:\nons--(a) the transaction of\nfany business within\nthis state; (b) the\ncommission of any\nact which results in\naccrual within this\nstate of a tort action;\n(c) the ownership,\nuse or possession of\nonany property, or of\n\nIn a proceeding to\nestablish or modify a\nchild support order,\na district court may\nacquire personal\njurisdiction over a\nnonresident individual\nor the individual's\nguardian or conservator\nif: (a) the individual\nis personally served\nwith notice within this\nstate in accordance\nwith Rule 4B, Montana\nRules of Civil\nProcedure; (b) the\nindividual submits\nto the jurisdiction of\nthis state by consent,\nby entering a general\nappearance, or by filing\na responsive document\nthat has the effect of\nwaiving any contest to\npersonal jurisdiction;\n(c) the individual has\nresided with the child\n\nPass-through Entities.Custo\n(1) A pass-throughdesign\nentity that is requiredunder \nto file an informationsubjec\nreturn as providedjurisdi\nin 15-30-1102 andwith r\nthat has a partner,matter\nshareholder, member,custod\nor other owner who \nis a nonresidentMT S\nindividual, a foreign \nC. corporation, or a\npass-through entity that\nitself has any partner,\nshareholder, member,\nor other owner that is a\nnonresident individual,\nforeign C. corporation,\nor pass-through entity\nshall, on or before the\ndue date, including\nextensions, for the\ninformation return:\n(a) with respect to any\npartner, shareholder,\nmember, or other\nowner who is a\n\ndians.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 260
+  },
+  "extracted_date": "2025-11-05T02:38:31.371258",
+  "citations": [
+    {
+      "text": "Rule 4B",
+      "type": "court_rule",
+      "offset_start": 727,
+      "offset_end": 734,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:16.748574",
+  "summary": "Pass-through Entities.Custo (1) A pass-throughdesign entity that is requiredunder to file an informationsubjec return as providedjurisdi in 15-30-1102 andwith r that has a partner,matter shareholder, member,custod or other owner who is a nonresidentMT S individual, a foreign C. corporation, or a pass-through entity that itself has any partner, shareholder, member, or other owner that is a nonresident individual, foreign C. corporation, or pass-through entity shall, on or before the due date, including extensions, for the information return: (a) with respect to any partner, shareholder, member, or other owner who is a",
+  "summary_method": "sumy",
+  "summary_char_count": 624,
+  "original_char_count": 1663,
+  "compression_ratio": 0.38
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "WY-A-ADR-7285",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WY",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "Any state agency may request the Office to provide hearing services consisting of nonbinding settlement conferences or other alternative dispute resolution\n(WCWR 270-0001-7)\nParties to a contested case are encouraged to resolve the contested case through settlement, informal conference, mediation, arbitration, or other means throughout the duration of a contested case\n(WCWR 270-0001-2)",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:36.771816",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:04.956630",
+  "summary": "Any state agency may request the Office to provide hearing services consisting of nonbinding settlement conferences or other alternative dispute resolution",
+  "summary_method": "sumy",
+  "summary_char_count": 155,
+  "original_char_count": 388,
+  "compression_ratio": 0.4
+}

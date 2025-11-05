@@ -1,0 +1,88 @@
+{
+  "snippet_id": "AL-CP-S-5738",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 115,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "GU ST SUPER CT\nRCP Rule 45\n \nA subpoena may be\nissued by the clerk of\n3the court, on motion of\nessparty, or by an attorney\nadmitted to practice\n4before the court who\nestrepresents said party,\nfor the following:\n.V, \u00a7(a) To command\nappearance at the trial\nor hearing at the part\n.V, \u00a7of the court where\nthe trial or hearing\nis to be held; (b) To\n.V, \u00a7command attendance\nitnessat a deposition only\nin the place where\n.V, \u00a7the deponent resides,\nis employed, or\npersonally engages\nin business; (c) To\ncommand production\nand permit inspection\nor copying of\nbooks, documents,\nelectronically stored\ninformation, or tangible\nthings in the judicial\nregion corresponding\nto the part of the court\nin which the case is\npending, subject to the\nprovisions of Rule 31;\nand (d) To command\nthe inspection of\npremises or property\nin the possession,\ncustody or control of\nthe person to which the\nsubpoena is directed on\nthe date and at the time\nand place specified\ntherein, subject to the\nprovisions of Rule 31\n \n32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 176
+  },
+  "extracted_date": "2025-11-05T02:38:34.191389",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 19,
+      "offset_end": 26,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7(a)', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 215,
+      "offset_end": 219,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7of', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 282,
+      "offset_end": 285,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7command', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 349,
+      "offset_end": 357,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7the', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 419,
+      "offset_end": 423,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 745,
+      "offset_end": 752,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 984,
+      "offset_end": 991,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:09.607690",
+  "summary": "A subpoena may be issued by the clerk of 3the court, on motion of essparty, or by an attorney admitted to practice 4before the court who estrepresents said party, for the following: .V, \u00a7(a) To command appearance at the trial or hearing at the part .V, \u00a7of the court where the trial or hearing is to be held; (b) To .V, \u00a7command attendance itnessat a deposition only in the place where .V, \u00a7the deponent resides, is employed, or personally engages in business; (c) To command production and permit inspection or copying of books, documents, electronically stored information, or tangible things in the judicial region corresponding to the part of the court in which the case is pending, subject to the provisions of Rule 31; and (d) To command the inspection of premises or property in the possession, custody or control of the person to which the subpoena is directed on the date and at the time and place specified therein, subject to the provisions of Rule 31",
+  "summary_method": "sumy",
+  "summary_char_count": 962,
+  "original_char_count": 1006,
+  "compression_ratio": 0.96
+}

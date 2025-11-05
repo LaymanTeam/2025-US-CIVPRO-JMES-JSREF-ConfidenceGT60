@@ -1,0 +1,114 @@
+{
+  "snippet_id": "AL-CP-EOJ-458",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "ALASKA\n \nAK ST \u00a7 09.10.04\nAction upon judgm\nor sealed instrume\n10 years\n \nAK ST \u00a7 09.30.01\nRecording copy of\njudgment as lien\n \nAK ST \u00a7 09.35.01\nJudgments enforce\nby execution\n \nAK ST \u00a7 09.35.02\nIssuance of execut\nafter five years\n \nAK ST \u00a7 09.35.03\nSubstance of writ\n \nAK ST \u00a7 09.35.06\nExecution after de\nof judgment debto\n \n\n--\nribed\nhen\n--\nl or\nty by\nlias\nner\nal\ns to\nion\nEt\nWrits of execution may\nbe against the property\n0of the judgment debtor,\nentanother against the\nnt inperson of the judgment\ndebtor, and a third\nfor the delivery of\n0the possession of real\nor personal property,\nincluding damages\nfor withholding the\n0property; writ of\nableexecution must require\nthe officer or person to\nwhom it is directed to\n0proceed substantially\nionas follows: if the writ\nis against the property\nof the judgment debtor\n0and the judgment\ndirects particular\nproperty to be sold, it\n0shall require the officer\nathor person to sell the\nrparticular property and\napply the proceeds\nas directed by the\n\nA certified copy of the\njudgment or decree of\na court of this state or\na court of record of\nthe United States upon\nwhich execution may\nissue, the enforcement\nof which has not\nbeen stayed, may\nbe recorded with\nthe recorder of a\nrecording district;\nfrom the recording,\nthe judgment or decree\nbecomes a lien upon\nthe real property of\nthe defendant that is in\nthe recording district,\nthat is not exempt\nfrom execution, and\nthat is owned by the\ndefendant at the time\nor acquired by the\ndefendant afterward but\nbefore the lien expires\n \nAK ST \u00a7 09.30.010\n\nA person may notAfter \nbring an action upon athe lie\njudgment or decree ofgrant \na court of the Unitedof exe\nStates, or of a statejudgm\nor territory within the \nUnited States, andAK ST\nan action may not be \nbrought upon a sealedCourt \ninstrument, unless themotio\naction is commencedafter e\nwithin 10 yearsfive y\n suffici\nAK ST \u00a7 09.10.040reason\n obtain\nwithin\n \nAK ST\n \n\nexpiration of\nn, the court may\nleave for issuance\ncution upon the\nent or decree\n \u00a7 09.30.010\nmay grant\nn for execution\nxpiration of\nears if there are\nent and just\ns for failure to\n writ of execution\n five years\n \u00a7 09.35.020",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 377
+  },
+  "extracted_date": "2025-11-05T02:38:29.499422",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 80,
+      "offset_end": 81,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 134,
+      "offset_end": 135,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 184,
+      "offset_end": 185,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 276,
+      "offset_end": 277,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1530,
+      "offset_end": 1531,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1870,
+      "offset_end": 1871,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1995,
+      "offset_end": 1996,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2126,
+      "offset_end": 2127,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:39:19.475271",
+  "summary": "A person may notAfter bring an action upon athe lie judgment or decree ofgrant a court of the Unitedof exe States, or of a statejudgm or territory within the United States, andAK ST an action may not be brought upon a sealedCourt instrument, unless themotio action is commencedafter e within 10 yearsfive y suffici AK ST \u00a7 09.10.040reason obtain within",
+  "summary_method": "sumy",
+  "summary_char_count": 352,
+  "original_char_count": 2137,
+  "compression_ratio": 0.16
+}

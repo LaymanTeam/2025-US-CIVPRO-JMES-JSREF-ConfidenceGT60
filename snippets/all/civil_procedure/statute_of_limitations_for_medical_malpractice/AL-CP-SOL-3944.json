@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-3944",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "If\ned on act\n knowingly\ny defendant\nust be\n within two\nlaintiff\n reasonably\n discovered\nion.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:32.979319",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.044775",
+  "summary": "If ed on act knowingly y defendant ust be within two laintiff reasonably discovered ion.",
+  "summary_method": "sumy",
+  "summary_char_count": 88,
+  "original_char_count": 92,
+  "compression_ratio": 0.96
+}

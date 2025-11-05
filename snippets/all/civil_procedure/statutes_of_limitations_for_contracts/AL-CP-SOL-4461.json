@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-SOL-4461",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "as adopted inof rec\nIowa does not set forthwithin\nlimitations periods forafter t\nnegotiable instrumentsthereo\nin Article 3 of chapterleave \n544.good c\n and, if\nparty \nof this\nreason\nthe ap\nto the \nnor on\na justi\nin the \nnine y\nsame \nunless\nthe jus\nsuch j\nor des\ntime d\naction\nis proh\nsectio\nexclud\nthe sta\nlimita\nthereo\n \n\n on a judgment\nurt of record,\ner of this or of\nher of the United\n, or of the federal\n of the United\n: 20 years\ntion shall be\nht upon any\nent against a\nant therein,\ned in any court\nord of this state,\n nine years\nhe rendition\nf, without\nof the court for\nause shown,\n the adverse\nis a resident\n state, upon\nable notice of\nplication therefor\nadverse party;\n a judgment of\nce of the peace\nstate within\nears after the\nis rendered,\n the docket of\ntice or record of\nudgment is lost\ntroyed; but the\nuring which an\n on a judgment\nibited by this\nn shall not be\ned in computing\ntutory period of\ntion for an action\nn.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 181
+  },
+  "extracted_date": "2025-11-05T02:38:33.603626",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.319074",
+  "summary": "as adopted inof rec Iowa does not set forthwithin limitations periods forafter t negotiable instrumentsthereo in Article 3 of chapterleave 544.good c and, if party of this reason the ap to the nor on a justi in the nine y same unless the jus such j or des time d action is proh sectio exclud the sta limita thereo",
+  "summary_method": "sumy",
+  "summary_char_count": 313,
+  "original_char_count": 927,
+  "compression_ratio": 0.34
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1257",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 87,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Notification of the\ninterest rate per annum\nshall be provided\npursuant to sections\n319.19, 1901.313,\n1907.202, 2303.25, and\n5703.47 of the Revised\nCode.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:29.810162",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:40.811595",
+  "summary": "Notification of the interest rate per annum shall be provided pursuant to sections 319.19, 1901.313, 1907.202, 2303.25, and 5703.47 of the Revised Code.",
+  "summary_method": "sumy",
+  "summary_char_count": 152,
+  "original_char_count": 152,
+  "compression_ratio": 1.0
+}

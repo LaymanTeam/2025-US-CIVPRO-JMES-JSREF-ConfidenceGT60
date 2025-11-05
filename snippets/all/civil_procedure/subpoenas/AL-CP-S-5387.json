@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5387",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OH ST \u00a7 2743.05\n \nEvery subpoena shall\ndo all of the following:\n(a) state the name of\nthe court from which\nit is issued, the title of\nsesthe action, and the case\nnumber; (b) command\neach person to whom\nit is directed, at a time\nand place specified\nin the subpoena, to:\n(i) attend and give\ntestimony at a trial,\nhearing, or deposition;\n(ii) produce documents,\n45electronically stored\ninformation, or tangible\nthings at a trial,\nhearing, or deposition;\n(iii) produce and\npermit inspection\nand copying of any\ndesignated documents\nor electronically stored\ninformation that are\nin the possession,\ncustody, or control of\nthe person; (iv) produce\nand permit inspection\nand copying, testing,\nor sampling of any\ntangible things that\nare in the possession,\ncustody, or control\nof the person; or (v)\npermit entry upon\ndesignated land or\nother property that is\nin the possession or\ncontrol of the person\n\nappear in person at the\nplace of production\nor inspection unless\ncommanded to attend\nand give testimony at\na deposition, hearing,\nor trial.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 172
+  },
+  "extracted_date": "2025-11-05T02:38:34.139219",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:03.366876",
+  "summary": "Every subpoena shall do all of the following: (a) state the name of the court from which it is issued, the title of sesthe action, and the case number; (b) command each person to whom it is directed, at a time and place specified in the subpoena, to: (i) attend and give testimony at a trial, hearing, or deposition; (ii) produce documents, 45electronically stored information, or tangible things at a trial, hearing, or deposition; (iii) produce and permit inspection and copying of any designated documents or electronically stored information that are in the possession, custody, or control of the person; (iv) produce and permit inspection and copying, testing, or sampling of any tangible things that are in the possession, custody, or control of the person; or (v) permit entry upon designated land or other property that is in the possession or control of the person",
+  "summary_method": "sumy",
+  "summary_char_count": 873,
+  "original_char_count": 1032,
+  "compression_ratio": 0.85
+}

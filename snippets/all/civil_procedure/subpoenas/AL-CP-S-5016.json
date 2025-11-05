@@ -1,0 +1,99 @@
+{
+  "snippet_id": "AL-CP-S-5016",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Punishment of wit\nfor contempt\n \nKY ST \u00a7 421.120\nLiability of disobe\nwitness for costs a\ndamages\n \nKY ST \u00a7 421.130\nWarrant of arrest o\ndisobedient witnes\nbond\n \nKY ST RCP Rule\n45.01 Form; issua\n \nKY ST RCP Rule\n45.02 For product\ndocumentary evide\n \nKY ST RCP Rule\n45.05 Subpoena fo\na hearing or trial;\npersonal attendanc\n \nKY ST RCP Rule\n45.06 Contempt\n \n\nnessUpon the affidavit of\na party or his attorney\nthat the testimony of a\nwitness is important,\ndientand that the just and\nndproper effect of his\ntestimony can not in\na reasonable degree\nbe obtained without\nforal examination\ns;in court, the court\nmay, in its discretion,\norder the personal\nattendance of the\nncewitness, although such\nwitness may otherwise\nbe exempt from\nion ofpersonal attendance;\nnceotherwise, a witness\nwhose deposition\nmay be used is not\nrcompelled to appear\nin court unless he\neor she failed to give\ndeposition\n \nKY ST RCP Rule\n45.05\n \n\nmay object within\n10 days of service or\nwithin time specified\nin subpoena; person\nneed not appear\nunless commanded;\nother protections on\nrelevance\n \nKY ST RCP Rule\n45.04\n \n\nmay b\na cont\ncourt \nwhom\nor test\nwitnes\n \nKY ST\n \nWhen\nbroug\ncourt \nby dis\na subp\nis sho\nlegal f\nand on\nattend\nor ten\nwhen \nwas se\nfailed \nreason\ncourt \norder \nparty, \nhe wa\ncosts o\nby the\nof the\nexceed\nhe sha\nfor an\noccasi\nfailure\n \nKY ST\n \nIf a w\nattend\nto a su\ncourt \nwhom\nwas re\nissue a\narresti\nhim b\noffice\nplace \nwarran\ntestim\nfor the\nthe wa\nimmed\n\ne punished as\nempt of the\nor officer by\n the attendance\nimony of the\ns is required.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "can",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 277
+  },
+  "extracted_date": "2025-11-05T02:38:34.086042",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 39,
+      "offset_end": 40,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 105,
+      "offset_end": 106,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n45",
+      "type": "court_rule",
+      "offset_start": 171,
+      "offset_end": 178,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n45",
+      "type": "court_rule",
+      "offset_start": 206,
+      "offset_end": 213,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n45",
+      "type": "court_rule",
+      "offset_start": 259,
+      "offset_end": 266,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n45",
+      "type": "court_rule",
+      "offset_start": 333,
+      "offset_end": 340,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n45",
+      "type": "court_rule",
+      "offset_start": 900,
+      "offset_end": 907,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n45",
+      "type": "court_rule",
+      "offset_start": 1073,
+      "offset_end": 1080,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:55.594527",
+  "summary": "If a w attend to a su court whom was re issue a arresti him b office place warran testim for the the wa immed",
+  "summary_method": "sumy",
+  "summary_char_count": 109,
+  "original_char_count": 1525,
+  "compression_ratio": 0.07
+}

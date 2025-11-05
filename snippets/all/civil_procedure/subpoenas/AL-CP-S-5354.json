@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5354",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "(2) A witness whoseNC ST\nresidence is outside the \ncounty of appearance\nand more than 75\nmiles from the place\nof appearance shall\nbe entitled to receive\nmileage reimbursement\nat the rate currently\nauthorized State\nemployees for one\nround-trip from his\nplace of residence\nto the place of\nappearance.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:34.134365",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.790252",
+  "summary": "(2) A witness whoseNC ST residence is outside the county of appearance and more than 75 miles from the place of appearance shall be entitled to receive mileage reimbursement at the rate currently authorized State employees for one round-trip from his place of residence to the place of appearance.",
+  "summary_method": "sumy",
+  "summary_char_count": 297,
+  "original_char_count": 298,
+  "compression_ratio": 1.0
+}

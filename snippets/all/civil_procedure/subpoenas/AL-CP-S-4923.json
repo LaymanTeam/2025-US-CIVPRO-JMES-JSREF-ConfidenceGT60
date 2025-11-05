@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-4923",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "HI ST \u00a7 607-12\n \nAll copies of medical\nrecords requested under\nthis part shall be paid\nfor by the person,\nboard, commission,\nor tribunal requesting\nsuch records.",
+  "confidence_scores": {
+    "actionable": 0.97,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:34.072131",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.237226",
+  "summary": "All copies of medical records requested under this part shall be paid for by the person, board, commission, or tribunal requesting such records.",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 161,
+  "compression_ratio": 0.89
+}

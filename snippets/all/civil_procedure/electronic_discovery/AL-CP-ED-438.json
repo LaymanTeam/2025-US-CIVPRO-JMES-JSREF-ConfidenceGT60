@@ -1,0 +1,73 @@
+{
+  "snippet_id": "AL-CP-ED-438",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "VA ST \u00a7 17.1-258.3\n \nCourt may order\nconference to consider,\namong other things,\npossibility of obtaining\nadmissions through\nelectronic discovery\n \nVA R S CT Rule 4:13\n\nresult \nfaith o\n \nVT R \n \nParty need notThe cl\nprovide discovery ofcourt \nelectronically storedor all \ninformation frompapers\nsources party identifiespertain\nas not reasonablycrimin\naccessible due to undueexclud\nburden or costwhich\n for a p\nVA R S CT Rule 4:1years \n any un\nwarran\nfor un\nwarran\nleast t\npassed\n(iii) an\nof jud\n(iv) or\nto be d\nsuch r\ndocum\nno lon\nadmin\nhistori\nvalue \ncontin\nprovid\npapers\nhave b\nor con\nelectro\nSuch m\nmicro\nproces\nequipm\nstate a\nstanda\n\u00a7 42.1\nelectro\n\nof routine, good-\nperation\nRCP Rule 37\nerk of a circuit\nmay cause (i) any\nended records,\n, or documents\ning to civil and\nal cases, not\ned by statute,\n have been ended\neriod of three\nor longer; (ii)\nexecuted search\nts and affidavits\nexecuted search\nts, provided at\nhree years have\n since issued;\ny abstracts\ngments; and\niginal wills,\nestroyed if\necords, papers,\nents, or wills\nger have\nistrative, fiscal,\ncal, or legal\nto warrant\nued retention,\ned such records,\n, or documents\neen microfilmed\nverted to an\nnic format.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 201
+  },
+  "extracted_date": "2025-11-05T02:38:29.409099",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 158,
+      "offset_end": 164,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 420,
+      "offset_end": 426,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 637,
+      "offset_end": 638,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 684,
+      "offset_end": 691,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:19.027642",
+  "summary": "of routine, good- peration RCP Rule 37 erk of a circuit may cause (i) any ended records, , or documents ing to civil and al cases, not ed by statute, have been ended eriod of three or longer; (ii) executed search ts and affidavits executed search ts, provided at hree years have since issued; y abstracts gments; and iginal wills, estroyed if ecords, papers, ents, or wills ger have istrative, fiscal, cal, or legal to warrant ued retention, ed such records, , or documents een microfilmed verted to an nic format.",
+  "summary_method": "sumy",
+  "summary_char_count": 514,
+  "original_char_count": 1169,
+  "compression_ratio": 0.44
+}

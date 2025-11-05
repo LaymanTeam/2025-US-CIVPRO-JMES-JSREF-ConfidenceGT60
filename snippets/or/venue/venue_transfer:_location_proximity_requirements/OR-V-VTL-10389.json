@@ -1,0 +1,39 @@
+{
+  "snippet_id": "OR-V-VTL-10389",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OR",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "A change of venue shall be made to the proper county or to the most convenient county where the reason for the change does not exist (ORS \u00a7 14.120)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:40.260504",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 138,
+      "offset_end": 139,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:24.337231",
+  "summary": "A change of venue shall be made to the proper county or to the most convenient county where the reason for the change does not exist (ORS \u00a7 14.120)",
+  "summary_method": "sumy",
+  "summary_char_count": 147,
+  "original_char_count": 147,
+  "compression_ratio": 1.0
+}

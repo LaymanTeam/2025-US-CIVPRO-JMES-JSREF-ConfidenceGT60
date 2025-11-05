@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4973",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "KANSAS\n \nKS ST 60-234\nProduction of\ndocuments,\nelectronically store\ninformation and th\nand entry onto lan\ninspection and oth\npurposes\n \nKS ST 60-245\nSubpoenas\n \nKS ST 60-245a\nSubpoena of nonp\nbusiness records\n \nKS ST 61-3104\nSubpoenas\n \n\nA person not a party\nto the action may\nbe compelled to\nproduce documents,\nelectronically stored\ndinformation, and things\ningsor to submit to an\nd forinspection as provided\nerin K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 66
+  },
+  "extracted_date": "2025-11-05T02:38:34.080016",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:54.950773",
+  "summary": "A person not a party to the action may be compelled to produce documents, electronically stored dinformation, and things ingsor to submit to an d forinspection as provided erin K.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 183,
+  "original_char_count": 421,
+  "compression_ratio": 0.43
+}

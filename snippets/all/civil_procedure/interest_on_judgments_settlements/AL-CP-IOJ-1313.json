@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1313",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Effective\nJanuary 1, 2005, the\nmethod for computing\npostjudgment interest\nprescribed by this\nsection shall be\napplicable to all\njudgments remaining\nunpaid rendered prior\nto January 1, 2005.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:29.819217",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.964782",
+  "summary": "Effective January 1, 2005, the method for computing postjudgment interest prescribed by this section shall be applicable to all judgments remaining unpaid rendered prior to January 1, 2005.",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 189,
+  "compression_ratio": 1.0
+}

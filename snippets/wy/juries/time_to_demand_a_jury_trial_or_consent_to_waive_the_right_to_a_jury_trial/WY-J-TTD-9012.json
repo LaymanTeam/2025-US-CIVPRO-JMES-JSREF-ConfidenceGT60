@@ -1,0 +1,34 @@
+{
+  "snippet_id": "WY-J-TTD-9012",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WY",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded not later than 14 days after service of the last pleading; failure of a party to properly serve and file a jury demand constitutes a waiver by the party of trial by jury \n(WY R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:38.206116",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:04.651706",
+  "summary": "A jury trial must be demanded not later than 14 days after service of the last pleading; failure of a party to properly serve and file a jury demand constitutes a waiver by the party of trial by jury (WY R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 211,
+  "original_char_count": 212,
+  "compression_ratio": 1.0
+}

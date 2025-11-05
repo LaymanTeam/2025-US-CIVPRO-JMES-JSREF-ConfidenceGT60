@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-PJ-3727",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 175,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 4903\n \n\ncourt of this State is\nthe more appropriate\nforum to determine the\ncustody of the child\nunder \u00a7 133 or \u00a7 134;\nor (4) no court of any\nother State would have\njurisdiction under the\ncriteria specified in\nparagraph (1), (2), or\n(3).",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:31.521233",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 104,
+      "offset_end": 105,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 113,
+      "offset_end": 114,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:31.044285",
+  "summary": "court of this State is the more appropriate forum to determine the custody of the child under \u00a7 133 or \u00a7 134; or (4) no court of any other State would have jurisdiction under the criteria specified in paragraph (1), (2), or (3).",
+  "summary_method": "sumy",
+  "summary_char_count": 228,
+  "original_char_count": 238,
+  "compression_ratio": 0.96
+}

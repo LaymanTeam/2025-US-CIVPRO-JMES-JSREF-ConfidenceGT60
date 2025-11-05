@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-DAI-320",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Rule 32\n \n\nre than 30\nt leave of court\n RCP Rule 33\nre than 25\nt leave of court\n.C.A., F.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:29.319657",
+  "citations": [
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 7,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 44,
+      "offset_end": 51,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:16.504565",
+  "summary": "re than 30 t leave of court RCP Rule 33 re than 25 t leave of court",
+  "summary_method": "sumy",
+  "summary_char_count": 67,
+  "original_char_count": 95,
+  "compression_ratio": 0.71
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-5608",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 101,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "WA ST 12.16.015\n of \nSubpoena shall state\nname of court, title of\naction, case number,\nshall command person\nto attend and give\ntestimony or to produce\nand permit inspection\nand copying, and shall\nset forth the provisions\nof subsections (c) and\n CIV(d) of rule; subpoena\nmay be issued by court\nor clerk or attorney of\nRISrecord or other person\naauthorized by statute\n \nWA R SUPER CT CIV\nCR 45\n \n\nexamined thereon,\nunless either party\nmoves in open court\nthat the witness remain\nin attendance and the\ncourt so orders.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 89
+  },
+  "extracted_date": "2025-11-05T02:38:34.173158",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.350946",
+  "summary": "of Subpoena shall state name of court, title of action, case number, shall command person to attend and give testimony or to produce and permit inspection and copying, and shall set forth the provisions of subsections (c) and CIV(d) of rule; subpoena may be issued by court or clerk or attorney of RISrecord or other person aauthorized by statute",
+  "summary_method": "sumy",
+  "summary_char_count": 346,
+  "original_char_count": 515,
+  "compression_ratio": 0.67
+}

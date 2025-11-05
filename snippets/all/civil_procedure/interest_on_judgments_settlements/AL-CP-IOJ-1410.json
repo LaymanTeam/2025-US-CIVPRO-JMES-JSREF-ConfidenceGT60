@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-IOJ-1410",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 108,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "orVA ST \u00a7 8.01-465.22\nd at \nins;The judgment rate\nent orof interest shall be\nan annual rate of six\npercent, except that\n.22a money judgment\nentered in an action\narising from a contract\nshall carry interest\nat the rate lawfully\ncharged on such\ncontract, or at six\npercent annually,\nwhichever is higher.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:29.831875",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 8,
+      "offset_end": 9,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:43.900553",
+  "summary": "orVA ST \u00a7 8.01-465.22 d at ins;The judgment rate ent orof interest shall be an annual rate of six percent, except that .22a money judgment entered in an action arising from a contract shall carry interest at the rate lawfully charged on such contract, or at six percent annually, whichever is higher.",
+  "summary_method": "sumy",
+  "summary_char_count": 300,
+  "original_char_count": 301,
+  "compression_ratio": 1.0
+}

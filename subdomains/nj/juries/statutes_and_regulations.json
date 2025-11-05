@@ -1,0 +1,13 @@
+{
+  "state": "NJ",
+  "domain": "Juries",
+  "subdomain": "Statutes & Regulations",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nj/juries/statutes_and_regulations/NJ-J-S&R-8736.json"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "state": "IN",
+  "domain": "Jury Instructions",
+  "subdomain": "Statutes & Regulations",
+  "snippet_count": 3,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/in/jury_instructions/statutes_and_regulations/IN-JI-S&R-9126.json"
+    },
+    {
+      "$ref": "../../snippets/in/jury_instructions/statutes_and_regulations/IN-JI-S&R-9127.json"
+    },
+    {
+      "$ref": "../../snippets/in/jury_instructions/statutes_and_regulations/IN-JI-S&R-9128.json"
+    }
+  ]
+}

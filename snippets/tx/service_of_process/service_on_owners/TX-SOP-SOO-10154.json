@@ -1,0 +1,33 @@
+{
+  "snippet_id": "TX-SOP-SOO-10154",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TX",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "text": "A copy of the notice of lis pendens must be served on defendant(s) within 3 days after filing\nTex.",
+  "confidence_scores": {
+    "actionable": 0.97,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:40.120789",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:24.785244",
+  "summary": "A copy of the notice of lis pendens must be served on defendant(s) within 3 days after filing Tex.",
+  "summary_method": "sumy",
+  "summary_char_count": 98,
+  "original_char_count": 98,
+  "compression_ratio": 1.0
+}

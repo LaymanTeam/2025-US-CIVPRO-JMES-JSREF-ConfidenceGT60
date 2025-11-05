@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-916",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "When a\njudgment for money in\na civil case is affirmed,\nwhatever interest is\nallowed by law shall be\npayable as provided by\nlaw.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:29.770021",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:30.552064",
+  "summary": "When a judgment for money in a civil case is affirmed, whatever interest is allowed by law shall be payable as provided by law.",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 127,
+  "compression_ratio": 1.0
+}

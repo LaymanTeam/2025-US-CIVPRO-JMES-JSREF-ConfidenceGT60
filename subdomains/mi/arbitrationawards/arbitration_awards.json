@@ -1,0 +1,13 @@
+{
+  "state": "MI",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/mi/arbitrationawards/arbitration_awards/MI-A-AA-7481.json"
+    }
+  ]
+}

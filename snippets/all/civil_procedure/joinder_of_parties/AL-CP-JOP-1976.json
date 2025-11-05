@@ -1,0 +1,52 @@
+{
+  "snippet_id": "AL-CP-JOP-1976",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "NM R DIST CT RCP\nRule 1-020\n \n\nany party or of its ownonly i\ninitiative at any stageis so n\nof the action and onjoinde\nsuch terms as are just.is imp\nAny claim against athere a\nparty may be severedlaw or\nand proceeded withto the \nseparately.claims\n of the\nNM R DIST CT RCPparties\nRule 1-021the cla\n of the\nthe rep\nparties\nand ad\nprotec\nof the\nAction\nAn ac\nmainta\nclass a\nprereq\nParagr\nrule ar\nin add\nprosec\naction\nindivi\nof the\ncreate\nincons\nadjudi\nrespec\nmemb\nwhich\nincom\nof con\noppos\n(b) ad\nrespec\nmemb\nwhich\npractic\ndispos\ninteres\nmemb\nto the \nor sub\nimpair\nability\ninteres\noppos\nhas ac\nto act \n\nf: (1) the class\numerous that\nr of all members\nracticable; (2)\nre questions of\n fact common\nclass; (3) the\n or defenses\n representative\n are typical of\nims or defenses\n class; and (4)\nresentative\n will fairly\nequately\nt the interests\n class.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 154
+  },
+  "extracted_date": "2025-11-05T02:38:30.569732",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 17,
+      "offset_end": 23,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 279,
+      "offset_end": 285,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:55.764340",
+  "summary": "any party or of its ownonly i initiative at any stageis so n of the action and onjoinde such terms as are just.is imp Any claim against athere a party may be severedlaw or and proceeded withto the separately.claims of the NM R DIST CT RCPparties Rule 1-021the cla of the the rep parties and ad protec of the Action An ac mainta class a prereq Paragr rule ar in add prosec action indivi of the create incons adjudi respec memb which incom of con oppos (b) ad respec memb which practic dispos interes memb to the or sub impair ability interes oppos has ac to act",
+  "summary_method": "sumy",
+  "summary_char_count": 560,
+  "original_char_count": 839,
+  "compression_ratio": 0.67
+}

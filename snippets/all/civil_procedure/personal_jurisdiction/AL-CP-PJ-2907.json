@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2907",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(3)\nPhysical presence of,\nor personal jurisdiction\nover, a party or a child\nis neither necessary\nnor sufficient to\nmake a child-custody\ndetermination.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:31.358195",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:15.395942",
+  "summary": "(3) Physical presence of, or personal jurisdiction over, a party or a child is neither necessary nor sufficient to make a child-custody determination.",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 150,
+  "compression_ratio": 1.0
+}

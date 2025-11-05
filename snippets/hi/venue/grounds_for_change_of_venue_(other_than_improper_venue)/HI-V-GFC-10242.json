@@ -1,0 +1,51 @@
+{
+  "snippet_id": "HI-V-GFC-10242",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "HI",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The circuit court and the district court may change the venue of an action upon proof that it would be more fair and equitable to the parties and the court may, upon the consent of all the parties, change the venue to some other circuit court (HRS \u00a7 603-37; HRS \u00a7 604-7.3)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:40.245932",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 248,
+      "offset_end": 249,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 262,
+      "offset_end": 263,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:00.703918",
+  "summary": "The circuit court and the district court may change the venue of an action upon proof that it would be more fair and equitable to the parties and the court may, upon the consent of all the parties, change the venue to some other circuit court (HRS \u00a7 603-37; HRS \u00a7 604-7.3)",
+  "summary_method": "sumy",
+  "summary_char_count": 272,
+  "original_char_count": 272,
+  "compression_ratio": 1.0
+}

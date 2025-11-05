@@ -1,0 +1,43 @@
+{
+  "snippet_id": "PA-DC-MAA-8327",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "PA",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "\u00a7 8301)\nAt the request of the plaintiff in a civil action seeking monetary relief for bodily injury, death or property damage, damages for delay shall be added to the amount of compensatory damages awarded against each defendant or additional defendant found to be liable to the plaintiff in the verdict of a jury (Pa. R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:37.884307",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:42.087821",
+  "summary": "\u00a7 8301) At the request of the plaintiff in a civil action seeking monetary relief for bodily injury, death or property damage, damages for delay shall be added to the amount of compensatory damages awarded against each defendant or additional defendant found to be liable to the plaintiff in the verdict of a jury (Pa. R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 325,
+  "original_char_count": 325,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MA-CA-CAM-7910",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "MA",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "text": "When appropriate, the court may order that the action be maintained as a class action limited to particular issues or forms of relief (ALM R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:37.567176",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:41.239057",
+  "summary": "When appropriate, the court may order that the action be maintained as a class action limited to particular issues or forms of relief (ALM R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 146,
+  "original_char_count": 146,
+  "compression_ratio": 1.0
+}

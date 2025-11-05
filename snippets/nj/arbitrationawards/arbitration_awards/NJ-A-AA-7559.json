@@ -1,0 +1,42 @@
+{
+  "snippet_id": "NJ-A-AA-7559",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "\u00a7 2A:23B-19)\nAn arbitrator may award punitive damages or other exemplary relief and may award reasonable attorney's fees, other reasonable expenses of arbitration, and other remedies considered just (N.J. Stat.",
+  "confidence_scores": {
+    "actionable": 0.85,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:37.102210",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:47.704754",
+  "summary": "An arbitrator may award punitive damages or other exemplary relief and may award reasonable attorney's fees, other reasonable expenses of arbitration, and other remedies considered just (N.J. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 197,
+  "original_char_count": 210,
+  "compression_ratio": 0.94
+}

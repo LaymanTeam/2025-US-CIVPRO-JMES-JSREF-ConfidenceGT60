@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-JOP-1739",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(2) All persons\nmay be joined in one\n[1] action as defendants\nif there is asserted\nagainst them jointly,\nseverally, or in the\nalternative, any right to\nrelief in respect of, or\n\nIL ST CH 735 \u00a7indivi\n5/2-407(3) Th\n parties\nadequ\ninteres\nThe cl\napprop\nthe fai\nadjudi\ncontro\n \nIL ST\n5/2-80\n \nMisjoinder of partiesA) Pre\nis not ground forclass a\ndismissal of an action.more \nExcept as otherwiseclass m\nprovided in these rules,sued a\nfailure to name anotherparties\nperson as a party oronly i\ninclude him in theis so n\naction is not groundjoinde\nfor dismissal; but suchis imp\nomission is subject tothere a\nthe right of such personlaw or\nto intervene or of anto the \nopposing party to nameclaims\nor include him in theof the\naction as permitted byparties\nthese rules.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 132
+  },
+  "extracted_date": "2025-11-05T02:38:30.531215",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7indivi', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 191,
+      "offset_end": 198,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:50.851896",
+  "summary": "Misjoinder of partiesA) Pre is not ground forclass a dismissal of an action.more Except as otherwiseclass m provided in these rules,sued a failure to name anotherparties person as a party oronly i include him in theis so n action is not groundjoinde for dismissal; but suchis imp omission is subject tothere a the right of such personlaw or to intervene or of anto the opposing party to nameclaims or include him in theof the action as permitted byparties these rules.",
+  "summary_method": "sumy",
+  "summary_char_count": 468,
+  "original_char_count": 759,
+  "compression_ratio": 0.62
+}

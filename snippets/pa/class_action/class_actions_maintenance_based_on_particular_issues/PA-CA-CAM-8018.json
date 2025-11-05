@@ -1,0 +1,33 @@
+{
+  "snippet_id": "PA-CA-CAM-8018",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "PA",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "text": "When appropriate, in certifying, refusing to certify, or revoking a certification of a class action the court may order that the action be maintained as a class action limited to particular issues or forms of relief (Pa. R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:37.578453",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:42.002793",
+  "summary": "When appropriate, in certifying, refusing to certify, or revoking a certification of a class action the court may order that the action be maintained as a class action limited to particular issues or forms of relief (Pa. R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 227,
+  "original_char_count": 227,
+  "compression_ratio": 1.0
+}

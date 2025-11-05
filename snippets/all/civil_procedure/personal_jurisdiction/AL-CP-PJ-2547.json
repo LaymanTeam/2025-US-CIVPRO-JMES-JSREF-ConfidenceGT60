@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-2547",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(b) The\nbases of personal\njurisdiction set forth in\nsubsection (a) of this\nsection or in any other\nlaw of the District may\nnot be used to acquire\npersonal jurisdiction\nfor a tribunal of the\nDistrict to modify a\nchild support order of\nanother state unless\nthe requirements\nof \u00a7 46-306.11 and\n46-306.15 are met.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:31.294751",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 275,
+      "offset_end": 276,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:07.299235",
+  "summary": "(b) The bases of personal jurisdiction set forth in subsection (a) of this section or in any other law of the District may not be used to acquire personal jurisdiction for a tribunal of the District to modify a child support order of another state unless the requirements of \u00a7 46-306.11 and 46-306.15 are met.",
+  "summary_method": "sumy",
+  "summary_char_count": 309,
+  "original_char_count": 309,
+  "compression_ratio": 1.0
+}

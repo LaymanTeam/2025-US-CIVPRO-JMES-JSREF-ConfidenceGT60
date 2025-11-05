@@ -1,0 +1,31 @@
+{
+  "snippet_id": "IN-N-SCF-9727",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "IN",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Must prepare a statement that describes the annual economic impact of a rule on all small businesses, which includes a regulatory flexibility analysis that considers less intrusive or costly specified methods to reduce the economic impact(Burns Ind.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:39.785046",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:07.681908",
+  "summary": "Must prepare a statement that describes the annual economic impact of a rule on all small businesses, which includes a regulatory flexibility analysis that considers less intrusive or costly specified methods to reduce the economic impact(Burns Ind.",
+  "summary_method": "sumy",
+  "summary_char_count": 249,
+  "original_char_count": 249,
+  "compression_ratio": 1.0
+}

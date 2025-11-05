@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-IOJ-759",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "GA ST \u00a7 50-21-30\n \nWhere a claimant\nmakes an offer of\njudgment for an\namount of unliquidated\ndamages in a tort action\nand the person against\nwhom such claim is\nmade fails to pay such\namount within 30 days\nfrom the mailing or\ndelivering of the notice,\nthe claimant shall be\nentitled to receive\ninterest on the amount\ndemanded if, upon trial\nof the case in which\nthe claim is made, the\njudgment is for an\namount not less than\nthe amount demanded;\ninterest accrues at the\nstatutory rate from the\nthirtieth day following\nthe date of the mailing\nor delivering of the\nwritten notice until the\ndate of judgment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 110
+  },
+  "extracted_date": "2025-11-05T02:38:29.751251",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:26.922850",
+  "summary": "Where a claimant makes an offer of judgment for an amount of unliquidated damages in a tort action and the person against whom such claim is made fails to pay such amount within 30 days from the mailing or delivering of the notice, the claimant shall be entitled to receive interest on the amount demanded if, upon trial of the case in which the claim is made, the judgment is for an amount not less than the amount demanded; interest accrues at the statutory rate from the thirtieth day following the date of the mailing or delivering of the written notice until the date of judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 585,
+  "original_char_count": 604,
+  "compression_ratio": 0.97
+}

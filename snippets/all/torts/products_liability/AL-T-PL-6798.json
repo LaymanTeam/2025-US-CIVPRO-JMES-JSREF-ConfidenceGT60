@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-T-PL-6798",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "petition, contents-\neffective date\n \nMO ST 537.760\nProducts liability c\ndefined\n \nMO ST 537.762\nMotion to dismiss\ndefendant whose o\nliability is as seller\nstream of commer\nrequirements,\nprocedure--order\nof dismissal to be\ninterlocutory\n \nMO ST 537.764 S\nof the art, defined-\naffirmative defens\nin cases of strict\nliability for failure\nto warn--burden o\nproof on party ass\ndefense-- action fo\nnegligence, when\n \nMO ST 537.765\nContributory fault\nas complete bar to\nplaintiff's recovery\nabolished--doctrin\ncomparative fault \napply--fault of pla\nan affirmative defe\nto diminish damag\nfault defined\n \nMONTANA\n \nMT ST 7-1-115\nGovernmental righ\nto sue firearms\nor ammunition\nmanufacturer, trad\nassociation, or dea\ntort or for abateme\ninjunctive relief\n \nMT ST 27-1-719\nLiability of seller o\nproduct for physic\n\n-\nlaim\n,\nnly\n in\nce\ntate\n-\ne\nf\nerting\nr\ne of\nto\nintiff\nnse\nes--\nThe governmental right\nto bring suit against a\nfirearms or ammunition\ntmanufacturer, trade\nassociation, or\ndealer for abatement,\neinjunctive relief, or\nler intort damages resulting\nnt orfrom or relating to the\ndesign, manufacture,\nmarketing, or sale of\nfirearms or ammunition\nfsold to the public is\nalreserved exclusively to\nthe state and may not\n\n \nNone\n \n\nNoneA hos\n surgeo\nenucle\nnurse,\nwho a\nwith t\nwith t\nanatom\nof ano\nattemp\nto do s\nthat ac\ncrimin\nor adm\nprocee\n\npital, physician,\nn, coroner,\nator, technician,\n or other person\ncts in accordance\nhis chapter or\nhe applicable\nical gift act\nther state or\nts in good faith\no is not liable for\nt in a civil action,\nal proceeding,\ninistrative\nding",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 257
+  },
+  "extracted_date": "2025-11-05T02:38:36.378248",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:29.456200",
+  "summary": "pital, physician, n, coroner, ator, technician, or other person cts in accordance his chapter or he applicable ical gift act ther state or ts in good faith o is not liable for t in a civil action, al proceeding, inistrative ding",
+  "summary_method": "sumy",
+  "summary_char_count": 228,
+  "original_char_count": 1566,
+  "compression_ratio": 0.15
+}

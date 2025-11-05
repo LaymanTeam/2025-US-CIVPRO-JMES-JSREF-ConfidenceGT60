@@ -1,0 +1,107 @@
+{
+  "snippet_id": "AL-R-PD-6607",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "Civil penaltie\n\n40\nges\nRIAL\n00\nf proposed\nments\nRIAL\n20 Notice\nent of\nvictims'\ntion, of\nges\nNIANot specified\n \n 2105PA ST RCP R\nicable to4003.7\nolation of \n 6020-32\nnd offers\nres of\nerve fund\niation\n\u00a7 5304\n\u00a7\nng\n\u00a7 3206\nnt\n\u00a7 3209\ne\n\u00a7 3213\ns\n\u00a7 3217\ns\n\nBank acquis\n \nule7 PA ST \u00a7 2\n \nSavings asso\nacquisitions\n \n7 PA ST \u00a7 6\n \nWillful and \nmisappropri\ntrade secret\n \n12 Pa.C.S.A\n \nInducing bre\nspreading fa\nregarding ag\ncooperatives\n \n15 Pa.C.S.A\n \nFailure to ob\nparental con\nabortion\n \n18 Pa.C.S.A\n \nFailure to gi\nnotice of ab\n \n\ncourt shall \namount of \njudgment f\ndamages en\nagainst the \ndefendant f\nconduct giv\na claim for\ndamages (s\nunconstitut\nlaw)\n \nOR ST \u00a7 31\n \nCircumstan\nwhich puni\ndamages m\nawarded ag\ncare practit\n \nOR ST \u00a7 31\n \nitionsNot specifi\n \n105PA ST RCP\n4003.7\nciations \n020-32\nmalicious\nation of\n.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 147
+  },
+  "extracted_date": "2025-11-05T02:38:36.104520",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 199,
+      "offset_end": 200,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 206,
+      "offset_end": 207,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 211,
+      "offset_end": 212,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 221,
+      "offset_end": 222,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 230,
+      "offset_end": 231,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 274,
+      "offset_end": 275,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 316,
+      "offset_end": 317,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 657,
+      "offset_end": 658,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 728,
+      "offset_end": 729,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:41:25.657454",
+  "summary": "icable to4003.7 olation of 6020-32 nd offers res of erve fund iation \u00a7 5304 \u00a7 ng \u00a7 3206 nt \u00a7 3209 e \u00a7 3213 s \u00a7 3217 s",
+  "summary_method": "sumy",
+  "summary_char_count": 117,
+  "original_char_count": 812,
+  "compression_ratio": 0.14
+}

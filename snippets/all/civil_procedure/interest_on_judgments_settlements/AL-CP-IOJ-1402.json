@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1402",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 107,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(c) The\ninterest on criminal\njudgments shall be\ncalculated on the\ntotal amount of the\njudgment.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:29.830960",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:43.684061",
+  "summary": "(c) The interest on criminal judgments shall be calculated on the total amount of the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 95,
+  "original_char_count": 95,
+  "compression_ratio": 1.0
+}

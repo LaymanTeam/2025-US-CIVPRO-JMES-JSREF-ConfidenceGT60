@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MA-N-SCF-9773",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "MA",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "A small business impact statement must be filed with the state secretary on the same day the notice is filed and includes specified methods(ALM GL ch.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:39.788609",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:58.215503",
+  "summary": "A small business impact statement must be filed with the state secretary on the same day the notice is filed and includes specified methods(ALM GL ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 150,
+  "compression_ratio": 1.0
+}

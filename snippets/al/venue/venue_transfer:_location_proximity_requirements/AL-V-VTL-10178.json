@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-V-VTL-10178",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AL",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "The court may direct a change of venue to the nearest county free from proper objection by either party (Code of Ala. \u00a7 6-3-20)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:40.239968",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 118,
+      "offset_end": 119,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:32.689074",
+  "summary": "The court may direct a change of venue to the nearest county free from proper objection by either party (Code of Ala. \u00a7 6-3-20)",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 127,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "IL-CA-CAI-7848",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "IL",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Interlocutory Appeals of Class Certification",
+  "text": "A party may petition for leave to appeal to the Appellate Court from an order of the circuit court denying or granting certification of a class action (Ill. Sup.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:37.558851",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.193757",
+  "summary": "A party may petition for leave to appeal to the Appellate Court from an order of the circuit court denying or granting certification of a class action (Ill. Sup.",
+  "summary_method": "sumy",
+  "summary_char_count": 161,
+  "original_char_count": 161,
+  "compression_ratio": 1.0
+}

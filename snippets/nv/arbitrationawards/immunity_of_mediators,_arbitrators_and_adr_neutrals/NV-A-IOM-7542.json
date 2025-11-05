@@ -1,0 +1,41 @@
+{
+  "snippet_id": "NV-A-IOM-7542",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "NV",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "\u00a7 38.229)\nMediators in the court annexed program shall be afforded the same immunity from disclosure and liability afforded to arbitrators by statute (N.M.R.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:37.100904",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:20.834900",
+  "summary": "\u00a7 38.229) Mediators in the court annexed program shall be afforded the same immunity from disclosure and liability afforded to arbitrators by statute (N.M.R.",
+  "summary_method": "sumy",
+  "summary_char_count": 157,
+  "original_char_count": 157,
+  "compression_ratio": 1.0
+}

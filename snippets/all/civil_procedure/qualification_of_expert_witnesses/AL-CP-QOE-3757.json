@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-QOE-3757",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "malpractice; burde\nof proof; jury char\nphysician witness\nexpert qualificatio\n \nLA C.E.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:32.703318",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:31.589792",
+  "summary": "malpractice; burde of proof; jury char physician witness expert qualificatio",
+  "summary_method": "sumy",
+  "summary_char_count": 76,
+  "original_char_count": 86,
+  "compression_ratio": 0.88
+}

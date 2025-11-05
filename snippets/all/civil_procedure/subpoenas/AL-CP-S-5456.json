@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5456",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 81,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If a court or tribunal\ncontinues a proceeding\non its own motion,\nno additional expert\nwitness fee may be\nrequired prior to the\nissuance of a subpoena\nor the making of an\norder directing the\nofficer to appear on\nthe date to which\nthe proceeding is\ncontinued.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:34.149476",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.498959",
+  "summary": "If a court or tribunal continues a proceeding on its own motion, no additional expert witness fee may be required prior to the issuance of a subpoena or the making of an order directing the officer to appear on the date to which the proceeding is continued.",
+  "summary_method": "sumy",
+  "summary_char_count": 257,
+  "original_char_count": 257,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-IOJ-779",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The court may fix and\ninclude in the order\nor judgment the time\nwithin which and the\nterms upon which the\nparties in possession\nshall be required to\nsurrender possession\nto the plaintiff.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:29.754230",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:27.328088",
+  "summary": "The court may fix and include in the order or judgment the time within which and the terms upon which the parties in possession shall be required to surrender possession to the plaintiff.",
+  "summary_method": "sumy",
+  "summary_char_count": 187,
+  "original_char_count": 187,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-2423",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "AZ ST \u00a7 25-1031\n \nIn a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage,\na tribunal of this\nstate may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian\nor conservator if any\nof the following is\ntrue: 1.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:31.270503",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:05.248949",
+  "summary": "In a proceeding to establish or enforce a support order or to determine parentage, a tribunal of this state may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if any of the following is true: 1.",
+  "summary_method": "sumy",
+  "summary_char_count": 252,
+  "original_char_count": 270,
+  "compression_ratio": 0.93
+}

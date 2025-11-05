@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5706",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 112,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "After being notified,\na party must promptly\nreturn, sequester, or\ndestroy the specified\ninformation and any\ncopies it has and may\nnot use or disclose the\ninformation until the\nclaim is resolved.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:34.187659",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:09.032641",
+  "summary": "After being notified, a party must promptly return, sequester, or destroy the specified information and any copies it has and may not use or disclose the information until the claim is resolved.",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 194,
+  "compression_ratio": 1.0
+}

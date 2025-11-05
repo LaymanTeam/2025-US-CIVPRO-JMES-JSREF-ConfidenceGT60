@@ -1,0 +1,68 @@
+{
+  "snippet_id": "AL-R-PD-6529",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "2 \u00a7 35\negal aliens\n\nPerishable a\nfood produc\n \nAZ ST \u00a7 3-1\n \n\npolicy deci\nbehalf of th\nit may awa\nof punitive\nnot to exce\ngreatest of \ntimes the a\ncompensato\nawarded to\nin the actio\ntimes the a\namount of \ngain that th\nreceived as\nof the defen\nmisconduc\nsum of $7,0\n(h) notwith\nany other p\nof law, in a\nagainst an e\nrecover dam\nunlawful em\npractice pro\nAK ST \u00a7 1\nthe amount\ndamages aw\nby the cour\nmay not ex\n(1) $200,00\nemployer h\n100 employ\nstate; (2) $3\nthe employ\nor more bu\n200 employ\nstate; (3) $4\nthe employ\nor more bu\n500 employ\nstate; and (\nif the empl\nor more em\nthis state\n \nAK ST \u00a7 0\n \ngriculturalPerson in s\ntviolation of\nimmigratio\n13to imprope\nnot be awa\ndamages in\n\nsions on\ne defendant,\nrd an amount\n damages\ned the\n(1) four\nmount of\nry damages\n the plaintiff\nn; (2) four\nggregate\nfinancial\ne defendant\n a result\ndant's\nt; or (3) the\n00,000;\nstanding\nrovision\nn action\nmployer to\nages for an\nployment\nhibited by\n8.80.220,\n of punitive\narded\nt or jury\nceed\n0 if the\nas less than\nees in this\n00,000 if\ner has 100\nt less than\nees in this\n00,000 if\ner has 200\nt less than\nees in this\n4) $500,000\noyer has 500\nployees in\n9.17.020\ntate in\n federal\nn law related\nr entry shall\nrded punitive\n any action",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 245
+  },
+  "extracted_date": "2025-11-05T02:38:36.073738",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2,
+      "offset_end": 3,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 53,
+      "offset_end": 54,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 358,
+      "offset_end": 359,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 590,
+      "offset_end": 591,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:54.516044",
+  "summary": "policy deci behalf of th it may awa of punitive not to exce greatest of times the a compensato awarded to in the actio times the a amount of gain that th received as of the defen misconduc sum of $7,0 (h) notwith any other p of law, in a against an e recover dam unlawful em practice pro",
+  "summary_method": "sumy",
+  "summary_char_count": 287,
+  "original_char_count": 1210,
+  "compression_ratio": 0.24
+}

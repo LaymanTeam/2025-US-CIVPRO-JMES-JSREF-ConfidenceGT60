@@ -1,0 +1,45 @@
+{
+  "snippet_id": "OR-V-GFC-10388",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OR",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court may change the place of trial, upon motion of either party, when it appears that: the judge is a party to or directly interested in the action or is related to the adverse party; that the convenience of witnesses and the parties would be promoted by such change; or the judge or inhabitants are so prejudiced against a party that they cannot expect an impartial trial (ORS \u00a7 14.110)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 71
+  },
+  "extracted_date": "2025-11-05T02:38:40.260417",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 383,
+      "offset_end": 384,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:24.245526",
+  "summary": "The court may change the place of trial, upon motion of either party, when it appears that: the judge is a party to or directly interested in the action or is related to the adverse party; that the convenience of witnesses and the parties would be promoted by such change; or the judge or inhabitants are so prejudiced against a party that they cannot expect an impartial trial (ORS \u00a7 14.110)",
+  "summary_method": "sumy",
+  "summary_char_count": 392,
+  "original_char_count": 392,
+  "compression_ratio": 1.0
+}

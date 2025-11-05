@@ -1,0 +1,13 @@
+{
+  "state": "TN",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tn/adr/alternative_dispute_resolution/TN-A-ADR-7222.json"
+    }
+  ]
+}

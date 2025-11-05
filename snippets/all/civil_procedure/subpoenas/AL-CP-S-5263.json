@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5263",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "An attorney as\nofficer of the court may\nalso issue and sign a\nsubpoena on behalf of\nthe court if the attorney\nis authorized to practice\ntherein.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:34.121032",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.790018",
+  "summary": "An attorney as officer of the court may also issue and sign a subpoena on behalf of the court if the attorney is authorized to practice therein.",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 144,
+  "compression_ratio": 1.0
+}

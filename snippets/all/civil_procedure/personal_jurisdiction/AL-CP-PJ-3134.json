@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3134",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "As todesign\nany cause of actionunder \nenumerated in thissubjec\nsection a court mayjurisdi\nexercise personalwith r\njurisdiction overmatter\nany non-domiciliarycustod\nwho controls or is an \nofficer or director of aNY E\nperson who controls aTRST\ndomestic insurer.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:31.405585",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:20.013501",
+  "summary": "As todesign any cause of actionunder enumerated in thissubjec section a court mayjurisdi exercise personalwith r jurisdiction overmatter any non-domiciliarycustod who controls or is an officer or director of aNY E person who controls aTRST domestic insurer.",
+  "summary_method": "sumy",
+  "summary_char_count": 257,
+  "original_char_count": 259,
+  "compression_ratio": 0.99
+}

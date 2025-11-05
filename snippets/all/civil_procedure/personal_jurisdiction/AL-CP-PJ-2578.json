@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-PJ-2578",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A principalGuard\nwho is not a residentguardi\nof this state and whoperson\nenters into a contractjurisdi\nsubject to this articlecourts\nis declared to be doingany pr\nbusiness in this stateto the \nfor purposes of theby: (1\nexercise of personalreceiv\njurisdiction overof mo\nnonresidents underdelive\nCode Section 9-10-91.proper\n the mi\nGA ST \u00a7 10-1-704any ac\n in this\nTelephone Solicitors.have g\nA court of this statejurisdi\nmay exercise personalactor a\njurisdiction over any \nnonresident or hisGA ST\nor her executor or \nadministrator as to anCusto\naction or proceedingdesign\nauthorized by this Codeunder \nsection in accordancethis ar\nwith the provisions ofperson\nCode Section 9-10-91.this st\n to any\nGA ST \u00a7 46-5-27the cu\n  \n\nians.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 110
+  },
+  "extracted_date": "2025-11-05T02:38:31.299285",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 336,
+      "offset_end": 337,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 701,
+      "offset_end": 702,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:07.862707",
+  "summary": "A principalGuard who is not a residentguardi of this state and whoperson enters into a contractjurisdi subject to this articlecourts is declared to be doingany pr business in this stateto the for purposes of theby: (1 exercise of personalreceiv jurisdiction overof mo nonresidents underdelive Code Section 9-10-91.proper the mi GA ST \u00a7 10-1-704any ac in this Telephone Solicitors.have g A court of this statejurisdi may exercise personalactor a jurisdiction over any nonresident or hisGA ST or her executor or administrator as to anCusto action or proceedingdesign authorized by this Codeunder section in accordancethis ar with the provisions ofperson Code Section 9-10-91.this st to any GA ST \u00a7 46-5-27the cu",
+  "summary_method": "sumy",
+  "summary_char_count": 709,
+  "original_char_count": 726,
+  "compression_ratio": 0.98
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "ID-A-I-7030",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ID",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "Petitions to intervene must be filed at least 14 days before the date set for formal hearing or prehearing conference, whichever is earlier, unless a different time is provided by order or notice\n(IDAPA 04.11.01.352; IDAPA 04.11.01.350)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:36.744657",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.946396",
+  "summary": "Petitions to intervene must be filed at least 14 days before the date set for formal hearing or prehearing conference, whichever is earlier, unless a different time is provided by order or notice",
+  "summary_method": "sumy",
+  "summary_char_count": 195,
+  "original_char_count": 236,
+  "compression_ratio": 0.83
+}

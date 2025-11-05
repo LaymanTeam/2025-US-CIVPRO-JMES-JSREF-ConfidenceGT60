@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1391",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 106,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "TX FIN \u00a7 304.002\n \n(1) As used in this\nsection, \u201cfederal\npostjudgment interest\nntsrate\u201d means the interest\nrate established for the\n0federal court system\nunder 28 U.S.C.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:29.829635",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:44.764049",
+  "summary": "(1) As used in this section, \u201cfederal postjudgment interest ntsrate\u201d means the interest rate established for the 0federal court system under 28 U.S.C.",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 169,
+  "compression_ratio": 0.89
+}

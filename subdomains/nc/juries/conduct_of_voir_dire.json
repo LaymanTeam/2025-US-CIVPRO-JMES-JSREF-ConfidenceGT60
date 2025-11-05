@@ -1,0 +1,13 @@
+{
+  "state": "NC",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nc/juries/conduct_of_voir_dire/NC-J-COV-8770.json"
+    }
+  ]
+}

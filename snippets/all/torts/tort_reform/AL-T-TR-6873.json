@@ -1,0 +1,74 @@
+{
+  "snippet_id": "AL-T-TR-6873",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "The\nuredtotal dollar amount of\ntthe periodic payments\nshall equal the dollar\namount of all such\nfuture damages before\nityany reduction to\n;present value, less any\n andattorney fees payable\ners;from future damages\nffice \nFL ST \u00a7 768.78\n \nages\ns\nical\naiver\nnity\n\nPunitive damages\nmay be awarded in\nfact finder determines\nthat the wrongful\nconduct proven was\nmotivated solely by\nunreasonable financial\ngain and determines\nthat he unreasonably\ndangerous nature of\nthe conduct, together\nwith the high likelihood\nof injury resulting\nfrom the conduct, was\nactually known by the\nperson making policy\ndecisions on behalf of\nthe defendant\n \nFL ST \u00a7 768.73\n \n\nIn any civil actionNonec\nin which liability ismeans\ndetermined and inlosses\nwhich damages arehave o\nawarded, the courtfor the\nshall reduce the amountrise to\nof such award by theaction\ntotal of all amountspain a\nwhich have been paidinconv\nfor the benefit ofimpair\nthe claimant, or areanguis\notherwise available toloss o\nthe claimant, from allenjoym\ncollateral sources \n FL ST\nFL ST \u00a7 768.76 \n FL ST\n \n\nonomic damages\n nonfinancial\n that would not\nccurred but\n injury giving\n the cause of\n, including\nnd suffering,\nenience, physical\nment, mental\nh, disfigurement,\nf capacity for\nent of life\n \u00a7 766.118\n \u00a7 766.202",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "would"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 199
+  },
+  "extracted_date": "2025-11-05T02:38:36.616228",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 226,
+      "offset_end": 227,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 637,
+      "offset_end": 638,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1030,
+      "offset_end": 1031,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1239,
+      "offset_end": 1240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1250,
+      "offset_end": 1251,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:31.065377",
+  "summary": "onomic damages nonfinancial that would not ccurred but injury giving the cause of , including nd suffering, enience, physical ment, mental h, disfigurement, f capacity for ent of life \u00a7 766.118 \u00a7 766.202",
+  "summary_method": "sumy",
+  "summary_char_count": 203,
+  "original_char_count": 1259,
+  "compression_ratio": 0.16
+}

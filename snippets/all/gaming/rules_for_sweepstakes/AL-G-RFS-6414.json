@@ -1,0 +1,83 @@
+{
+  "snippet_id": "AL-G-RFS-6414",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "DELAWARE\n \nDE ST TI\n6 \u00a7 2502A\nDefinitions\n \nDE ST TI\n6 \u00a7 2504A\nRecord-keeping\nrequirements\n \nDE ST TI 6 \u00a7\n2506A Disclosure\nand contract\nrequirements\n \n\nwhether the prize\nis restricted in\nany way; a person\nadvertising a\nsweepstakes in\nthis state shall\nclearly and\nconspicuously\ndisclose name\nand address of\nthe promoter and\nthe sponsor of the\nsweepstakes, and\nany conditions\nor restrictions on\nthe eligibility to\nreceive the prize,\nincluding, but\nnot limited to,\nage, residence,\nemployment or\nmarital status\n \nCT ST \u00a7 42-297\n \nNoneAn\n tele\nbus\nsub\nrec\nreq\n \nDE\n250\n \nDE\n250\n \nA t\nis s\ndis\nreq\ninc\ndis\nany\nele\npro\n \nDE\n250\n \nTel\nreg\n\ny seller orNone\nmarketing \niness is\nject to\nord-keeping\nuirements\n ST TI 6 \u00a7\n2A\n ST TI 6 \u00a7\n4A\nelemarketer\nubject to\nclosure\nuirements,\nluding the\nclosure of\n material\nment of a prize\nmotion\n ST TI 6 \u00a7\n6A\nemarketing\nistration and\n\nNoneN\n  \n\none",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 156
+  },
+  "extracted_date": "2025-11-05T02:38:35.957029",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 22,
+      "offset_end": 23,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 55,
+      "offset_end": 56,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 104,
+      "offset_end": 105,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 515,
+      "offset_end": 516,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 707,
+      "offset_end": 708,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 721,
+      "offset_end": 722,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 831,
+      "offset_end": 832,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:23.228303",
+  "summary": "whether the prize is restricted in any way; a person advertising a sweepstakes in this state shall clearly and conspicuously disclose name and address of the promoter and the sponsor of the sweepstakes, and any conditions or restrictions on the eligibility to receive the prize, including, but not limited to, age, residence, employment or marital status",
+  "summary_method": "sumy",
+  "summary_char_count": 354,
+  "original_char_count": 875,
+  "compression_ratio": 0.4
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2757",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A court may\nexercise personal\npejurisdiction over a\nnonresident, who\nacts directly or by an\nagent, as to a cause of\nanceaction arising from any\ne;one of the following\nactivities performed\nby the nonresident:\n(1) Transacting any\nybusiness in this state.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:31.329453",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:12.572587",
+  "summary": "A court may exercise personal pejurisdiction over a nonresident, who acts directly or by an agent, as to a cause of anceaction arising from any e;one of the following activities performed by the nonresident: (1) Transacting any ybusiness in this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 252,
+  "original_char_count": 252,
+  "compression_ratio": 1.0
+}

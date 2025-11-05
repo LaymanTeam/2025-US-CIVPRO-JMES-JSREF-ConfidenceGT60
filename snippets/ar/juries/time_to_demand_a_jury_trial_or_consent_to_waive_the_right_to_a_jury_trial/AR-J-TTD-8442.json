@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AR-J-TTD-8442",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AR",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded not later than 20 days prior to the trial date; failure of a party to file a demand constitutes waiver by him of trial by jury \n(ARCP Rule 38)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:38.153212",
+  "citations": [
+    {
+      "text": "Rule 38",
+      "type": "court_rule",
+      "offset_start": 164,
+      "offset_end": 171,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:59.997939",
+  "summary": "A jury trial must be demanded not later than 20 days prior to the trial date; failure of a party to file a demand constitutes waiver by him of trial by jury (ARCP Rule 38)",
+  "summary_method": "sumy",
+  "summary_char_count": 171,
+  "original_char_count": 172,
+  "compression_ratio": 0.99
+}

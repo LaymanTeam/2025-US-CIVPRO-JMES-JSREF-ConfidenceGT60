@@ -1,0 +1,41 @@
+{
+  "snippet_id": "TN-V-GFC-10415",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "\u00a7 20-4-201)\nThe party applying for a change of venue shall make a statement of facts that the party verily believes that, owing to prejudice, or other causes then existing, the party cannot have a fair and impartial trial in the county (Tenn. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:40.263413",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:21.122550",
+  "summary": "\u00a7 20-4-201) The party applying for a change of venue shall make a statement of facts that the party verily believes that, owing to prejudice, or other causes then existing, the party cannot have a fair and impartial trial in the county (Tenn. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 252,
+  "original_char_count": 252,
+  "compression_ratio": 1.0
+}

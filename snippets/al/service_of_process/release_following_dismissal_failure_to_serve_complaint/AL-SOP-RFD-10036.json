@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-SOP-RFD-10036",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AL",
+  "domain": "Service of Process",
+  "subdomain": "Release Following Dismissal/Failure to Serve Complaint",
+  "text": "Claimants must act to release a notice of lis pendens within 30 days from the date the claim is satisfied or terminated\nCode of Ala. \u00a7 35-4-136",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:40.109065",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 133,
+      "offset_end": 134,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:27.784151",
+  "summary": "Claimants must act to release a notice of lis pendens within 30 days from the date the claim is satisfied or terminated Code of Ala. \u00a7 35-4-136",
+  "summary_method": "sumy",
+  "summary_char_count": 143,
+  "original_char_count": 143,
+  "compression_ratio": 1.0
+}

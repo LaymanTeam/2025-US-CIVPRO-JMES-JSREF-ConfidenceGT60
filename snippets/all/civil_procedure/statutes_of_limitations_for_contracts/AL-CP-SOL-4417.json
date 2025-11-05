@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4417",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "AL ST \u00a7Action\n7-5-115money\n unliqu\nBank deposits andyears\ncollections: An \naction to enforce anAction\nobligation, duty, oror dec\nright arising under \nthis article must be\ncommenced within\nthree years after the\ncause of action accrues.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:33.581346",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7Action', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:49.695409",
+  "summary": "AL ST \u00a7Action 7-5-115money unliqu Bank deposits andyears collections: An action to enforce anAction obligation, duty, oror dec right arising under this article must be commenced within three years after the cause of action accrues.",
+  "summary_method": "sumy",
+  "summary_char_count": 231,
+  "original_char_count": 234,
+  "compression_ratio": 0.99
+}

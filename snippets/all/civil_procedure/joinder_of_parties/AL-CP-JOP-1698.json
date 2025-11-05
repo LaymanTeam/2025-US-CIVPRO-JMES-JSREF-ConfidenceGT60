@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-JOP-1698",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "A plaintiff or\ndefendant need not be\ninterested in obtaining\nor defending against all\nthe relief demanded.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:30.523463",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:50.058180",
+  "summary": "A plaintiff or defendant need not be interested in obtaining or defending against all the relief demanded.",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 106,
+  "compression_ratio": 1.0
+}

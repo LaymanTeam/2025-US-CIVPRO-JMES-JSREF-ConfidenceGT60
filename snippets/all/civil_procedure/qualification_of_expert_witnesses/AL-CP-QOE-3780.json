@@ -1,0 +1,70 @@
+{
+  "snippet_id": "AL-CP-QOE-3780",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "2:704 derived from\nsubsections B and\nthis section)\n \nVA ST \u00a7 8.01-581\nStandard of care in\nproceeding before\nmedical malpractic\nreview panel;\nexpert testimony;\ndetermination of\nstandard in action \ndamages\n \nWASHINGTON\n \nWA R REV ER 60\nInterpreters\n \nWA R REV ER 70\nTestimony By Exp\n \nWEST VIRGINIA\n \nWV ST \u00a7 27-5-11\nModified procedu\nfor temporary\ncompliance orders\ncertain medication\ndependent persons\nprior hospitalizatio\nconvictions; institu\nmodified mental\nhygiene procedure\nestablishing\nprocedures; provid\nfor forms and repo\n \nWV ST \u00a7 30-16-1\nScope of practice;\nchiropractic assista\nexpert testimony\n \nWV ST \u00a7 55-7B-7\nTestimony of expe\nwitness on standar\ncare\n \nWV R REV Rule \nInterpreter\n\n C of\n.20\ne\nfor\nNo; a witness\nqualified as expert\n4by knowledge, skill,\nexperience, training, or\neducation may testify\n2thereto in form of\nertsopinion or otherwise\n \nWA R REV ER 702\n \nNone\n \nres\n for\n with\nns or\nting\ns;\ning\nrts\n8\nnts;\nrt\nd of\n604\n\nNone\n \nYes: expert must, at\nthe time of the alleged\noccurrence, devote\n60% of his or her\nprofessional time\nannually to active\nclinical practice or to\nteaching\n \nWV ST \u00a7 55-7B-7\n \n\nNoneNone\n  \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 184
+  },
+  "extracted_date": "2025-11-05T02:38:32.713360",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 59,
+      "offset_end": 60,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 305,
+      "offset_end": 306,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 536,
+      "offset_end": 537,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 611,
+      "offset_end": 612,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1108,
+      "offset_end": 1109,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:32.026573",
+  "summary": "C of .20 e for No; a witness qualified as expert 4by knowledge, skill, experience, training, or education may testify 2thereto in form of ertsopinion or otherwise",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 1141,
+  "compression_ratio": 0.14
+}

@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-3484",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 144,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "TX FAMILY \u00a7 159.201\n \n(1) Except as otherwise\nprovided in Section\n78B-13-204, a court\nof this state has\njurisdiction to make\nan initial child custody\ndetermination only\nif: (a) this state is\nthe home state of the\nchild on the date of\nthe commencement\nof the proceeding, or\nwas the home state\nof the child within\nsix months before the\ncommencement of the\nproceeding and the\nchild is absent from\nthis state but a parent\nor person acting as a\nparent continues to live\nin this state; (b) a court\nof another state does\nnot have jurisdiction\nunder Subsection (1)\n(a), or a court of the\nhome state of the child\nhas declined to exercise\njurisdiction on the\nground that this state\nis the more appropriate\nforum under Section\n78B-13-207 or\n78B-13-208; and (i)\nthe child and the child's\nparents, or the child\nand at least one parent\nor a person acting\nas a parent have a\nsignificant connection\n\nNonePerson\n Repre\nBy ac\nappoin\nrepres\nperson\njurisdi\nin any\nrelatin\nthat m\nby any\nperson\nany pr\nbe del\nperson\nor ma\nby ord\nclass m\naddres\napplic\nfor ap\ntherea\nthe co\naddres\nto the \n \nUT ST\n \nCusto\ndesign\nunder \nsubjec\njurisdi\nstate r\nmatter\ncustod\n \nUT ST\n \n\nal\nsentatives.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 211
+  },
+  "extracted_date": "2025-11-05T02:38:31.479097",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:27.106975",
+  "summary": "Custo design under subjec jurisdi state r matter custod",
+  "summary_method": "sumy",
+  "summary_char_count": 55,
+  "original_char_count": 1157,
+  "compression_ratio": 0.05
+}

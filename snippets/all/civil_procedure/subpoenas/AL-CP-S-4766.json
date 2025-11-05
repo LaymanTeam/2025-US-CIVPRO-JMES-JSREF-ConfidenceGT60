@@ -1,0 +1,63 @@
+{
+  "snippet_id": "AL-CP-S-4766",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AZ ST \u00a7 12-2213\n \nIf a subpoena does\nnot meet one of the\nrequirements of\nsubsection B of this\nsection, a health care\nprovider shall not\nproduce the medical\nrecords or payment\nrecords to the party\nseeking the records,\nbut may either file\nthe records under seal\npursuant to subsection\nD of this section, object\nto production under\nsubsection E of this\nsection or file a motion\nto quash or modify the\n\n \nNo punishment forA witn\ncontempt shall bewho f\nimposed upon amay b\nwitness, nor shall acontem\nwarrant for his arrest bea warr\nissued until it appearsof suc\nthat the lawful feesbe issu\nhave been paid orhis att\ntendered to the witness.witnes\n otherw\nAZ ST \u00a7 12-2211who r\n may b\n$12 for witness forthe co\neach day's attendance,he con\nplus $0.20 per mile foror unt\ntravelprovid\n  \nAZ ST \u00a7 12-303AZ ST\n  \nFailur\nwithou\nexcuse\nsubpo\nthat pe\ndeeme\nthe su\nthe co\nthe su\n \nAZ ST\n \n\ness summoned\nails to appear\ne punished for\npt of court, and\nant for the arrest\nh witness may\ned to compel\nendance.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 180
+  },
+  "extracted_date": "2025-11-05T02:38:34.042287",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 655,
+      "offset_end": 656,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 784,
+      "offset_end": 785,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:37.327413",
+  "summary": "No punishment forA witn contempt shall bewho f imposed upon amay b witness, nor shall acontem warrant for his arrest bea warr issued until it appearsof suc that the lawful feesbe issu have been paid orhis att tendered to the witness.witnes otherw AZ ST \u00a7 12-2211who r may b $12 for witness forthe co each day's attendance,he con plus $0.20 per mile foror unt travelprovid",
+  "summary_method": "sumy",
+  "summary_char_count": 371,
+  "original_char_count": 988,
+  "compression_ratio": 0.38
+}

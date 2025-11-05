@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-PJ-2548",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "DC CODE \u00a7 46-352.01\n \n(1) Except as otherwise\nprovided in s. 61.517,\na court of this state has\njurisdiction to make\nan initial child custody\ndetermination only\nif: (a) This state is\nthe home state of the\nchild on the date of the\ncommencement of the\nproceeding, or was the\nhome state of the child\nwithin 6 months before\nthe commencement of\nthe proceeding and the\nchild is absent from\n\nRegulation of OilCusto\nand Gas.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:31.294924",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 8,
+      "offset_end": 9,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:07.316594",
+  "summary": "(1) Except as otherwise provided in s. 61.517, a court of this state has jurisdiction to make an initial child custody determination only if: (a) This state is the home state of the child on the date of the commencement of the proceeding, or was the home state of the child within 6 months before the commencement of the proceeding and the child is absent from",
+  "summary_method": "sumy",
+  "summary_char_count": 360,
+  "original_char_count": 415,
+  "compression_ratio": 0.87
+}

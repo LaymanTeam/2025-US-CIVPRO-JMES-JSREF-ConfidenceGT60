@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-3691",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 169,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 1332\n \nA court of this\nTerritory may exercise\njurisdiction on any\nionbasis not inconsistent\ntwith the Organic Act or\nthe Constitution of the\nUnited States.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:31.511633",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:30.501551",
+  "summary": "A court of this Territory may exercise jurisdiction on any ionbasis not inconsistent twith the Organic Act or the Constitution of the United States.",
+  "summary_method": "sumy",
+  "summary_char_count": 148,
+  "original_char_count": 157,
+  "compression_ratio": 0.94
+}

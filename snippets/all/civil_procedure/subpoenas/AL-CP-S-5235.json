@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5235",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Such discovery rules\nshall not be construed\nry;to permit discovery\nreby subpoena if the\ninformation is protected\nby statute or if that\nertyprocedure conflicts\ntion;with any other statute.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:34.116988",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.318132",
+  "summary": "Such discovery rules shall not be construed ry;to permit discovery reby subpoena if the information is protected by statute or if that ertyprocedure conflicts tion;with any other statute.",
+  "summary_method": "sumy",
+  "summary_char_count": 187,
+  "original_char_count": 187,
+  "compression_ratio": 1.0
+}

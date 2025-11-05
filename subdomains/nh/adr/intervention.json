@@ -1,0 +1,13 @@
+{
+  "state": "NH",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nh/adr/intervention/NH-A-I-7126.json"
+    }
+  ]
+}

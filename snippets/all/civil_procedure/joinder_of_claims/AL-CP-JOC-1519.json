@@ -1,0 +1,165 @@
+{
+  "snippet_id": "AL-CP-JOC-1519",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "Mandatory joinder\nderivative claim\n \nFL ST RCP Rule\n1.110 General Rul\nPleading\n \nGEORGIA\n \nGA ST \u00a7 9-11-18\nJoinder of claims a\nremedies\n \nGA ST \u00a7 23-3-70\nJoinder of actions;\nseparate trials perm\n \nHAWAII\n \nHI ST \u00a7 666-7\nJurisdiction; joind\n \nHI R RCP Rule 18\nJoinder of Claims \nRemedies\n \nIDAHO\n \nID ST \u00a7 61-613\nComplaint against\nutility--Joinder\n \nID R RCP Rule 18\nJoinder of claims\n \n\n oflawsuit\n \nFL ST RCP Rule 1.110\n \nes of\nA party asserting a\nclaim may join as many\nclaims as the party has\nndagainst the opposing\nparty\n \nGA ST \u00a7 9-11-18\n \nitted\nA party asserting a\nclaim may join as many\nclaims as the party has\neragainst the opposing\nparty\n \nandHI R RCP Rule 18\n \nA party asserting a\nclaim may join as many\nclaims as the party has\nagainst the opposing\nparty\n \nID R RCP Rule 18\n \n\nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nGA ST \u00a7 9-11-18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nHI R RCP Rule 18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\n\nvehicl\n \nFL ST\n \nNoneCertai\n involv\n \nGA ST\n \nNoneCertai\n landlo\n \nHI ST\n \nNoneClaim\n utilitie\n \nID ST\n \n\nes\n \u00a7 627.7403\nn claims\ning real property\n \u00a7 23-3-70\nn claims in\nrd tenant actions\n \u00a7 666-7\ns against public\ns\n \u00a7 61-613",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 321
+  },
+  "extracted_date": "2025-11-05T02:38:30.451613",
+  "citations": [
+    {
+      "text": "Rule\n1",
+      "type": "court_rule",
+      "offset_start": 47,
+      "offset_end": 53,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 97,
+      "offset_end": 98,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 144,
+      "offset_end": 145,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 212,
+      "offset_end": 213,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 251,
+      "offset_end": 258,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 303,
+      "offset_end": 304,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 358,
+      "offset_end": 365,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 410,
+      "offset_end": 416,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 533,
+      "offset_end": 534,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 661,
+      "offset_end": 668,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 776,
+      "offset_end": 783,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1063,
+      "offset_end": 1064,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1354,
+      "offset_end": 1361,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1700,
+      "offset_end": 1701,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1739,
+      "offset_end": 1740,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1780,
+      "offset_end": 1781,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1808,
+      "offset_end": 1809,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 17,
+  "last_updated": "2025-11-05T02:39:35.061226",
+  "summary": "FL ST RCP Rule 1.110 General Rul Pleading",
+  "summary_method": "sumy",
+  "summary_char_count": 41,
+  "original_char_count": 1816,
+  "compression_ratio": 0.02
+}

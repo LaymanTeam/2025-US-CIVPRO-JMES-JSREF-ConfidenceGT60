@@ -1,0 +1,31 @@
+{
+  "snippet_id": "IA-J-NOP-8581",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "text": "Each side must strike 4 jurors (Iowa R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 9
+  },
+  "extracted_date": "2025-11-05T02:38:38.166577",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:46.451938",
+  "summary": "Each side must strike 4 jurors (Iowa R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 44,
+  "original_char_count": 44,
+  "compression_ratio": 1.0
+}

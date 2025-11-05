@@ -1,0 +1,76 @@
+{
+  "snippet_id": "AL-CP-SOL-4549",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "WV ST \u00a7 38-3-18\nLimitations on\nenforcement of\njudgments\n \nWV ST \u00a7 46\u20132\u201372\nStatute of Limitati\nin Contracts for Sa\n \nWV ST \u00a7 46\u20132a\u20135\nStatute of Limitati\n(Leases)\n \nWV ST \u00a7 46\u2013\n3\u2013118 Statute of\nLimitations (Nego\nInstruments)\n \nWV ST \u00a7 46\u20134\u201311\nStatute of Limitati\n(Bank Deposits an\nCollections)\n \nWV ST \u00a7 46\u20135\u201311\nStatute of Limitati\n(Letters of Credit)\n \nWISCONSIN\n \nWI ST 893.40 Act\non judgment or de\ncourt of record\n \nWI ST 893.42 Act\non a judgment of c\nnot of record\n \nWI ST 893.43 Act\non contract\n \nWI ST 402.725 St\nof Limitations in\nContracts for Sale\n \nWI ST 403.118\nStatute of Limitati\n(Negotiable\nInstruments)\n \nWI ST 404.111\nStatute of Limitati\n(Bank Deposits an\nCollections)\n\n5\nons\nle\n06\nons\ntiable\n1\nons\nd\n5\nons\n6 years\n \nion\ncree;\nion\nourt\nion\natute\nons\nons\nd\n\n6 years\n \nAction on a motor\nvehicle insurance\npolicy: 3 years\n \n\nthere.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 151
+  },
+  "extracted_date": "2025-11-05T02:38:33.638327",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 64,
+      "offset_end": 65,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 122,
+      "offset_end": 123,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 169,
+      "offset_end": 170,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 231,
+      "offset_end": 232,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 300,
+      "offset_end": 301,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:47.274337",
+  "summary": "WI ST 893.40 Act on judgment or de court of record",
+  "summary_method": "sumy",
+  "summary_char_count": 50,
+  "original_char_count": 841,
+  "compression_ratio": 0.06
+}

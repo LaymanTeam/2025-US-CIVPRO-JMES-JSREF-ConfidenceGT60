@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5581",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 97,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "VT ST T. 12 \u00a7 1691\n \nEvery subpoena shall\n(A) state the name of\nthe court from which\nit is issued; and (B)\nstate the title of the\naction, the name of\nthe court in which it is\npending, and its civil\naction number; and (C)\ncommand each person\nto whom it is directed\nto attend and give\ntestimony or to produce\nand permit inspection,\ncopying, testing or\nsampling of designated\nbooks, documents,\nelectronically stored\ninformation or\ntangible things in the\npossession, custody\nor control of that\nperson, or to permit\ninspection of premises,\nat a time and place\ntherein specified.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 101
+  },
+  "extracted_date": "2025-11-05T02:38:34.169264",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:06.956058",
+  "summary": "Every subpoena shall (A) state the name of the court from which it is issued; and (B) state the title of the action, the name of the court in which it is pending, and its civil action number; and (C) command each person to whom it is directed to attend and give testimony or to produce and permit inspection, copying, testing or sampling of designated books, documents, electronically stored information or tangible things in the possession, custody or control of that person, or to permit inspection of premises, at a time and place therein specified.",
+  "summary_method": "sumy",
+  "summary_char_count": 552,
+  "original_char_count": 573,
+  "compression_ratio": 0.96
+}

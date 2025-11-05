@@ -1,0 +1,28 @@
+{
+  "state": "VI",
+  "state_code": "VI",
+  "domain_count": 6,
+  "subdomain_count": 10,
+  "total_snippets": 12,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/vi/class_action.json"
+    },
+    {
+      "$ref": "../domains/vi/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/vi/juries.json"
+    },
+    {
+      "$ref": "../domains/vi/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/vi/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/vi/venue.json"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5423",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 78,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nsubpoena requiring\nattendance to testify\nas a witness requires\n\nfees, t\nthe wi\nnot ex\nother \nmay f\nin a su\n$50, o\nhim in\nthere t\nhe sha\nsworn\nhis de\nfine im\ncourt \nthe co\nThe w\nalso, b\nparty \ndamag\nhis fai\nhis ref\nor test\n \nOK ST\n \nFailur\nsubpo\nadequ\nbe dee\ncourt.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:34.145052",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.937854",
+  "summary": "fees, t the wi not ex other may f in a su $50, o him in there t he sha sworn his de fine im court the co The w also, b party damag his fai his ref or test",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 266,
+  "compression_ratio": 0.58
+}

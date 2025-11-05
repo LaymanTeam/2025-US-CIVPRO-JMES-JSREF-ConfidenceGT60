@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-IOJ-738",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "CT ST \u00a7 50a-59\n \nRecovery of pre-\njudgment or pre-\naward interest and the\nrate of interest to be\napplied in the action\non a foreign-money\nclaim are matters of\nthe substantive law\ngoverning the right\nto recovery under the\n\nWhen an action toNone\nrecover damages \nhas been settled, any\nsettling defendant shall\ntender all sums due\nfrom such settling\ndefendant to any\nsettling plaintiff or\nsuch plaintiff\u2019s agent\nnot later than thirty\ndays after receipt of a\nduly executed release\nand a withdrawal\ndiscontinuing any court\naction.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 88
+  },
+  "extracted_date": "2025-11-05T02:38:29.748253",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:26.431373",
+  "summary": "Recovery of pre- judgment or pre- award interest and the rate of interest to be applied in the action on a foreign-money claim are matters of the substantive law governing the right to recovery under the",
+  "summary_method": "sumy",
+  "summary_char_count": 203,
+  "original_char_count": 525,
+  "compression_ratio": 0.39
+}

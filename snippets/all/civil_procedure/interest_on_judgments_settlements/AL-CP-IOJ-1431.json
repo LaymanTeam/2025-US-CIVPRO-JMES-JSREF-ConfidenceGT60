@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1431",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 111,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(4) Except\nas provided under\nsubsections (1), (2),\nand (3) of this section,\njudgments shall bear\ninterest from the date of\nentry at the maximum\nrate permitted under\nRCW 19.52.020 on the\ndate of entry thereof.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:29.835259",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.433427",
+  "summary": "(4) Except as provided under subsections (1), (2), and (3) of this section, judgments shall bear interest from the date of entry at the maximum rate permitted under RCW 19.52.020 on the date of entry thereof.",
+  "summary_method": "sumy",
+  "summary_char_count": 208,
+  "original_char_count": 208,
+  "compression_ratio": 1.0
+}

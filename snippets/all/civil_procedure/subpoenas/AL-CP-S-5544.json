@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5544",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 91,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "TN R RCP Rule 45.05\n \nWith respect to any\nsubpoena issued under\nthis rule the Court,\n\nto app\nprodu\nsubpo\nsuch r\n \nTN ST\n \nDisob\nrefusa\nto ans\nmay b\ncontem\nin whi\npendin\n \nTN R \n \n\near, testify or\nce evidence when\nenaed pursuant to\nule.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:34.162818",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:05.861519",
+  "summary": "ear, testify or ce evidence when enaed pursuant to ule.",
+  "summary_method": "sumy",
+  "summary_char_count": 55,
+  "original_char_count": 235,
+  "compression_ratio": 0.23
+}

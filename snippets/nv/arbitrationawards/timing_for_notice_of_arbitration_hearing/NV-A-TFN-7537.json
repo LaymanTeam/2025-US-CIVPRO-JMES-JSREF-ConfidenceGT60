@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NV-A-TFN-7537",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "NV",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "If an arbitrator orders a hearing, the arbitrator shall set a time and place and give not less than 5 days\u2019 notice of the hearing (Nev. Rev.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:37.100265",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:41.620624",
+  "summary": "If an arbitrator orders a hearing, the arbitrator shall set a time and place and give not less than 5 days\u2019 notice of the hearing (Nev. Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 140,
+  "original_char_count": 140,
+  "compression_ratio": 1.0
+}

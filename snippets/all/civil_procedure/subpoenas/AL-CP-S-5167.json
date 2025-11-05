@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5167",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\ncommand to produce\nor to permit inspection\nmay be joined with a\ncommand to appear\nat trial or hearing or\nat deposition, or may\nbe issued separately.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:34.106222",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.270289",
+  "summary": "command to produce or to permit inspection may be joined with a command to appear at trial or hearing or at deposition, or may be issued separately.",
+  "summary_method": "sumy",
+  "summary_char_count": 148,
+  "original_char_count": 150,
+  "compression_ratio": 0.99
+}

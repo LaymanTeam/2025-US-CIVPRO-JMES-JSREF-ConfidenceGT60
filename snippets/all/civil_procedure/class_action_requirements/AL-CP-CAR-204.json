@@ -1,0 +1,131 @@
+{
+  "snippet_id": "AL-CP-CAR-204",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "MN ST RCP Rule\n23.10 Actions Rel\nto Unincorporated\nAssociations\n \nMISSISSIPPI\n \nMS ST \u00a7 11-53-37\nClass Suits\n \nMISSOURI\n \nMO ST 507.070\nClass actions--\nrepresentatives--\nsecondary actions \nstockholders--dism\nor compromise\n \nMO R RCP Rule\n52.04 Joinder of\nPersons Needed fo\nJust Adjudication\n \nMO R RCP Rule 5\nClass Actions\n \nMO R RCP Rule 5\nDerivative Actions\nShareholders\n \nMO R RCP Rule\n52.10 Actions Rel\nto Unincorporated\nAssociations\n \nMONTANA\n \nMT R RCP Rule 1\nRequired Joinder o\nParties\n \nMT R RCP Rule 2\nClass Actions\n \nMT R RCP Rule 2\nActions Relating\nto Unincorporated\nAssociations\n \n\nating\nNone\n \nThe prerequisites for\na member or members\nto sue or be sued on\nbehalf of the class\nare: the class is so\nbynumerous that joinder\nissalof all members is\nimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nror defenses of the\nrepresentative parties\nare typical of the claims\n2.08or defenses of the class;\nand the representative\nparties will fairly and\n2.09adequately protect the\n byinterests of the class\n \nMO R RCP Rule 52.08\n \nating\nThe prerequisites for\na member or members\n9to sue or be sued on\nfbehalf of the class\nare: the class is so\nnumerous that joinder\n3of all members is\nimpracticable; there\nare questions of law\n3.2or fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\n\nNone\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nMO R RCP Rule 52.08\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n\nNoneNone\n  \nThe court shall directA clas\nto the members of thenot be\nclass the best noticecompr\npracticable underthe ap\nthe circumstances,court;\nconsistent with therequir\ndue process of law,propo\nincluding individualor com\nnotice to all membersgiven \nwho can be identifiedas the\nthrough reasonable \neffortMO R\n  \nMO R RCP Rule 52.08\n \nFor any class certifiedA clas\nunder Rule 23(b)(1)not be\nor (b)(2), the courtcompr\nmay direct appropriatethe ap\nnotice to the class.court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "can",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 411
+  },
+  "extracted_date": "2025-11-05T02:38:29.205202",
+  "citations": [
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 86,
+      "offset_end": 87,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n52",
+      "type": "court_rule",
+      "offset_start": 233,
+      "offset_end": 240,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 302,
+      "offset_end": 308,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 334,
+      "offset_end": 340,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n52",
+      "type": "court_rule",
+      "offset_start": 384,
+      "offset_end": 391,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 459,
+      "offset_end": 465,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 504,
+      "offset_end": 510,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 536,
+      "offset_end": 542,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 52",
+      "type": "court_rule",
+      "offset_start": 1050,
+      "offset_end": 1057,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 52",
+      "type": "court_rule",
+      "offset_start": 1721,
+      "offset_end": 1728,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 52",
+      "type": "court_rule",
+      "offset_start": 2364,
+      "offset_end": 2371,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23(b)",
+      "type": "court_rule",
+      "offset_start": 2413,
+      "offset_end": 2423,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:13.651954",
+  "summary": "The court shall directA clas to the members of thenot be class the best noticecompr practicable underthe ap the circumstances,court; consistent with therequir due process of law,propo including individualor com notice to all membersgiven who can be identifiedas the through reasonable effortMO R",
+  "summary_method": "sumy",
+  "summary_char_count": 295,
+  "original_char_count": 2514,
+  "compression_ratio": 0.12
+}

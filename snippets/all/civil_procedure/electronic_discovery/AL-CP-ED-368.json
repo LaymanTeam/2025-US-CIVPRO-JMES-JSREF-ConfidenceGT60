@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-ED-368",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "IA R 1.602 Pretria\nconferences;\nscheduling;\nmanagement\n \nKANSAS\n \nKS ST 60-216\nPretrial conference\ncase management\nconference\n \nKS ST 60-226 Ge\nprovisions govern\ndiscovery\n \nKS ST 60-234\nProduction of\ndocuments,\nelectronically store\ninformation, tangi\nthings and entry o\nland for inspection\nother purposes\n \nKS ST 60-237\nCompelling discov\nfailure to comply;\nsanctions; failure t\n\nof\ntive\nce\novery\ntions\ny\nery\nery\nl\nNone\n \ns;\nneral\ning\nd\nble\nnto\n and\nery;\no\n\nelectronically stored\ninformation\n \nIA R 1.602\n \nParties can stipulate\nduring pretrial\nconference to agree to\nhave all court reporting\ndone by electronic\nrecording instead of by\nstenograph\n \nKS ST 60-216\n \nParty may request\nproduction of\nelectronically stored\ninformation\n \nKS ST 60-234\n \nPerson not a party\nto an action may be\ncompelled to produce\nelectronically stored\ninformation\n \nKS ST 60-234\n\nParty need notAbsen\nprovide discovery ofcircum\nelectronically storedmay n\ninformation fromsancti\nsources party identifiesprodu\nas not reasonablystored\naccessible due to undueas resu\nburden or costgood-\n  \nKS ST 60-226KS ST\n  \n\nt exceptional\nstances, court\not impose\nons for failing to\nce electronically\n information lost\nlt of routine,\nfaith operations\n 60-237",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "can",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 180
+  },
+  "extracted_date": "2025-11-05T02:38:29.390164",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:17.518532",
+  "summary": "t exceptional stances, court ot impose ons for failing to ce electronically information lost lt of routine, faith operations 60-237",
+  "summary_method": "sumy",
+  "summary_char_count": 131,
+  "original_char_count": 1217,
+  "compression_ratio": 0.11
+}

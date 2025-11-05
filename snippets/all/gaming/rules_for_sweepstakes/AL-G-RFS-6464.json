@@ -1,0 +1,101 @@
+{
+  "snippet_id": "AL-G-RFS-6464",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "SD ST \u00a7 37-32-4\n \nShipping and\nhandling fees\nmust be stated\n \nSD ST \u00a7 37-32-5\n \nThe information\nrequired in a\nwritten prize\nnotice shall\nbe on the first\npage in not less\nthan 12- point\nboldface type;\nthe information\nrequired by\nsubdivisions\n37-32-3(6), (7),\nand (8) may not\nbe in less than 12-\npoint boldface\ntype\n \nSD ST \u00a7 37-32-6\n \nName of sponsor\nmust be displayed\nprominently\n \nSD ST \u00a7 37-32-7\n \nSponsor\nprohibited\nfrom providing\nmisleading\ninformation\n \nSD ST \u00a7 37-32-8\n \nIf a prize notice\nrequires or invites\nan individual to\nview, hear, or\nattend a sales\npresentation in\norder to claim a\nprize, the sales\npresentation may\nnot begin until the\nsolicitor does all\nof the following:\n(1) informs the\n\n37-32-11\n \nSD ST \u00a7\n37-32-12\n \nIn any action\nbrought under\n\u00a7 37-32-11, if\nthe court finds\nthat a solicitor\nor sponsor\nintentionally\nused an act or\npractice declared\nto be unlawful by\nthis chapter, the\nattorney general\nor state's attorney\nmay recover on\nbehalf of the state\na civil penalty of\nnot more than two\nthousand dollars\nper violation;\nfor purposes\nof this section,\nan intentional\nviolation occurs\nwhen the party\ncommitting the\nviolation knew\nor should have\nknown that the\nconduct was a\nviolation of this\nchapter\n \nSD ST \u00a7\n37-32-13\n \nAny individual\nwho claims\nto have been\nadversely affected\nby any act or\npractice declared\nto be unlawful\nby this chapter\nmay bring a\ncivil action for\nthe recovery\nof twice the\nactual damages\nsuffered or five\nhundred dollars,",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "shall",
+      "may",
+      "must",
+      "may",
+      "may",
+      "should",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 252
+  },
+  "extracted_date": "2025-11-05T02:38:35.973507",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 68,
+      "offset_end": 69,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 322,
+      "offset_end": 323,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 388,
+      "offset_end": 389,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 465,
+      "offset_end": 466,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 720,
+      "offset_end": 721,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 761,
+      "offset_end": 762,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1229,
+      "offset_end": 1230,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:41:22.903237",
+  "summary": "Any individual who claims to have been adversely affected by any act or practice declared to be unlawful by this chapter may bring a civil action for the recovery of twice the actual damages suffered or five hundred dollars,",
+  "summary_method": "sumy",
+  "summary_char_count": 224,
+  "original_char_count": 1466,
+  "compression_ratio": 0.15
+}

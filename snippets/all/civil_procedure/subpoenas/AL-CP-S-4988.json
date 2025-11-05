@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4988",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nsubpoena commanding\nattendance at a trial\nor hearing shall issue\nfrom the district court\nin which the hearing\nor trial is to be held.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:34.081712",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:55.166848",
+  "summary": "subpoena commanding attendance at a trial or hearing shall issue from the district court in which the hearing or trial is to be held.",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 135,
+  "compression_ratio": 0.99
+}

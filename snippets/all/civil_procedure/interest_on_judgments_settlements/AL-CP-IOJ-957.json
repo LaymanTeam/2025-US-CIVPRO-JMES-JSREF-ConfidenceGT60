@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-957",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "In all actions\nbased on contractual\nobligations, upon a\nverdict, finding or\norder for judgment for\npecuniary damages,\ninterest shall be\nadded by the clerk\nof the court to the",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:29.774125",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:31.465885",
+  "summary": "In all actions based on contractual obligations, upon a verdict, finding or order for judgment for pecuniary damages, interest shall be added by the clerk of the court to the",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 174,
+  "compression_ratio": 1.0
+}

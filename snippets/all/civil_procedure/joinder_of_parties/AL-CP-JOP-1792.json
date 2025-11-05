@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-1792",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "45:1199\nViolation of\ncommission's orde\njoinder of parties\n \n\nA person shall be\njoined as a party in the\naction when either: (1)\ny toIn his absence complete\nrelief cannot be\naccorded among those\nalready parties.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:30.539621",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.676273",
+  "summary": "45:1199 Violation of commission's orde joinder of parties",
+  "summary_method": "sumy",
+  "summary_char_count": 57,
+  "original_char_count": 210,
+  "compression_ratio": 0.27
+}

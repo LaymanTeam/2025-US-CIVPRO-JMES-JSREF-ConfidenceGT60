@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-848",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "KS ST 16-205\n \n(a) If the compensation\nfinally awarded on\nappeal exceeds the\namount of money\npaid to the clerk of\nthe court pursuant\nto K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:29.763585",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.851253",
+  "summary": "(a) If the compensation finally awarded on appeal exceeds the amount of money paid to the clerk of the court pursuant to K.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 142,
+  "compression_ratio": 0.89
+}

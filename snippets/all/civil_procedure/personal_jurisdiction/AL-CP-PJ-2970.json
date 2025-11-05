@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2970",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 78,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Jurisdiction may\nbe acquired by our\nmitedcourts over any person\nthrough service of\nprocess as herein\nprovided; or by the\nyvoluntary appearance in\nan action by any person\neither personally, or\nthrough an attorney,\ntionor through any other\nauthorized officer,\nagent or employee.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:31.372283",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:16.823298",
+  "summary": "Jurisdiction may be acquired by our mitedcourts over any person through service of process as herein provided; or by the yvoluntary appearance in an action by any person either personally, or through an attorney, tionor through any other authorized officer, agent or employee.",
+  "summary_method": "sumy",
+  "summary_char_count": 276,
+  "original_char_count": 276,
+  "compression_ratio": 1.0
+}

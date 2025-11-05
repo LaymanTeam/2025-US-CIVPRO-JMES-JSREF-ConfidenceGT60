@@ -1,0 +1,74 @@
+{
+  "snippet_id": "AL-CP-SOL-4228",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 50,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "VERMONT\n \nVT ST T. 12 \u00a7\nMedical malp\n \nVT ST T. 12 \u00a7\nMinority, inca\nimprisonment\n \nVT ST T. 12 \u00a7\nAbsence from\n \nVT ST T. 12 \u00a7\nMember of ar\nservices; tollin\nof limitations\n \nVT ST T. 12 \u00a7\nAlien enemies\nof war\n \nVT ST T. 12 \u00a7\nFraud\n \n\nProfessional \nwithin 60 day\nservice of no\nintent to com\naction requir\nSection 78B-\nRequest mus\ncopy of notic\nmust be mail\nhealth care p\nnamed in not\nrequest.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 79
+  },
+  "extracted_date": "2025-11-05T02:38:33.037183",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 22,
+      "offset_end": 23,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 51,
+      "offset_end": 52,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 95,
+      "offset_end": 96,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 124,
+      "offset_end": 125,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 185,
+      "offset_end": 186,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 222,
+      "offset_end": 223,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:41.372334",
+  "summary": "Professional within 60 day service of no intent to com action requir Section 78B- Request mus copy of notic must be mail health care p named in not request.",
+  "summary_method": "sumy",
+  "summary_char_count": 156,
+  "original_char_count": 390,
+  "compression_ratio": 0.4
+}

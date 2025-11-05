@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-T-PL-6785",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "9:2800.60\n \nn\n of\ng\nto\nden\n\nNone\n \n\nNoneA pers\n in goo\naccord\nthis Pa\napplic\ngift la\nstate, \nliable \ncrimin\nor adm\nprocee\nor dam\nany ac\n \nLA R.\n \nStrict \nwarran\nwithou\nshall n\nto tho\nmedic\noutlin\n \nLA C.\n \n\non acting\nd faith in\nance with\nrt or with the\nable anatomical\nw of another\nshall not be\nin a civil action,\nal prosecution,\ninistrative\nding for any loss\nage caused by\nt or omission\nS. 17:2354.6\nliability and\nties of any kind\nt negligence\not be applicable\nse who provide\nal services\ned in this section\nC. Art.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 100
+  },
+  "extracted_date": "2025-11-05T02:38:36.372508",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:29.226922",
+  "summary": "NoneA pers in goo accord this Pa applic gift la state, liable crimin or adm procee or dam any ac",
+  "summary_method": "sumy",
+  "summary_char_count": 96,
+  "original_char_count": 515,
+  "compression_ratio": 0.19
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3580",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 155,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "TheCusto\nTax Commissionerdesign\nshall permit aunder \nnonresident distributeesubjec\nto file with a pass-jurisdi\nthrough entity, on awith r\nform prescribed by thematter\nTax Commissioner,custod\nthe agreement of such \nnonresident distributee:WV S\n(A) To timely file \nreturns and makeComp\ntimely payment ofperson\nall taxes imposed byany pr\nthis article or articlearticle\ntwenty-four of thisso, acc\nchapter in the caseaccess\nof a C corporation,to or a\non the distributeea com\nwith respect to thenetwo\neffectively connecteddata, c\ntaxable income of theresour\npass-through entity;softwa\nand (B) to be subject toprogra\npersonal jurisdiction inlocate\nthis state for purposesin par\nof the collection ofstate, \nany unpaid income taxthis st\nunder this article (orshall b\narticle twenty-four ofcrimin\nthis chapter in the caseand pu\nof a C corporation),this st\ntogether with relatedcivil j\ninterest, penalties,courts\nadditional amounts and \nadditions to tax, owedWV S\n\ndians.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 138
+  },
+  "extracted_date": "2025-11-05T02:38:31.495844",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:28.935996",
+  "summary": "TheCusto Tax Commissionerdesign shall permit aunder nonresident distributeesubjec to file with a pass-jurisdi through entity, on awith r form prescribed by thematter Tax Commissioner,custod the agreement of such nonresident distributee:WV S (A) To timely file returns and makeComp timely payment ofperson all taxes imposed byany pr this article or articlearticle twenty-four of thisso, acc chapter in the caseaccess of a C corporation,to or a on the distributeea com with respect to thenetwo effectively connecteddata, c taxable income of theresour pass-through entity;softwa and (B) to be subject toprogra personal jurisdiction inlocate this state for purposesin par of the collection ofstate, any unpaid income taxthis st under this article (orshall b article twenty-four ofcrimin this chapter in the caseand pu of a C corporation),this st together with relatedcivil j interest, penalties,courts additional amounts and additions to tax, owedWV S",
+  "summary_method": "sumy",
+  "summary_char_count": 947,
+  "original_char_count": 960,
+  "compression_ratio": 0.99
+}

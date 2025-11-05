@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-SOL-4175",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "personal\nrson judged\nt based on\nlpractice\nmmenced by\nt person\u2019s\nithin seven\n occurrence\ncompetent\nen judged\nmust\n such action\n(1) year\ncation of\ny, but in no\nhan two (2)\noccurrence\n2 \u00a7 96\ncy of\ntime cause\ncrues shall\ntation\n6 \u00a7 18\ntion for\nr medical\ncurred by\nrdian or\nr of child\ned for\nd of time as\ne of action\nased on\nonduct if\nise out of\ngful conduct",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:33.028091",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 183,
+      "offset_end": 184,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 226,
+      "offset_end": 227,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:40.127102",
+  "summary": "personal rson judged t based on lpractice mmenced by t person\u2019s ithin seven occurrence competent en judged must such action (1) year cation of y, but in no han two (2) occurrence 2 \u00a7 96 cy of time cause crues shall tation 6 \u00a7 18 tion for r medical curred by rdian or r of child ed for d of time as e of action ased on onduct if ise out of gful conduct",
+  "summary_method": "sumy",
+  "summary_char_count": 351,
+  "original_char_count": 353,
+  "compression_ratio": 0.99
+}

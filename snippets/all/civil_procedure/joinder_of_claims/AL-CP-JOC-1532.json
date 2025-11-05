@@ -1,0 +1,214 @@
+{
+  "snippet_id": "AL-CP-JOC-1532",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "NY CPLR \u00a7 601\nJoinder of claims\n \nNY UN JUS CT \u00a7\nJoinder of causes o\naction in complain\neffect on jurisdicti\n \nNY CTY CIV CT\n211 Joinder of cau\nof action in compl\neffect on jurisdicti\n \nNY UN DIST CT \n211 Joinder of cau\nof action in compl\neffect on jurisdicti\n \nNY UN CTY CT \u00a7\nJoinder of causes o\naction in complain\neffect on jurisdicti\n \nNORTH CAROLI\n \nNC ST \u00a7 36C-2-20\nCommencement o\nproceedings, plead\nconsolidation, and\njoinder\n \nNC ST \u00a7 62-205\nJoinder of causes o\naction\n \nNC ST RCP \u00a7 1A-\nRule 18 Joinder of\nclaims and remedi\n \nNORTH DAKOTA\n \nND ST 57-30-02\nJoinder of claims f\nrelief\n \n\nmany claims as he may\nhave against an adverse\nparty\n \n 211NY CPLR \u00a7 601\nf \nt;\non\n \u00a7\nses\naint;\non\n\u00a7\nses\naint;\non\n 211\nf\nt;\non\nNAA party asserting a\nclaim may join as many\n5claims as the party has\nfagainst the opposing\nings,party, notwithstanding\nthe fact that the claims\nmay otherwise be\nwithin the exclusive\njurisdiction of the clerk\nfof superior court\n \nNC ST \u00a7 36C-2-205\n1, \nA party asserting a\nesclaim may join as many\nclaims as the party has\nagainst the opposing\nparty\n \nNC ST RCP \u00a7 1A-1,\nRule 18\n \nA party asserting a\nclaim may join as many\nclaims as the party has\noragainst the opposing\nparty\n \n\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nNC ST RCP \u00a7 1A-1,\nRule 18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\n\n  \nNY UN JUS CT \u00a7 211NY U\n  \nIn New York City civilIn New\ncourtcourt\n  \nNY CTY CIV CT \u00a7NY C\n211211\n  \nIn district courtsIn dist\n  \nNY UN DIST CT \u00a7 211NY U\n  \nIn city courtsIn city\n  \nNY UN CTY CT \u00a7 211NY U\n  \nNoneCertai\n involv\ncomm\n \nNC ST\n \nNoneCertai\n involv\n \nND ST\n \n\nN JUS CT \u00a7 211\n York City civil\nTY CIV CT \u00a7\nrict courts\nN DIST CT \u00a7 211\n courts\nN CTY CT \u00a7 211\nn claims\ning shippers and\non carriers\n \u00a7 62-205\nn claims\ning real property\n 57-30-02",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 391
+  },
+  "extracted_date": "2025-11-05T02:38:30.457552",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 8,
+      "offset_end": 9,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 47,
+      "offset_end": 48,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 275,
+      "offset_end": 276,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 360,
+      "offset_end": 361,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 440,
+      "offset_end": 441,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 488,
+      "offset_end": 489,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 494,
+      "offset_end": 501,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 659,
+      "offset_end": 660,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 675,
+      "offset_end": 676,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 690,
+      "offset_end": 691,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 954,
+      "offset_end": 955,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1078,
+      "offset_end": 1079,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1086,
+      "offset_end": 1093,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1477,
+      "offset_end": 1478,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1485,
+      "offset_end": 1492,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1631,
+      "offset_end": 1632,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7NY', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1701,
+      "offset_end": 1704,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1760,
+      "offset_end": 1761,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1811,
+      "offset_end": 1812,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1897,
+      "offset_end": 1898,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1930,
+      "offset_end": 1931,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1954,
+      "offset_end": 1955,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1977,
+      "offset_end": 1978,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2022,
+      "offset_end": 2023,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 24,
+  "last_updated": "2025-11-05T02:39:47.306919",
+  "summary": "f t; on \u00a7 ses aint; on \u00a7 ses aint; on 211 f t; on NAA party asserting a claim may join as many 5claims as the party has fagainst the opposing ings,party, notwithstanding the fact that the claims may otherwise be within the exclusive jurisdiction of the clerk fof superior court",
+  "summary_method": "sumy",
+  "summary_char_count": 277,
+  "original_char_count": 2067,
+  "compression_ratio": 0.13
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5126",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MI R \n \nThe party servingFailur\nthe subpoena shallwithou\nmake arrangementsexcuse\nfor reasonablesubpo\ncompensation asupon t\nrequired under Rulemay b\n45.03(d) prior to thecontem\ntime of the takingon beh\nof such testimony.the su\nIf such reasonableissued\narrangements arecause \nnot made, the personobey e\nsubpoenaed maysubpo\nproceed under Rulerequir\n45.03(c) or 45.03(b)attend\n\nsts to the other\nor parties to the\n; (3) strike all or\nof the pleadings\nt party; (4) refuse\nw that party\nport or oppose\nated claims and\nes; (5) dismiss\ntion or any part of\n6) enter judgment\nault against that\nRCP MCR 2.506\ne by any person\nt adequate\n to obey a\nena served\nhat person\ne deemed a\npt of the court\nalf of which\nbpoena was\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 122
+  },
+  "extracted_date": "2025-11-05T02:38:34.099764",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:58.658177",
+  "summary": "The party servingFailur the subpoena shallwithou make arrangementsexcuse for reasonablesubpo compensation asupon t required under Rulemay b 45.03(d) prior to thecontem time of the takingon beh of such testimony.the su If such reasonableissued arrangements arecause not made, the personobey e subpoenaed maysubpo proceed under Rulerequir 45.03(c) or 45.03(b)attend",
+  "summary_method": "sumy",
+  "summary_char_count": 363,
+  "original_char_count": 708,
+  "compression_ratio": 0.51
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AK-J-JS&-8416",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AK",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "\u00a7 09.20.100)\nWhere the amount in controversy in civil cases exceeds $250, the right of trial by a jury of twelve is preserved (Alaska Const.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:38.148850",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:54.795047",
+  "summary": "\u00a7 09.20.100) Where the amount in controversy in civil cases exceeds $250, the right of trial by a jury of twelve is preserved (Alaska Const.",
+  "summary_method": "sumy",
+  "summary_char_count": 140,
+  "original_char_count": 140,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-JOP-2235",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "WA R SUPER CT CIV\nCR 20\n \n\nindivi\nof the\ncreate\nincons\nadjudi\nrespec\nmemb\nwhich\nincom\nof con\noppos\n(B) ad\nrespec\nmemb\nwhich\npractic\ndispos\ninteres\nmemb\nto the \nsubsta\nimped\nprotec\nor (2) \noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\na who\ncourt \nquesti\nfact co\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\nmatter\nthe fin\n(A) th\nmemb\nindivi\nthe pr\n\ndual members\n class would\n a risk of (A)\nistent or varying\ncations with\nt to individual\ners of the class\n would establish\npatible standards\nduct for the party\ning the class, or\njudications with\nt to individual\ners of the class\n would as a\nal matter be\nitive of the\nts of the other\ners not parties\nadjudications or\nntially impair or\ne their ability to\nt their interest;\nThe party\ning the class\nted or refused\non grounds\nlly applicable\nclass, thereby\ng appropriate\nnjunctive relief\nresponding\natory relief with\nt to the class as\nle; or (3) The\nfinds that the\nons of law or\nmmon to the\ners of the class\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 218
+  },
+  "extracted_date": "2025-11-05T02:38:30.609377",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:01.248710",
+  "summary": "indivi of the create incons adjudi respec memb which incom of con oppos (B) ad respec memb which practic dispos interes memb to the substa imped protec or (2) oppos has ac to act genera to the makin final i or cor declar respec a who court questi fact co memb predom questi indivi and th is sup availa the fai adjudi contro matter the fin (A) th memb indivi the pr",
+  "summary_method": "sumy",
+  "summary_char_count": 364,
+  "original_char_count": 1131,
+  "compression_ratio": 0.32
+}

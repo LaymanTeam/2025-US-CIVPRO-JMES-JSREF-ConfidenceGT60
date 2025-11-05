@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3038",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Transaction of business\nin this state without\nregistration by a\nforeign limited\npartnership shall\nconstitute sufficient\ncontact with this state\nfor the exercise of\npersonal jurisdiction\nover the partnership in\nany action arising out\nof its activity in this\nstate.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:31.387402",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:18.028178",
+  "summary": "Transaction of business in this state without registration by a foreign limited partnership shall constitute sufficient contact with this state for the exercise of personal jurisdiction over the partnership in any action arising out of its activity in this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 263,
+  "original_char_count": 263,
+  "compression_ratio": 1.0
+}

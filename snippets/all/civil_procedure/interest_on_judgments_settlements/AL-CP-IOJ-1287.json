@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1287",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 91,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "F. If a verdict\nof the type described\nby subsection E of this\nsection is rendered\nagainst this state or its\npolitical subdivisions,\nincluding counties,\nmunicipalities, school\ndistricts, and public\ntrusts of which this\nstate or a political\nsubdivision of this\nstate is a beneficiary,\nthe judgment shall\nbear interest at the rate",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:29.815712",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.504334",
+  "summary": "F. If a verdict of the type described by subsection E of this section is rendered against this state or its political subdivisions, including counties, municipalities, school districts, and public trusts of which this state or a political subdivision of this state is a beneficiary, the judgment shall bear interest at the rate",
+  "summary_method": "sumy",
+  "summary_char_count": 327,
+  "original_char_count": 327,
+  "compression_ratio": 1.0
+}

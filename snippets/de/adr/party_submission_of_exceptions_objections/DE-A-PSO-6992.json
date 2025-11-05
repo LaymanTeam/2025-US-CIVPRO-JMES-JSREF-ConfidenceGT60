@@ -1,0 +1,32 @@
+{
+  "snippet_id": "DE-A-PSO-6992",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DE",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "Parties have 20 days to submit in writing to the agency exceptions, comments and arguments respecting the proposed order\n(29 Del.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:36.740198",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:40.957849",
+  "summary": "Parties have 20 days to submit in writing to the agency exceptions, comments and arguments respecting the proposed order (29 Del.",
+  "summary_method": "sumy",
+  "summary_char_count": 129,
+  "original_char_count": 129,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "IA-JI-TOC-9144",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The judge may read to the jury one or more of the final instructions at any stage of the trial; however, any instructions read prior to the conclusion of the evidence shall be included in the final instructions read to the jury following conclusion of the evidence (Iowa R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:39.171718",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.435025",
+  "summary": "The judge may read to the jury one or more of the final instructions at any stage of the trial; however, any instructions read prior to the conclusion of the evidence shall be included in the final instructions read to the jury following conclusion of the evidence (Iowa R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 278,
+  "original_char_count": 278,
+  "compression_ratio": 1.0
+}

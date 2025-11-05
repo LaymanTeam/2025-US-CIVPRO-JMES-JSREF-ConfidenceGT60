@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-IOJ-760",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "GA ST \u00a7 51-12-14\n \n\n \nIf the \nrender\ncontra\nprovid\nat a sp\njudgm\ninteres\nspecif\nor obl\n \nGA ST\n \nChild \nrender\nTitle 1\ninteres\nof 7%\ncomm\nfrom t\naward\ndue; it\nnecess\nto who\nsuppo\nany su\njudgm\nrecove\nthe co\ndiscre\nor wai\ninteres\n \nGA ST\n \nWhen\nhas be\nagains\nfor the\nmoney\nGA ST\nGA ST\nrule sh\nthe sa\nthe pr\nand pe\noffice\njudgm\nnot pu\ndeman\ndraw i\nof 20%\n \nGA ST\n\njudgment is\ned on a written\nct or obligation\ning for interest\necified rate, the\nent shall bear\nt at the rate\nied in the contract\nigation.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 105
+  },
+  "extracted_date": "2025-11-05T02:38:29.751451",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:26.942648",
+  "summary": "rule sh the sa the pr and pe office judgm not pu deman draw i of 20%",
+  "summary_method": "sumy",
+  "summary_char_count": 68,
+  "original_char_count": 498,
+  "compression_ratio": 0.14
+}

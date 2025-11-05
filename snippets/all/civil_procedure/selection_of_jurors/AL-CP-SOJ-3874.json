@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOJ-3874",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "he judge upon a challenge for c\nrty or an attorney, a suit pendin\nct, or an adverse interest in a \ne bias or prejudice is merely s\n The number of peremptory ch\n to jurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "judge",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:32.885598",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:33.913695",
+  "summary": "he judge upon a challenge for c rty or an attorney, a suit pendin ct, or an adverse interest in a e bias or prejudice is merely s The number of peremptory ch to jurisdiction.",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 177,
+  "compression_ratio": 0.98
+}

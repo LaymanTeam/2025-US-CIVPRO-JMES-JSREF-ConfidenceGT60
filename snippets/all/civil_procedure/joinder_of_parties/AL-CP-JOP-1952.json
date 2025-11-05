@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-1952",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Joinder of parties\n \nNJ ST 40A:11-50\nConstruction contr\nalternative dispute\nresolution; joinder\nparties\n \nNJ R SUPER TAX\nSURR CTS CIV\nR. 4:5-1 General\nRequirements for\nPleadings\n \nNJ R SUPER TAX\nSURR CTS CIV\nR. 4:26-3 Virtual\nRepresentation of\nFuture Interest\n \nNJ R SUPER TAX\nSURR CTS CIV R\n4:28-1 Joinder of\nPersons Needed fo\nJust Adjudication\n \nNJ R SUPER TAX\nSURR CTS CIV R\n4:29-1 Permissive\nJoinder\n \nNJ R SUPER TAX\nSURR CTS CIV\nR. 4:30 [Entire\nControversy Doctr\n \nNJ R SUPER TAX\nSURR CTS CIV R\n4:32-1 Requireme\nfor Maintaining C\nAction\n \n\nthose already parties, or\n(2) the person claims an\ninterest in the subject\nacts;of the action and is\nso situated that the\n ofdisposition of the\naction in the person's\nabsence may either (i)\nas a practical matter\nimpair or impede the\nperson's ability to\nprotect that interest or\n(ii) leave any of the\npersons already parties\nsubject to a substantial\nrisk of incurring\ndouble, multiple, or\nother inconsistent\nobligations by reason\nof the claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 168
+  },
+  "extracted_date": "2025-11-05T02:38:30.566374",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:55.117670",
+  "summary": "Construction contr alternative dispute resolution; joinder parties",
+  "summary_method": "sumy",
+  "summary_char_count": 66,
+  "original_char_count": 998,
+  "compression_ratio": 0.07
+}

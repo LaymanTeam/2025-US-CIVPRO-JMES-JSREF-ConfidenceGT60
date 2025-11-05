@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4072",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Add\ndays may be \nfiling of affid\nmotion show\ncause and if d\ndoes not allo\nmedical reco\nrequired time\nthen affidavi\nfiled within 9\nafter complai\n \nMI ST 600.2\n \nAffidavit of e\nreview must \n.682upon defenda\nf expertwith summon\nvitcomplaint in \nalleging malp\n.076error, mistak\noviderfailure to cur\ncontract or to\na health care\n.13where cause \n staterequires testi\nan expert to e\n.15a prima facie\nability notAffidavit mu\ndrafted by pl\nattorney and \nfacts of case \nreviewed by \nwith expert w\nqualification\nshould allow\nto be admissi\nand that, in e\nopinion, at le\n\nts expert\nrements.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may",
+      "must",
+      "should"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 98
+  },
+  "extracted_date": "2025-11-05T02:38:33.009495",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.372539",
+  "summary": "Affidavit of e review must .682upon defenda f expertwith summon vitcomplaint in alleging malp .076error, mistak oviderfailure to cur contract or to a health care .13where cause staterequires testi an expert to e .15a prima facie ability notAffidavit mu drafted by pl attorney and facts of case reviewed by with expert w qualification should allow to be admissi and that, in e opinion, at le",
+  "summary_method": "sumy",
+  "summary_char_count": 390,
+  "original_char_count": 577,
+  "compression_ratio": 0.68
+}

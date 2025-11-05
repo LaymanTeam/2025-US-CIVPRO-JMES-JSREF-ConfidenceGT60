@@ -1,0 +1,92 @@
+{
+  "snippet_id": "AL-CP-SOL-4684",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "(Effective unt\n1, 2022)\n \nWA ST 4.16.2\nStatute tolled-\nas to enemy a\n \nWA ST 4.16.2\nStatute tolled-\nperson in mili\nservice of Uni\n \nWA ST 4.16.2\nStatute tolled \njudicial proce\n \nWA ST 4.16.2\nCoexisting dis\n \nWEST VIRG\n \nWV ST \u00a7 55-\nActions to rec\non award or c\nother than jud\nrecognizance\n \nWV ST \u00a7 55-\nPersonal actio\notherwise pro\n \nWV ST \u00a7 55-\nSpecial and ge\nsavings as to p\nunder disabili\n \nWV ST \u00a7 55-\nWhen suit pre\ndefendant; act\nforeign contra\n \nWV ST \u00a7 55-\nStatutes of lim\ntolled on claim\nassertible in c\nactions when \ncommence\n \nWV ST \u00a7 55-\nEffect of bank\n \n\nil January\n10\n-By war\nlien\n20\n-As to\ntary\nted States\n30\nby\nedings\n60\nabilities\nINIANone\n \n2-6\nover\nontract\ngment or\n2-12\nns not\nvided for\n2-15\nneral\nersons\nty\n2-17\nvented by\nions on\ncts\n2-21\nitation\ns\nivil\nactions\n2-22\nruptcy\n\nAction base\ncontract und\nmust be com\nwithin ten y\ncause of act\nAction upon\ncontract sign\ndefendant o\nnot under se\nbe commenc\nten years aft\nof action acc\nAction base\nother contra\nor implied, m\ncommenced\nyears after c\naction accru\n \nWV ST \u00a7 55\n \nAction for p\ninjuries \u201cfor\nno other lim\nprescribed\u201d \ncommenced\nyears after c\naction accru\n \nWV ST \u00a7 55\n \n\nd on writtenNone\ner seal \nmenced\nears after\nion accrues.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 229
+  },
+  "extracted_date": "2025-11-05T02:38:33.870092",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 226,
+      "offset_end": 227,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 297,
+      "offset_end": 298,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 340,
+      "offset_end": 341,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 400,
+      "offset_end": 401,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 458,
+      "offset_end": 459,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 543,
+      "offset_end": 544,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1031,
+      "offset_end": 1032,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1136,
+      "offset_end": 1137,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:50.532741",
+  "summary": "2-6 over ontract gment or 2-12 ns not vided for 2-15 neral ersons ty 2-17 vented by ions on cts 2-21 itation s ivil actions 2-22 ruptcy",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 1200,
+  "compression_ratio": 0.11
+}

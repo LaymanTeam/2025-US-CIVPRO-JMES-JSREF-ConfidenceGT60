@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5280",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "7:7-8 (subpoenas\nin certain cases in the\nmunicipal court).",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 9
+  },
+  "extracted_date": "2025-11-05T02:38:34.123377",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.803823",
+  "summary": "7:7-8 (subpoenas in certain cases in the municipal court).",
+  "summary_method": "sumy",
+  "summary_char_count": 58,
+  "original_char_count": 58,
+  "compression_ratio": 1.0
+}

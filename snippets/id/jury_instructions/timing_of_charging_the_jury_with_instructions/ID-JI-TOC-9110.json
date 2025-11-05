@@ -1,0 +1,37 @@
+{
+  "snippet_id": "ID-JI-TOC-9110",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ID",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "Prior to the presentation of evidence, the court may instruct the jury on the role of the court, counsel and jury, the elements of all claims in dispute and any known defenses, and any other matter it believes necessary and appropriate to aid in resolution of the issues at hand; the court may give instructions to the jury at any time, and at various times, during trial and the court shall read to the jury the final instructions before final arguments are given (I.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:39.168406",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:33.929509",
+  "summary": "Prior to the presentation of evidence, the court may instruct the jury on the role of the court, counsel and jury, the elements of all claims in dispute and any known defenses, and any other matter it believes necessary and appropriate to aid in resolution of the issues at hand; the court may give instructions to the jury at any time, and at various times, during trial and the court shall read to the jury the final instructions before final arguments are given (I.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 474,
+  "original_char_count": 474,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "ND-A-ADR-7164",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "Informal disposition may be by alternative dispute resolution, subject to agency approval\n(N.D.",
+  "confidence_scores": {
+    "actionable": 0.85,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:36.757521",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:11.269013",
+  "summary": "Informal disposition may be by alternative dispute resolution, subject to agency approval",
+  "summary_method": "sumy",
+  "summary_char_count": 89,
+  "original_char_count": 95,
+  "compression_ratio": 0.94
+}

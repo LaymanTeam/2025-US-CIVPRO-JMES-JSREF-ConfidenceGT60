@@ -1,0 +1,13 @@
+{
+  "state": "KY",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ky/adr/intervention/KY-A-I-7061.json"
+    }
+  ]
+}

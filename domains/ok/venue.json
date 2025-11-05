@@ -1,0 +1,15 @@
+{
+  "state": "OK",
+  "domain": "Venue",
+  "subdomain_count": 2,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ok/venue/grounds_for_change_of_venue_(other_than_improper_venue).json"
+    },
+    {
+      "$ref": "../../subdomains/ok/venue/venue_transfer:_location_proximity_requirements.json"
+    }
+  ]
+}

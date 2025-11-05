@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5482",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 83,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "At\nthe time a witness is\nserved with a subpoena\nfor any civil matter\nthe witness shall,\nupon demand, be paid\nthe witness fee for\none day and travel\nexpense provided\nin this section.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:34.152095",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.900767",
+  "summary": "At the time a witness is served with a subpoena for any civil matter the witness shall, upon demand, be paid the witness fee for one day and travel expense provided in this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 181,
+  "original_char_count": 181,
+  "compression_ratio": 1.0
+}

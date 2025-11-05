@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-3535",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 149,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The bases\nof personal jurisdiction\nset forth in this section\nor any other law of the\nCommonwealth may\nnot be used to acquire\npersonal jurisdiction\nfor a tribunal of the\nCommonwealth to\nmodify a child support\norder issued by a\ntribunal of another state\nunless the requirements\nof \u00a7 20-88.76 or\n20-88.77:3 are met.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:31.488154",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 279,
+      "offset_end": 280,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:28.117171",
+  "summary": "The bases of personal jurisdiction set forth in this section or any other law of the Commonwealth may not be used to acquire personal jurisdiction for a tribunal of the Commonwealth to modify a child support order issued by a tribunal of another state unless the requirements of \u00a7 20-88.76 or 20-88.77:3 are met.",
+  "summary_method": "sumy",
+  "summary_char_count": 312,
+  "original_char_count": 312,
+  "compression_ratio": 1.0
+}

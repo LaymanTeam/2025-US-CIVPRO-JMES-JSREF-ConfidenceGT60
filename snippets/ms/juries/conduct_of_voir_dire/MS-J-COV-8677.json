@@ -1,0 +1,39 @@
+{
+  "snippet_id": "MS-J-COV-8677",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "Rule 47)\nThe parties or their attorneys have the right to question the jurors (Miss.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:38.176390",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 7,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:39.633096",
+  "summary": "Rule 47) The parties or their attorneys have the right to question the jurors (Miss.",
+  "summary_method": "sumy",
+  "summary_char_count": 84,
+  "original_char_count": 84,
+  "compression_ratio": 1.0
+}

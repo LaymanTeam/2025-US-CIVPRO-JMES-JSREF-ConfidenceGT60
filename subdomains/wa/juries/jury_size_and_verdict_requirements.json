@@ -1,0 +1,13 @@
+{
+  "state": "WA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wa/juries/jury_size_and_verdict_requirements/WA-J-JS&-8971.json"
+    }
+  ]
+}

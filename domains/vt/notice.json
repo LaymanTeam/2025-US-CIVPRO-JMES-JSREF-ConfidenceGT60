@@ -1,0 +1,15 @@
+{
+  "state": "VT",
+  "domain": "Notice",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/vt/notice/public_notice_requirements_before_an_agency\u2019s_intended:_comment_period_closing.json"
+    },
+    {
+      "$ref": "../../subdomains/vt/notice/public_notice_requirements_before_an_agency\u2019s_intended:_hearing.json"
+    }
+  ]
+}

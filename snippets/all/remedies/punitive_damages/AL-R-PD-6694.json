@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-R-PD-6694",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "maliciousPunitive da\nation ofreceived by\nmay not ex\nthe amount\n90compensato\nrecovered b\niouslyplaintiff or \nlaintiffwhichever \nntionalsubject to e\n the rights \niffWI ST 895\n \n043\nNone\n \n1-126\ntion\ns\n3-710\n with lawful\nldlife\n-3-405\nmalicious\nation of\n-24-103\ndThe United\nbe liable, re\n \u00a7 2674the provisio\ntitle relatin\nclaims, in t\nmanner and\nextent as a \nindividual u\ncircumstan\nnot be liabl\nprior to jud\nfor punitive\nif, however\ncase where\ncaused, the\n\nmages\n the plaintiff\nceed twice\n of any\nry damages\ny the\n$200,000,\nis greater,\nxceptions\n.043\n States shall\nspecting\nns of this\ng to tort\nhe same\n to the same\nprivate\nnder like\nces, but shall\ne for interest\ngment or\n damages;\n, in any\nin death was\n law of the",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 124
+  },
+  "extracted_date": "2025-11-05T02:38:36.116810",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 286,
+      "offset_end": 287,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:27.258948",
+  "summary": "maliciousPunitive da ation ofreceived by may not ex the amount 90compensato recovered b iouslyplaintiff or laintiffwhichever ntionalsubject to e the rights iffWI ST 895",
+  "summary_method": "sumy",
+  "summary_char_count": 168,
+  "original_char_count": 714,
+  "compression_ratio": 0.24
+}

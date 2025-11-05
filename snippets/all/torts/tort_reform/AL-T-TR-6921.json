@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-T-TR-6921",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "The calculation\nfor other economic\n3loss must be based\n;on the losses during\nthe period of time the\nclaimant would have\n4lived but for the injury\nupon which the claim\nis based.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "would"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:36.635759",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:32.029291",
+  "summary": "The calculation for other economic 3loss must be based ;on the losses during the period of time the claimant would have 4lived but for the injury upon which the claim is based.",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 176,
+  "compression_ratio": 1.0
+}

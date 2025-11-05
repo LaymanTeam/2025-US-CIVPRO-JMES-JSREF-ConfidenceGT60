@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NV-N-PNR-9830",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NV",
+  "domain": "Notice",
+  "subdomain": "Public Notice Requirements before an agency\u2019s intended: Comment Period Closing",
+  "text": "Must hold at least one workshop, with 15 days prior notification, to solicit comments prior to public hearing(Nev. Rev.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:39.792976",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:19.362839",
+  "summary": "Must hold at least one workshop, with 15 days prior notification, to solicit comments prior to public hearing(Nev. Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 119,
+  "compression_ratio": 1.0
+}

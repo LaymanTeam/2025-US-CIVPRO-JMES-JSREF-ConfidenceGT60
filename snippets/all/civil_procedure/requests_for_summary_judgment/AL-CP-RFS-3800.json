@@ -1,0 +1,152 @@
+{
+  "snippet_id": "AL-CP-RFS-3800",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "AK R RCP Rule\n12 Defenses and\nObjections--When\nHow Presented--B\nPleading or Motio\nMotion for Judgm\non Pleadings\n \nAK R RCP Rule 5\nSummary Judgme\n \nAK R RCP Rule 7\nMotions\n \nARIZONA\n \nAZ ST RCP Rule\n12 Defenses and\nObjections: When\nHow Presented; M\nfor Judgment on th\nPleadings; Joining\nMotions; Waiving\nDefenses; Pretrial\nHearing\n \nAZ ST RCP Rule \nSummary Judgme\n \nARKANSAS\n \nAR R RCP Rule\n12 Defenses And\nObjections--When\nHow Presented--B\nPleading Or Motio\nMotion For Judgm\nOn The Pleadings\n \n\nthe expiration of\n20 days from the\ncommencement of\n andthe action or after\nyservice of a motion for\nn--summary judgment by\nentthe adverse party\n \nAK R RCP Rule 56\n6 \nnt\n7\nAt any time after the\nexpiration of twenty\n(20) days from the\nservice of process\n andupon the adverse party,\notionbut no sooner than\nethe date on which the\nanswer is due, or after\nservice of a motion for\nsummary judgment by\nthe adverse party\n \n56AZ ST RCP Rule 56(a)\nnt \nAny time after\nthe expiration of\n20 days from the\ncommencement of\n Andthe action or after\nyservice of a motion for\nn--summary judgment\nentby the adverse party;\nabsent leave of court\nfor good cause shown,\n\n \nAK R RCP Rule 56\n \nNo later than 90 days\nprior to date set for trial\n \nAZ ST RCP Rule 56(b)\n \nAbsent leave of court\nfor good cause shown,\nthe party must file\nno later than 45 days\nbefore any scheduled\ntrial date\n \nAR R RCP Rule 56\n \n\nmotions for summaryshowi\njudgment and motionsno gen\nfor judgment on theany m\npleadings, the time forthat th\nfiling opposition shallentitle\nbe either 15 days froma matt\nthe date of service or, \nif the plaintiff is theAK R\nmovant, the date the \ndefendant's answer is\ndue under the rules,\nwhichever is later\n \nAK R RCP Rule 77\n \nUpon timely requestSepara\nby any party, the courtmemo\nshall set a time forthe sp\nhearing of the motion.upon i\nIf no request is made,motio\nthe court may, in its \ndiscretion, set a timeAZ ST\nfor such hearing; party \nopposing the motion\nmust file affidavits,\nmemoranda, or both\nwithin fifteen (15)\ndays after service of\nthe motion; moving\nparty shall have five\n(5) days thereafter\nin which to serve\nreply memoranda and\naffidavits; foregoing\ntime periods may be\nshortened or enlarged\nby the court or by\nagreement of the\nparties\n \nAZ ST RCP Rule 56(c)\n \nThe adverse party shallThe m\nserve a response andspecif\nsupporting materials,or issu\nif any, within 21 dayssumm\nafter the motion issough\nserved; moving party \nmay serve a reply andAR R\nsupporting materials \nwithin 14 days after the\nresponse is served\n\nng that there is\nuine issue as to\naterial fact and\ne moving party is\nd to judgment as\ner of law\n RCP Rule 56\ntely from the\nrandum of law,\necific facts relied\nn support of the\nn\n RCP Rule 56(c)\notion shall\ny the issue\nes on which\nary judgment is\nt\n RCP Rule 56",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "shall",
+      "may",
+      "must",
+      "shall",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 493
+  },
+  "extracted_date": "2025-11-05T02:38:32.769475",
+  "citations": [
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 123,
+      "offset_end": 129,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 156,
+      "offset_end": 162,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 193,
+      "offset_end": 200,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 385,
+      "offset_end": 392,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 650,
+      "offset_end": 657,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56(a)",
+      "type": "court_rule",
+      "offset_start": 922,
+      "offset_end": 932,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1153,
+      "offset_end": 1160,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56(b)",
+      "type": "court_rule",
+      "offset_start": 1225,
+      "offset_end": 1235,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1367,
+      "offset_end": 1374,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 77",
+      "type": "court_rule",
+      "offset_start": 1694,
+      "offset_end": 1701,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56(c)",
+      "type": "court_rule",
+      "offset_start": 2240,
+      "offset_end": 2250,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2606,
+      "offset_end": 2613,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56(c)",
+      "type": "court_rule",
+      "offset_start": 2687,
+      "offset_end": 2697,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2757,
+      "offset_end": 2764,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 15,
+  "last_updated": "2025-11-05T02:40:32.335398",
+  "summary": "56AZ ST RCP Rule 56(a) nt Any time after the expiration of 20 days from the commencement of Andthe action or after yservice of a motion for n--summary judgment entby the adverse party; absent leave of court for good cause shown,",
+  "summary_method": "sumy",
+  "summary_char_count": 228,
+  "original_char_count": 2764,
+  "compression_ratio": 0.08
+}

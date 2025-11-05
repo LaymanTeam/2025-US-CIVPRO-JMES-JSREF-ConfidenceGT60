@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-S-5433",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 79,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Upon\nrequest of a party or\nattorney, any subpoena\nissued by a clerk of\ncourt shall be issued\nin blank and delivered\nto the party or attorney\nrequesting it, who\nshall fill it in before\n\nuntil the testimony is\nclosed unless sooner\ndischarged, but at\nthe end of each day's\nattendance a witness\nmay demand of the\nparty, or the party's\nattorney, the payment\nof legal witness fees\nfor the next following\nday and if not then\npaid, the witness is\nnot obliged to remain\nlonger in attendance.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 88
+  },
+  "extracted_date": "2025-11-05T02:38:34.146404",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.453454",
+  "summary": "Upon request of a party or attorney, any subpoena issued by a clerk of court shall be issued in blank and delivered to the party or attorney requesting it, who shall fill it in before",
+  "summary_method": "sumy",
+  "summary_char_count": 183,
+  "original_char_count": 482,
+  "compression_ratio": 0.38
+}

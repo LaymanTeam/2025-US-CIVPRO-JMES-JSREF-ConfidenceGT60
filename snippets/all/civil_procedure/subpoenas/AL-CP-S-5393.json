@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-S-5393",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Each witnesshe doe\nshall also receiveshall e\nmileage compensationimpris\nset by board of countyon the\ncommissioners at rateindica\nnot to exceed $0.55 perthe eff\nmile.in fav\n agains\nOH ST \u00a7 2335.06person\n enforc\nAny witnessperson\nsubpoenaed shall \nreceive the fees andOH ST\nmileage set forth in \nsection 119.094 of theEvery\nRevised Code.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:34.140126",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 186,
+      "offset_end": 187,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:03.454676",
+  "summary": "Each witnesshe doe shall also receiveshall e mileage compensationimpris set by board of countyon the commissioners at rateindica not to exceed $0.55 perthe eff mile.in fav agains OH ST \u00a7 2335.06person enforc Any witnessperson subpoenaed shall receive the fees andOH ST mileage set forth in section 119.094 of theEvery Revised Code.",
+  "summary_method": "sumy",
+  "summary_char_count": 331,
+  "original_char_count": 335,
+  "compression_ratio": 0.99
+}

@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-4839",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "CO ST RCP Rule 45\n \nSubpoenas for\nwitnesses shall be\nsigned by the clerk\nof the court or a\n forcommissioner of the\nndSuperior Court and\nshall be served by an\nofficer or indifferent\nperson.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:34.056793",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:52.878101",
+  "summary": "Subpoenas for witnesses shall be signed by the clerk of the court or a forcommissioner of the ndSuperior Court and shall be served by an officer or indifferent person.",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 188,
+  "compression_ratio": 0.89
+}

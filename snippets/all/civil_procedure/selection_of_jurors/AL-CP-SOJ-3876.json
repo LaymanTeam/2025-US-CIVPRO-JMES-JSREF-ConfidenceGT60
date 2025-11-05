@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-SOJ-3876",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "Where su\nes the same oath, and is sub\nl juror during the trial, is disc\ne generally permitted an additi\n civil procedure, the selection o\n\"denied the satisfaction of par\ng selection of jurors in civil ac\nment of names of prospective j\nom jury service, excuses from\nMethod of ExercisingNumb\nPeremptoryJuror\nChallenges\nThe parties strike theUp to \njury until they reachmay b\nthe number determined \nby the court to beAL ST\nimpaneled \n \nAL ST \u00a7 12-16-140\n \nAL ST RCP Rule 47\n\nneys to examine\neys to make any\nle 47(b) requires\nause.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 94
+  },
+  "extracted_date": "2025-11-05T02:38:32.885888",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 439,
+      "offset_end": 440,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 463,
+      "offset_end": 470,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:33.938737",
+  "summary": "Where su es the same oath, and is sub l juror during the trial, is disc e generally permitted an additi civil procedure, the selection o \"denied the satisfaction of par g selection of jurors in civil ac ment of names of prospective j om jury service, excuses from Method of ExercisingNumb PeremptoryJuror Challenges The parties strike theUp to jury until they reachmay b the number determined by the court to beAL ST impaneled",
+  "summary_method": "sumy",
+  "summary_char_count": 426,
+  "original_char_count": 527,
+  "compression_ratio": 0.81
+}

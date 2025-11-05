@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-S-5609",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 101,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "WA R SUPER CT CIV\nCR 45\n \n\nattendance as a witnessdamag\nand for traveling toby suc\nand returning from therecove\nplace where he or sheaction\nis required to attend, \ntogether with anyWA S\nallowance for meals \nand lodging theretoforeA fail\nfixed as specifiedas req\nherein: PROVIDED,subpo\nThat such fees beconsid\ndemanded by anyof cou\nwitness residing withinchapte\nthe same county where \nsuch court of record,WA S\njudge, commissioner, \nor referee is located, orThe co\nwithin twenty miles ofother \nthe place where suchcase, m\ncourt is located, at theattach\ntime of service of thesuch w\nsubpoena: PROVIDEDthem t\nFURTHER, That acontem\nparty desiring thetestify\nattendance of a witnesscause \nresiding outside of theshe w\ncounty in which such \naction or proceedingWA S\nis pending, or more \nthan twenty miles ofWhen\nthe place where suchappea\ncourt is located, shallsatisfa\napply ex parte to suchjustice\ncourt, or to the judge,before\ncommissioner, refereethat an\nor clerk thereof, who,subpo\nif such application bebefore\ngranted and a subpoenaan act\nissued, shall fix withoutfailed,\nnotice an allowancecause,\nfor meals and lodging,witnes\nif any to be allowed,to suc\ntogether with necessarythe pa\ntravel expenses, andbehalf\nthe amounts so fixedwas is\nshall be endorsedher ag\nupon the subpoenaoath th\nand tendered to suchof suc\nwitness at the timemateri\nof the service of theshall h\nsubpoena: PROVIDEDissue a\nFURTHER, Thatcompe\nthe court shall fixof suc\nand allow at or after \n\nes occasioned\nh failure, to be\nred in a civil\n.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 240
+  },
+  "extracted_date": "2025-11-05T02:38:34.173685",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.366072",
+  "summary": "attendance as a witnessdamag and for traveling toby suc and returning from therecove place where he or sheaction is required to attend, together with anyWA S allowance for meals and lodging theretoforeA fail fixed as specifiedas req herein: PROVIDED,subpo That such fees beconsid demanded by anyof cou witness residing withinchapte the same county where such court of record,WA S judge, commissioner, or referee is located, orThe co within twenty miles ofother the place where suchcase, m court is located, at theattach time of service of thesuch w subpoena: PROVIDEDthem t FURTHER, That acontem party desiring thetestify attendance of a witnesscause residing outside of theshe w county in which such action or proceedingWA S is pending, or more than twenty miles ofWhen the place where suchappea court is located, shallsatisfa apply ex parte to suchjustice court, or to the judge,before commissioner, refereethat an or clerk thereof, who,subpo if such application bebefore granted and a subpoenaan act issued, shall fix withoutfailed, notice an allowancecause, for meals and lodging,witnes if any to be allowed,to suc together with necessarythe pa travel expenses, andbehalf the amounts so fixedwas is shall be endorsedher ag upon the subpoenaoath th and tendered to suchof suc witness at the timemateri of the service of theshall h subpoena: PROVIDEDissue a FURTHER, Thatcompe the court shall fixof suc and allow at or after",
+  "summary_method": "sumy",
+  "summary_char_count": 1426,
+  "original_char_count": 1511,
+  "compression_ratio": 0.94
+}

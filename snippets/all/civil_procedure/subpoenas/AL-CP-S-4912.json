@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-4912",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "GA ST \u00a7 24-13-23\n \nThe clerks of the\nseveral courts shall\nissue writs of subpoena\nas provided by the rules\nof court or by statute.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:34.069784",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.069798",
+  "summary": "The clerks of the several courts shall issue writs of subpoena as provided by the rules of court or by statute.",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 130,
+  "compression_ratio": 0.85
+}

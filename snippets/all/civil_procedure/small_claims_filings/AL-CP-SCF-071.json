@@ -1,0 +1,103 @@
+{
+  "snippet_id": "AL-CP-SCF-071",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "MD R RCP DIST\nCT Rule 3-701 Sm\nClaim Actions\n \nMD R GEN Rule \nWaiver of costs du\nindigence--Genera\n \nMASSACHUSET\n \nMA ST 218 \u00a7 22\nProcedure\n \nMA ST 218 \u00a7 23 I\ndetermination of c\nremoval; claim for\ntrial by jury; bond\ndeposit; finding as\nevidence; report to\nappellate division\n \nMA ST 262 \u00a7 4C\nSurcharge on filin\n \nMA R SM CL Rul\nFiling A Statemen\nClaim\n \nMA R SM CL Rul\nNotice to Defenda\nAnswer to Claim\n \nMA R SM CL Rul\nAppeal\n \nMA R SM CL Sta\n3:01 Statement of\nSmall Claim: Con\n \nMA R SM CL Sta\n3:02 Statement of\nSmall Claim: Filin\n \nMA R SM CL Sta\n3:03 Filing Fees\n \nMA R SM CL Sta\n5:00 Answers\n \nMA R SM CL Sta\n5:01 Counterclaim\n \n\nall\n1-325\ne to\nlly\nTSFee of $20 for claims\nof $500 or less and\nfee of $30 for claims\ngreater than $500, plus\nsurcharge under MA\nnitialST 262 \u00a7 4C ($10)\nause; \nMA ST 218 \u00a7 22\n or \nThe plaintiff shall pay\nthe statutory filing fee\nand surcharge unless\nfound to be indigent\n \ng feesMA R SM CL Standard\n3:03\ne 2 \nt of\ne 3\nnt;\ne 10\nndard\ntents\nndard\ng\nndard\nndard\nndard\ns\n\nAll small claims must\nbe filed on the uniform\n\"Statement of Small\nClaim and Notice of\nTrial\" form\n \nMA R SM CL Standard\n3:01\n \nThe clerk-magistrate's\noffice shall accept\nall claims for filing;\nfiling by mail should be\nencouraged\n \nMA R SM CL Standard\n3:02\n \n\nAn answer may be filedDefen\nat any time prior to trialfor tri\n or jury\nMA R SM CL Standardrequir\n5:00218 \u00a7 \n  \nCounterclaims may beMA R\nmade at any time in the \nproceeding but are notA defe\ncompulsorywhom\n has be\nMA R SM CL Standard(inclu\n5:01defend\n counte\nparty \nappea\njudge \nof six \nthe de\nto hav\ninitial\nwhich\nis no o\nanothe\n \nMA R\n8:00\n \n\ndant may appeal\nal by judge\n, following\nements in MA ST\n23\n SM CL Rule 10\nndant against\n a judgment\nen rendered\nding the\nant in a\nrclaim or third\nclaim), may\nl for a trial by a\nor before a jury\npersons, unless\nfendant elected\ne the case tried\nly by a judge, in\n instance there\npportunity for\nr trial\n SM CL Standard",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "must",
+      "shall",
+      "should",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "judge",
+      "jury",
+      "plaintiff",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 380
+  },
+  "extracted_date": "2025-11-05T02:38:29.035771",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 17,
+      "offset_end": 23,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 125,
+      "offset_end": 126,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 152,
+      "offset_end": 153,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 288,
+      "offset_end": 289,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 777,
+      "offset_end": 778,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 805,
+      "offset_end": 806,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1367,
+      "offset_end": 1368,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 10",
+      "type": "court_rule",
+      "offset_start": 1672,
+      "offset_end": 1679,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:11.540279",
+  "summary": "Counterclaims may beMA R made at any time in the proceeding but are notA defe compulsorywhom has be MA R SM CL Standard(inclu 5:01defend counte party appea judge of six the de to hav initial which is no o anothe",
+  "summary_method": "sumy",
+  "summary_char_count": 211,
+  "original_char_count": 1921,
+  "compression_ratio": 0.11
+}

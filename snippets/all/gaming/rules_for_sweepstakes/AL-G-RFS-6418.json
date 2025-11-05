@@ -1,0 +1,63 @@
+{
+  "snippet_id": "AL-G-RFS-6418",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "GEORGIA\n \nGA ST \u00a7\n10-1-393\nUnlawful acts and\npractices\n \nGA ST \u00a7\n10-1-405\nPenalties\n \n\nNoneNo\n  \n\nneUnlawful trade\npractices includ\nrepresenting,\nin connection\nwith a vacation,\nholiday, or an\nitem described\nby terms of\nsimilar meaning\nor implying\nthat: a person\nis a winner, has\nbeen selected or\napproved, or is\nin any manner\ninvolved in sele\nor special group\nfor receipt of an\nopportunity or\nprize, when it is\njust to contact\nprospective\ncustomers, or\nwhen all or mos\nreceive a prize\nor opportunity;\nor representing\nthat a vacation,\n\nF\n \nC\ng\na\ni\nd\ni\no\nd\nt\np\nb\nm\ni\no\ns\no\ni\ns\nw\nw\n \nF\n \nPenalties underN\ne:Fair Business \nPractices Act\ninclude: (a) for\nviolation of an\ninjunction issued\nunder Code\nSection 10-1-397,\n,payment to the\nstate a civil\npenalty of\nnot more than\n$25,000.00 per\nviolation; (b)\nIn the case of\ncta continuing\nviolation under\nthis part, each day\nshall be regarded\nas a separate\nviolation; (c)\nany intentional\nviolation by a\ntbusiness entity\nshall be deemed\nto be also that\nof the individual\ndirectors,\n\nL ST \u00a7 721.111\nharitable\nambling:\nllowed, but it\ns unlawful to\nesign, engage\nn, promote,\nr conduct any\nrawing in which\nhe winner is\nredetermined\ny means of\natching,\nnstant win,\nr preselected\nweepstakes or\ntherwise or\nn which the\nelection of the\ninners is in any\nay rigged\nL ST \u00a7 849.0935\none",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 237
+  },
+  "extracted_date": "2025-11-05T02:38:35.958217",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 63,
+      "offset_end": 64,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1026,
+      "offset_end": 1027,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1298,
+      "offset_end": 1299,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:22.044139",
+  "summary": "haritable ambling: llowed, but it s unlawful to esign, engage n, promote, r conduct any rawing in which he winner is redetermined y means of atching, nstant win, r preselected weepstakes or therwise or n which the election of the inners is in any ay rigged",
+  "summary_method": "sumy",
+  "summary_char_count": 256,
+  "original_char_count": 1312,
+  "compression_ratio": 0.2
+}

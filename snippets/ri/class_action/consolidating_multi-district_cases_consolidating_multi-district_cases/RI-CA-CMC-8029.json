@@ -1,0 +1,33 @@
+{
+  "snippet_id": "RI-CA-CMC-8029",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "RI",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "When civil actions involving a common question of law or fact are pending in different counties, the court may, in the interest of convenience, order any such action transferred to another county for the purpose of consolidating the actions for trial (R.I. Gen. Laws Section 8-2-27; R.I. Super.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:37.579680",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:50.746086",
+  "summary": "When civil actions involving a common question of law or fact are pending in different counties, the court may, in the interest of convenience, order any such action transferred to another county for the purpose of consolidating the actions for trial (R.I. Gen. Laws Section 8-2-27; R.I. Super.",
+  "summary_method": "sumy",
+  "summary_char_count": 294,
+  "original_char_count": 294,
+  "compression_ratio": 1.0
+}

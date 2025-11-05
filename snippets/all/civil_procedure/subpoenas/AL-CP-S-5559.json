@@ -1,0 +1,67 @@
+{
+  "snippet_id": "AL-CP-S-5559",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Witnesses--Subpo\ndefined\n \nUT ST \u00a7 78B-1-13\nWitnesses--Duty w\nserved with subpo\n \nUT ST \u00a7 78B-1-13\nWitnesses--Liabili\nforfeiture and dam\n \nUT ST \u00a7 78B-1-13\nWitnesses--Exemp\nfrom arrest in civil\naction\n \nUT ST \u00a7 78B-1-14\nWitnesses--\nInterpreters--\nSubpoena--Contem\nCosts\n \nUT R RCP Rule 4\nSubpoena\n \n\nenacourt or judge to act as\ninterpreter in any action\nor proceeding.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:34.165436",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 33,
+      "offset_end": 34,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 88,
+      "offset_end": 89,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 145,
+      "offset_end": 146,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 209,
+      "offset_end": 210,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 281,
+      "offset_end": 287,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:06.117026",
+  "summary": "enacourt or judge to act as interpreter in any action or proceeding.",
+  "summary_method": "sumy",
+  "summary_char_count": 68,
+  "original_char_count": 368,
+  "compression_ratio": 0.18
+}

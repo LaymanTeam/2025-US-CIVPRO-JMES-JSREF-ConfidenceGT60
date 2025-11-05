@@ -1,0 +1,81 @@
+{
+  "snippet_id": "AL-CP-RFS-3832",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Summary judgmen\n \nOKLAHOMA\n \nOK ST T. 12 \u00a7\n2012 Defenses and\nobjections--When \nhow presented--By\npleading or motion\n \nOK ST DIST CTS\n13 Summary judgm\n \nOREGON\n \nOR R TAX CT RE\nDIV TCR 47 Sum\njudgment\n \nOR R RCP ORCP\nSummary judgmen\n \nPENNSYLVANIA\n \nPA ST RCP Rule\n1035.1 Motion for\n\nt \nAt any time after the\nfiling of the action,\nexcept that, if the\naction has been set\nandfor trial, the motion\nshall be served at least\n20 days before the\ntrial date unless an\n Ruleapplicable scheduling\nentorder establishes an\nearlier deadline\n \nOK ST DIST CTS Rule\n13\n \nAt any time after\nthe expiration of\nG20 days from the\nmarycommencement of\nthe action or after\nservice of a motion for\n 47summary judgment by\ntthe adverse party\n \nOR R RCP ORCP 47\n \nOR R TAX CT REG\nDIV TCR 47\n \nAfter the relevant\npleadings are closed,\nbut within such time\n\nAt any time after the\nfiling of the action,\nexcept that, if the\naction has been set\nfor trial, the motion\nshall be served at least\n20 days before the\ntrial date unless an\napplicable scheduling\norder establishes an\nearlier deadline\n \nOK ST DIST CTS Rule\n13\n \nAt any time\n \nOR R RCP ORCP 47\n \nOR R TAX CT REG\nDIV TCR 47\n \nAfter the relevant\npleadings are closed,\nbut within such time\n\nAny party opposingA con\nsummary judgment orstatem\nsummary dispositionmateri\nof issues shall file withwhich\nthe court clerk withinconten\n15 days after service ofissue e\nthe motion a concisea state\nwritten statement ofargum\nthe material facts as todemon\nwhich a genuine issuesumm\nexists and the reasonssumm\nfor denying the motion;of any\nprovided, however, thatgrante\na responsive statement \nshall not be due fromOK ST\na party earlier than 4513\ndays after service of the \nfirst summons by, or\nupon, that party\n \nOK ST DIST CTS Rule\n13\n \nThe motion and allNo req\nsupporting documentsdocum\nshall be served andadditio\nfiled at least 60 days \nbefore the date set forOR R\ntrial; adverse party \nshall have 20 days inOR R\nwhich to serve and fileDIV T\nopposing affidavits \nor declarations and\nsupporting documents;\nmoving party shall\nhave ten (10) days to\nreply; court shall have\ndiscretion to modify\nthese stated times\n \nOR R RCP ORCP 47\n \nOR R TAX CT REG\nDIV TCR 47\n \nThe adverse party mustNo req\nfile a response withindocum\n30 days after service ofadditio\nthe motion \n\ncise written\nent of the\nal facts as to\n the movant\nds no genuine\nxists and\nment of\nent and authority\nstrating that\nary judgment or\nary disposition\n issues should be\nd\n DIST CTS Rule\nuirement of\nentation in\nn to affidavits\n RCP ORCP 47\n TAX CT REG\nCR 47\nuirement of\nentation in\nn to affidavits",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "should"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 454
+  },
+  "extracted_date": "2025-11-05T02:38:32.789739",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 41,
+      "offset_end": 42,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n1035",
+      "type": "court_rule",
+      "offset_start": 259,
+      "offset_end": 268,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n13",
+      "type": "court_rule",
+      "offset_start": 545,
+      "offset_end": 552,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n13",
+      "type": "court_rule",
+      "offset_start": 1076,
+      "offset_end": 1083,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n13",
+      "type": "court_rule",
+      "offset_start": 1735,
+      "offset_end": 1742,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:33.156646",
+  "summary": "Any party opposingA con summary judgment orstatem summary dispositionmateri of issues shall file withwhich the court clerk withinconten 15 days after service ofissue e the motion a concisea state written statement ofargum the material facts as todemon which a genuine issuesumm exists and the reasonssumm for denying the motion;of any provided, however, thatgrante a responsive statement shall not be due fromOK ST a party earlier than 4513 days after service of the first summons by, or upon, that party",
+  "summary_method": "sumy",
+  "summary_char_count": 504,
+  "original_char_count": 2564,
+  "compression_ratio": 0.2
+}

@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-S-5014",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "KS ST 61-3106\n \nEvery subpoena shall\nstate the court from\nwhich issued, title of\n foraction, court in which\nit andaction is pending, and\nits civil number; clerk\nor other authorized\ndeputy shall issue\nss;subpoena signed but\nowedotherwise in blank, to\nparty requesting it, who\nshall fill it in before\nservice.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:34.085135",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:55.546096",
+  "summary": "Every subpoena shall state the court from which issued, title of foraction, court in which it andaction is pending, and its civil number; clerk or other authorized deputy shall issue ss;subpoena signed but owedotherwise in blank, to party requesting it, who shall fill it in before service.",
+  "summary_method": "sumy",
+  "summary_char_count": 290,
+  "original_char_count": 307,
+  "compression_ratio": 0.94
+}

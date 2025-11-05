@@ -1,0 +1,21 @@
+{
+  "state": "WI",
+  "domain": "Juries",
+  "subdomain_count": 4,
+  "total_snippets": 4,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/wi/juries/conduct_of_voir_dire.json"
+    },
+    {
+      "$ref": "../../subdomains/wi/juries/jury_size_and_verdict_requirements.json"
+    },
+    {
+      "$ref": "../../subdomains/wi/juries/number_of_alternate_jurors.json"
+    },
+    {
+      "$ref": "../../subdomains/wi/juries/time_to_demand_a_jury_trial_or_consent_to_waive_the_right_to_a_jury_trial.json"
+    }
+  ]
+}

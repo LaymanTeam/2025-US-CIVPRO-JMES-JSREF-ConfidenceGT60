@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-1077",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "st;For decrees and\njudgments rendered on\nand after July 20, 2002,\ninterest on decrees\nand judgments for the\npayment of money\nshall be fixed at a rate\nequal to two percentage\npoints above the\nbond investment\n\namount of prejudgment\nor preaward interest\notherwise payable in\na judgment or award\nin foreign money to\nthe extent required by\nthe law of this state\ngoverning a failure\nto make or accept an\noffer of settlement or\noffer of judgment or\ngoverning conduct by\na party or its attorney\ncausing undue delay\nor expense.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 91
+  },
+  "extracted_date": "2025-11-05T02:38:29.788967",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.153653",
+  "summary": "amount of prejudgment or preaward interest otherwise payable in a judgment or award in foreign money to the extent required by the law of this state governing a failure to make or accept an offer of settlement or offer of judgment or governing conduct by a party or its attorney causing undue delay or expense.",
+  "summary_method": "sumy",
+  "summary_char_count": 310,
+  "original_char_count": 518,
+  "compression_ratio": 0.6
+}

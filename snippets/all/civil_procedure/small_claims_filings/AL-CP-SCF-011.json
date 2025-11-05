@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SCF-011",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "not govern small\nthe jurisdictional\njurisdictions, the\nddition, a statute\ncourt may award\ns actions; filing\nlaims; and filing\n trial procedures,\n Requirements\npeals or\nfer\nment may be\nled to the circuit\nby the filing of\ne of appeal in\nfice of the clerk\n small claims\nwithin fourteen\nrom the date of\ngment and by\nhing a bond or\ns security for\nncurred in the\nclaims court, or\nvit of substantial\nip, approved by",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:29.010508",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:10.271680",
+  "summary": "not govern small the jurisdictional jurisdictions, the ddition, a statute court may award s actions; filing laims; and filing trial procedures, Requirements peals or fer ment may be led to the circuit by the filing of e of appeal in fice of the clerk small claims within fourteen rom the date of gment and by hing a bond or s security for ncurred in the claims court, or vit of substantial ip, approved by",
+  "summary_method": "sumy",
+  "summary_char_count": 405,
+  "original_char_count": 408,
+  "compression_ratio": 0.99
+}

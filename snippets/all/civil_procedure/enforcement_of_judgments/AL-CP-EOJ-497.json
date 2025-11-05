@@ -1,0 +1,108 @@
+{
+  "snippet_id": "AL-CP-EOJ-497",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "a judgment for the\npayment of money\nfshall be a writ of\nexecution unless the\ncourt directs otherwise\n \nGA ST \u00a7 9-11-69\n \nNo execution shall\nissue until judgment\nl ofis entered and signed\ns;by the party in whose\nfavor verdict was\nrendered or by his\nScireattorney, or by the\npresiding judge or\njustice\n \nGA ST \u00a7 9-13-1\netc., \nEvery execution shall\nfollow the judgment\nupon which it issued\nal,and shall describe\nythe parties thereto\nas described in the\njudgment\n \nr ofGA ST \u00a7 9-13-3\n \nnts\nts\ng\ns\n\na levy shall enter the\nsame on the process by\nvirtue of which levy is\nmade and in the entry\nshall plainly describe\nthe property levied on\nand the amount of the\ninterest of defendant\ntherein\n \nGA ST \u00a7 9-13-12\n \nThe defendant in\nexecution shall be\nat liberty to point\nout what part of his\nproperty he may think\nproper to be levied\non, which property\nthe sheriff or other\nofficer shall be bound\nto take and sell first\nif the same is, in the\nopinion of the levying\nofficer, sufficient to\nsatisfy the judgment\nand costs; when a\ndefendant in execution\nshall point out property\non which to levy the\nexecution which is\nin the possession of\na person not a party\nto the judgment from\nwhich the execution\nissued, the sheriff or\nother officer shall not\nlevy thereon but shall\nproceed to levy on such\nproperty as may be\nfound in the possession\nof the defendant\n \nGA ST \u00a7 9-13-50\n \n\n year p\nGA ST \u00a7 11-3-118is brou\n seven \njudgm\n \nGA ST\n \nMay r\njudgm\nyears \ndorma\nor scir\n \nGA ST\n \n\neriod if action\nght within\nyears of entry of\nent\n \u00a7 9-12-60\nevive dormant\nent within three\nof becoming\nnt with an action\ne facias\n \u00a7 9-12-61",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 297
+  },
+  "extracted_date": "2025-11-05T02:38:29.511695",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 109,
+      "offset_end": 110,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 308,
+      "offset_end": 309,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 471,
+      "offset_end": 472,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 692,
+      "offset_end": 693,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1350,
+      "offset_end": 1351,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1377,
+      "offset_end": 1378,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1513,
+      "offset_end": 1514,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1594,
+      "offset_end": 1595,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:20.350826",
+  "summary": "No execution shall issue until judgment l ofis entered and signed s;by the party in whose favor verdict was rendered or by his Scireattorney, or by the presiding judge or justice",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 1603,
+  "compression_ratio": 0.11
+}

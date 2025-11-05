@@ -1,0 +1,13 @@
+{
+  "state": "WY",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wy/arbitrationawards/arbitration_awards/WY-A-AA-7770.json"
+    }
+  ]
+}

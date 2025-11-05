@@ -1,0 +1,103 @@
+{
+  "snippet_id": "AL-CP-JOP-1820",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "MAINE\n \nME ST T. 10 \u00a7\n3257 Allegations o\ncomplaint; joinder\nparties\n \nME ST T. 14 \u00a7 63\nJoinder of others a\ndefendants; notice\n \nME ST T. 14 \u00a7 67\nJoinder of plaintiff\n \nME ST T. 19-A \u00a7 \nNotice; opportunit\nbe heard; joinder\n \nME ST T. 33 \u00a7 95\nJoinder or severan\nnotice\n \nME R RCP Rule 1\nCounterclaim and\nCross-Claim\n \nME R RCP Rule 1\nParties Plaintiff an\nDefendant; Capaci\n \nME R RCP Rule 1\nJoinder of Persons\nNeeded for Just\nAdjudication\n \nME R RCP Rule 2\nPermissive Joinde\nParties\n\nA person who is\nsubject to service\nof process shall be\nfjoined as a party in\n ofthe action if (1) in\nthe person's absence\ncomplete relief cannot\n10be accorded among\nsthose already parties,\nor (2) the person claims\nan interest relating to\n51the subject of the action\nsand is so situated that\nthe disposition of the\n1749action in the person's\ny toabsence may (i) as a\npractical matter impair\nor impede the person's\n1ability to protect that\nce;interest or (ii) leave\nany of the persons\nalready parties subject\n3to a substantial risk\nof incurring double,\nmultiple, or otherwise\ninconsistent obligations\n7by reason of the\ndclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 197
+  },
+  "extracted_date": "2025-11-05T02:38:30.543343",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 20,
+      "offset_end": 21,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 82,
+      "offset_end": 83,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 140,
+      "offset_end": 141,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 182,
+      "offset_end": 183,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 236,
+      "offset_end": 237,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 278,
+      "offset_end": 284,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 325,
+      "offset_end": 331,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 382,
+      "offset_end": 388,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 448,
+      "offset_end": 454,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:52.104450",
+  "summary": "ME R RCP Rule 1 Joinder of Persons Needed for Just Adjudication",
+  "summary_method": "sumy",
+  "summary_char_count": 63,
+  "original_char_count": 1117,
+  "compression_ratio": 0.06
+}

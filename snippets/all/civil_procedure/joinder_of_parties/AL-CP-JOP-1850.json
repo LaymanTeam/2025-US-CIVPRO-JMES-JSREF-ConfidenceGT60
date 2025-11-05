@@ -1,0 +1,81 @@
+{
+  "snippet_id": "AL-CP-JOP-1850",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "MASSACHUSET\n \nMA ST 35 \u00a7 20\nProsecution of sui\nupon bonds, notes\njoinder of treasure\nparty\n \nMA ST 111 \u00a7 127\nActions by tenants\nagainst owners of\nresidential premise\njoinder of certain o\npersons as parties;\nliability; exception\n \nMA ST 209B \u00a7 4\nParties; joinder; se\nof process\n \nMA ST 209C \u00a7\n6 Presumption of\npaternity; mandato\njoinder\n \nMA ST 253 \u00a7 30\nAction; joinder of\nparties\n \nMA ST RCP Rule\n13 Counterclaim a\nCross-Claim\n \nMA ST RCP Rule\nParties Plaintiff an\nDefendant: Capaci\n \nMA ST RCP Rule\nJoinder of Persons\n\nTSA person who is\nsubject to service of\nprocess shall be joined\ntsas a party in the action\n, etc.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 111
+  },
+  "extracted_date": "2025-11-05T02:38:30.547964",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 23,
+      "offset_end": 24,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 103,
+      "offset_end": 104,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 241,
+      "offset_end": 242,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 290,
+      "offset_end": 291,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 348,
+      "offset_end": 349,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n13",
+      "type": "court_rule",
+      "offset_start": 392,
+      "offset_end": 399,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:52.943700",
+  "summary": "Actions by tenants against owners of residential premise joinder of certain o persons as parties; liability; exception",
+  "summary_method": "sumy",
+  "summary_char_count": 118,
+  "original_char_count": 617,
+  "compression_ratio": 0.19
+}

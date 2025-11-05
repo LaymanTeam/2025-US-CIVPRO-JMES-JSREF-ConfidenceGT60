@@ -1,0 +1,77 @@
+{
+  "snippet_id": "AL-CP-ED-428",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Failure to\ncomply with such a\nrequest shall not make\nservice invalid or\nextend the time to file a\nresponse, but the court\nshall order payment\nof the actual costs of\nreproducing the item\nand may award such\nother terms as it deems\nproper under \u00a7 15-6-37\nunless good cause for\nfailure to comply with\nthe request is shown\n \nSD ST \u00a7 15-6-5(i)\n \nConference may\naddress discovery of\nelectronically stored\ninformation\n \nTN R RCP Rule 16.01\n \nDiscovery conference\nmay address\nelectronically stored\ninformation\n \nTN R RCP Rule 26.06\n \n\nNoneNone\n  \nPerson respondingIn any\nto subpoena need tounder \nproduce electronicallyprovis\nstored informationand ot\nbecause of undueshall b\nburden or cost; otherthe pe\nparty may move tomotio\ncompelunless\n upon t\nTN R RCP Rule 45.08party \n discov\nParty need not produceto pre\nelectronically storedor to p\ninformation becauseprejud\nof undue burden orDurin\ncost; other party mayany st\nmove to compel or forpursua\nprotective ordersubsec\n otherw\n\n action exempted\nstatutory\nion, all discovery\nher proceedings\ne stayed during\nndency of any\nn to dismiss,\n the court finds\nhe motion of any\nthat particularized\nery is necessary\nserve evidence\nrevent undue\nice to that party.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 188
+  },
+  "extracted_date": "2025-11-05T02:38:29.404292",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 242,
+      "offset_end": 243,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 326,
+      "offset_end": 327,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 421,
+      "offset_end": 428,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 512,
+      "offset_end": 519,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 747,
+      "offset_end": 754,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:18.783486",
+  "summary": "action exempted statutory ion, all discovery her proceedings e stayed during ndency of any n to dismiss, the court finds he motion of any that particularized ery is necessary serve evidence revent undue ice to that party.",
+  "summary_method": "sumy",
+  "summary_char_count": 221,
+  "original_char_count": 1191,
+  "compression_ratio": 0.19
+}

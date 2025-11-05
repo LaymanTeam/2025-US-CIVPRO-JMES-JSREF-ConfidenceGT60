@@ -1,0 +1,18 @@
+{
+  "state": "CO",
+  "domain": "Class Action",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/co/class_action/class_actions_interlocutory_appeals_of_class_certification.json"
+    },
+    {
+      "$ref": "../../subdomains/co/class_action/class_actions_maintenance_based_on_particular_issues.json"
+    },
+    {
+      "$ref": "../../subdomains/co/class_action/consolidating_multi-district_cases_consolidating_multi-district_cases.json"
+    }
+  ]
+}

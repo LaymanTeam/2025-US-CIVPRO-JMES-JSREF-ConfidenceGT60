@@ -1,0 +1,158 @@
+{
+  "snippet_id": "AL-CP-EOJ-534",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "Interest on judgme\n \nME ST T. 14 \u00a7 46\nNew execution on\nproof of loss\n \nME ST T. 14 \u00a7 46\nExecutions directe\ninto other counties\n \nME ST T. 14 \u00a7 46\nActions and execu\nwhen directed into\nother counties\n \nMARYLAND\n \nMD CTS & JUD P\n\u00a7 5-102 Action on\nspecialties\n \nMD CTS & JUD P\n\u00a7 11-401 Definitio\n \nMD CTS & JUD P\n\u00a7 11-402 Judgmen\nliens on interest in\n \nMD CTS & JUD P\n\u00a7 11-403 Lien on\npersonal property\n \nMD CTS & JUD P\n\u00a7 11-404 Request \nexamination in aid\nof enforcement by\njudgment creditor\n \nMD CTS & JUD P\n\u00a7 11-501 Sheriff's\nseizure and sale of\nor personal proper\n \nMD CTS & JUD\nPRO \u00a7 11-502 No\nof sheriff's sale of\nproperty\n \nMD CTS & JUD P\n\u00a7 11-503 Employm\nof auctioneer\n \n\nnts\n56\n58\nd\n59\ntions;\nA writ of execution on\na money judgment does\nROnot become a lien on\nthe personal property\nof the defendant until\nan actual levy is made;\nROlien extends only to the\nnsproperty included in the\nlevy\nRO \nts asMD CTS & JUD PRO\n land\u00a7 11-403\n \nRO\nRO\nfor\nRO\n real\nty\ntice\nRO\nent\n\nA sheriff or constable\nto whom any writ\nof execution is\ndirected may seize\nand sell the legal or\nequitable interest of the\ndefendant named in the\nwrit in real or personal\nproperty; the sheriff or\nconstable shall execute\nthe writ, conduct the\nsale, and distribute the\nproceeds pursuant to\nrules adopted by the\nCourt of Appeals\n \nMD CTS & JUD PRO\n\u00a7 11-501\n \n\nMoney judgmentAction\nconstitutes a lien onmust b\njudgment debtor'syears\ninterest in land in \ncounty for period ofMD C\nfive years\u00a7 5-10\n  \nMD CTS & JUD PRODistric\n\u00a7 11-402power\n renew\nAction on judgment \nmust be filed within 12MD C\nyears\u00a7 11-7\n  \nMD CTS & JUD PRO\n\u00a7 5-102\n \n\n on judgment\ne filed within 12\nTS & JUD PRO\n2\nt court has\n to enforce and\n its judgments\nTS & JUD PRO\n01",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 331
+  },
+  "extracted_date": "2025-11-05T02:38:29.523882",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 33,
+      "offset_end": 34,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 83,
+      "offset_end": 84,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 141,
+      "offset_end": 142,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 226,
+      "offset_end": 227,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 273,
+      "offset_end": 274,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 309,
+      "offset_end": 310,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 364,
+      "offset_end": 365,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 416,
+      "offset_end": 417,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 506,
+      "offset_end": 507,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 583,
+      "offset_end": 584,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 642,
+      "offset_end": 643,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('land\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 921,
+      "offset_end": 926,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1316,
+      "offset_end": 1317,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('years\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1451,
+      "offset_end": 1457,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1490,
+      "offset_end": 1491,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('years\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1559,
+      "offset_end": 1565,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1591,
+      "offset_end": 1592,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 17,
+  "last_updated": "2025-11-05T02:39:21.284702",
+  "summary": "Money judgmentAction constitutes a lien onmust b judgment debtor'syears interest in land in county for period ofMD C five years\u00a7 5-10",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 1706,
+  "compression_ratio": 0.08
+}

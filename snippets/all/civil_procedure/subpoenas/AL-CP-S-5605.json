@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-S-5605",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 100,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "VA ST \u00a7 16.1-89\n \nUpon written request\nby party, clerk shall\nissue to person not a\nparty a subpoena duces\ntecum\n \nVA R S CT Rule 4:9A\n \nAny person may be\ncompelled to attend\nhenas a witness before\nend--any court of record,\nesjudge, commissioner,\nor referee, in any civil\n\nA witness subpoenaed\nto attend in a civil\ncase is dismissed and\nexcused from further\nattendance as soon\nas witness has given\nhis testimony in chief\n\nNo such person shall beIf any\ncompelled to attend asserved\na witness in any civiland ob\naction or proceedingas a w\nunless the fees be paidto do s\nor tendered him orreason\nher which are allowedshall b\n\n person duly\n with a subpoena\nliged to attend\nitness, shall fail\no, without any\nable excuse, he\ne liable to the",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 133
+  },
+  "extracted_date": "2025-11-05T02:38:34.172596",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 124,
+      "offset_end": 130,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:06.595741",
+  "summary": "No such person shall beIf any compelled to attend asserved a witness in any civiland ob action or proceedingas a w unless the fees be paidto do s or tendered him orreason her which are allowedshall b",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 733,
+  "compression_ratio": 0.27
+}

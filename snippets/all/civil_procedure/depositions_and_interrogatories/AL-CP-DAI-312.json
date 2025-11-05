@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-DAI-312",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Leave of court must\nbe obtained if the\n0.01plaintiff seeks to take\n Maya deposition prior\nto the expiration of\n30 days after service\n0.02of the summons and\ntion:complaint\nents; \nTN R RCP RULE\n30.01\ntion \nn\n0.03\nn;\nation;\n\nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nTN R RCP RULE\n31.01\n \n\nForm of presentationNo lim\nof nonstenographicprescr\ntestimony in court \nproceedings is notTN R \nspecified33.01\n  \nTN R RCP RULE\n32.01\n \n\nit on number\nibed\nRCP RULE",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 128
+  },
+  "extracted_date": "2025-11-05T02:38:29.316010",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:16.256928",
+  "summary": "Leave of court must be obtained if the 0.01plaintiff seeks to take Maya deposition prior to the expiration of 30 days after service 0.02of the summons and tion:complaint ents;",
+  "summary_method": "sumy",
+  "summary_char_count": 175,
+  "original_char_count": 769,
+  "compression_ratio": 0.23
+}

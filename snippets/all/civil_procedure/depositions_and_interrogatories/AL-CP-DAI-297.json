@@ -1,0 +1,68 @@
+{
+  "snippet_id": "AL-CP-DAI-297",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Use of Deposition\nCourt Proceedings\n \nNE R DISC \u00a7 6-33\nInterrogatories to\nParties\n \nNEVADA\n \nNV ST RCP RUL\nDepositions by Or\nExamination\n \nNV ST RCP RUL\nDepositions by Wr\nQuestions\n \nNV ST RCP RUL\nUsing Depositions\nCourt Proceedings\n \nNV ST RCP RUL\n33 Interrogatories \nParties\n \nNEW HAMPSHIR\n \nNH R SUPER CT\nCIV Rule 23 Writt\nInterrogatories\n \nNH R SUPER CT\nRule 26 Depositio\n \nNEW JERSEY\n \nNJ R SUPER TAX\nSURR CTS CIV\nR. 4:14-1 When\nDepositions May b\nTaken\n\ns in\n3\nLeave of court must\nbe obtained if a\nE 30party seeks to take a\naldeposition before the\nfiling of a joint case\nconference report, or\nE 31before the expiration\nittenof 10 days after a party\nhas filed a separate\ncase conference report,\nE 32unless the notice\n Incontains a certification,\nwith supporting facts,\nthat the person to be\nEexamined is expected\nToto leave the state and\nbe unavailable for\nexamination in this\nstate unless deposed\nbefore that time\n \nNV ST RCP Rule 30\n \nENo deposition shall be\ntaken within 30 days\nafter service of the\nenComplaint, except by\nagreement or by leave\nof court for good cause\n CIVshown.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 189
+  },
+  "extracted_date": "2025-11-05T02:38:29.309095",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 48,
+      "offset_end": 49,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 312,
+      "offset_end": 319,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 358,
+      "offset_end": 365,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 931,
+      "offset_end": 938,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:15.891274",
+  "summary": "s in 3 Leave of court must be obtained if a E 30party seeks to take a aldeposition before the filing of a joint case conference report, or E 31before the expiration ittenof 10 days after a party has filed a separate case conference report, E 32unless the notice Incontains a certification, with supporting facts, that the person to be Eexamined is expected Toto leave the state and be unavailable for examination in this state unless deposed before that time",
+  "summary_method": "sumy",
+  "summary_char_count": 458,
+  "original_char_count": 1086,
+  "compression_ratio": 0.42
+}

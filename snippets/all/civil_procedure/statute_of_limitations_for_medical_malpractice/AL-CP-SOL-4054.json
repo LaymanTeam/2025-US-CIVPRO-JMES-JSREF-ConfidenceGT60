@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-SOL-4054",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Plai\nsubmit offer \n 60Cand tribunal \nomplaints;determine if \nrohibitedproperly supp\ngives rise to \n\nprofessional\nshall be 2 ye\nfollowing ac\ncause of act\nclaim based\nlimitations p\nnot be extin\nto this parag\n \nME ST T. 2\n \nracticeAction for d\nrst befor injury ba\nrectorhealth care p\n Claimsrendering or\nffice as ato render pro\ncedent toservices mu\n a medicalwithin five y\nction indate injury o\n Claimantthree years f\n certificateinjury is dis\nxpert andwhichever o\nert which \nlusion thatMD CTS &\nparted\u00a7 5-109\nble \ncare and\nrture\nant\u2019s\nt\nst be\n0 days of\nunless time\ncertain\nrwise\n dismissed\ndice\nUD PRO\nrAction base\nerror,contract or t\nainst amalpractice,\nrovidermistake aga\nd byhealth care p\nntiff must\u201cshall be co\nof proofonly within \nmustnext after th\nevidence,of action acc\norted,but no actio\nreasonablecommenced\n\n negligence\nars\ncrual of\nion except\n on 3-year\neriod may\nguished due\nraph.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "must",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 143
+  },
+  "extracted_date": "2025-11-05T02:38:33.005471",
+  "citations": [
+    {
+      "text": "UnknownCitation('parted\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 493,
+      "offset_end": 500,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:37.098843",
+  "summary": "rAction base error,contract or t ainst amalpractice, rovidermistake aga d byhealth care p ntiff must\u201cshall be co of proofonly within mustnext after th evidence,of action acc orted,but no actio reasonablecommenced",
+  "summary_method": "sumy",
+  "summary_char_count": 212,
+  "original_char_count": 889,
+  "compression_ratio": 0.24
+}

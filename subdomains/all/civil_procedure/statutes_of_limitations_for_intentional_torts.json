@@ -1,0 +1,25 @@
+{
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Intentional Torts",
+  "snippet_count": 5,
+  "source": "Westlaw",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/all/civil_procedure/statutes_of_limitations_for_intentional_torts/AL-CP-SOL-4341.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/statutes_of_limitations_for_intentional_torts/AL-CP-SOL-4352.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/statutes_of_limitations_for_intentional_torts/AL-CP-SOL-4365.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/statutes_of_limitations_for_intentional_torts/AL-CP-SOL-4367.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/statutes_of_limitations_for_intentional_torts/AL-CP-SOL-4376.json"
+    }
+  ]
+}

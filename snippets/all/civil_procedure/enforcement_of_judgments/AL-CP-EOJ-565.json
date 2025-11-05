@@ -1,0 +1,59 @@
+{
+  "snippet_id": "AL-CP-EOJ-565",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "mentagainst whom the\njudgment or order was\nentered; execution\noneyshall direct that only\nthe property in which\na named judgment\ndebtor or obligor who\nis not deceased has an\ninterest, or the debts\nonowed to the named\n ajudgment debtor or\nobligor, be levied upon\nor sold thereunder and\nshall specify the last\nknown address of that\njudgment debtor or\nalobligor\n \nNY CPLR \u00a7 5230\n \nA money judgment\n bymay be enforced\nagainst any property\nwhich could be\nassigned or transferred,\nwhether it consists of a\npresent or future right\nor interest and whether\nor not it is vested,\nunless it is exempt\nfrom application to\nthe satisfaction of the\njudgment\n \neriffNY CPLR \u00a7 5201\n \n Debt\nt to\ner\n's\n, Et\n\naffecting the title to\nreal property, provided,\nhowever, that where\nthe clerk maintains\na section and block\nindex, a judgment\naffecting the title to,\nor the possession,\nuse or enjoyment of,\nreal property may be\nentered in such index in\nlieu thereof\n \nNY CPLR \u00a7 5018",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.6,
+    "modal_verbs": [
+      "shall",
+      "could",
+      "may"
+    ],
+    "subjects": [
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 166
+  },
+  "extracted_date": "2025-11-05T02:38:29.538131",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 368,
+      "offset_end": 369,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 656,
+      "offset_end": 657,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 947,
+      "offset_end": 948,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:22.027478",
+  "summary": "affecting the title to real property, provided, however, that where the clerk maintains a section and block index, a judgment affecting the title to, or the possession, use or enjoyment of, real property may be entered in such index in lieu thereof",
+  "summary_method": "sumy",
+  "summary_char_count": 248,
+  "original_char_count": 953,
+  "compression_ratio": 0.26
+}

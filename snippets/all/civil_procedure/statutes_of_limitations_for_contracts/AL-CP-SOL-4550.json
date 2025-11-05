@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4550",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "barred\nagains\nshall h\nthis st\nyears \nsuch a\nbroug\njudgm\nrender\nten ye\ncomm\naction\n \nAction\nyears\n \nAn action for breachAction\nof any contract for salejudgm\nmust be commenceda cour\nwithin 6 years afterstate o\nthe cause of action hasStates\naccrued.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:33.638568",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:47.297907",
+  "summary": "barred agains shall h this st years such a broug judgm render ten ye comm action",
+  "summary_method": "sumy",
+  "summary_char_count": 80,
+  "original_char_count": 246,
+  "compression_ratio": 0.33
+}

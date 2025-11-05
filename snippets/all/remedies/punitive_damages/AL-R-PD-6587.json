@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-R-PD-6587",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "Restitution; C\nAction; Forfe\n \nNEW JERSEY\n \nNJ ST 2A:15-\ntitle; Punitive\nact\n \nNJ ST 2A:15-\nDefinitions\n \nNJ ST 2A:15-\nPunitive dama\nrequested in c\n \nNJ ST 2A:15-\nStandard of pr\ndetermination\n \nNJ ST 2A:15-\nBifurcated tria\nmultiple defen\n \nNJ ST 2A:15-\nDetermination\naward; cap on\nexceptions\n \nNJ ST 2A:15-\nnew claims fo\ndamages crea\n \nNJ ST 2A:15-\nnot to be infor\ncap on damag\n \nNJ ST 2A:15-\nRecord referre\ncriminal inves\n \nNJ ST 2A:23B\nDamages; fee\nexpenses; oth\nremedies\n \n\nivil\niture\nClear and co\nevidence\n5.9 Short \n damagesNJ ST 2A:15\n \n5.10\n5.11\nges to be\nomplaint\n5.12\noof;\n5.13\nls;\ndants\n5.14\n of\n amount;\n5.15 No\nr punitive\nted\n5.16 Jury\nmed of\nes\n5.17\nd for\ntigation\n-21\ns and\ner\n\nNH ST \u00a7 57\n \nProvider ma\npunitive dam\nagainst pers\nclones wirel\ntelephone\n \nNH ST \u00a7 63\n \nnvincingActual mali\naccompanie\nwanton and \n-5.12disregard of\nwho foresee\nbe harmed b\nacts or omis\nburden of pr\nnot be satisf\nproof of any\nnegligence i\ngross neglig\n \nNJ ST 2A:1\n \n\n0-A:11\ny obtain\nages\non who\ness\n8:24\nce orShall not ex\nd by atimes the li\nwillfulcompensato\n personsor $350,00\nably mightis greater\ny those \nsions; thisNJ ST 2A:1\noof may \nied by\n degree of\nncluding\nence\n5-5.12\n\nceed five\nability for\nry damages\n0, whichever\n5-5.14",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 217
+  },
+  "extracted_date": "2025-11-05T02:38:36.097883",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 698,
+      "offset_end": 699,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 774,
+      "offset_end": 775,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:25.222872",
+  "summary": "y obtain ages on who ess 8:24 ce orShall not ex d by atimes the li willfulcompensato personsor $350,00 ably mightis greater y those sions; thisNJ ST 2A:1 oof may ied by degree of ncluding ence 5-5.12",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 1225,
+  "compression_ratio": 0.16
+}

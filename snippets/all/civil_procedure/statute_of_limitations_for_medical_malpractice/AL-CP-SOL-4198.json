@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4198",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Notice \n-60contain name\nor moredefendants, s\nplain stateme\nshowing plai\n-80 Suitsentitled to re\nt enemyinterrogatorie\ndisclosures a\nby state Rule\n-100Procedure, an\nofbe signed by\nnction oror his or her \nibitionNotice must \non all defend\n-545required by r\nedicalservice of su\nand complain\nafter filing an\n6-100service partie\nengage in dis\nmagesinvolving pro\nssionalof documents\ndepositions.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:33.031211",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:40.673724",
+  "summary": "Notice -60contain name or moredefendants, s plain stateme showing plai -80 Suitsentitled to re t enemyinterrogatorie disclosures a by state Rule -100Procedure, an ofbe signed by nction oror his or her ibitionNotice must on all defend -545required by r edicalservice of su and complain after filing an 6-100service partie engage in dis magesinvolving pro ssionalof documents depositions.",
+  "summary_method": "sumy",
+  "summary_char_count": 386,
+  "original_char_count": 389,
+  "compression_ratio": 0.99
+}

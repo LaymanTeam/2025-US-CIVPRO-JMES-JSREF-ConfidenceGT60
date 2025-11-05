@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-DAI-257",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Parties to civil a\ninterrogatories, am\nbased on Rules 3\nDepositions Upon\nThis table covers\ninterrogatories.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:29.294667",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:14.921033",
+  "summary": "Parties to civil a interrogatories, am based on Rules 3 Depositions Upon This table covers interrogatories.",
+  "summary_method": "sumy",
+  "summary_char_count": 107,
+  "original_char_count": 107,
+  "compression_ratio": 1.0
+}

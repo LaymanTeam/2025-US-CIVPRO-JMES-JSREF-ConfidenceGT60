@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4433",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "for an account:\ns\nnt of\neration for\nyment: 2 years\n on judgement:\necution to\ne a judgment\nney damages\ned in any court",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:33.589072",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:44.869737",
+  "summary": "for an account: s nt of eration for yment: 2 years on judgement: ecution to e a judgment ney damages ed in any court",
+  "summary_method": "sumy",
+  "summary_char_count": 116,
+  "original_char_count": 117,
+  "compression_ratio": 0.99
+}

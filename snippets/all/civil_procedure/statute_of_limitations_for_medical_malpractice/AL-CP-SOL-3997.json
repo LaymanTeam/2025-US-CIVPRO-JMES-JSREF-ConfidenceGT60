@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-SOL-3997",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Any\nrofessional\n between\nrovider and\non shall not\nmitation\non based\nbject or\noncealment\nust be\nin the\n(1) year\nl of action\n above\nears from\nact, or\ning rise to\n19\nr damagesIf person en\n deathbring action\nbreachhealth care\ntort, orfor injury o\nainstunder 18 ye\nh carethen limitat\nsed onis tolled un\nmust beattains age \n no moreno event sh\n after theinjury or de\n\nty (30)\nanel issues\no party\nence or\nth litigation\nlaims or\nitted to\nel and any\njurisdiction\nclaims must\nroceedings\n006\ntitled to\n against\n provider\nr death is\nars of age,\nions period\ntil claimant\nof 18, but in\nall action for\nath pursuant",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 110
+  },
+  "extracted_date": "2025-11-05T02:38:32.994467",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:36.163474",
+  "summary": "ty (30) anel issues o party ence or th litigation laims or itted to el and any jurisdiction claims must roceedings 006 titled to against provider r death is ars of age, ions period til claimant of 18, but in all action for ath pursuant",
+  "summary_method": "sumy",
+  "summary_char_count": 235,
+  "original_char_count": 599,
+  "compression_ratio": 0.39
+}

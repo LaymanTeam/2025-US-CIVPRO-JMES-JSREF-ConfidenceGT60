@@ -1,0 +1,85 @@
+{
+  "snippet_id": "AL-T-PL-6766",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "IN ST 34-30-23-1\nApplicability; clai\nnot included\n \nIN ST 34-30-23-2\nApplicability; pers\nincluded\n \nIN ST 34-30-23-3\nWeight gain or obe\n \nIN ST 34-51-3-6\nPayment and alloc\nof damages\n \nIOWA\n \nIA ST \u00a7 135M.5\nExemption from\ndisciplinary action\ncivil liability, and\ncriminal prosecuti\n \nIA ST \u00a7 142C.11\nImmunity\n \nIA ST \u00a7 142C.12\nService but not a s\n \nIA ST \u00a7 613.18\nLimitation on\nproducts liability o\nnonmanufacturers\n \nIA ST \u00a7 683.1\nProhibition of cert\nactions resulting fr\ncriminal or unlawf\nuse of firearm,\nfirearm accessory,\nammunition by a t\nparty--definitions\n \nIA ST \u00a7 668.12\nLiability for produ\ndefenses\n \nIA R 1.275 Attorn\nfees\n \n\nms\nons\nsity\nation\nA person who is not the\nmanufacturer but sells\na product is immune\nfrom any suit based\n,upon strict liability\nin tort or breach of\nonimplied warranty of\nmerchantability which\narises solely from\nan alleged defect in\nthe original design\nor manufacture of a\naleproduct\n \nIA ST \u00a7 613.18\n \nfA person shall\nnot bring or\nmaintain an action\nagainst a firearm,\nainfirearm accessory,\nomor ammunition\nulmanufacturer, importer,\ndistributor, trade\n orassociation, seller, or\nhirddealer for any of the\nfollowing: a.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 185
+  },
+  "extracted_date": "2025-11-05T02:38:36.368622",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 198,
+      "offset_end": 199,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 290,
+      "offset_end": 291,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 317,
+      "offset_end": 318,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 355,
+      "offset_end": 356,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 424,
+      "offset_end": 425,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 572,
+      "offset_end": 573,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 930,
+      "offset_end": 931,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:28.939980",
+  "summary": "fA person shall not bring or maintain an action against a firearm, ainfirearm accessory, omor ammunition ulmanufacturer, importer, distributor, trade orassociation, seller, or hirddealer for any of the following: a.",
+  "summary_method": "sumy",
+  "summary_char_count": 215,
+  "original_char_count": 1157,
+  "compression_ratio": 0.19
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3047",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Obtaining a\nnonresident broker's\nlicense shall constitute\nsufficient contact\nwith this state for the\nexercise of personal\njurisdiction over the\nlicensee in any action\narising out of the\nlicensee's activity in\nthis state.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:31.388317",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:18.263674",
+  "summary": "Obtaining a nonresident broker's license shall constitute sufficient contact with this state for the exercise of personal jurisdiction over the licensee in any action arising out of the licensee's activity in this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 220,
+  "original_char_count": 220,
+  "compression_ratio": 1.0
+}

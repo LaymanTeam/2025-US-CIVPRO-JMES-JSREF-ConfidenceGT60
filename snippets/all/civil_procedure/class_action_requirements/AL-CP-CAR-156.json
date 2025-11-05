@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-CAR-156",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "AK R RCP Rule 1\nJoinder of Persons\nNeeded for Just\nAdjudication\n \nAK R RCP Rule 2\nClass Actions\n \nARIZONA\n \nAZ ST RCP Rule \nRequired Joinder o\nParties\n \nAZ ST RCP Rule \nClass Actions\n \n\na member or members\n9to sue or be sued on\nbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\n3impracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 104
+  },
+  "extracted_date": "2025-11-05T02:38:29.184552",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 15,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 75,
+      "offset_end": 81,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:37.046081",
+  "summary": "AZ ST RCP Rule Required Joinder o Parties",
+  "summary_method": "sumy",
+  "summary_char_count": 41,
+  "original_char_count": 579,
+  "compression_ratio": 0.07
+}

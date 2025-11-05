@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5338",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "An\n made contrary\nprovisions\n section, is\ntely void and is a\npt of the court,\n from which the\nena was issued,\nwhich the witness\nirected to attend.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:34.132586",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.523524",
+  "summary": "An made contrary provisions section, is tely void and is a pt of the court, from which the ena was issued, which the witness irected to attend.",
+  "summary_method": "sumy",
+  "summary_char_count": 143,
+  "original_char_count": 146,
+  "compression_ratio": 0.98
+}

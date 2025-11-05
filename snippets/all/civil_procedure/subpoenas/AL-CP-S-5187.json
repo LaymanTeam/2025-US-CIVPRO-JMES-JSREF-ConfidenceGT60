@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5187",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 54,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MISSOURI\n \nMO R RCP Rule 5\nSubpoena for Taki\nDeposition\n \nMO ST 491.090\nSummons of\nwitnesses--proced\nconsequences of fa\nto appear\n \nMO ST 491.100\nSummons, form--\nhow issued--subpo\nfor property, court\nauthority to quash\nwhen exercised\n \nMO ST 491.110\nSubpoenas, by wh\nserved\n \nMO ST 491.120\nSubpoenas, how s\nand returned\n \nMO ST 491.130 F\nto be tendered, wh\n \nMO ST 491.140\nWitness liable to\naction, when\n \nMO ST 491.150\nAttendance, how\nenforced\n \nMO ST 491.160\nAttachment may is\nwhen\n \nMO ST 491.170\nWitness attached, \nbe discharged on b\n \nMO ST 491.180\nPenalty where par\nrefuses to attend a\ntestify, Et seq.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 102
+  },
+  "extracted_date": "2025-11-05T02:38:34.108688",
+  "citations": [
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 20,
+      "offset_end": 26,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:59.583510",
+  "summary": "Summons, form-- how issued--subpo for property, court authority to quash when exercised",
+  "summary_method": "sumy",
+  "summary_char_count": 87,
+  "original_char_count": 608,
+  "compression_ratio": 0.14
+}

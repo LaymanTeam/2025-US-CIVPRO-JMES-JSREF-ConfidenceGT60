@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5023",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "13:3667.1\nLegislators, legisla\nofficials, and perso\nnot required to app\nas witnesses in cou\nor at administrativ\nproceedings\n \n\nThe clerk or judge of\nthe court wherein the\naction is pending, at\nlsorythe request of a party,\nessesshall issue subpoenas\nfor the attendance of\nitwitnesses at hearings or\ntrials.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:34.086916",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.201046",
+  "summary": "The clerk or judge of the court wherein the action is pending, at lsorythe request of a party, essesshall issue subpoenas for the attendance of itwitnesses at hearings or trials.",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 305,
+  "compression_ratio": 0.58
+}

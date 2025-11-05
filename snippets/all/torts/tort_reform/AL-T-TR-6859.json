@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-T-TR-6859",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "An award\nof future damages\nshall not be reduced\nto present value by the\nercourt and no interest is\nureto be charged on said\n0,000damages\ndic \niodAL ST \u00a7 6-11-3\nt to \nrms;\nt\nnce;\nt to\nent\nf\n;\nupon\nation\n\n0020 SURVEYS 30\nATUTORY SURVEYS: Civi\nTort Reform\nThomson Reuters April 2023\nlation aimed at reducing the p\nmonly enacted proposals adv\nges, limitations on attorney's\nws governing joint and severa\n tort reform in the medical ma\neading Health Care: Medical M\nStandards for\nPunitive Damages\nPunitive damages may\nnot be awarded in any\ncivil action, except for\nwrongful death, other\nthan in a tort action\nwhere it is proven by\nclear and convincing\nevidence that the\ndefendant consciously\nor deliberately engaged\nin oppression, fraud,\nwantonness, or malice\nwith regard to the\nplaintiff\n \nAL ST \u00a7 6-11-20\n \n\nl Laws: Torts\nrevalence of tort claims prosec\nanced by proponents of tort r\n fees, class action reforms, m\nl liability and admissibility of \nlpractice context, a table devot\nalpractice.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 169
+  },
+  "extracted_date": "2025-11-05T02:38:36.609064",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 151,
+      "offset_end": 152,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 792,
+      "offset_end": 793,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:34.081071",
+  "summary": "An award of future damages shall not be reduced to present value by the ercourt and no interest is ureto be charged on said 0,000damages dic iodAL ST \u00a7 6-11-3 t to rms; t nce; t to ent f ; upon ation",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 990,
+  "compression_ratio": 0.2
+}

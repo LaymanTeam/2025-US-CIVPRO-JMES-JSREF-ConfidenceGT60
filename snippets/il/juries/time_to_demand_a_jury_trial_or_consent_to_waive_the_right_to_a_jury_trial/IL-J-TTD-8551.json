@@ -1,0 +1,36 @@
+{
+  "snippet_id": "IL-J-TTD-8551",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IL",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded by the plaintiff at the time the action is commenced and by the defendant not later than the filing of his/her answer; otherwise the party waives a jury \n(735 ILCS 5/2-1105)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:38.163982",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:55.857860",
+  "summary": "A jury trial must be demanded by the plaintiff at the time the action is commenced and by the defendant not later than the filing of his/her answer; otherwise the party waives a jury",
+  "summary_method": "sumy",
+  "summary_char_count": 182,
+  "original_char_count": 203,
+  "compression_ratio": 0.9
+}

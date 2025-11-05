@@ -1,0 +1,153 @@
+{
+  "snippet_id": "AL-CP-DAI-291",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "MAINE\n \nME R RCP Rule 3\nDepositions Upon\nExamination\n \nME R RCP Rule 3\nDepositions Upon\nWritten Questions\n \nME R RCP Rule 3\nUse of Deposition\nCourt Proceedings\n \nME R RCP Rule 3\nInterrogatories to\nParties\n \nMARYLAND\n \nMD R RCP CIR\nCT Rule 2-411\nDeposition--Right\nTake\n \nMD R RCP CIR\nCT Rule 2-412\nDeposition--Notic\n \nMD R RCP CIR\nCT Rule 2-413\nDeposition--Place\n \nMD R RCP CIR C\nRule 2-413.1 Perm\nAttendance\n \nMD R RCP CIR\nCT Rule 2-414\nDeposition--Office\nBefore Whom Tak\n \n\notice\ning;\nd\nts, Et\nLeave of court must\nbe obtained only if\n0the plaintiff seeks to\n Oraltake a deposition prior\nto the expiration of\n30 days after service\n1of the summons and\ncomplaint\n \nME R RCP Rule 30\n2 \ns in\n3\nLeave of court must\nbe obtained to take a\ndeposition before the\nearliest day on which\n Toany defendant's initial\npleading or motion is\nrequired\n \nMD R RCP CIR CT\neRule 2-411\n \nT\nitted\nr\nen\n\nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nME R RCP Rule 31\n \nWithin 30 days after\nservice of the notice\nand written questions,\na party may serve cross\nquestions; within 15\ndays after service of\ncross questions, a party\nmay serve redirect\nquestions; within 15\ndays after service of\nredirect questions, a\nparty may serve recross\nquestions\n \nMD R RCP CIR CT\nRule 2-417\n \n\nRegardless of theNo mo\nmethod by whichwithou\na deposition was \nrecorded or is toME R\nbe used in court \nproceedings, a party\nusing a deposition\nin court proceedings\nshall provide to the\ncourt an accurate\nwritten transcript of the\ndeposition\n \nME R RCP Rule 32\n \nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in court \nproceedings is notMD R\nspecifiedRule 2\n  \nMD R RCP CIR CT\nRule 2-419\n \n\nre than 30\nt leave of court\n RCP Rule 33\nre than 30\nt order of court\n RCP CIR CT\n-421",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 364
+  },
+  "extracted_date": "2025-11-05T02:38:29.304937",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 17,
+      "offset_end": 23,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 64,
+      "offset_end": 70,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 117,
+      "offset_end": 123,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 171,
+      "offset_end": 177,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 234,
+      "offset_end": 240,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 286,
+      "offset_end": 292,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 333,
+      "offset_end": 339,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 379,
+      "offset_end": 385,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 426,
+      "offset_end": 432,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 672,
+      "offset_end": 679,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1250,
+      "offset_end": 1257,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 1554,
+      "offset_end": 1560,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 1819,
+      "offset_end": 1826,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 1958,
+      "offset_end": 1964,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 2005,
+      "offset_end": 2012,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 15,
+  "last_updated": "2025-11-05T02:39:15.747608",
+  "summary": "otice ing; d ts, Et Leave of court must be obtained only if 0the plaintiff seeks to Oraltake a deposition prior to the expiration of 30 days after service 1of the summons and complaint",
+  "summary_method": "sumy",
+  "summary_char_count": 184,
+  "original_char_count": 2057,
+  "compression_ratio": 0.09
+}

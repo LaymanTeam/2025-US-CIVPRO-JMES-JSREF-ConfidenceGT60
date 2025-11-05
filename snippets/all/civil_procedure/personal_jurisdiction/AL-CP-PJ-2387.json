@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-PJ-2387",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "In\nn to any other\nd provided by\nr by statute,\nal jurisdiction\n landlord may\nuired in a civil\n or proceeding\nted in the court\n service of\ns in the manner\ned by this\nn.\n \u00a7 19-3B-202\n \u00a7 35-9A-123",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:31.261038",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 168,
+      "offset_end": 169,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 181,
+      "offset_end": 182,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:04.154717",
+  "summary": "In n to any other d provided by r by statute, al jurisdiction landlord may uired in a civil or proceeding ted in the court service of s in the manner ed by this n.",
+  "summary_method": "sumy",
+  "summary_char_count": 163,
+  "original_char_count": 192,
+  "compression_ratio": 0.85
+}

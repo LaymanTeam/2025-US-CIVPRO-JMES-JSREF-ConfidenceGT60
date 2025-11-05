@@ -1,0 +1,43 @@
+{
+  "snippet_id": "FL-JI-TOC-9082",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "\u00a7 40.50)\nThe court shall orally instruct the jury before or after arguments and may provide appropriate instructions during the trial\n (Fla. R. Civ.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:39.165561",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:55.504365",
+  "summary": "\u00a7 40.50) The court shall orally instruct the jury before or after arguments and may provide appropriate instructions during the trial (Fla. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 147,
+  "original_char_count": 148,
+  "compression_ratio": 0.99
+}

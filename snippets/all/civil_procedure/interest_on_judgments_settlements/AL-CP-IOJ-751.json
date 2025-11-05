@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-IOJ-751",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "FL ST \u00a7 55.03\n \nJudgments shall bear\nannual interest upon\nthe principal amount\norecovered at a rate\nnequal to the prime rate\nas published by the\nd;Board of Governors\nof the Federal Reserve\nerestSystem, as published\nin statistical release H.\n\nJudgment for violation\nof the Georgia Land\nSales Act, GA ST\n\u00a7 44-3-5, shall bear\ninterest at the rate of\n7% per annum from\nthe date of payment\ndown to the date of\nrepayment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:29.750093",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 302,
+      "offset_end": 303,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:44.940674",
+  "summary": "Judgments shall bear annual interest upon the principal amount orecovered at a rate nequal to the prime rate as published by the d;Board of Governors of the Federal Reserve erestSystem, as published in statistical release H.",
+  "summary_method": "sumy",
+  "summary_char_count": 224,
+  "original_char_count": 415,
+  "compression_ratio": 0.54
+}

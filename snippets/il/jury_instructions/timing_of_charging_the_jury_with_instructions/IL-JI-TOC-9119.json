@@ -1,0 +1,35 @@
+{
+  "snippet_id": "IL-JI-TOC-9119",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IL",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "After the jury is selected and before opening statements, the court may orally instruct the jury on cautionary or preliminary matters and on the substantive law applicable to the case; after the close of evidence, the court shall repeat any applicable instructions given to the jury before opening statements and instruct the jury on procedural issues and the substantive law applicable to the case; nothing is intended to restrict the court's authority to give any appropriate instruction during the trial\n(Ill. Sup.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 82
+  },
+  "extracted_date": "2025-11-05T02:38:39.169508",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.446646",
+  "summary": "After the jury is selected and before opening statements, the court may orally instruct the jury on cautionary or preliminary matters and on the substantive law applicable to the case; after the close of evidence, the court shall repeat any applicable instructions given to the jury before opening statements and instruct the jury on procedural issues and the substantive law applicable to the case; nothing is intended to restrict the court's authority to give any appropriate instruction during the trial (Ill. Sup.",
+  "summary_method": "sumy",
+  "summary_char_count": 517,
+  "original_char_count": 517,
+  "compression_ratio": 1.0
+}

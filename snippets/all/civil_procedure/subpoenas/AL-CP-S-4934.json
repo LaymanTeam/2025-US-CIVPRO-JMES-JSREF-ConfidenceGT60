@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4934",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Upon the\nrequest of any other\nparty and the payment\nof reasonable costs,\nthe party serving the\nsubpoena shall provide\nto the requesting party\ncopies of all documents\nobtained in response\nto the subpoena.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:34.073700",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:54.432679",
+  "summary": "Upon the request of any other party and the payment of reasonable costs, the party serving the subpoena shall provide to the requesting party copies of all documents obtained in response to the subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 203,
+  "original_char_count": 203,
+  "compression_ratio": 1.0
+}

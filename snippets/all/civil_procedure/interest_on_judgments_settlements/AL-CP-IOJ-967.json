@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-967",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "interest is owed is more\nthan one year, such\ninterest for the first\nyear shall be calculated\nin accordance with the\npreceding sentence, and\nsuch interest for each\nadditional year shall\nbe calculated on the\nprincipal amount due\nat an annual rate equal\nto the weekly average\none-year constant\nmaturity treasury yield,\nas published by the\nboard of governors\nof the Federal\nReserve System,\nfor the calendar\nweek preceding the\nbeginning of each\nadditional year.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:29.775415",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:31.715900",
+  "summary": "interest is owed is more than one year, such interest for the first year shall be calculated in accordance with the preceding sentence, and such interest for each additional year shall be calculated on the principal amount due at an annual rate equal to the weekly average one-year constant maturity treasury yield, as published by the board of governors of the Federal Reserve System, for the calendar week preceding the beginning of each additional year.",
+  "summary_method": "sumy",
+  "summary_char_count": 456,
+  "original_char_count": 456,
+  "compression_ratio": 1.0
+}

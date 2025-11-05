@@ -1,0 +1,18 @@
+{
+  "state": "RI",
+  "domain": "ADR",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ri/adr/alternative_dispute_resolution.json"
+    },
+    {
+      "$ref": "../../subdomains/ri/adr/intervention.json"
+    },
+    {
+      "$ref": "../../subdomains/ri/adr/party_submission_of_exceptions_objections.json"
+    }
+  ]
+}

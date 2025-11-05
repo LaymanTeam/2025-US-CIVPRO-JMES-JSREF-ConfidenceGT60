@@ -1,0 +1,52 @@
+{
+  "snippet_id": "AL-CP-SOL-4678",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "VT ST T. 12\n \nAction for in\nto person ca\nby act or om\nof another p\nmust be com\nwithin three\naccrual of ca\naction \u201cprov\nthe cause of\nshall be dee\naccrue as of\nof the discov\ninjury.\u201d\n \nVT ST T. 12\n \nAction base\ncontract, no\nspecified, in\nand signed b\ndefendant o\nmust be com\nwithin five y\naccrual of ca\naction wheth\ncontract is u\nActions upo\ncontract tha\n\nept asNone\novided, \nmenced\nears after\n action\n not\n \u00a7 511\njuries\nused\nission\nerson\nmenced\n years after\nuse of\nided that\n action\nmed to\n the date\nery of the\n \u00a7 512\nd onNone\nt otherwise \n writing\ny\nr agent\nmenced\nears after\nuse of\ner or not\nnder seal.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "shall",
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 122
+  },
+  "extracted_date": "2025-11-05T02:38:33.869072",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 406,
+      "offset_end": 407,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 511,
+      "offset_end": 512,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:50.463084",
+  "summary": "ept asNone ovided, menced ears after action not \u00a7 511 juries used ission erson menced years after use of ided that action med to the date ery of the \u00a7 512 d onNone t otherwise writing y r agent menced ears after use of er or not nder seal.",
+  "summary_method": "sumy",
+  "summary_char_count": 239,
+  "original_char_count": 603,
+  "compression_ratio": 0.4
+}

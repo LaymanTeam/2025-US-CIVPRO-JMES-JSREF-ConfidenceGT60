@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4448",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "tion shall be\nenced after",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 5
+  },
+  "extracted_date": "2025-11-05T02:38:33.597025",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.093868",
+  "summary": "tion shall be enced after",
+  "summary_method": "sumy",
+  "summary_char_count": 25,
+  "original_char_count": 25,
+  "compression_ratio": 1.0
+}

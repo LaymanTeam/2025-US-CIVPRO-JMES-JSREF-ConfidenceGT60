@@ -1,0 +1,13 @@
+{
+  "state": "AK",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ak/adr/intervention/AK-A-I-6962.json"
+    }
+  ]
+}

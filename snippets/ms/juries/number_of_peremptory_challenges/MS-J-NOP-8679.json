@@ -1,0 +1,32 @@
+{
+  "snippet_id": "MS-J-NOP-8679",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "text": "For a 12-person jury, each side gets 4 challenges and for a 6-person jury, each side gets 2 challenges;\nEach party is allowed 1 additional challenge for alternate jurors\n(M.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:38.176545",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:09.153906",
+  "summary": "For a 12-person jury, each side gets 4 challenges and for a 6-person jury, each side gets 2 challenges; Each party is allowed 1 additional challenge for alternate jurors",
+  "summary_method": "sumy",
+  "summary_char_count": 169,
+  "original_char_count": 179,
+  "compression_ratio": 0.94
+}

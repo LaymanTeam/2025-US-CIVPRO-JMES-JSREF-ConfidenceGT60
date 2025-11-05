@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AK-V-VTL-10187",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AK",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "Subject to a change of venue motion, an action shall be conducted in a venue district within the judicial district at a location which would best serve the convenience of the parties and witnesses (Alaska R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "would"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:40.240903",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:05.482373",
+  "summary": "Subject to a change of venue motion, an action shall be conducted in a venue district within the judicial district at a location which would best serve the convenience of the parties and witnesses (Alaska R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 212,
+  "original_char_count": 212,
+  "compression_ratio": 1.0
+}

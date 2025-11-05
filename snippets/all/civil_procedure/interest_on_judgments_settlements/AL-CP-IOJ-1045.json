@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1045",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "This yield,\nrounded to the nearest\none percent, or four\npercent, whichever is\ngreater, shall be the\nannual interest rate\nduring the succeeding\ncalendar year.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:29.784390",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.445910",
+  "summary": "This yield, rounded to the nearest one percent, or four percent, whichever is greater, shall be the annual interest rate during the succeeding calendar year.",
+  "summary_method": "sumy",
+  "summary_char_count": 157,
+  "original_char_count": 157,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-4969",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "number, set out text\nof rules 1.701(4) and\n1.701(5), and command\nperson to do following\nat specified time\nand place: produce\ndesignated documents,\nelectronically stored\ninformation, or tangible\nthings in person's\npossession, custody,\nor control, or permit\ninspection of premises\n \nIA R. 1.1701\n \n\nfighter, as defined in\nsection 85.61, who\nis subpoenaed to\nappear as a witness\nin connection with a\nmatter regarding an\nevent or transaction\nwhich the fire\nfighter perceived or\ninvestigated in the\ncourse of duty as a\nvolunteer fire fighter,\nshall receive reasonable\ncompensation as\ndetermined by the\ncourt from the party\nwho subpoenaed the\nvolunteer fire fighter.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 102
+  },
+  "extracted_date": "2025-11-05T02:38:34.079275",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:54.912356",
+  "summary": "number, set out text of rules 1.701(4) and 1.701(5), and command person to do following at specified time and place: produce designated documents, electronically stored information, or tangible things in person's possession, custody, or control, or permit inspection of premises",
+  "summary_method": "sumy",
+  "summary_char_count": 278,
+  "original_char_count": 660,
+  "compression_ratio": 0.42
+}

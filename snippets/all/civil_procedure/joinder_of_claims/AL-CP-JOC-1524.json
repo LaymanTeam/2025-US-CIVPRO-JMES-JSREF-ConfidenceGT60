@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-JOC-1524",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "892\n\nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nKS ST 60-218\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nKY ST RCP Rule\n18.02\n \nNone\n \n\nNoneCertai\n involv\n \nKS ST\n \nNoneNone\n  \nNoneNone\n  \n\nn claims\ning mortgages\n 58-2311",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 113
+  },
+  "extracted_date": "2025-11-05T02:38:30.453283",
+  "citations": [
+    {
+      "text": "Rule\n18",
+      "type": "court_rule",
+      "offset_start": 570,
+      "offset_end": 577,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:35.224044",
+  "summary": "Whenever a claim is one cognizable only after another claim has been prosecuted to a conclusion, the two claims may be joined in a single action; however, the court may grant relief in that action only in accordance with the relative substantive rights of the parties",
+  "summary_method": "sumy",
+  "summary_char_count": 267,
+  "original_char_count": 676,
+  "compression_ratio": 0.39
+}

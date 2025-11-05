@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5683",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "inspection before trial, \nnotice must be served28 U.S\non each party beforeRule 4\nsubpoena is served.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:34.184920",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.643424",
+  "summary": "inspection before trial, notice must be served28 U.S on each party beforeRule 4 subpoena is served.",
+  "summary_method": "sumy",
+  "summary_char_count": 99,
+  "original_char_count": 100,
+  "compression_ratio": 0.99
+}

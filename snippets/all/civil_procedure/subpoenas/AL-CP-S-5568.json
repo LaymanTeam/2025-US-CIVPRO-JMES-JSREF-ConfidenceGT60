@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5568",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If a witness\ns service of a\nena, or fails to\n after service of\noena, the court\nsue a warrant to\neriff of the county\nst the witness\ning the witness\n the court.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:34.166578",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.259951",
+  "summary": "If a witness s service of a ena, or fails to after service of oena, the court sue a warrant to eriff of the county st the witness ing the witness the court.",
+  "summary_method": "sumy",
+  "summary_char_count": 156,
+  "original_char_count": 158,
+  "compression_ratio": 0.99
+}

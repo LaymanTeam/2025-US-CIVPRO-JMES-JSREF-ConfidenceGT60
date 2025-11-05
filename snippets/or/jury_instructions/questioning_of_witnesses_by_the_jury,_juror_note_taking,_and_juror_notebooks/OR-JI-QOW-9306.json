@@ -1,0 +1,31 @@
+{
+  "snippet_id": "OR-JI-QOW-9306",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OR",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "With the court's consent, jurors are permitted to submit to the court written questions directed to witnesses or to the court (ORCP 58)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:39.187537",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:50.070072",
+  "summary": "With the court's consent, jurors are permitted to submit to the court written questions directed to witnesses or to the court (ORCP 58)",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 135,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "ME-A-IOM-7459",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "ME",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "A person serving as an ADR provider under contract with the Judicial Department or as the Director of the Court Alternative Dispute Resolution Service is immune from any civil liability, as are employees of governmental entities, under the Maine Tort Claims Act, for acts performed within the scope of the provider's or the director's duties.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:37.092133",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:23.014825",
+  "summary": "A person serving as an ADR provider under contract with the Judicial Department or as the Director of the Court Alternative Dispute Resolution Service is immune from any civil liability, as are employees of governmental entities, under the Maine Tort Claims Act, for acts performed within the scope of the provider's or the director's duties.",
+  "summary_method": "sumy",
+  "summary_char_count": 342,
+  "original_char_count": 342,
+  "compression_ratio": 1.0
+}

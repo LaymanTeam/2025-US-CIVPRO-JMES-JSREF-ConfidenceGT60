@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5059",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "13:3662(A) who\ntravels by common\ncarrier shall be paid\nfor the actual expenses\nof travel on the\nbasis of the means\nof transportation\nreasonably utilized and\nthe distance necessarily\ntraveled to and from the\nwitness's residence by\nthe shortest practical\nroute.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:34.090683",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:57.087480",
+  "summary": "13:3662(A) who travels by common carrier shall be paid for the actual expenses of travel on the basis of the means of transportation reasonably utilized and the distance necessarily traveled to and from the witness's residence by the shortest practical route.",
+  "summary_method": "sumy",
+  "summary_char_count": 259,
+  "original_char_count": 259,
+  "compression_ratio": 1.0
+}

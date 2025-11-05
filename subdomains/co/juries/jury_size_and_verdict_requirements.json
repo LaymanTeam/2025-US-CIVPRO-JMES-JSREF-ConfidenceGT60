@@ -1,0 +1,13 @@
+{
+  "state": "CO",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/co/juries/jury_size_and_verdict_requirements/CO-J-JS&-8457.json"
+    }
+  ]
+}

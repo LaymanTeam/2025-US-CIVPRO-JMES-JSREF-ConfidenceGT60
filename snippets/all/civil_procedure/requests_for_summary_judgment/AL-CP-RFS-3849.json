@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-RFS-3849",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "The \nadverse party prior28 U.S\nto the day of hearingRule 5\nmay serve opposing \naffidavits\n \n28 U.S.C.A., FRCP\nRule 56\n \nThe motion shall beNo req\nserved at least 10docum\ndays before the timeadditio\nfixed for the hearing; \nadverse party, prior toGU ST\nthe day of the hearing,RCP R\nmay serve opposing \naffidavits\n \nGU ST SUPER CT\nRCP Rule 56\n \nThe motion shallNo req\nbe served upon thedocum\nadverse party at leastadditio\n10 days before the time \nfixed for the hearing;32A L\nadverse party prior36.3\nto the day of hearing \nmay serve opposing\naffidavits\n \n32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 95
+  },
+  "extracted_date": "2025-11-05T02:38:32.798037",
+  "citations": [
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 110,
+      "offset_end": 117,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 332,
+      "offset_end": 339,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:33.487441",
+  "summary": "The motion shallNo req be served upon thedocum adverse party at leastadditio 10 days before the time fixed for the hearing;32A L adverse party prior36.3 to the day of hearing may serve opposing affidavits",
+  "summary_method": "sumy",
+  "summary_char_count": 204,
+  "original_char_count": 563,
+  "compression_ratio": 0.36
+}

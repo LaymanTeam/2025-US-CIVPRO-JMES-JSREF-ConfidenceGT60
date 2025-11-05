@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5001",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The\nrecords described in\nthe subpoena shall be\naccompanied by the\naffidavit of a custodian\nof the records, stating\nin substance each of\nthe following: (1)\nThe affiant is a duly\nauthorized custodian\nof the records and has\nauthority to certify\nrecords; (2) the copy\nis a true copy of all the\nrecords described in the\nsubpoena; and (3) the\nrecords were prepared\nby the personnel or\nstaff of the business,\nor persons acting\nunder their control,\nin the regular course\nof the business at\nor about the time of\nthe act, condition or\nevent recorded.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:34.083692",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:55.334859",
+  "summary": "The records described in the subpoena shall be accompanied by the affidavit of a custodian of the records, stating in substance each of the following: (1) The affiant is a duly authorized custodian of the records and has authority to certify records; (2) the copy is a true copy of all the records described in the subpoena; and (3) the records were prepared by the personnel or staff of the business, or persons acting under their control, in the regular course of the business at or about the time of the act, condition or event recorded.",
+  "summary_method": "sumy",
+  "summary_char_count": 540,
+  "original_char_count": 540,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "UT-A-IOM-7715",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "UT",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "An arbitrator or an arbitration organization acting in that capacity is immune from civil liability to the same extent as a state court judge (Utah Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:37.116380",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:42.468263",
+  "summary": "An arbitrator or an arbitration organization acting in that capacity is immune from civil liability to the same extent as a state court judge (Utah Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 157,
+  "original_char_count": 157,
+  "compression_ratio": 1.0
+}

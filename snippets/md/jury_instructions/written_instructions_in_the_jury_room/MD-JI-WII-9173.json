@@ -1,0 +1,34 @@
+{
+  "snippet_id": "MD-JI-WII-9173",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MD",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "Written or electronically recorded instructions may be taken into the jury room with the court\u2019s permission (Md.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:39.175079",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:48.752489",
+  "summary": "Written or electronically recorded instructions may be taken into the jury room with the court\u2019s permission (Md.",
+  "summary_method": "sumy",
+  "summary_char_count": 112,
+  "original_char_count": 112,
+  "compression_ratio": 1.0
+}

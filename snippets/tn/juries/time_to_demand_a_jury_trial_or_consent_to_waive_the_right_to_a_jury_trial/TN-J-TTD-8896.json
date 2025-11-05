@@ -1,0 +1,33 @@
+{
+  "snippet_id": "TN-J-TTD-8896",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded within 15 days after service of the last pleading raising an issue of fact (Tenn. R. Civ.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:38.194338",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:36.968619",
+  "summary": "A jury trial must be demanded within 15 days after service of the last pleading raising an issue of fact (Tenn. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 119,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-PJ-3416",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 133,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "onSC ST \u00a7 36-2-802\nct \n(A) A court may\nexercise personal\nrvicejurisdiction over\na person who acts\ndirectly or by an\nagent as to a cause of\nipalsaction arising from the\nlperson's: (1) transacting\nany business in this\nState; (2) contracting\nto supply services or\nthings in the State;\nent to(3) commission of a\ntortious act in whole or\nin part in this State; (4)\ncausing tortious injury\n ofor death in this State\nby an act or omission\noutside this State if\nhe regularly does or\nrusteesolicits business, or\nengages in any other\npersistent course of\n6conduct, or derives\nsubstantial revenue\nfrom goods used or\n0consumed or services\nonrendered in this State;\n(5) having an interest\n2in, using, or possessing\ningreal property in this\nState; (6) contracting\nto insure any person,\nproperty, or risk located\nwithin this State at the\ntime of contracting; (7)\n10entry into a contract to\non ofbe performed in whole\nor in part by either\nparty in this State;\n20or (8) production,\nivemanufacture, or\ndistribution of goods\n\norder or to determine\nparentage, the tribunals\nmay exercise personal\njurisdiction over a\nnonresident individual\nor that individual's\nguardian or conservator\nif: (1) the individual is\npersonally served with\na notice and summons\nwithin this State; (2)\nthe individual submits\nto the jurisdiction of\nthis State by consent,\nby entering a general\nappearance, or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\npersonal jurisdiction;\n(3) the individual\nresided with the child\nin this State; (4) the\nindividual resided in\nthis State and provided\nprenatal expenses or\nsupport for the child;\n(5) the child resides in\nthis State as a result of\nthe acts or directives\nof the individual; (6)\nthe individual engaged\nin sexual intercourse\nin this State and the\nchild may have been\nconceived by that act\nof intercourse; (7) the\nindividual asserted\nparentage in putative\nfather registry; or (8)\nthere is any other basis\nconsistent with the\nconstitutions of this\nState and the United\nStates for the exercise\nof personal jurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 339
+  },
+  "extracted_date": "2025-11-05T02:38:31.455291",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 8,
+      "offset_end": 9,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:26.054531",
+  "summary": "order or to determine parentage, the tribunals may exercise personal jurisdiction over a nonresident individual or that individual's guardian or conservator if: (1) the individual is personally served with a notice and summons within this State; (2) the individual submits to the jurisdiction of this State by consent, by entering a general appearance, or by filing a responsive document having the effect of waiving any contest to personal jurisdiction; (3) the individual resided with the child in this State; (4) the individual resided in this State and provided prenatal expenses or support for the child; (5) the child resides in this State as a result of the acts or directives of the individual; (6) the individual engaged in sexual intercourse in this State and the child may have been conceived by that act of intercourse; (7) the individual asserted parentage in putative father registry; or (8) there is any other basis consistent with the constitutions of this State and the United States for the exercise of personal jurisdiction.",
+  "summary_method": "sumy",
+  "summary_char_count": 1043,
+  "original_char_count": 2050,
+  "compression_ratio": 0.51
+}

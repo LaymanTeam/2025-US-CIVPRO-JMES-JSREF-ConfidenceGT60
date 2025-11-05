@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-IOJ-778",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "IDAHO\n \n\nprovided in section\n101-25 from the date of\nthe order until paid by\nthe plaintiff; provided\nthat except in the case\nof an appeal by the\nplaintiff as provided in\nsection 101-32, interest\nshall not be allowed\nupon any sum paid by\nthe plaintiff to the clerk\nof the court from the\ndate of the payment.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:29.754145",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:27.314499",
+  "summary": "provided in section 101-25 from the date of the order until paid by the plaintiff; provided that except in the case of an appeal by the plaintiff as provided in section 101-32, interest shall not be allowed upon any sum paid by the plaintiff to the clerk of the court from the date of the payment.",
+  "summary_method": "sumy",
+  "summary_char_count": 297,
+  "original_char_count": 306,
+  "compression_ratio": 0.97
+}

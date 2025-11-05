@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5181",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The court, upon motion\nmade promptly and in\nany event at or before\nthe time specified\nin the subpoena for\ncompliance therewith,\nmay (i) quash or\nmodify the subpoena\nif it is unreasonable\nor oppressive, or (ii)\ncondition the denial of\nthe motion upon the\nadvance by the person\nin whose behalf the\nsubpoena is issued of\nthe reasonable cost of\nproducing the books,\npapers, documents, or\ntangible things.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 69
+  },
+  "extracted_date": "2025-11-05T02:38:34.108069",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.506315",
+  "summary": "The court, upon motion made promptly and in any event at or before the time specified in the subpoena for compliance therewith, may (i) quash or modify the subpoena if it is unreasonable or oppressive, or (ii) condition the denial of the motion upon the advance by the person in whose behalf the subpoena is issued of the reasonable cost of producing the books, papers, documents, or tangible things.",
+  "summary_method": "sumy",
+  "summary_char_count": 400,
+  "original_char_count": 400,
+  "compression_ratio": 1.0
+}

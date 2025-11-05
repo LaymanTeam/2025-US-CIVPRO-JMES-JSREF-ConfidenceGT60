@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-1837",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If\nthe person should\njoin as a plaintiff but\nrefuses to do so, the\nperson shall be made\neither a defendant or,\nin a proper case, an\ninvoluntary plaintiff.",
+  "confidence_scores": {
+    "actionable": 0.97,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "should",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:30.545926",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:52.440249",
+  "summary": "If the person should join as a plaintiff but refuses to do so, the person shall be made either a defendant or, in a proper case, an involuntary plaintiff.",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 154,
+  "compression_ratio": 1.0
+}

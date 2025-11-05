@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SCF-058",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "In either case,\npealing party\nay to the clerk\n that 20 days\nual district court\nt fee to perfect\npeal.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:29.027847",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:11.266481",
+  "summary": "In either case, pealing party ay to the clerk that 20 days ual district court t fee to perfect peal.",
+  "summary_method": "sumy",
+  "summary_char_count": 100,
+  "original_char_count": 101,
+  "compression_ratio": 0.99
+}

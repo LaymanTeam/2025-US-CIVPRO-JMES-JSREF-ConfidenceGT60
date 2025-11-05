@@ -1,0 +1,156 @@
+{
+  "snippet_id": "AL-CP-ED-342",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Electronic Discove\n \nCALIFORNIA\n \nCA CIV PRO \u00a7 19\nElectronically stor\ninformation; form\nproduction; object\nto form of product\nundue burden or\nexpense; limits on\ndiscovery\n \nCA CIV PRO \u00a7\n2016.020 Definitio\n \nCA CIV PRO \u00a7\n2031.060 Protectiv\norder; time to dem\nmeet and confer;\nauthorized court a\nelectronically store\ninformation; mone\nsanctions\n \nCA CIV PRO \u00a7\n2031.210 Content \nform of response\n \nCA CIV PRO \u00a7\n2031.285 Electron\nstored information\nprivileged informa\nor attorney work\nproduct\n \nCA CIV PRO \u00a7\n2031.310 Motion\nto compel further\nresponse; form and\ncontent; time to br\nmotion; electronic\nstored information\nmonetary sanction\n\nrydigital, magnetic,\nwireless, optical,\nelectromagnetic, or\nsimilar capabilities\n \nAR R RCP Rule 26.1\n \n\"Electronically stored\ninformation\" is\n85.8information that is\nedstored in an electronic\n ofmedium\nion \nion;CA CIV PRO \u00a7\n2016.020\n \nns\ne\nand;\nction;\nd\ntary\nand\nically\n;\ntion\ning\nally\n;\ns;\n\nor on its own motion,\nelectronic discovery;\nparty may serve on\nother party a request\nfor production of\nelectronically stored\ninformation\n \nAR R RCP Rule 26.1\n \nAt case management\nconference, parties\nmust confer on issues\nrelated to discovery of\nelectronically stored\ninformation\n \nCA ST CIVIL RULES\nRule 3.724\n \nSubpoena may\nrequire production of\nelectronically stored\ninformation\n \nCA CIV PRO \u00a7 1985.8\n \n\n electro\ninform\nresult \nfaith o\nelectro\nsystem\n \nAR R\n \nIf person establishesAt cas\nthat informationconfer\nis not reasonablymust d\naccessible becausepreser\nof undue burden orelectro\nexpense, court may stillinform\norder for good cause, \nsubject to allocationCA ST\nof expenses; courtRule 3\nmay limit discovery \nif duplicative or can\nbe gotten elsewhere or\nparty seeking has had\nample opportunity for\nthe information\n \nCA CIV PRO \u00a7 1985.8\n \nCA CIV PRO \u00a7\n2031.060\n \nCA CIV PRO \u00a7\n2031.310\n \nClaim of privilege or\nwork product\n \nCA CIV PRO \u00a7\n2031.285\n \n\nnically stored\nation lost as\nof routine, good-\nperation of\nnic information\n RCP Rule 26.1\ne management\nence, parties\niscuss\nvation of\nnically stored\nation\n CIVIL RULES\n.724",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "may",
+      "may",
+      "may",
+      "can"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 318
+  },
+  "extracted_date": "2025-11-05T02:38:29.383151",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 45,
+      "offset_end": 46,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 184,
+      "offset_end": 185,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 218,
+      "offset_end": 219,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 356,
+      "offset_end": 357,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 406,
+      "offset_end": 407,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 502,
+      "offset_end": 503,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 726,
+      "offset_end": 733,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 857,
+      "offset_end": 858,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 1075,
+      "offset_end": 1082,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 1226,
+      "offset_end": 1232,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1321,
+      "offset_end": 1322,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1760,
+      "offset_end": 1761,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1782,
+      "offset_end": 1783,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1806,
+      "offset_end": 1807,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1867,
+      "offset_end": 1868,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 1961,
+      "offset_end": 1968,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:39:16.973721",
+  "summary": "2031.060 Protectiv order; time to dem meet and confer; authorized court a electronically store information; mone sanctions",
+  "summary_method": "sumy",
+  "summary_char_count": 122,
+  "original_char_count": 2053,
+  "compression_ratio": 0.06
+}

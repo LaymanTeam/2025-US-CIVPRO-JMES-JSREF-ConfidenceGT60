@@ -1,0 +1,48 @@
+{
+  "snippet_id": "KY-J-JS&-8598",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KY",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "Juries shall be composed of 12 persons in the Circuit Court and 6 in the District Court; and in Circuit Court, the parties may stipulate that the jury consist of less than 12, but not less than 6;\nThe agreement of at least 3/4 of the jurors is required for a verdict in Circuit Court and the agreement of at least 5/6 of the jurors is required in District Court\n(KRS \u00a7 29A.280; see also Ky. Const.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(see|see also|cf\\.|compare|but see)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern"
+    ],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:38.168194",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 367,
+      "offset_end": 368,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:56.287636",
+  "summary": "Juries shall be composed of 12 persons in the Circuit Court and 6 in the District Court; and in Circuit Court, the parties may stipulate that the jury consist of less than 12, but not less than 6; The agreement of at least 3/4 of the jurors is required for a verdict in Circuit Court and the agreement of at least 5/6 of the jurors is required in District Court (KRS \u00a7 29A.280; see also Ky. Const.",
+  "summary_method": "sumy",
+  "summary_char_count": 397,
+  "original_char_count": 397,
+  "compression_ratio": 1.0
+}

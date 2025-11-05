@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4260",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 54,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "rovider\n to notice\nmay be\ne-litigation\nich has\nirements\natute and\n-7B-6\n medical\nliability\nt health\n must\n specific\nt or figure\n but may\nement\nmum\n amount\non is\n-7B-5\nAction for in\nverbased on tre\ning fromoperation pe\nay notby, or any o\n\njuryLimitation \natment oris tolled fro\nrformeddirector of \nmission by,receives req\n\nperiod\nm date\nstate courts\nuest for",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:33.043119",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:41.931920",
+  "summary": "juryLimitation atment oris tolled fro rformeddirector of mission by,receives req",
+  "summary_method": "sumy",
+  "summary_char_count": 80,
+  "original_char_count": 357,
+  "compression_ratio": 0.22
+}

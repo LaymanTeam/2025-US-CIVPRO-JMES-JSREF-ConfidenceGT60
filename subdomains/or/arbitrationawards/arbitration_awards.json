@@ -1,0 +1,13 @@
+{
+  "state": "OR",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/or/arbitrationawards/arbitration_awards/OR-A-AA-7627.json"
+    }
+  ]
+}

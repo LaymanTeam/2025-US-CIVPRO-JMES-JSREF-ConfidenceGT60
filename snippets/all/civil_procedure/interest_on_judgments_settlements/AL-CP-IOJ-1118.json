@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1118",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The\ncourt or arbitrator shall\nincrease or decrease\nthe amount of pre-\njudgment or pre-award\ninterest otherwise\npayable in a judgment\nor award in foreign-\nmoney to the extent\nrequired by the law of\nthis State governing\na failure to make or\naccept an offer of\nsettlement or offer of\n\nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:29.793892",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.661929",
+  "summary": "The court or arbitrator shall increase or decrease the amount of pre- judgment or pre-award interest otherwise payable in a judgment or award in foreign- money to the extent required by the law of this State governing a failure to make or accept an offer of settlement or offer of",
+  "summary_method": "sumy",
+  "summary_char_count": 280,
+  "original_char_count": 290,
+  "compression_ratio": 0.97
+}

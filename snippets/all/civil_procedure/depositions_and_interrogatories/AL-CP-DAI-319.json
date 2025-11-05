@@ -1,0 +1,67 @@
+{
+  "snippet_id": "AL-CP-DAI-319",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Rule 30\n \nP\nurt\n\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nWI ST 804.06\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nWY R RCP Rule 31\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions, a\nparty may serve recross\n\nspecified\n \nWI ST 804.07\n \nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in court \nproceedings is notWY R\nspecified \n \nWY R RCP Rule 32\n \nIf deposition is inNo mo\nnonstenographic form,withou\nthe party shall also \nprovide the court with28 U.S\na transcript of theRule 3\nportions so offered \n \n28 U.S.C.A., F.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 214
+  },
+  "extracted_date": "2025-11-05T02:38:29.319594",
+  "citations": [
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 7,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 646,
+      "offset_end": 653,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 1124,
+      "offset_end": 1131,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:16.461472",
+  "summary": "If deposition is inNo mo nonstenographic form,withou the party shall also provide the court with28 U.S a transcript of theRule 3 portions so offered",
+  "summary_method": "sumy",
+  "summary_char_count": 148,
+  "original_char_count": 1308,
+  "compression_ratio": 0.11
+}

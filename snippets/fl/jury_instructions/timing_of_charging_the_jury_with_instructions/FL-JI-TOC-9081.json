@@ -1,0 +1,36 @@
+{
+  "snippet_id": "FL-JI-TOC-9081",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "Immediately after the jury is sworn, the court shall instruct the jury concerning its duties, its conduct, the order of proceedings, the procedure for submitting written questions of witnesses, and the legal issues involved in the proceeding; court may give final instructions to the jury before closing arguments of counsel\n(Fla. Stat.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:39.165468",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:55.480529",
+  "summary": "Immediately after the jury is sworn, the court shall instruct the jury concerning its duties, its conduct, the order of proceedings, the procedure for submitting written questions of witnesses, and the legal issues involved in the proceeding; court may give final instructions to the jury before closing arguments of counsel (Fla. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 336,
+  "original_char_count": 336,
+  "compression_ratio": 1.0
+}

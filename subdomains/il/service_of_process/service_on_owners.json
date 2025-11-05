@@ -1,0 +1,13 @@
+{
+  "state": "IL",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/il/service_of_process/service_on_owners/IL-SOP-SOO-10069.json"
+    }
+  ]
+}

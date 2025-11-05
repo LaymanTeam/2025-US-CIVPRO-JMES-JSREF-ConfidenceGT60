@@ -1,0 +1,72 @@
+{
+  "snippet_id": "AL-T-TR-6896",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "manufacturers\n \nMI ST 600.2962\nProfessional\nmalpractice action\nagainst certified pu\naccountants\n \nMI ST 600.6098\nMedical malpracti\nand personal injur\nactions; review of\nverdict; new trial\n \nMI ST 600.6305\nVerdicts or judgme\nspecific findings;\ncalculation of futu\ndamages\n \nMI ST 691.1304\nTransfer of structu\nsettlement paymen\nrights; ineffective\nunless approved in\ncourt order; findin\n \nMINNESOTA\n \nMN ST \u00a7 3.736 To\nclaims\n \nMN ST \u00a7 65B.51\nDeduction of colla\nbenefits from tort\nrecovery; limitatio\non right to recover\ndamages\n \nMN ST \u00a7 540.18\nDamage by minor\nresponsibility of p\nguardian, and min\n \nMN ST \u00a7 548.251\nCollateral source\ncalculations\n \nMN ST \u00a7 549.191\nClaim for punitive\ndamages\n \n\ns\nblic\nce\ny\nnts;\nre\nred\nt\n final\ngs\nIf the claimant decides,\nafter the hearing, that\nrtstructured payments of\nfuture damages would\nbe in the claimant's\nbest interests, the\nteralcourt shall make\navailable information\nnto assist the claimant in\nseeking an appropriate\nfinancial instrument to\nprovide such payments.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 155
+  },
+  "extracted_date": "2025-11-05T02:38:36.624295",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 405,
+      "offset_end": 406,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 431,
+      "offset_end": 432,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 534,
+      "offset_end": 535,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 605,
+      "offset_end": 606,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 654,
+      "offset_end": 655,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:31.467412",
+  "summary": "Transfer of structu settlement paymen rights; ineffective unless approved in court order; findin",
+  "summary_method": "sumy",
+  "summary_char_count": 96,
+  "original_char_count": 1006,
+  "compression_ratio": 0.1
+}

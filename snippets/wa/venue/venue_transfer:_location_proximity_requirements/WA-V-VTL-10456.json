@@ -1,0 +1,31 @@
+{
+  "snippet_id": "WA-V-VTL-10456",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WA",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "A change of venue shall be made to the county or to the most convenient county where the cause alleged does not exist (Rev.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:40.267282",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:15.927999",
+  "summary": "A change of venue shall be made to the county or to the most convenient county where the cause alleged does not exist (Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 123,
+  "original_char_count": 123,
+  "compression_ratio": 1.0
+}

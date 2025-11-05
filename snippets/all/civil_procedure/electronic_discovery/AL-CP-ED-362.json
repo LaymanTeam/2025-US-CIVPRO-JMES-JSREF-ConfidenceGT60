@@ -1,0 +1,82 @@
+{
+  "snippet_id": "AL-CP-ED-362",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "If a request\nfor electronically\nstored information\ndoes not specify the\nform of production,\nthe producing party\nmust produce the\ninformation in a form\nor forms in which it is\nordinarily maintained\nor in a reasonably\nusable form or forms\n \nFL ST RCP Rule 1.350\n \nIn U.S. District\nCourt for Southern\nDistrict, Joint Proposed\nScheduling Order\ncontains schedule\nfor disclosure of\nelectronically stored\ninformation\n \nFL R USDCTSD Gen\nRule 16.1\n \nParties\u2019 discovery\nplan may include a\nschedule of discovery,\nincluding discovery of\nelectronically stored\ninformation\n \nGA R UNIF SUPER\nCT Rule 5.4\n \nRule 26(f) meeting\nproduces report on\n\nFL ST RCP Rule 1.280system\n  \nFL R \nRule 2\n \nNoneDurin\n any st\npursua\nCode \notherw\nthe co\nto the \nactual\nallega\nin the \ntreat a\ndata c\n\nUSDCTSD Gen\n6.1\ng the pendency of\nay of discovery\nnt to this\nsection, unless\nise ordered by\nurt, any party\naction with\n notice of the\ntions contained\ncomplaint shall\nll documents,\nompilations,",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 158
+  },
+  "extracted_date": "2025-11-05T02:38:29.387051",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 249,
+      "offset_end": 255,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 429,
+      "offset_end": 436,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 580,
+      "offset_end": 586,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26(f)",
+      "type": "court_rule",
+      "offset_start": 591,
+      "offset_end": 601,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 640,
+      "offset_end": 646,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 666,
+      "offset_end": 672,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:17.385370",
+  "summary": "USDCTSD Gen 6.1 g the pendency of ay of discovery nt to this section, unless ise ordered by urt, any party action with notice of the tions contained complaint shall ll documents, ompilations,",
+  "summary_method": "sumy",
+  "summary_char_count": 191,
+  "original_char_count": 958,
+  "compression_ratio": 0.2
+}

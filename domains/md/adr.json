@@ -1,0 +1,15 @@
+{
+  "state": "MD",
+  "domain": "ADR",
+  "subdomain_count": 2,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/md/adr/alternative_dispute_resolution.json"
+    },
+    {
+      "$ref": "../../subdomains/md/adr/party_submission_of_exceptions_objections.json"
+    }
+  ]
+}

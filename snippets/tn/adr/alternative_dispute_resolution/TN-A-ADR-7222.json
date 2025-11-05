@@ -1,0 +1,31 @@
+{
+  "snippet_id": "TN-A-ADR-7222",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "Agencies may establish specific procedures for attempting and executing informal settlement of matters\n(Tenn. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:36.763912",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:03.920125",
+  "summary": "Agencies may establish specific procedures for attempting and executing informal settlement of matters (Tenn. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 119,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,51 @@
+{
+  "snippet_id": "KY-V-GFC-10277",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KY",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The parties to an action in a circuit court may, by consent, have an order for its removal to any other circuit court; a change of venue may be had when it appears that, because of the undue influence of an adversary or the odium that attends the party applying or the cause of action or defense, or because of the circumstances or nature of the case a party cannot have a fair and impartial trial (KRS \u00a7 452.010) \nAlso applicable to district courts (KRS \u00a7 452.700)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 87
+  },
+  "extracted_date": "2025-11-05T02:38:40.249762",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 403,
+      "offset_end": 404,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 455,
+      "offset_end": 456,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:07.952619",
+  "summary": "The parties to an action in a circuit court may, by consent, have an order for its removal to any other circuit court; a change of venue may be had when it appears that, because of the undue influence of an adversary or the odium that attends the party applying or the cause of action or defense, or because of the circumstances or nature of the case a party cannot have a fair and impartial trial (KRS \u00a7 452.010) Also applicable to district courts (KRS \u00a7 452.700)",
+  "summary_method": "sumy",
+  "summary_char_count": 464,
+  "original_char_count": 465,
+  "compression_ratio": 1.0
+}

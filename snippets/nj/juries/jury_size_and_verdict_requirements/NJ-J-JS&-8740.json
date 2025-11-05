@@ -1,0 +1,33 @@
+{
+  "snippet_id": "NJ-J-JS&-8740",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "9)\nAt least 5/6 of the jurors shall render the verdict unless the parties stipulate to a smaller majority (N.J. Stat.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:38.181573",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:35.828138",
+  "summary": "9) At least 5/6 of the jurors shall render the verdict unless the parties stipulate to a smaller majority (N.J. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 117,
+  "original_char_count": 117,
+  "compression_ratio": 1.0
+}

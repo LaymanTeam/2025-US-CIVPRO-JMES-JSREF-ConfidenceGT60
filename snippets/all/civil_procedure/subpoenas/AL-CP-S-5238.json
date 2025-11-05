@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-S-5238",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If such depositfor the\nis not adequate forattach\nsuch purpose, the judgeimmed\nshall direct the partythe wi\nprocuring the issuancethe co\nof such subpoena tosum m\npay to such witness thewhich\ndeficiency.give a\n with s\nNE ST \u00a7 25-1227her ap\n sum s\nA witness may demandon the\nhis traveling fees,attach\nand fee for one day'ssum is\nattendance, when theendors\nsubpoena is served$100.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 62
+  },
+  "extracted_date": "2025-11-05T02:38:34.117433",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 222,
+      "offset_end": 223,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:00.377519",
+  "summary": "If such depositfor the is not adequate forattach such purpose, the judgeimmed shall direct the partythe wi procuring the issuancethe co of such subpoena tosum m pay to such witness thewhich deficiency.give a with s NE ST \u00a7 25-1227her ap sum s A witness may demandon the his traveling fees,attach and fee for one day'ssum is attendance, when theendors subpoena is served$100.",
+  "summary_method": "sumy",
+  "summary_char_count": 374,
+  "original_char_count": 376,
+  "compression_ratio": 0.99
+}

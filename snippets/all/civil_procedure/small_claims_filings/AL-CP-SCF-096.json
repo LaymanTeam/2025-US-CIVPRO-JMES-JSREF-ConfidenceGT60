@@ -1,0 +1,128 @@
+{
+  "snippet_id": "AL-CP-SCF-096",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "Compulsory arbitr\n \nPA ST RCP Rule 4\nService of Legal P\nother than Origina\nProcess\n \nPA ST RCP Rule 1\nPleadings Allowed\n \nRHODE ISLAND\n \nRI ST \u00a7 10-16-4 F\nfee--Waiver of app\n \nRI ST \u00a7 10-16-9\nFiling of defense\u2014\nCounterclaim\n \nRI ST \u00a7 10-16-14\nAppeals by defend\n \nRI R DIST CT SM\nRule 2.01 Filing F\n \nRI R DIST CT\nSM CL Rule 2.02\nCommencement o\nAction\n \nRI R DIST CT SM\nCL Rule 7.01 App\nRights\n \nRI R DIST CT SM\nCL Rule 7.02 Cos\nAppeal\n \n\nation\n40\napers\nl\n017\nThe plaintiff shall pay\ninto the court an entry\nilingfee of $55\neal \nRI ST \u00a7 10-16-4\n \nThe filing fee for a\nsmall claims action\nshall be established by\nstatute\nant \nRI R DIST CT SM CL\n CLRule 2.01\nee \nf\neal\nt of\n\nA small claims action\nshall be commenced\nby the filing in the\nDistrict Court of a\nSmall Claims Notice\nof Suit and any other\nrequired document in a\nform prescribed by the\nDistrict Court; the most\ncurrent versions of the\nforms are located on\nthe Judiciary's website\nat www.courts.ri.gov\nunder the heading\nof Public Resources,\nForms\n \nRI R DIST CT SM CL\nRule 2.02\n \n\nThe plaintiff shall filePursua\nwith his or her claim a10-16\nwritten waiver of rightwaive\nof appealappea\n advers\nRI ST \u00a7 10-16-4render\n claims\nPrior to or upon thedefend\ndate set for answering2 days\nthe defendant shall inSaturd\nwriting file in courtand le\nhis or her answer orclaim \ndefense to the plaintiff'sfrom a\nclaim and may claimdecisi\nany counterclaim he orthose \nshe may have againstG.L.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 263
+  },
+  "extracted_date": "2025-11-05T02:38:29.054886",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 30,
+      "offset_end": 36,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 95,
+      "offset_end": 101,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 143,
+      "offset_end": 144,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 182,
+      "offset_end": 183,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 232,
+      "offset_end": 233,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 279,
+      "offset_end": 285,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 319,
+      "offset_end": 325,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 372,
+      "offset_end": 378,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 414,
+      "offset_end": 420,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 534,
+      "offset_end": 535,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 1023,
+      "offset_end": 1029,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1154,
+      "offset_end": 1155,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:39:12.226268",
+  "summary": "The filing fee for a small claims action shall be established by statute ant",
+  "summary_method": "sumy",
+  "summary_char_count": 76,
+  "original_char_count": 1430,
+  "compression_ratio": 0.05
+}

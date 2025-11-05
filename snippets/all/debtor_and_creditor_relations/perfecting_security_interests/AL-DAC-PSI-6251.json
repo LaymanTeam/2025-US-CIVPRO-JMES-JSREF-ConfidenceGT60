@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-DAC-PSI-6251",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Debtor and Creditor Relations/18 - Perfecting Security Interests.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Debtor and Creditor Relations",
+  "subdomain": "Perfecting Security Interests",
+  "text": "S & COM \u00a7\nb)\ntion may be\nsession for\nle negotiable\nents, goods,\nents, money,",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:35.262597",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 8,
+      "offset_end": 9,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:19.370504",
+  "summary": "b) tion may be session for le negotiable ents, goods, ents, money,",
+  "summary_method": "sumy",
+  "summary_char_count": 66,
+  "original_char_count": 76,
+  "compression_ratio": 0.87
+}

@@ -1,0 +1,117 @@
+{
+  "snippet_id": "AL-CP-SCF-088",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "court\n \nND ST 27-08.1-02\nCommencement o\naction--Claim affid\n \nND ST 27-08.1-03\nInformal hearing--\nAnswer and\ncounterclaim--Fili\nand service fees--\nExamination of de\n \nND ST 27-08.1-04\nDismissal without\nprejudice\n \nOHIO\n \nOH ST \u00a7 1901.26 \n \nOH ST \u00a7 1907.24\nSchedule of fees a\ncosts; advance dep\ncharitable public\npurpose fee\n \nOH ST \u00a7 1925.04\nCommencement o\naction\n \nOH ST \u00a7 1925.10\nGrounds for transf\nregular docket\n \n\nrefunded to the plaintiff\n \nND ST 27-08.1-04.1\nf \navit\nng\nbtor\n.1\nAt the time of the\ncommencement of an\nCostsaction, the plaintiff, or\nthe plaintiff's attorney,\nshall pay both of the\nndfollowing: (1) A filing\nosits;fee as determined by\nthe court; (2) The sum\nrequired by division\n(C) of section 1901.26\nor division (C) of\nfsection 1907.24 of the\nRevised Code\n \nOH ST \u00a7 1925.04\ner to \nAdditional fee of $11\n \nOH ST \u00a7 1901.26\n \nOH ST \u00a7 1907.24\n \nMunicipal court\nestablishes schedule of\nfees\n \nOH ST \u00a7 1901.26\n \n\nto or interested in the\naction, on the defendant\nor mails it to the\ndefendant by certified\nmail with restricted\ndelivery along with a\nform upon which the\ndefendant must indicate\nwhether a hearing is\nrequested and whether\nthe defendant elects to\nremove the action to\ndistrict court\n \nND ST 27-08.1-02\n \nAn action is\ncommenced in the\nsmall claims division\nwhen the plaintiff, or\nthe plaintiff's attorney,\nstates the amount and\nnature of the plaintiff's\nclaim to the court as\nprovided in this section\n \nOH ST \u00a7 1925.04\n \nIf taxes are sought to\nbe recovered in the\naction, an authorized\nemployee of a political\nsubdivision or an\nauthorized officer or\nemployee of the state,\nas defined in section\n1925.02 of the Revised\nCode, may commence\nthe action; if an action\nis brought on behalf of\na county department of\njob and family services,\na representative of the\nprosecuting attorney of\nthe county, designated\nunder section 1925.18\nof the Revised Code,\nmay commence the\naction\n \nOH ST \u00a7 1925.04\n \n\ncounterclaim, not to\nexceed five thousand\ndollars, which must\nbe served upon the\nplaintiff by a person of\nlegal age, not a party\nto or interested in the\naction, or mailed to the\nplaintiff by certified\nmail, not later than\nforty-eight hours before\nthe hearing set for\nthe appearance of the\ndefendant\n \nND ST 27-08.1-03\n \nNoneA civi\n duly e\ndocke\nclaims\nbe tran\nregula\ncourt \nof the\nany st\naction\nof a co\nor cro\nmore \nthousa\ndiscre\na case\non the\nsmall \nmay b\nto the \nof the\nmotio\nagains\ncounte\nclaim \nupon t\nthird-p\nmotio\nthis di\naccom\naffida\na good\nclaim \nforth t\nthe de\nforth t\n\nl action that is\nntered on the\nt of the small\n division shall\nsferred to the\nr docket of the\nupon the motion\n court made at\nage of the civil\n or by the filing\nunterclaim\nss-claim for\nthan three\nnd dollars; in the\ntion of the court,\n duly entered\n docket of the\nclaims division\ne transferred\nregular docket\n court upon the\nn of a party\nt whom a claim,\nrclaim, or cross-\nis instituted or\nhe motion of a\narty defendant;\nn filed under\nvision shall be\npanied by an\nvit stating that\n defense to the\nexists, setting\nhe grounds of\nfense, and setting\nhe compliance",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "must",
+      "may",
+      "may",
+      "must",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 538
+  },
+  "extracted_date": "2025-11-05T02:38:29.050100",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 227,
+      "offset_end": 228,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 246,
+      "offset_end": 247,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 332,
+      "offset_end": 333,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 372,
+      "offset_end": 373,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 786,
+      "offset_end": 787,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 833,
+      "offset_end": 834,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 851,
+      "offset_end": 852,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 916,
+      "offset_end": 917,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1435,
+      "offset_end": 1436,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1906,
+      "offset_end": 1907,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:39:12.037754",
+  "summary": "l action that is ntered on the t of the small division shall sferred to the r docket of the upon the motion court made at age of the civil or by the filing unterclaim ss-claim for than three nd dollars; in the tion of the court, duly entered docket of the claims division e transferred regular docket court upon the n of a party t whom a claim, rclaim, or cross- is instituted or he motion of a arty defendant; n filed under vision shall be panied by an vit stating that defense to the exists, setting he grounds of fense, and setting he compliance",
+  "summary_method": "sumy",
+  "summary_char_count": 548,
+  "original_char_count": 3053,
+  "compression_ratio": 0.18
+}

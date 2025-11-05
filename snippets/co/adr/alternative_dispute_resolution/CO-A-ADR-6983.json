@@ -1,0 +1,35 @@
+{
+  "snippet_id": "CO-A-ADR-6983",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CO",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "At any time after a proceeding is initiated, any party may file with the administrative law judge and serve upon all other parties a request for a mediation conference\n(1 CCR 104-1)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:36.738798",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:21.868214",
+  "summary": "At any time after a proceeding is initiated, any party may file with the administrative law judge and serve upon all other parties a request for a mediation conference",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 181,
+  "compression_ratio": 0.92
+}

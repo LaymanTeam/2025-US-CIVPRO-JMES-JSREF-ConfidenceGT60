@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4099",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "A diff\nantaffidavit mus\nfor each defe\n90 Effectnamed in act\ne existingFailure to file\nas required w\nin dismissal o\n25without preju\n healthmotion of an\ncertifying \n\nmay only\nages are\nictional\nrt or\n dollars\n or more\nin federal\nf action\nderal\n1-59\ninst healthAction again\n forhealth care p\nry or deathand employ\nprovidingdamages ari\nrovidefrom malpra\nrvices,negligence, \nlaintiff\u2019smistake rela\nt filehealth care m\n court nocommenced\nety daysyears from o\ntion unlessof act of neg\nan beissue except\nend filingif neglect at\nitionalinvolves int\nAffidavitand negligen\nat writtena foreign ob\ngallyin patient\u2019s b\nlth carethen action m\nonstratescommenced\nt healthtwo years fr\n breachedearlier of da\narediscovery of\nthatnegligence o\nd damageson which di\ntition.reasonably s\nst containbeen made.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 118
+  },
+  "extracted_date": "2025-11-05T02:38:33.014202",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:38.330963",
+  "summary": "may only ages are ictional rt or dollars or more in federal f action deral 1-59 inst healthAction again forhealth care p ry or deathand employ providingdamages ari rovidefrom malpra rvices,negligence, laintiff\u2019smistake rela t filehealth care m court nocommenced ety daysyears from o tion unlessof act of neg an beissue except end filingif neglect at itionalinvolves int Affidavitand negligen at writtena foreign ob gallyin patient\u2019s b lth carethen action m onstratescommenced t healthtwo years fr breachedearlier of da arediscovery of thatnegligence o d damageson which di tition.reasonably s st containbeen made.",
+  "summary_method": "sumy",
+  "summary_char_count": 613,
+  "original_char_count": 783,
+  "compression_ratio": 0.78
+}

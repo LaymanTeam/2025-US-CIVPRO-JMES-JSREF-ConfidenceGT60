@@ -1,0 +1,31 @@
+{
+  "snippet_id": "OH-LOA-EOD-9555",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OH",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Action may be brought within the respective times limited by those sections, after the disability is removed\nORC Ann.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:39.606117",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:49.791933",
+  "summary": "Action may be brought within the respective times limited by those sections, after the disability is removed ORC Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 117,
+  "original_char_count": 117,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "state": "WI",
+  "state_code": "WI",
+  "domain_count": 7,
+  "subdomain_count": 16,
+  "total_snippets": 18,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/wi/adr.json"
+    },
+    {
+      "$ref": "../domains/wi/class_action.json"
+    },
+    {
+      "$ref": "../domains/wi/juries.json"
+    },
+    {
+      "$ref": "../domains/wi/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/wi/notice.json"
+    },
+    {
+      "$ref": "../domains/wi/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/wi/venue.json"
+    }
+  ]
+}

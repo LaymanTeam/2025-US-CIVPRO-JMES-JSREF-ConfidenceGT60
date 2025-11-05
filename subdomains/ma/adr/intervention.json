@@ -1,0 +1,13 @@
+{
+  "state": "MA",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ma/adr/intervention/MA-A-I-7091.json"
+    }
+  ]
+}

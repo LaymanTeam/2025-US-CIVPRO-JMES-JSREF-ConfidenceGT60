@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3020",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 86,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Obtaining a\nnonresident license\nshall constitute\nsufficient contact\nwith this state for the\nexercise of personal\njurisdiction over such\na person in any action,\nsuit, or proceeding\ninstituted by or on\nbehalf of any interested\nperson arising out\nof the applicant's\nconsulting business in\nNebraska.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:31.385290",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.702008",
+  "summary": "Obtaining a nonresident license shall constitute sufficient contact with this state for the exercise of personal jurisdiction over such a person in any action, suit, or proceeding instituted by or on behalf of any interested person arising out of the applicant's consulting business in Nebraska.",
+  "summary_method": "sumy",
+  "summary_char_count": 295,
+  "original_char_count": 295,
+  "compression_ratio": 1.0
+}

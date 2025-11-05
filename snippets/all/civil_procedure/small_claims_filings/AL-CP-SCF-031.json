@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-SCF-031",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "24-16any ju\n under \nThe defendant, orfor lac\nrepresentative mayto a pa\nclaim any setoff orfour m\ncounterclaim withindate th\nthe jurisdiction of theother \nsmall claims court.judicia\nSuch written setoff ordeem \ncounterclaim may bemay s\nfiled at any time on orexecu\nbefore the answer datethe jud\nor upon the granting ofmay, f\na motion to openindica\n open a\nrender\n\nt as provided\ntion 24-31,\ngments and\nons rendered\nsmall claims\nn are final and\nsive.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:29.019347",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:09.686430",
+  "summary": "24-16any ju under The defendant, orfor lac representative mayto a pa claim any setoff orfour m counterclaim withindate th the jurisdiction of theother small claims court.judicia Such written setoff ordeem counterclaim may bemay s filed at any time on orexecu before the answer datethe jud or upon the granting ofmay, f a motion to openindica open a render",
+  "summary_method": "sumy",
+  "summary_char_count": 355,
+  "original_char_count": 446,
+  "compression_ratio": 0.8
+}

@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-EOJ-558",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "NEW JERSEY\n \nNJ ST 2A:14-5 20\nyears; judgments\n \nNJ ST 2A:17-1\nSequence of execu\nagainst goods and\nchattels and real es\n \nNJ ST 2A:17-2 Re\nof execution again\nreal estate\n \nNJ ST 2A:17-3 Iss\nof execution witho\nrevival of judgmen\n \nNJ ST 2A:17-4 Se\nexecutions to diffe\ncounties on judgm\nrendered or docke\nsuperior court\n\nthe creditor at their par\nvalue, if he will accept\nhenof them; otherwise they\nmay be sold at auction\nlike other chattels\n \nrnNH ST \u00a7 528:1\n \nturn;\nire\nveral\norm,\nIn every writ of\nexecution which shall\nbe issued against real\nestate, the sheriff\nor other officer to\nwhom such writ may\ntion;be directed shall be\ncommanded that he\ntatecause to be made, of\nthe goods and chattels\ncordin his county of the\nstparty against whom\nsuch execution issues,\nthe debt, damages and\nuecosts or sums of money\nutmentioned in such\ntexecution; and that, if\nsufficient goods and\nveralchattels of such party\nrentcannot be found in his\nentcounty, he cause the\nted inwhole or the residue, as\nthe case may require, of\n\nforthwith, sign, and\nenter the judgment\nupon motion of the\nprevailing party\nwithout awaiting any\ndirection by the court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 196
+  },
+  "extracted_date": "2025-11-05T02:38:29.535244",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 450,
+      "offset_end": 451,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:21.858732",
+  "summary": "turn; ire veral orm, In every writ of execution which shall be issued against real estate, the sheriff or other officer to whom such writ may tion;be directed shall be commanded that he tatecause to be made, of the goods and chattels cordin his county of the stparty against whom such execution issues, the debt, damages and uecosts or sums of money utmentioned in such texecution; and that, if sufficient goods and veralchattels of such party rentcannot be found in his entcounty, he cause the ted inwhole or the residue, as the case may require, of",
+  "summary_method": "sumy",
+  "summary_char_count": 550,
+  "original_char_count": 1132,
+  "compression_ratio": 0.49
+}

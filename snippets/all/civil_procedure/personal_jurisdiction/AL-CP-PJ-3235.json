@@ -1,0 +1,86 @@
+{
+  "snippet_id": "AL-CP-PJ-3235",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 114,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "OHIO\n \nOH ST \u00a7 1335.11\nPayment of\ncommission due sa\nrepresentative\n \nOH ST \u00a7 2307.382\nPersonal jurisdicti\n \nOH ST \u00a7 3111.06\nJurisdiction\n \nOH ST \u00a7 3115.201\nExercise of person\njurisdiction over\nnonresident\n \nOH ST \u00a7 3115.202\nContinuing person\njurisdiction\n \nOH ST \u00a7 3115.314\nImmunity of petiti\n \nOH ST \u00a7 3127.08\nImmunity from\npersonal jurisdictio\nand service of pro\n \n\n(A) A court may\nexercise personal\njurisdiction over\na person who acts\nlesdirectly or by an\nagent, as to a cause\nof action arising\nfrom the person's:\non(1) Transacting any\nbusiness in this state;\n(2) Contracting to\nsupply services or\ngoods in this state;\n(3) Causing tortious\nalinjury by an act or\nomission in this state;\n(4) Causing tortious\ninjury in this state by\nan act or omission\naloutside this state if\nhe regularly does or\nsolicits business, or\nengages in any other\nonerpersistent course of\nconduct, or derives\nsubstantial revenue\nfrom goods used or\nnconsumed or services\ncessrendered in this state;\n(5) Causing injury\nin this state to any\nperson by breach of\n\n14-14.1-19; or d. No\ncourt of any other state\nwould have jurisdiction\nunder the criteria\nspecified in subdivision\na, b, or c. 2.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 195
+  },
+  "extracted_date": "2025-11-05T02:38:31.425452",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 75,
+      "offset_end": 76,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 114,
+      "offset_end": 115,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 145,
+      "offset_end": 146,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 213,
+      "offset_end": 214,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 263,
+      "offset_end": 264,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 301,
+      "offset_end": 302,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:21.958936",
+  "summary": "(A) A court may exercise personal jurisdiction over a person who acts lesdirectly or by an agent, as to a cause of action arising from the person's: on(1) Transacting any business in this state; (2) Contracting to supply services or goods in this state; (3) Causing tortious alinjury by an act or omission in this state; (4) Causing tortious injury in this state by an act or omission aloutside this state if he regularly does or solicits business, or engages in any other onerpersistent course of conduct, or derives substantial revenue from goods used or nconsumed or services cessrendered in this state; (5) Causing injury in this state to any person by breach of",
+  "summary_method": "sumy",
+  "summary_char_count": 666,
+  "original_char_count": 1164,
+  "compression_ratio": 0.57
+}

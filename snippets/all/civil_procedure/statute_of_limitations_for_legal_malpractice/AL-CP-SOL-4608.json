@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4608",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "9:\n for \n to provide\ns shall\nwithin\nm the date\nd act,\n neglect,\ne year\ne that the\nomission,\n discovered\nve been\n In all\naction must\nater than\nrom the\nlleged act,\n neglect.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:33.852563",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:48.593781",
+  "summary": "9: for to provide s shall within m the date d act, neglect, e year e that the omission, discovered ve been In all action must ater than rom the lleged act, neglect.",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 171,
+  "compression_ratio": 0.96
+}

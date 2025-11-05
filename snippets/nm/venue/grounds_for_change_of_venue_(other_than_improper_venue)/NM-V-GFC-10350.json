@@ -1,0 +1,39 @@
+{
+  "snippet_id": "NM-V-GFC-10350",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NM",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The venue shall be changed, upon motion: (1) whenever the judge is interested in the result of the case or is related to or has been counsel for any of the parties; or (2) when the moving party believes he cannot obtain a fair trial because the adverse party has undue influence over the minds of the inhabitants; the inhabitants are prejudiced against the party; because of public excitement or local prejudice in the county in regard to the case or the questions involved in the case, an impartial jury cannot be obtained; or of any other cause stated in the required affidavit (N.M. Stat.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "jury",
+      "party",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 105
+  },
+  "extracted_date": "2025-11-05T02:38:40.256821",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:20.549730",
+  "summary": "The venue shall be changed, upon motion: (1) whenever the judge is interested in the result of the case or is related to or has been counsel for any of the parties; or (2) when the moving party believes he cannot obtain a fair trial because the adverse party has undue influence over the minds of the inhabitants; the inhabitants are prejudiced against the party; because of public excitement or local prejudice in the county in regard to the case or the questions involved in the case, an impartial jury cannot be obtained; or of any other cause stated in the required affidavit (N.M. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 591,
+  "original_char_count": 591,
+  "compression_ratio": 1.0
+}

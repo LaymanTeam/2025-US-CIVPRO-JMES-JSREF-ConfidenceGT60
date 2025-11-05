@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-3985",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "1-8\n action\nt to tolling\nperiod for\nt must\nations that\nled to rely\nvision\n request\nedical\nrization,\n of mailing\nf record\n-97.1\ndicalAction for in\niledor death aga\n claimcertain healt\nanelproviders ar\nionalleged prof\nm maynegligence, \n anyproviding pr\ntatementservices wit\nt beconsent, or f\nwritingomission in \nactspractice mu\naim andcommenced\npartiesyears after p\n the claimdiscovers or\nanel shallshould have\nice withininjury.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 62
+  },
+  "extracted_date": "2025-11-05T02:38:32.991123",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.889539",
+  "summary": "1-8 action t to tolling period for t must ations that led to rely vision request edical rization, of mailing f record -97.1 dicalAction for in iledor death aga claimcertain healt anelproviders ar ionalleged prof m maynegligence, anyproviding pr tatementservices wit t beconsent, or f writingomission in actspractice mu aim andcommenced partiesyears after p the claimdiscovers or anel shallshould have ice withininjury.",
+  "summary_method": "sumy",
+  "summary_char_count": 418,
+  "original_char_count": 426,
+  "compression_ratio": 0.98
+}

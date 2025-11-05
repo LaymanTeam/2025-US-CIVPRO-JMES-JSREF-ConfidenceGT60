@@ -1,0 +1,31 @@
+{
+  "snippet_id": "KS-A-I-7054",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "Petition to intervene must be submitted in writing to the presiding officer at least 3 business days before the hearing\n(K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:36.746918",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.616416",
+  "summary": "Petition to intervene must be submitted in writing to the presiding officer at least 3 business days before the hearing",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 127,
+  "compression_ratio": 0.94
+}

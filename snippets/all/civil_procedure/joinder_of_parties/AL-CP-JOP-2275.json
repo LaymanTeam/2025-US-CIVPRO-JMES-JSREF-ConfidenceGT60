@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-JOP-2275",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 95,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Any party\nmay move for such\nseparate trials and if the\ncourt orders separate\ntrials it shall specify in\nits order the sequence\nin which such trials\nshall be conducted.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:30.615516",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:02.074005",
+  "summary": "Any party may move for such separate trials and if the court orders separate trials it shall specify in its order the sequence in which such trials shall be conducted.",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 167,
+  "compression_ratio": 1.0
+}

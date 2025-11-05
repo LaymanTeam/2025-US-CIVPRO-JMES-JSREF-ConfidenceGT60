@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-4822",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Witnesses employ\nby public entity;\ncompensation;\nexpenses;\nreimbursement of\npublic entity\n \n\nedthe concealment, and\nof the materiality of\nthe witness, make an\norder that the Sheriff\nof the county serve\nthe subpoena; and the\nSheriff must serve\nit accordingly, and\nfor that purpose may\nbreak into the building\nor vessel where the\nwitness is concealed.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:34.053004",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.592987",
+  "summary": "edthe concealment, and of the materiality of the witness, make an order that the Sheriff of the county serve the subpoena; and the Sheriff must serve it accordingly, and for that purpose may break into the building or vessel where the witness is concealed.",
+  "summary_method": "sumy",
+  "summary_char_count": 256,
+  "original_char_count": 349,
+  "compression_ratio": 0.73
+}

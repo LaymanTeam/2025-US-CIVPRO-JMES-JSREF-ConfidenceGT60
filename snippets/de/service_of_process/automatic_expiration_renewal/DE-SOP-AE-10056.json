@@ -1,0 +1,31 @@
+{
+  "snippet_id": "DE-SOP-AE-10056",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DE",
+  "domain": "Service of Process",
+  "subdomain": "Automatic Expiration/Renewal",
+  "text": "A notice of lis pendens remains effective for 3 years, unless extended by the court for good cause\n25 Del.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:40.111572",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.827588",
+  "summary": "A notice of lis pendens remains effective for 3 years, unless extended by the court for good cause 25 Del.",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 106,
+  "compression_ratio": 1.0
+}

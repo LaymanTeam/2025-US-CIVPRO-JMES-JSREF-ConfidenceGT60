@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3571",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 153,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "WA ST 26.26A.415\n \n(1) Except as otherwise\nprovided in RCW\n26.27.231, a court\nof this state has\njurisdiction to make\nan initial child custody\ndetermination only\nif: (a) This state is\nthe home state of the\nchild on the date of\n\ndocks\nthe sta\ncomm\nstate, \n \nWA S\n \nCusto\ndesign\nunder \nsubjec\njurisdi\nwith r\nmatter\ncustod\n \nWA S\n \n\n, or stops within\nte which, if\nitted within the\nwould be a crime.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:31.493865",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:28.804503",
+  "summary": "Custo design under subjec jurisdi with r matter custod",
+  "summary_method": "sumy",
+  "summary_char_count": 54,
+  "original_char_count": 394,
+  "compression_ratio": 0.14
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5519",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "At theor to s\ncommencement ofdepos\neach day after the firstlawful\nday, a witness undermay b\nsubpoena may demandcontem\nhis fees for that day'sor offi\nattendance, and if theattend\nsame is not paid, heis requ\nshall not be required \nto remain.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:34.158563",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.521566",
+  "summary": "At theor to s commencement ofdepos each day after the firstlawful day, a witness undermay b subpoena may demandcontem his fees for that day'sor offi attendance, and if theattend same is not paid, heis requ shall not be required to remain.",
+  "summary_method": "sumy",
+  "summary_char_count": 238,
+  "original_char_count": 239,
+  "compression_ratio": 1.0
+}

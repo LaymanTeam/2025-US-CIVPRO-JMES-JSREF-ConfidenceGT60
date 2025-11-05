@@ -1,0 +1,120 @@
+{
+  "snippet_id": "AL-CP-DAI-306",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "questions\n \nOH ST RCP Rule \nUse of depositions\ncourt proceedings\n \nOH ST RCP Rule\n33 Interrogatories \nparties\n \nOKLAHOMA\n \nOK ST T. 12 \u00a7 323\nDepositions Upon\nExamination\n \nOK ST T. 12 \u00a7 323\nDepositions Upon\nWritten Questions\n \nOK ST T. 12 \u00a7 323\nUse of Deposition\nCourt Proceedings\n \nOK ST T. 12 \u00a7 323\nInterrogatories to\nParties\n \nOREGON\n \nOR R RCP ORCP\nDepositions upon \nexamination\n \nOR R RCP ORCP\n40 Depositions up\nwritten questions\n \nOR R RCP ORCP\n41 Effect of errors\nand irregularities i\ndepositions\n \nPENNSYLVANIA\n \n\n \n32\n in\nto\nLeave of court must\nbe obtained if the\n0plaintiff seeks to take\n Orala deposition prior to\nthe expiration of 30\ndays after service of the\n1summons and petition\n \nOK ST T. 12 \u00a7 3230\n \n2\ns in\n3\nLeave of court must\nbe obtained only if the\n 39plaintiff seeks to take a\noraldeposition prior to the\nexpiration of the period\nof time to appear and\nanswer after service\nonof summons on any\ndefendant\n \nOR R RCP ORCP 39\n \nn\nLeave of court must be\nobtained if a plaintiff's\nnotice schedules the\n\nquestions upon all other\nparties; within 14 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nOH ST RCP Rule 31\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nOK ST T. 12 \u00a7 3231\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nOR R RCP ORCP 40\n \nWithin 30 days\nthe party so served\nmay serve cross\n\nIf testimony is inNo mo\nnonstenographic form,withou\na transcript of the \nportions offered mustOK ST\nbe provided \n \nOK ST T. 12 \u00a7 3232\n \nForm of presentationNone\nof nonstenographic \ntestimony in court\nproceedings is not\nspecified\n \nOR R RCP ORCP 41\n \nForm of presentationThe n\nof nonstenographicinterro\ntestimony in courtsets of\n\nre than 30\nt leave of court\n T. 12 \u00a7 3233\number of\ngatories or of\n interrogatories",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 416
+  },
+  "extracted_date": "2025-11-05T02:38:29.314009",
+  "citations": [
+    {
+      "text": "Rule\n33",
+      "type": "court_rule",
+      "offset_start": 77,
+      "offset_end": 84,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 135,
+      "offset_end": 136,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 184,
+      "offset_end": 185,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 295,
+      "offset_end": 296,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 708,
+      "offset_end": 709,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1183,
+      "offset_end": 1190,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1566,
+      "offset_end": 1567,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2134,
+      "offset_end": 2135,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2371,
+      "offset_end": 2372,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:39:16.114629",
+  "summary": "2 s in 3 Leave of court must be obtained only if the 39plaintiff seeks to take a oraldeposition prior to the expiration of the period of time to appear and answer after service onof summons on any defendant",
+  "summary_method": "sumy",
+  "summary_char_count": 206,
+  "original_char_count": 2418,
+  "compression_ratio": 0.09
+}

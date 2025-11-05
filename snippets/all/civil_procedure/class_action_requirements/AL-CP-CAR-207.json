@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-CAR-207",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "MT R RCP Rule 23\n \nIn addition to the noticeNone\nrequirements of FRCP \n23(c)(2)(B), all notices\nto class members must\nspecifically state that\nall documents sent to\nthe court by any class\nmember, including\nany letter or document\nexpressing the\nmember's desire to be\nexcluded from the class\nand any objection to a\nproposed settlement,\nvoluntary dismissal, or\ncompromise, are filed\nelectronically by the\nclerk and therefore will\nbe available for public\nreview.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:29.206595",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:13.724641",
+  "summary": "In addition to the noticeNone requirements of FRCP 23(c)(2)(B), all notices to class members must specifically state that all documents sent to the court by any class member, including any letter or document expressing the member's desire to be excluded from the class and any objection to a proposed settlement, voluntary dismissal, or compromise, are filed electronically by the clerk and therefore will be available for public review.",
+  "summary_method": "sumy",
+  "summary_char_count": 437,
+  "original_char_count": 457,
+  "compression_ratio": 0.96
+}

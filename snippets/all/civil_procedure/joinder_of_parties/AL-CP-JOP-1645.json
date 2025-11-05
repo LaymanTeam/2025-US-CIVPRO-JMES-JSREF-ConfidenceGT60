@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-JOP-1645",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "CT ST \u00a7 52-102\n \ns and\nuses\nmay\nes\nCIV\nrties\nested\nfs\nr of\nction\nsted\nants\nCIV\ns;\nass\nCIV\nns\nCIV\nble\nnt\nCIV\nties;\n\ncomplaint.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:30.514550",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:49.088527",
+  "summary": "rties ested fs r of ction sted ants",
+  "summary_method": "sumy",
+  "summary_char_count": 35,
+  "original_char_count": 125,
+  "compression_ratio": 0.28
+}

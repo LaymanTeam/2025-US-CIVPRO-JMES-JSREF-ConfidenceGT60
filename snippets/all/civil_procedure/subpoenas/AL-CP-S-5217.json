@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-S-5217",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MT R RCP Rule 45\n \nA witness served\nwith a subpoena\nmust attend at the\ntime appointed, with\nany papers under his\ncontrol required by the\nsubpoena, and answer\nall pertinent and legal\nquestions and, unless\nsooner discharged,\nmust remain until the\ntestimony is closed.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:34.114071",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:00.001864",
+  "summary": "A witness served with a subpoena must attend at the time appointed, with any papers under his control required by the subpoena, and answer all pertinent and legal questions and, unless sooner discharged, must remain until the testimony is closed.",
+  "summary_method": "sumy",
+  "summary_char_count": 246,
+  "original_char_count": 265,
+  "compression_ratio": 0.93
+}

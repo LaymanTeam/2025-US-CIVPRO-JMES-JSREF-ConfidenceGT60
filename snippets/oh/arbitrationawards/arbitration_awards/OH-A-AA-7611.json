@@ -1,0 +1,31 @@
+{
+  "snippet_id": "OH-A-AA-7611",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "OH",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "Within 30 days after the hearing, the board or the single arbitrator shall file a report and award \nOhio Sup.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:37.106780",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:23.812226",
+  "summary": "Within 30 days after the hearing, the board or the single arbitrator shall file a report and award Ohio Sup.",
+  "summary_method": "sumy",
+  "summary_char_count": 108,
+  "original_char_count": 109,
+  "compression_ratio": 0.99
+}

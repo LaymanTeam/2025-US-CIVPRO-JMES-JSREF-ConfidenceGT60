@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-SOL-4572",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "f a partyto file a certi\nreview pursu\nstatute shall r\n1-103dismissal of \n to run\u2014 \nCO ST \u00a7 13-\n \n1-106\nisability--\nUTNone\n \n\nTort actions\nbe filedactions for n\ns afterand tortious\nmplaintof contract r\nessionalof theory un\nertificateaction or pe\nst bewhom actio\nattorneymust be com\neclaringwithin two y\nney hascause of act\nexpert inand not ther\ne alleged \nduct andCO ST \u00a7 13\niew of the \ndence the\nncluded\n \u201cdoes\ntantial\n Failure\nficate of\nant to\nesult in\ncomplaint.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:33.844460",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 89,
+      "offset_end": 90,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 369,
+      "offset_end": 370,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:47.797929",
+  "summary": "Tort actions be filedactions for n s afterand tortious mplaintof contract r essionalof theory un ertificateaction or pe st bewhom actio attorneymust be com eclaringwithin two y ney hascause of act expert inand not ther e alleged duct andCO ST \u00a7 13 iew of the dence the ncluded \u201cdoes tantial Failure ficate of ant to esult in complaint.",
+  "summary_method": "sumy",
+  "summary_char_count": 335,
+  "original_char_count": 464,
+  "compression_ratio": 0.72
+}

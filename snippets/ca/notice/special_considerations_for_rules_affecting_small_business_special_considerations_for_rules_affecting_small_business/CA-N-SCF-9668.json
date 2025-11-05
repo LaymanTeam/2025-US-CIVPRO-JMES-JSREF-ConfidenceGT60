@@ -1,0 +1,41 @@
+{
+  "snippet_id": "CA-N-SCF-9668",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Must make a determination whether the action may have a significant, statewide adverse economic impact directly affecting business(Cal Gov Code \u00a7 11346.5)Must include a determination as to whether such action affects small business(1 CCR 4)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:39.778960",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 144,
+      "offset_end": 145,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:21.677885",
+  "summary": "Must make a determination whether the action may have a significant, statewide adverse economic impact directly affecting business(Cal Gov Code \u00a7 11346.5)Must include a determination as to whether such action affects small business(1 CCR 4)",
+  "summary_method": "sumy",
+  "summary_char_count": 240,
+  "original_char_count": 240,
+  "compression_ratio": 1.0
+}

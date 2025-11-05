@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-JOP-1993",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "The courtthereo\nmay order any claimaction\nagainst a party severedrecove\nand proceeded withminim\nseparately.recove\n impos\nNY CPLR \u00a7 1003not be\n class a\n \nNY C\n \nNeither misjoinder ofIf pers\nparties nor misjoindera class\nof parties and claimsnumer\nis ground for dismissalit imp\nof an action; but onbring \nsuch terms as are justthe co\nparties may be droppedthem, \nor added by order ofwill fa\nthe court on motion ofadequ\nany party or on its ownof all \ninitiative at any stage ofall, su\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 82
+  },
+  "extracted_date": "2025-11-05T02:38:30.572536",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 129,
+      "offset_end": 130,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:56.166904",
+  "summary": "The courtthereo may order any claimaction against a party severedrecove and proceeded withminim separately.recove impos NY CPLR \u00a7 1003not be class a",
+  "summary_method": "sumy",
+  "summary_char_count": 148,
+  "original_char_count": 493,
+  "compression_ratio": 0.3
+}

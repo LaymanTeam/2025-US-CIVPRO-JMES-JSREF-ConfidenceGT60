@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-1761",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If he should join as a\nplaintiff but refuses\nties;to do so, he may be\nmade a defendant, or,\n\ninvolve any common\nquestion of law or\nfact.",
+  "confidence_scores": {
+    "actionable": 0.91,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "should",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:30.534566",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.194486",
+  "summary": "If he should join as a plaintiff but refuses ties;to do so, he may be made a defendant, or,",
+  "summary_method": "sumy",
+  "summary_char_count": 91,
+  "original_char_count": 136,
+  "compression_ratio": 0.67
+}

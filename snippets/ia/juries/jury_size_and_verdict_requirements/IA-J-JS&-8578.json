@@ -1,0 +1,33 @@
+{
+  "snippet_id": "IA-J-JS&-8578",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "A jury shall consist of 8 jurors (Iowa R. Civ.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 10
+  },
+  "extracted_date": "2025-11-05T02:38:38.166063",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:46.384181",
+  "summary": "A jury shall consist of 8 jurors (Iowa R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 46,
+  "original_char_count": 46,
+  "compression_ratio": 1.0
+}

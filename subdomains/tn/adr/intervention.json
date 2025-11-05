@@ -1,0 +1,13 @@
+{
+  "state": "TN",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tn/adr/intervention/TN-A-I-7224.json"
+    }
+  ]
+}

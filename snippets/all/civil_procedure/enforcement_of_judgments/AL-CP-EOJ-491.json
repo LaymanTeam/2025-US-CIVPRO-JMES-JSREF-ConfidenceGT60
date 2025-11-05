@@ -1,0 +1,129 @@
+{
+  "snippet_id": "AL-CP-EOJ-491",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "DISTRICT OF\nCOLUMBIA\n \nDC CODE \u00a7 15-1\nEnforceable period\njudgments; expirat\n \nDC CODE \u00a7 15-1\nLien of judgment,\ndecree, or forfeited\nrecognizance\n \nDC CODE \u00a7 15-1\nEffect of revival\n \nDC CODE \u00a7 15-1\nPriority of liens\n \nDC CODE \u00a7 15-1\nDecree confirming\nof property; effect\nordering conveyan\n \nDC CODE \u00a7 15-1\nJudgment and dam\nassessed in actions\nbonds or penal sum\n \nDC CODE \u00a7 15-1\nSetting off judgme\n \nDC CODE \u00a7 15-1\nInterest on judgme\nfor liquidated debt\n \nDC CODE \u00a7 15-1\nInterest on judgme\nfor damages in con\nor tort\n\nurt\n10\n11\nEt\nEvery final judgment\nor final decree for the\npayment of money\n01rendered in the United\n ofStates District Court\nionfor the District of\nColumbia or Superior\n02Court of the District of\nColumbia, when filed\nand recorded in the\noffice of the Recorder\nof Deeds of the\n03District of Columbia,\nis enforceable, by\nexecution issued\n04thereon\n \nDC CODE \u00a7 15-101\n05 \n sale\n;\nce\n06\nages\n on\ns\n07\nnts\n08\nnt\n09\nnt\ntract\n\nEach judgment shall\nconstitute a lien on\nall the freehold and\nleasehold estates, legal\nand equitable, of the\ndefendants bound by\nsuch judgment, decree,\nor recognizance, in\nany land, tenements,\nor hereditaments in the\nDistrict of Columbia,\nwhether the estates\nare in possession\nor are reversions or\nremainders, vested or\ncontingent; such liens\non equitable interest\nmay be enforced\nonly by an action to\nforeclose\n \nDC CODE \u00a7 15-102\n \n\n12 only from the dateAn or\nwhen an executionissued\nmight first be issuedor dec\n period\nDC CODE \u00a7 15-103from t\n or from\nan ord\nthe jud\ndecree\neffect \nof the\ndecree\nthereb\nall the\nenforc\nperiod\nfrom t\norder\n \nDC C\n \n\nder of revival\n upon a judgment\nree during the\n of twelve years\nhe rendition\n the date of\ner reviving\ngment or\n, extends the\nand operation\n judgment or\n with the lien\ny created and\n remedies for its\nement for the\n of twelve years\nhe date of the\nODE \u00a7 15-103",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "might"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 328
+  },
+  "extracted_date": "2025-11-05T02:38:29.508608",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 31,
+      "offset_end": 32,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 86,
+      "offset_end": 87,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 155,
+      "offset_end": 156,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 190,
+      "offset_end": 191,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 225,
+      "offset_end": 226,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 298,
+      "offset_end": 299,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 371,
+      "offset_end": 372,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 407,
+      "offset_end": 408,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 463,
+      "offset_end": 464,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 873,
+      "offset_end": 874,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1359,
+      "offset_end": 1360,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1466,
+      "offset_end": 1467,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1835,
+      "offset_end": 1836,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:20.168322",
+  "summary": "Each judgment shall constitute a lien on all the freehold and leasehold estates, legal and equitable, of the defendants bound by such judgment, decree, or recognizance, in any land, tenements, or hereditaments in the District of Columbia, whether the estates are in possession or are reversions or remainders, vested or contingent; such liens on equitable interest may be enforced only by an action to foreclose",
+  "summary_method": "sumy",
+  "summary_char_count": 411,
+  "original_char_count": 1843,
+  "compression_ratio": 0.22
+}

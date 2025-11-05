@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1469",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 117,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The Director of the\nAdministrative Office\nof the United States\nCourts shall distribute\nnotice of that rate and\nany changes in it to\nall Federal judges.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:29.840581",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:45.623381",
+  "summary": "The Director of the Administrative Office of the United States Courts shall distribute notice of that rate and any changes in it to all Federal judges.",
+  "summary_method": "sumy",
+  "summary_char_count": 151,
+  "original_char_count": 151,
+  "compression_ratio": 1.0
+}

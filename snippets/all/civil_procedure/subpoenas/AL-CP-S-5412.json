@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5412",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 76,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nenaed person or\nrson's attorney\nrivolously resists\nery under this\nay be required\n court to pay the\nable expenses,\ning reasonable\ney's fees, of\nrty seeking\ncovery.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:34.142829",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.748163",
+  "summary": "enaed person or rson's attorney rivolously resists ery under this ay be required court to pay the able expenses, ing reasonable ey's fees, of rty seeking covery.",
+  "summary_method": "sumy",
+  "summary_char_count": 161,
+  "original_char_count": 164,
+  "compression_ratio": 0.98
+}

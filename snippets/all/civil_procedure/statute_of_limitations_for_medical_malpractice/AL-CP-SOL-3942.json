@@ -1,0 +1,81 @@
+{
+  "snippet_id": "AL-CP-SOL-3942",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "of failure to c\n \nCOLORADO\n \nCO ST \u00a7 13-2\nActions again\nlicensed profe\nand acupunctu\ncertificate of r\nrequired\n \nCO ST \u00a7 13-2\nAd damnum c\nprofessional l\nactions\n \nCO ST \u00a7 13-8\nLimitation of \nmedical or he\n \nCO ST \u00a7 13-8\nWhen a cause\naccrues\n \nCO ST \u00a7 13-8\nAbsence or\nconcealment o\nsubject to suit\n \nCO ST \u00a7 13-8\nStatute begins\nwhen\n \nCO ST \u00a7 13-8\nRemoval of d\neffect\n \n\nomply\nCertificate of\nreview must \n0-602within 60 day\nstservice of co\nssionalsalleging prof\nrists--negligence.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 86
+  },
+  "extracted_date": "2025-11-05T02:38:32.978548",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 35,
+      "offset_end": 36,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 119,
+      "offset_end": 120,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 169,
+      "offset_end": 170,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 213,
+      "offset_end": 214,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 249,
+      "offset_end": 250,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 305,
+      "offset_end": 306,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 340,
+      "offset_end": 341,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:35.012466",
+  "summary": "omply Certificate of review must 0-602within 60 day stservice of co ssionalsalleging prof rists--negligence.",
+  "summary_method": "sumy",
+  "summary_char_count": 108,
+  "original_char_count": 479,
+  "compression_ratio": 0.23
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "GA-V-VTL-10235",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "GA",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "If the parties cannot agree, the judge may select the county to have the case transferred (O.C.G.A.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:40.245261",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.280841",
+  "summary": "If the parties cannot agree, the judge may select the county to have the case transferred (O.C.G.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 99,
+  "original_char_count": 99,
+  "compression_ratio": 1.0
+}

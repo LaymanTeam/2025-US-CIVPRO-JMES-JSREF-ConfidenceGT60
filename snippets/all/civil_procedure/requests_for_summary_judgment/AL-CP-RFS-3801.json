@@ -1,0 +1,110 @@
+{
+  "snippet_id": "AL-CP-RFS-3801",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Summary Judgme\n \nCALIFORNIA\n \nCA CIV PRO \u00a7 43\nGrounds for and e\nof summary judgm\nprocedure on moti\n \nCOLORADO\n \nCO ST RCP Rule\n12 Defenses And\nObjections--When\nHow Presented--B\nPleading Or Motio\n\nntsuch motion no later\nthan 45 days before any\nscheduled trial date\n \nAR R RCP Rule 56\n \nAt any time after 60\ndays have elapsed\n7csince the general\nffectappearance in the\nent;action or proceeding\nonof each party against\nwhom the motion\nis directed or at any\nearlier time after the\ngeneral appearance\nthat the court, with\nor without notice\nand upon good cause\nshown, may direct\n \nCA CIV PRO \u00a7 437c\n \nAfter the expiration of\ntwenty days from the\ncommencement of this\naction or after filing of\n Anda motion for summary\nyjudgment by the\nn--adverse party; unless\n\nAt any time after 60\ndays have elapsed\nsince the general\nappearance in the\naction or proceeding\nof each party against\nwhom the motion\nis directed or at any\nearlier time after the\ngeneral appearance\nthat the court, with\nor without notice\nand upon good cause\nshown, may direct\n \nCA CIV PRO \u00a7 437c\n \nAfter the expiration of\ntwenty days from the\ncommencement of this\naction or after filing of\na motion for summary\njudgment by the\nadverse party; unless\n\nAR R RCP Rule 56\n \nNotice of the motionNo req\nand supporting papersdocum\nshall be served onadditio\nall other parties to \nthe action at leastCA C\n75 days before the \ntime appointed for\nhearing; motion shall\nbe heard no later than\n30 days before the\ndate of trial, unless the\ncourt for good cause\norders otherwise; filing\nof the motion shall\nnot extend the time\nwithin which a party\nmust otherwise file a\nresponsive pleading;\nany opposition to\nthe motion shall be\nserved and filed not\nless than 14 days\npreceding the noticed\nor continued date of\nhearing, unless the\ncourt for good cause\norders otherwise; any\nreply to the opposition\nshall be served and\nfiled by the moving\nparty not less than five\ndays preceding the\nnoticed or continued\ndate of hearing, unless\nthe court for good\ncause orders otherwise\n \nCA CIV PRO \u00a7 437c\n \nA cross-motion forNo req\nsummary judgmentdocum\nshall be filed no lateradditio\nthan seventy (70) days \nprior to trial; motionCO ST\nmay be determined \nwithout oral argument;\n\nuirement of\nentation in\nn to affidavits\nIV PRO \u00a7 437c\nuirement of\nentation in\nn to affidavits\n RCP Rule 56",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "must",
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 402
+  },
+  "extracted_date": "2025-11-05T02:38:32.770482",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 41,
+      "offset_end": 42,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 122,
+      "offset_end": 129,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 275,
+      "offset_end": 282,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 586,
+      "offset_end": 587,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1043,
+      "offset_end": 1044,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1213,
+      "offset_end": 1220,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2019,
+      "offset_end": 2020,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2248,
+      "offset_end": 2249,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2300,
+      "offset_end": 2307,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:32.366281",
+  "summary": "A cross-motion forNo req summary judgmentdocum shall be filed no lateradditio than seventy (70) days prior to trial; motionCO ST may be determined without oral argument;",
+  "summary_method": "sumy",
+  "summary_char_count": 169,
+  "original_char_count": 2307,
+  "compression_ratio": 0.07
+}

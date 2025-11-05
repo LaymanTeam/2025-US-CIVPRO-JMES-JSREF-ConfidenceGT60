@@ -1,0 +1,91 @@
+{
+  "snippet_id": "AL-CP-PJ-2842",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "9.5-201 Initial chi\ncustody jurisdictio\n \nMD FAMILY \u00a7 10\nBases for jurisdict\nover nonresident\n \nMD FAMILY \u00a7 10\nContinuing exclus\njurisdiction\n \nMD FAMILY \u00a7 10\nLimited immunity\nplaintiff\n \nMD LABOR &\nEMPLY \u00a7 3-606\nPersonal jurisdicti\n \n\nld-\nn\n-304\nion\n-308\nive\n-326\n of\non\n\nMD CTS & JUD PRO\n\u00a7 6-103.2\n \n(a) Except as otherwise\nprovided in \u00a7 9.5-204\nof this subtitle, a\ncourt of this State has\njurisdiction to make\nan initial child custody\ndetermination only\nif: (1) this State is\nthe home state of the\nchild on the date of the\ncommencement of the\nproceeding, or was the\nhome state of the child\nwithin 6 months before\nthe commencement of\nthe proceeding and the\nchild is absent from\nthis State but a parent\nor person acting as a\nparent continues to live\nin this State; (2) a court\nof another state does\nnot have jurisdiction\nunder item (1) of this\nsubsection, or a court\nof the home state of the\nchild has declined to\nexercise jurisdiction\non the ground that\nthis State is the more\nappropriate forum\nunder \u00a7 9.5-207 or \u00a7\n9.5-208 of this subtitle,\nand: (i) the child and\nthe child's parents, or\nthe child and at least\none parent or a person\nacting as a parent, have\na significant connection\nwith this State other\nthan mere physical\npresence; and (ii)\nsubstantial evidence\nis available in this\nState concerning the\nchild's care, protection,\ntraining, and personal\nrelationships; (3)\nall courts having\njurisdiction under\nitem (1) or (2) of",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 253
+  },
+  "extracted_date": "2025-11-05T02:38:31.346273",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 52,
+      "offset_end": 53,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 106,
+      "offset_end": 107,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 154,
+      "offset_end": 155,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 205,
+      "offset_end": 206,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 290,
+      "offset_end": 291,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 338,
+      "offset_end": 339,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1003,
+      "offset_end": 1004,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1016,
+      "offset_end": 1017,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:14.143807",
+  "summary": "(a) Except as otherwise provided in \u00a7 9.5-204 of this subtitle, a court of this State has jurisdiction to make an initial child custody determination only if: (1) this State is the home state of the child on the date of the commencement of the proceeding, or was the home state of the child within 6 months before the commencement of the proceeding and the child is absent from this State but a parent or person acting as a parent continues to live in this State; (2) a court of another state does not have jurisdiction under item (1) of this subsection, or a court of the home state of the child has declined to exercise jurisdiction on the ground that this State is the more appropriate forum under \u00a7 9.5-207 or \u00a7 9.5-208 of this subtitle, and: (i) the child and the child's parents, or the child and at least one parent or a person acting as a parent, have a significant connection with this State other than mere physical presence; and (ii) substantial evidence is available in this State concerning the child's care, protection, training, and personal relationships; (3) all courts having jurisdiction under item (1) or (2) of",
+  "summary_method": "sumy",
+  "summary_char_count": 1131,
+  "original_char_count": 1433,
+  "compression_ratio": 0.79
+}

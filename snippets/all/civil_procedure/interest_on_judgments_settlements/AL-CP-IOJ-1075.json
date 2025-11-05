@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1075",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(2)\nInterest on a judgment\nrecovered in the\ncourts of this state\ninvolving a contractual\nobligation that specifies\nan interest rate must\nbe paid at the rate\nspecified in the\ncontractual obligation.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:29.788566",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.120044",
+  "summary": "(2) Interest on a judgment recovered in the courts of this state involving a contractual obligation that specifies an interest rate must be paid at the rate specified in the contractual obligation.",
+  "summary_method": "sumy",
+  "summary_char_count": 197,
+  "original_char_count": 197,
+  "compression_ratio": 1.0
+}

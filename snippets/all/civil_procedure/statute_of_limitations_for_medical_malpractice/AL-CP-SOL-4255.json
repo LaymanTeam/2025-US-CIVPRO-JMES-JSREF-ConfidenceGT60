@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4255",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 54,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Prerequisites \nan action agai\nhealth care pr\nprocedures; sa\n \nWISCONSIN\n \n\nfor filingbe provided f\nnst ahealth care p\novider;named in act\nnctionsplaintiff belie\ncertificate of\nis not needed\naction is base\nknown liabili\nand expert te\nregarding bre\nstandard of c\nneeded, then\nor his or her \nmust file a st\nspecifying ba\nliability in lie\nscreening cer\nof merit.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:33.042598",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:41.866219",
+  "summary": "for filingbe provided f nst ahealth care p ovider;named in act nctionsplaintiff belie certificate of is not needed action is base known liabili and expert te regarding bre standard of c needed, then or his or her must file a st specifying ba liability in lie screening cer of merit.",
+  "summary_method": "sumy",
+  "summary_char_count": 282,
+  "original_char_count": 358,
+  "compression_ratio": 0.79
+}

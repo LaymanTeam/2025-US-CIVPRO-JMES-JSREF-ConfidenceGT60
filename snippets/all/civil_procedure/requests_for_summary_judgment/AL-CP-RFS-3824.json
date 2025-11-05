@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-RFS-3824",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "days before the return\ndate; and answers\nor responses to such\nopposing papers or to\ncross-motions shall be\nserved and filed not\nlater than four days\nbefore the return date\n \nNJ R SUPER TAX\nSURR CTS CIV R.\n4:46-2",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:32.785408",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:32.978166",
+  "summary": "days before the return date; and answers or responses to such opposing papers or to cross-motions shall be served and filed not later than four days before the return date",
+  "summary_method": "sumy",
+  "summary_char_count": 171,
+  "original_char_count": 211,
+  "compression_ratio": 0.81
+}

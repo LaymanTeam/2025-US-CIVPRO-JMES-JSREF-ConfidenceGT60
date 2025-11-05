@@ -1,0 +1,40 @@
+{
+  "state": "NV",
+  "state_code": "NV",
+  "domain_count": 10,
+  "subdomain_count": 16,
+  "total_snippets": 21,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/nv/adr.json"
+    },
+    {
+      "$ref": "../domains/nv/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/nv/class_action.json"
+    },
+    {
+      "$ref": "../domains/nv/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/nv/juries.json"
+    },
+    {
+      "$ref": "../domains/nv/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/nv/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/nv/notice.json"
+    },
+    {
+      "$ref": "../domains/nv/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/nv/venue.json"
+    }
+  ]
+}

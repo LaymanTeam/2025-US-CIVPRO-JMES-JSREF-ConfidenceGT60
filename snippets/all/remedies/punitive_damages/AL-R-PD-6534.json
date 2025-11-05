@@ -1,0 +1,117 @@
+{
+  "snippet_id": "AL-R-PD-6534",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "AR ST \u00a7 16-5\nLimitations on\namount of pun\ndamages\n \nAR ST \u00a7 16-5\nNo right to pu\ndamages\n \nAR ST \u00a7 16-5\nlimitation on c\njudicial duties\n \nAR ST \u00a7 16-5\nBifurcated pro\n \nCALIFORNIA\n \nCA CIVIL \u00a7 3\nExemplary da\nwhen allowab\ndefinitions\n \nCA CIVIL \u00a7 3\nProtective ord\nfacie case of l\nprerequisite to\nevidence; disc\nlimitations; ev\nof profits or fi\ncondition\n\n5-208\n the\nitive\n5-209\nnitive\n5-210 No\nertain\n5-211\nceeding\nClear and co\nevidence\n294 \nmages;CA CIVIL \u00a7\nle; \n295\ner; prima\niability\n certain\novery\nidence\nnancial\n\nhis or her co\nwould natur\nprobably res\nor damage a\nor she contin\nconduct wit\nin reckless d\nthe consequ\nwhich malic\ninferred; and\ndefendant in\npursued a co\nconduct for \nof causing in\ndamage\n \nAR ST \u00a7 16\n \nnvincingOppression,\nmalice\n \n 3294CA CIVIL \u00a7\n \nWillful and \nmisappropri\ntrade secret\n \nCA CIVIL \u00a7\n \n\nnductdollars ($1,\nally and(b) the abo\nult in injuryshall not ap\nnd that hethe fact fin\nued thedetermines\nh malice orconvincing\nisregard ofthat, at the \nences frominjury, the d\ne may beintentionall\n (2) thecourse of c\ntentionallythe purpose\nurse ofinjury or da\nthe purpose(2) determi\njury ordefendant's\ndid, in fact,\nplaintiff; as\n-55-206limitations \nin (a) abov\nsums of tw\nfifty thousa\n($250,000)\nin subdivis\nand one mi\n($1,000,00\nin subdivis\nshall be adj\nof January \nand at three\nintervals th\naccordance\nConsumer \nrate for the\nyear as dete\nby the Adm\nOffice of th\n \nAR ST \u00a7 16\n \n fraud, orNone\n \n 3294\nmalicious\nation of\n 3426.3\n\n000,000);\nve limitation\nply when\nder: (1)\n by clear and\n evidence\ntime of the\nefendant\ny pursued a\nonduct for\n of causing\nmage; and\nnes that the\n conduct\n harm the\n to the\nestablished\ne, the fixed\no hundred\nnd dollars\n set forth\nion (a)(1)\nllion dollars\n0) set forth\nion (a)(2)\nusted as\n1, 2006,\n-year\nereafter, in\n with the\nPrice Index\n previous\nrmined\ninistrative\ne Courts\n-55-208",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 318
+  },
+  "extracted_date": "2025-11-05T02:38:36.076576",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 58,
+      "offset_end": 59,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 96,
+      "offset_end": 97,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 143,
+      "offset_end": 144,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 189,
+      "offset_end": 190,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 242,
+      "offset_end": 243,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 454,
+      "offset_end": 455,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 712,
+      "offset_end": 713,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 762,
+      "offset_end": 763,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 815,
+      "offset_end": 816,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1393,
+      "offset_end": 1394,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:41:54.625596",
+  "summary": "nductdollars ($1, ally and(b) the abo ult in injuryshall not ap nd that hethe fact fin ued thedetermines h malice orconvincing isregard ofthat, at the ences frominjury, the d e may beintentionall (2) thecourse of c tentionallythe purpose urse ofinjury or da the purpose(2) determi jury ordefendant's did, in fact, plaintiff; as -55-206limitations in (a) abov sums of tw fifty thousa ($250,000) in subdivis and one mi ($1,000,00 in subdivis shall be adj of January and at three intervals th accordance Consumer rate for the year as dete by the Adm Office of th",
+  "summary_method": "sumy",
+  "summary_char_count": 559,
+  "original_char_count": 1833,
+  "compression_ratio": 0.3
+}

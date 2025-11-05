@@ -1,0 +1,41 @@
+{
+  "snippet_id": "MA-DC-MAA-8228",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MA",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "229, \u00a7 6)\nIn any action of tort brought as a result of bodily injury, sickness or disease, arising out of the ownership, operation, maintenance or use of a motor vehicle, a plaintiff may recover damages for pain and suffering, including mental suffering associated with such injury, sickness or disease (ALM GL ch.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:37.872088",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 5,
+      "offset_end": 6,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:41.446704",
+  "summary": "229, \u00a7 6) In any action of tort brought as a result of bodily injury, sickness or disease, arising out of the ownership, operation, maintenance or use of a motor vehicle, a plaintiff may recover damages for pain and suffering, including mental suffering associated with such injury, sickness or disease (ALM GL ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 314,
+  "original_char_count": 314,
+  "compression_ratio": 1.0
+}

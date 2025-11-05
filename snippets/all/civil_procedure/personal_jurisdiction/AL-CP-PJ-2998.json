@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-PJ-2998",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 83,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "RegisteringInterst\nas a broker-dealer,(1) A \nissuer-dealer, agent,duly o\ninvestment adviser,county\nor investment adviserpeace \nrepresentative understate o\nthe Securities Act ofStates\nNebraska or directlystate i\nor indirectly offering aunder \nsecurity or investmentUnifo\nadviser services in thisPursui\nstate shall constituteand se\nsufficient contactalong \nwith this state for thecounty\nexercise of personalpeace \njurisdiction over suchthe me\na person in any actioninjury\nwhich arises under thedamag\nact.third p\n caused\nNE ST \u00a7 8-1112of the\n fresh p\nCommodity Code.memb\nWhen a person,organi\nincluding a nonresidentor mu\nof this state, engagesunit o\nin conduct prohibitedthe Un\nor made actionable byenters\nthe Commodity Codepursui\nor any rule, regulation,of the\nor order of the director,on Fre\nthe engaging in thebe dee\nconduct shall constitutegiven \nsufficient contactto be s\nwith this state for thelaws o\nexercise of personalsuch a\njurisdiction over suchmemb\na person in any actionsuffici\nwith t\n\nate Pursuit.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 142
+  },
+  "extracted_date": "2025-11-05T02:38:31.379699",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 524,
+      "offset_end": 525,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:17.298955",
+  "summary": "RegisteringInterst as a broker-dealer,(1) A issuer-dealer, agent,duly o investment adviser,county or investment adviserpeace representative understate o the Securities Act ofStates Nebraska or directlystate i or indirectly offering aunder security or investmentUnifo adviser services in thisPursui state shall constituteand se sufficient contactalong with this state for thecounty exercise of personalpeace jurisdiction over suchthe me a person in any actioninjury which arises under thedamag act.third p caused NE ST \u00a7 8-1112of the fresh p Commodity Code.memb When a person,organi including a nonresidentor mu of this state, engagesunit o in conduct prohibitedthe Un or made actionable byenters the Commodity Codepursui or any rule, regulation,of the or order of the director,on Fre the engaging in thebe dee conduct shall constitutegiven sufficient contactto be s with this state for thelaws o exercise of personalsuch a jurisdiction over suchmemb a person in any actionsuffici with t",
+  "summary_method": "sumy",
+  "summary_char_count": 986,
+  "original_char_count": 1008,
+  "compression_ratio": 0.98
+}

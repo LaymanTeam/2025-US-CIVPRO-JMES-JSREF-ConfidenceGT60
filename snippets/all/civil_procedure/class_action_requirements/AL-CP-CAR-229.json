@@ -1,0 +1,69 @@
+{
+  "snippet_id": "AL-CP-CAR-229",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "5\n2\nThe prerequisites for\na member or members\nto sue or be sued on\nbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\n inimpracticable; there\nredare questions of law\nrityor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\ntionare typical of the claims\n byor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ntionsinterests of the class\n \nUT R RCP Rule 23\nee-- \na\ned\nlass\nrity--\novery\nlass--\n4\n5\n9\ns\n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nUT R RCP Rule 23\n \n\nThe court shall directA clas\nto the members of thenot be\nclass the best noticecompr\npracticable underthe ap\nthe circumstances,court,\nincluding individualpropo\nnotice to all memberscompr\nwho can be identifiedgiven \nthrough reasonableof the\neffortmanne\n directs\nUT R RCP Rule 23 \n UT R \n \n\ns action shall\n dismissed or\nomised without\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such\nr as the court\nRCP Rule 23",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "can",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 222
+  },
+  "extracted_date": "2025-11-05T02:38:29.221130",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 450,
+      "offset_end": 457,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 821,
+      "offset_end": 828,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1101,
+      "offset_end": 1108,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1278,
+      "offset_end": 1285,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:14.205585",
+  "summary": "The court shall directA clas to the members of thenot be class the best noticecompr practicable underthe ap the circumstances,court, including individualpropo notice to all memberscompr who can be identifiedgiven through reasonableof the effortmanne directs UT R RCP Rule 23",
+  "summary_method": "sumy",
+  "summary_char_count": 274,
+  "original_char_count": 1285,
+  "compression_ratio": 0.21
+}

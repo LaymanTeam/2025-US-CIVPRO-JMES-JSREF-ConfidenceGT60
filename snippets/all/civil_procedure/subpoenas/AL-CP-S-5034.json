@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5034",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "13:3668 S\nUrsuline Nuns; no\ncompelled to appe\nin court; taking of\ndeposition\n \nLA R.S.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:34.088701",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.432437",
+  "summary": "Ursuline Nuns; no compelled to appe in court; taking of deposition",
+  "summary_method": "sumy",
+  "summary_char_count": 66,
+  "original_char_count": 86,
+  "compression_ratio": 0.77
+}

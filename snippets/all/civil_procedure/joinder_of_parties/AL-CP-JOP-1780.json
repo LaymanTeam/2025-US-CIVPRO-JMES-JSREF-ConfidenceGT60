@@ -1,0 +1,98 @@
+{
+  "snippet_id": "AL-CP-JOP-1780",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "KY ST \u00a7 403.830\nNotice; opportunit\nbe heard; joinder\n \nKY ST RCP Rule\n19.01 Persons to b\njoined if feasible\n \nKY ST RCP Rule\n19.02 Determinati\ncourt whenever jo\nnot feasible\n \nKY ST RCP Rule\n19.03 Pleading rea\nfor nonjoinder\n \nKY ST RCP Rule\n19.04 Exception o\nclass actions\n \nKY ST RCP Rule\n20.01 Permissive\njoinder\n \nKY ST RCP Rule\n21 Misjoinder and\nnonjoinder of part\n \nKY ST RCP Rule\n23.01 Prerequisite\nclass action\n \nKY ST RCP Rule\n23.02 Class action\nmaintainable\n \n\nto protect that interest\ny toor (ii) leave any of the\npersons already parties\nsubject to a substantial\nrisk of incurring\nedouble, multiple, or\notherwise inconsistent\nobligations by reason\nof his claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 115
+  },
+  "extracted_date": "2025-11-05T02:38:30.538196",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n19",
+      "type": "court_rule",
+      "offset_start": 65,
+      "offset_end": 72,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n19",
+      "type": "court_rule",
+      "offset_start": 120,
+      "offset_end": 127,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n19",
+      "type": "court_rule",
+      "offset_start": 186,
+      "offset_end": 193,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n19",
+      "type": "court_rule",
+      "offset_start": 237,
+      "offset_end": 244,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n20",
+      "type": "court_rule",
+      "offset_start": 286,
+      "offset_end": 293,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 328,
+      "offset_end": 335,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 382,
+      "offset_end": 389,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 431,
+      "offset_end": 438,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:51.498073",
+  "summary": "KY ST RCP Rule 19.02 Determinati court whenever jo not feasible",
+  "summary_method": "sumy",
+  "summary_char_count": 63,
+  "original_char_count": 683,
+  "compression_ratio": 0.09
+}

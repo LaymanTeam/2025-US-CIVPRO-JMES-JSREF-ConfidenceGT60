@@ -1,0 +1,99 @@
+{
+  "snippet_id": "AL-CP-SOJ-3901",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "MISSOURI\n \nMO ST 494.480\nPeremptory\nchallenges--civil\ncases, multiple par\nallocation--crimin\ncases--qualificatio\nof juror as basis fo\nnew trial--costs fo\nimpaneling jury to\npaid, when\n \nMO ST 494.485\nAlternate jurors\n \nMONTANA\n \nMT ST 25-7-221\nChallenges to juro\nand the jury\n \nMT ST 25-7-223\nChallenges to juro\ncause\n \nMT ST 25-7-224\nPeremptory challe\nto jurors\n \nMT R RCP Rule 4\nJurors\n \nNEBRASKA\n \nNE ST \u00a7 25-1663 \njury; examination \njudge; excess juro\n \n\nNone\n \nties,\nal\nn\nr\nr\n be\nThe court shall permit\nthe parties or their\nattorneys to conduct\nrsthe examination of\nprospective jurors\nunder its supervision\n \nrs forMT R RCP Rule 47\n \nnges\n7\nThe court shall conduct\nthe examination of\nPetitprospective jurors\nby \nrsNE ST \u00a7 25-1663\n \n\nallow challenges to be\nexercised separately or\njointly, and may allow\nadditional challenges;\nprovided, the number\nof challenges allowed\nfor each side shall be\nidentical\n \nMS R RCP Rule 47\n \n3 peremptory\nchallenges per party;\nwhen there are multiple\nparties, the court may\nallocate the allowable\nperemptory challenges\namong the parties\n \nMO ST 494.480\n \n4 peremptory\nchallenges per party,\nbut for a six-person\njury, each side shall\nhave 2 peremptory\nchallenges; when the\nparties agree upon\na jury of other than\n6 or 12, they shall\nalso agree upon the\nnumber of peremptory\nchallenges to be\nallowed, not to exceed\nfour\n \nMT ST 25-7-224\n \nNone\n \n\nThe plaintiff shallAltern\nannounce its challengesimpan\nfirst \n MO S\nMO ST 494.480 \n \nPeremptory challenges1 or 2\nshall be exercisedmay b\nby the plaintiff first \nstriking one, theMT R\ndefendant then striking \none, and so on, until\neach side has exhausted\nor waived its right\n \nMT R RCP Rule 47\n \nNoneNone\n  \n\nate jurors may be\neled\nT 494.485\n alternate jurors\ne impaneled\n RCP Rule 47",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 286
+  },
+  "extracted_date": "2025-11-05T02:38:32.894003",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 374,
+      "offset_end": 380,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 407,
+      "offset_end": 408,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 629,
+      "offset_end": 636,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 725,
+      "offset_end": 726,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 918,
+      "offset_end": 925,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1666,
+      "offset_end": 1673,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1757,
+      "offset_end": 1764,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:34.321986",
+  "summary": "ties, al n r r be The court shall permit the parties or their attorneys to conduct rsthe examination of prospective jurors under its supervision",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 1764,
+  "compression_ratio": 0.08
+}

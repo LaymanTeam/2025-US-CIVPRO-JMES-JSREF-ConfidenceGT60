@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4647",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "rther, that in\nll an action\ned more\nars from the\ne defendant\no the cause\n5\namagesExtension o\nlpracticeperiod due \nmencedof plaintiff \nears afteralleging pro\nief hasmalpractice\ntwelve year\n \n1-18ND ST 28-\n \n\neriod will\nre minor\n of 19 years,\n may be\nd before\nes age of 19\n17\nf limitation\nto infancy\nin action\nfessional\n is limited to\ns.\n01-25",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:33.862735",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:49.496383",
+  "summary": "rther, that in ll an action ed more ars from the e defendant o the cause 5 amagesExtension o lpracticeperiod due mencedof plaintiff ears afteralleging pro ief hasmalpractice twelve year",
+  "summary_method": "sumy",
+  "summary_char_count": 185,
+  "original_char_count": 341,
+  "compression_ratio": 0.54
+}

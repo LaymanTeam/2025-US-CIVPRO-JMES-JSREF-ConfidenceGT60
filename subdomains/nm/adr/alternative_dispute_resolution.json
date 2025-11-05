@@ -1,0 +1,13 @@
+{
+  "state": "NM",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nm/adr/alternative_dispute_resolution/NM-A-ADR-7141.json"
+    }
+  ]
+}

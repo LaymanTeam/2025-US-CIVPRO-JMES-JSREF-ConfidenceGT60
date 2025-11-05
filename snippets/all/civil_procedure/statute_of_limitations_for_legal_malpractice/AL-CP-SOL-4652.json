@@ -1,0 +1,63 @@
+{
+  "snippet_id": "AL-CP-SOL-4652",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "Four year lim\n \n\n\u00a7 98\nght of\nfect of\nNone\n \n10\nry, false\n, injuries\nghts not\ntract,\neit;\nenalty;\nemium\nr dental\nnjuries\nuclear\n15\nry to\nerty\n50\n60\nisabling\nion\n80\nabilities\n00 Effect\n10\nstatutory\nNIACertificate of\nmust be filed\n\u00a7 5524complaint or\ntation60 days after\ncomplaint sta\n\u00a7 5525(1) that an ap\nitationlicensed prof\nhas supplied \n\nAction for a\nto person or\nof another, n\non contract \notherwise sp\nmust be com\nwithin two y\n \nOR ST \u00a7 12\n \n MeritAn action to\n withdamages for\n withinto person or\n filingbased on ne\nting eitherintentional, \npropriatetortious con\nessionalbe brought w\na writtenyears.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 104
+  },
+  "extracted_date": "2025-11-05T02:38:33.864254",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 228,
+      "offset_end": 229,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 281,
+      "offset_end": 282,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 437,
+      "offset_end": 438,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:50.016650",
+  "summary": "MeritAn action to withdamages for withinto person or filingbased on ne ting eitherintentional, propriatetortious con essionalbe brought w a writtenyears.",
+  "summary_method": "sumy",
+  "summary_char_count": 153,
+  "original_char_count": 602,
+  "compression_ratio": 0.25
+}

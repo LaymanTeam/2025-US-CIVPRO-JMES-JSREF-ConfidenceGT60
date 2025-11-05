@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-JOP-1930",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Violators; actions\nagainst; joinder of\nparties\n \nNEVADA\n \nNV ST 108.239\nAction to enforce\nnotice of lien:\nComplaint; require\nnotices; joinder of\npersons holding or\nclaiming notice of\nlien; consolidation\nactions; hearing an\njudgment; preferen\ntrial setting; bindin\narbitration; sale of\nproperty\n \nNV ST 125A.345\nNotice; opportunit\nbe heard; joinder\n \nNV ST 520.030 N\nof intention to inst\naction; joinder of\ndefendants; judgm\nand costs\n \nNV ST 584.093\nInjunction against\nviolation of law or\norder; joinder of\ndefendants\n \nNV ST RCP RUL\n13 Counterclaim a\nCrossclaim\n \nNV ST RCP RUL\n17 Plaintiff and\nDefendant; Capaci\nPublic Officers\n \nNV ST RCP RUL\nRequired Joinder o\nParties\n \nNV ST RCP RUL\nPermissive Joinde\nParties\n \n\nA person who is\nsubject to service of\nprocess and whose\njoinder will not deprive\nthe court of jurisdiction\ndover the subject matter\nof the action shall be\njoined as a party in\nthe action if (1) in\n ofthe person's absence\ndcomplete relief cannot\ntialbe accorded among\ngthose already parties,\nor (2) the person claims\nan interest relating to\nthe subject of the action\nand is so situated that\ny tothe disposition of the\naction in the person's\nabsence may (i) as a\noticepractical matter impair\nituteor impede the person's\nability to protect that\nentinterest or (ii) leave\nany of the persons\nalready parties subject\nto a substantial risk\nof incurring double,\nmultiple, or otherwise\ninconsistent obligations\nby reason of the\nclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 234
+  },
+  "extracted_date": "2025-11-05T02:38:30.562401",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:54.388856",
+  "summary": "A person who is subject to service of process and whose joinder will not deprive the court of jurisdiction dover the subject matter of the action shall be joined as a party in the action if (1) in ofthe person's absence dcomplete relief cannot tialbe accorded among gthose already parties, or (2) the person claims an interest relating to the subject of the action and is so situated that y tothe disposition of the action in the person's absence may (i) as a oticepractical matter impair ituteor impede the person's ability to protect that entinterest or (ii) leave any of the persons already parties subject to a substantial risk of incurring double, multiple, or otherwise inconsistent obligations by reason of the claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 735,
+  "original_char_count": 1454,
+  "compression_ratio": 0.51
+}

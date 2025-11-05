@@ -1,0 +1,37 @@
+{
+  "snippet_id": "GA-V-GFC-10233",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "GA",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "Whenever, by an examination of possible jurors, the court is satisfied that an impartial jury cannot be obtained, the case may be transferred to any county that may be agreed upon by the parties or their counsel (O.C.G.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:40.245147",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:07.268930",
+  "summary": "Whenever, by an examination of possible jurors, the court is satisfied that an impartial jury cannot be obtained, the case may be transferred to any county that may be agreed upon by the parties or their counsel (O.C.G.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 221,
+  "original_char_count": 221,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,59 @@
+{
+  "snippet_id": "AL-CP-EOJ-539",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "MA ST 260 \u00a7 20\nPresumption of\nsatisfaction of\njudgment\n \nMICHIGAN\n \nMI ST 600.5809\nNoncontractual mo\nobligations; period\nlimitations\n \nMI ST 600.6001\nPersons to whom\nexecution issues\n \nMI ST 600.6002\nExecution;\nindorsement;\nreturn date; servic\ncompletion after\nreturn date; effect\nof incapacity of\nofficer; joint or sev\nobligors, note as to\njurisdiction\n \nMI ST 600.6003\nExecution; transcr\nof judgments by\ndistrict, municipal\ncommon pleas cou\nfiled in circuit cou\n \nMI ST 600.6004\nExecution; against\nrealty, contents\n \nMI ST 600.6005\nSuccessive or alias\nexecutions; issuan\n \nMI ST 600.6006 N\nexecutions, applic\nand issuance\n \n\nfiles with the court\nesrendering the judgment\n Etin the later action,\na certificate of the\njudgment in the earlier\ncase under the seal of\nthe court rendering it,\nattested by the clerk of\nsuch court\n \nMA ST 235 \u00a7 14\n \nUpon receipt of any\nexecution the sheriff or\nother officer receiving\nneythe execution shall\n ofindorse thereon the\nyear, month, day, and\nhour of receipt and that\ntime shall be the date of\nthe execution\n \nMI ST 600.6002\n \ne\neral\nipts\n, and\nrts\nrt\nce\new\nation\n\nWhenever a transcript\nof a judgment rendered\nby a district, municipal,\nor common pleas court\nis filed and docketed\nby the clerk of the\ncircuit court for the\ncounty, all executions\nthereon shall issue out\nof, and under the seal\nof, the circuit court in\nthe same form, as near\nas may be, as other\nexecutions issued out\nof the circuit court\n \nMI ST 600.6003\n \n\n10 yearsWithin\n period\nMI ST 600.5809prescr\n subsec\nmay b\nthe jud\nfor a n\ndecree\n \nMI ST\n \nSucce\nexecu\nbroug\nanothe\nexecu\n \nMI ST\n \n\n the applicable\n of limitations\nibed by this\ntion, an action\ne brought upon\ngment or decree\new judgment or\n 600.5809\nssive or alias\ntions may be\nht one after\nr upon return of\ntion unsatisfied\n 600.6005",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 304
+  },
+  "extracted_date": "2025-11-05T02:38:29.526921",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 837,
+      "offset_end": 838,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:21.426265",
+  "summary": "e eral ipts , and rts rt ce ew ation",
+  "summary_method": "sumy",
+  "summary_char_count": 36,
+  "original_char_count": 1795,
+  "compression_ratio": 0.02
+}

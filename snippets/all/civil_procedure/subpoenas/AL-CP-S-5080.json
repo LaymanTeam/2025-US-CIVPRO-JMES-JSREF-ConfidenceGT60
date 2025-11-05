@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-S-5080",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "1354\n \nParty or attorney shall\ntake reasonable steps to\navoid imposing undue\nburden or expense on\nsubpoenaed person;\nsubpoenaed person\nmay object within 14\ndays after service or\nwithin time specified\nin subpoena; court\nmay quash or modify\nsubpoena\n \nME R RCP Rule 45\n \n\nNo person is obligedWhen\nto attend any court as asumm\nwitness in a civil actionto atte\nunless his legal fees forjudicia\ntravel to and from thefails to\nplace and for one day'sreason\nattendance are first paidhe is l\nor tendered.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:34.093168",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 259,
+      "offset_end": 266,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:57.627761",
+  "summary": "No person is obligedWhen to attend any court as asumm witness in a civil actionto atte unless his legal fees forjudicia travel to and from thefails to place and for one day'sreason attendance are first paidhe is l or tendered.",
+  "summary_method": "sumy",
+  "summary_char_count": 226,
+  "original_char_count": 496,
+  "compression_ratio": 0.46
+}

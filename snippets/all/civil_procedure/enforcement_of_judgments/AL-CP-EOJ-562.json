@@ -1,0 +1,120 @@
+{
+  "snippet_id": "AL-CP-EOJ-562",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "Property subject to\nexecution\n \nNM ST \u00a7 39-4-3\nLevy; insufficient\nproperty; garnishm\nproceedings\n \nNM ST \u00a7 39-4-4 F\nnotice of levy on r\nestate; recording a\nindexing; release o\nlevy\n \nNM ST \u00a7 39-4-7 B\nto retain possessio\ngoods until sale\n \nNM ST \u00a7 39-4-8\nFailure to return b\ninsufficient bond;\nliability of officer\n \nNM ST \u00a7 39-4-9\nTime limit on retu\nof district court\nexecutions; sale;\ncontrol of writ\n \nNM ST \u00a7 39-4-10\nExecution against\nsureties\n \nNM ST \u00a7 39-4-11\nExecution against\ncorporation;\ninformation to be\nfurnished\n \nNM ST \u00a7 39-4-12\nAssignment of deb\ndue corporation, E\n \nNEW YORK\n \nNY CPLR \u00a7 211\nActions to be\ncommenced within\ntwenty years\n \nNY CPLR \u00a7 5014\nAction upon judgm\n \n\nmatters growing out of\nthe levy or sale under\nany execution\n \nNM ST \u00a7 39-4-1\nent \nAny money judgment\nrendered in the\nilingsupreme court, court of\nealappeals, district court\nndor metropolitan court\nfshall be docketed by\nthe clerk of the court\nand a transcript or\nondabstract of judgment\nn ofmay be issued by the\nclerk upon request of\nthe parties\n \nond;NM ST \u00a7 39-1-6\n \nrn\nts\nt seq.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 186
+  },
+  "extracted_date": "2025-11-05T02:38:29.537071",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 38,
+      "offset_end": 39,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 105,
+      "offset_end": 106,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 189,
+      "offset_end": 190,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 245,
+      "offset_end": 246,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 322,
+      "offset_end": 323,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 410,
+      "offset_end": 411,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 455,
+      "offset_end": 456,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 532,
+      "offset_end": 533,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 600,
+      "offset_end": 601,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 660,
+      "offset_end": 661,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 756,
+      "offset_end": 757,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1045,
+      "offset_end": 1046,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:39:21.947711",
+  "summary": "Time limit on retu of district court executions; sale; control of writ",
+  "summary_method": "sumy",
+  "summary_char_count": 70,
+  "original_char_count": 1068,
+  "compression_ratio": 0.07
+}

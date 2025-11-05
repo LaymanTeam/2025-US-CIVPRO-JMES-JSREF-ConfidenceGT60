@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-JOP-2184",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 83,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Any claim againstAn ac\na party may be severedmainta\nand proceeded withclass a\nseparately.prereq\n subdiv\nTX R RCP Rule 41satisfi\n additio\nprosec\naction\nindivi\nof the\ncreate\nincons\nadjudi\nrespec\nmemb\nwhich\nincom\nof con\noppos\n(B) ad\nrespec\nmemb\nwhich\npractic\ndispos\ninteres\nmemb\nto the \nsubsta\nimped\nprotec\nor (2) \noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\nas a w\nquesti\n\n are typical of\nims or defenses\n class, and (4)\nresentative\n will fairly and\nately protect\nerests of the\n(b) Class\ns Maintainable.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 93
+  },
+  "extracted_date": "2025-11-05T02:38:30.600909",
+  "citations": [
+    {
+      "text": "Rule 41s",
+      "type": "court_rule",
+      "offset_start": 113,
+      "offset_end": 121,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:00.234761",
+  "summary": "Any claim againstAn ac a party may be severedmainta and proceeded withclass a separately.prereq subdiv TX R RCP Rule 41satisfi additio prosec action indivi of the create incons adjudi respec memb which incom of con oppos (B) ad respec memb which practic dispos interes memb to the substa imped protec or (2) oppos has ac to act genera to the makin final i or cor declar respec as a w questi",
+  "summary_method": "sumy",
+  "summary_char_count": 390,
+  "original_char_count": 528,
+  "compression_ratio": 0.74
+}

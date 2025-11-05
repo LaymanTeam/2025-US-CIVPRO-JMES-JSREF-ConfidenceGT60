@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5505",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 87,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "deposition or\nproduction or\ninspection shall issue\nfrom the court for the\ncounty in which the\nnon-party resides or is\nemployed or regularly\ntransacts business\nin person.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:34.156411",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:05.232140",
+  "summary": "deposition or production or inspection shall issue from the court for the county in which the non-party resides or is employed or regularly transacts business in person.",
+  "summary_method": "sumy",
+  "summary_char_count": 169,
+  "original_char_count": 169,
+  "compression_ratio": 1.0
+}

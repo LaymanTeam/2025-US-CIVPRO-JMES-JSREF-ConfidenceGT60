@@ -1,0 +1,16 @@
+{
+  "state": "ND",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nd/jury_instructions/questioning_of_witnesses_by_the_jury,_juror_note_taking,_and_juror_notebooks/ND-JI-QOW-9280.json"
+    },
+    {
+      "$ref": "../../snippets/nd/jury_instructions/questioning_of_witnesses_by_the_jury,_juror_note_taking,_and_juror_notebooks/ND-JI-QOW-9281.json"
+    }
+  ]
+}

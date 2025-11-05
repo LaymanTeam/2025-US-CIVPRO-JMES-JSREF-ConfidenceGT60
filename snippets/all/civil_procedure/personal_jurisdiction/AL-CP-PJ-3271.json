@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3271",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 117,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Upon the filing of a\npetition, the assumption\nof custody of a child, or\nissuance of emergency\ncustody order pursuant\nto Oklahoma Children's\nCode, the district court\nshall obtain jurisdiction\nover any child who\nis or is alleged to be\ndeprived.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:31.431550",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:23.325745",
+  "summary": "Upon the filing of a petition, the assumption of custody of a child, or issuance of emergency custody order pursuant to Oklahoma Children's Code, the district court shall obtain jurisdiction over any child who is or is alleged to be deprived.",
+  "summary_method": "sumy",
+  "summary_char_count": 242,
+  "original_char_count": 242,
+  "compression_ratio": 1.0
+}

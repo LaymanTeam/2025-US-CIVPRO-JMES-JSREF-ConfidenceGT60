@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-T-TR-6892",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "37:91\nment \nvity\nvery\ny\nle\ndure;\n;\nIn any action\nfor professional\n2-104negligence, the court\nlegalin which the action\nis brought shall,\nat the request of\n06either party, enter a\njudgment ordering\nthat money damages\nor its equivalent for\nfuture damages of the\n\n \nNone\n \n\n  \nIn all actions forNone\nprofessional negligence \nevidence of plaintiff\u2019s\nexpenses paid by a\ncollateral source is\nadmissible\n \nME ST T. 24 \u00a7 2906",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:36.622188",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 410,
+      "offset_end": 411,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:31.408393",
+  "summary": "In all actions forNone professional negligence evidence of plaintiff\u2019s expenses paid by a collateral source is admissible",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 416,
+  "compression_ratio": 0.29
+}

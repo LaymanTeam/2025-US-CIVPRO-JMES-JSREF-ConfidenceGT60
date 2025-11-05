@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-EOJ-588",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "RHODE ISLAND\n \n\n51In case of deficiency\nentjudgment, whenever\nicialany real property\nis sold, directly or\nindirectly, to the\njudgment creditor in\nexecution proceedings\nand the price for which\nsuch property has been\nsold is not sufficient to\n020satisfy the amount of\nthe judgment, interest\nand costs and the\njudgment creditor seeks\ner.to collect the balance\ndue on said judgment,\ninterest and costs, the\njudgment creditor shall\n022petition the court to fix\nien.the fair market value of\nthe real property sold;\npetition shall be filed\nas a supplementary\nien.proceeding in the\nmatter in which the\njudgment was entered;\n025if the judgment was\nftransferred from the\necounty in which it was\nentered to the county\nwhere the execution\nionsale was held, the\njudgment shall be\ndeemed entered in the\n026county in which the\nsale took place\n \n42 Pa.C.S.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 136
+  },
+  "extracted_date": "2025-11-05T02:38:29.545085",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:22.516100",
+  "summary": "51In case of deficiency entjudgment, whenever icialany real property is sold, directly or indirectly, to the judgment creditor in execution proceedings and the price for which such property has been sold is not sufficient to 020satisfy the amount of the judgment, interest and costs and the judgment creditor seeks er.to collect the balance due on said judgment, interest and costs, the judgment creditor shall 022petition the court to fix ien.the fair market value of the real property sold; petition shall be filed as a supplementary ien.proceeding in the matter in which the judgment was entered; 025if the judgment was ftransferred from the ecounty in which it was entered to the county where the execution ionsale was held, the judgment shall be deemed entered in the 026county in which the sale took place",
+  "summary_method": "sumy",
+  "summary_char_count": 811,
+  "original_char_count": 842,
+  "compression_ratio": 0.96
+}

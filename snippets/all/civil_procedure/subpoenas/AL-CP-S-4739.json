@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-4739",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AL ST \u00a7 12-21-3\n \nAt the request of any\nparty to a pending\ncase, or the attorney\nof a party, the clerk\nof the court must\nissue subpoenas for\nwitnesses.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:34.037286",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:51.200471",
+  "summary": "At the request of any party to a pending case, or the attorney of a party, the clerk of the court must issue subpoenas for witnesses.",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 151,
+  "compression_ratio": 0.88
+}

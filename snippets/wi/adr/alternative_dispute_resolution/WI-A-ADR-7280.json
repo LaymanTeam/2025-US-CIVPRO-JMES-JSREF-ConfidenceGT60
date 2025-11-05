@@ -1,0 +1,33 @@
+{
+  "snippet_id": "WI-A-ADR-7280",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WI",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "Parties may request for mediation conference\n(Wis. Adm. Code HA 4.18)",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:36.771178",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:15.984804",
+  "summary": "Parties may request for mediation conference (Wis. Adm. Code HA 4.18)",
+  "summary_method": "sumy",
+  "summary_char_count": 69,
+  "original_char_count": 69,
+  "compression_ratio": 1.0
+}

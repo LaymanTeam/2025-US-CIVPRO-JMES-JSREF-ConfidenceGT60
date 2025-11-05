@@ -1,0 +1,66 @@
+{
+  "snippet_id": "AL-CP-JOP-1563",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Thi\nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST \u00a7 6-3-7 Ve\nof actions -- Again\nforeign and domes\ncorporations\n \nAL ST \u00a7 30-3B-20\nNotice; opportunit\nbe heard; joinder\n \nAL ST RCP Rule \nCounterclaim and\ncross-claim\n \nAL R RCP Rule 1\nParties Plaintiff an\nDefendant; Capaci\n \nAL ST RCP Rule \nJoinder of persons\nneeded for just\nadjudication\n \n\n50 STATE STATU\nT\nderal Rules of Civil Procedur\n(1), \"A person who is subject \nn must be joined as a party if:\nr (B) that person claims an inte\non\u2019s absence may: (i) as a prac\nparty subject to a substantial ri\nule 20(a) defines persons who \n federal and state statutes and \ns table excludes local (county a\nRequired\n(Compulsory) Joinder\nof Parties\nA person who is\nsubject to jurisdiction\nnueof the court shall be\nstjoined as a party in\nticthe action if (1) in\nthe person's absence\ncomplete relief cannot\n5be accorded among\ny tothose already parties,\nor (2) the person claims\nan interest relating to\n13the subject of the action\nand is so situated that\nthe disposition of the\naction in the person's\n7absence may (i) as a\ndpractical matter impair\ntyor impede the person's\nability to protect that\n19interest or (ii) leave\nany of the persons\nalready parties subject\nto a substantial risk\nof incurring double,\n\n0020 SURVEYS 8\nTORY SURVEYS: Civil Law\nJoinder of Parties\nhomson Reuters August 2023\ne provides for required (or com\nto service of process and who\n (A) in that person\u2019s absence, \nrest relating to the subject of t\ntical matter impair or impede t\nsk of incurring double, multipl\nmay join as plaintiffs or may b\nrules of civil procedure regard\nnd city) rules.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "shall",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 280
+  },
+  "extracted_date": "2025-11-05T02:38:30.499095",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 50,
+      "offset_end": 51,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 120,
+      "offset_end": 121,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 226,
+      "offset_end": 232,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:46.993741",
+  "summary": "TORY SURVEYS: Civil Law Joinder of Parties homson Reuters August 2023 e provides for required (or com to service of process and who (A) in that person\u2019s absence, rest relating to the subject of t tical matter impair or impede t sk of incurring double, multipl may join as plaintiffs or may b rules of civil procedure regard nd city) rules.",
+  "summary_method": "sumy",
+  "summary_char_count": 339,
+  "original_char_count": 1601,
+  "compression_ratio": 0.21
+}

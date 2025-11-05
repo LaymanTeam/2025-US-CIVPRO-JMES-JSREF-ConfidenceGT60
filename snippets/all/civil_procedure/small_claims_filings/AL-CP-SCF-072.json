@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-SCF-072",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "8:00 Appealing Fr\nthe Judgment\n \nMICHIGAN\n \nMI ST 600.8402\nAffidavits;\ncommencement of\naction by filing, fo\nand contents; notic\nappearance, remov\n \nMI ST 600.8407\nClaimants; numbe\nclaims\n \nMI ST 600.8412\nWaivers of counse\njury trial, recovery\nbeyond stated amo\nand appeal\n \nMI ST 600.8420 F\ndisposition\n \nMI ST 600.8423\nCounterclaims in\nexcess of jurisdict\nsmall claims divis\nprocedure\n \n\nom\nA fee of the following\namount, as applicable,\nshall be charged and\ncollected for the filing\nof the affidavit for the\nrmcommencement of any\ne ofaction: (a) $25, if the\nalamount in controversy\ndoes not exceed $600;\n(b) $45, if the amount\nr ofin controversy exceeds\n$600 but does not\nexceed $1,750; (c)\n$65, if the amount in\nl,controversy exceeds\n$1,750; fee in an\nunt,amount equal to the\nprevailing postal rate\nfor the service provided\nees;shall be charged and\ncollected for each\ndefendant to whom a\ncopy of the affidavit is\nmailed by the clerk\nion of \nion;MI ST 600.8420\n \n\nAn action shall be\ncommenced in the\nsmall claims division\nby filing with the clerk\nor a deputy clerk of\nthe district court an\naffidavit and 1 copy of\nthe affidavit for each\ndefendant to be served;\nform and contents\nof the affidavit shall\nbe as prescribed by\nstatute and the state\ncourt administrator;\non the same form as\nthe affidavit there shall\nbe printed a notice\ndirecting the defendant\nto appear and answer\nas prescribed in section\n8404; full and correct\nname of the plaintiff\nshall be given, and the\naffidavit shall state\nwhether the plaintiff\nis a corporation,\npartnership, sole\nproprietorship, or\nindividual; if the\nplaintiff was acting\nunder an assumed name\nor business name at the\ntime the claim arose,\nthe assumed name or\nbusiness name shall\nbe given; affidavit, in\nboldface type, shall\ninform both parties of\nthe right to removal\nbefore trial from\nmagistrate jurisdiction,\nif applicable, and\nremoval before trial\nto the general civil\ndivision; affidavit shall\ninform the parties of\nrights waived if they\nchoose to remain in the\nsmall claims division\n \n\nIf a defendant in aUnles\nsmall claims actiona sma\nhas a claim againstto the \nthe plaintiff, whichpursua\nclaim is for an amount8408(\nover the jurisdictionan act\nof the small claimsclaims\ndivision but of a naturebe con\nwhich would be subjectwaive\nto counterclaim inof app\naccordance with rulesif the \nof the supreme court,before\nhe may commencemagis\nan action against theto sec\nplaintiff in a court ofparties\ncompetent jurisdictionto an a\nand file with the clerksmall \nor deputy clerk of theof the\nsmall claims divisionprovid\nwherein the plaintiff8427\nhas commenced his \naction, at or before theMI ST\ntime set for the trial \nof the small claims\naction, an affidavit\nin a form prescribed\nby the supreme court\nsetting forth the fact\nof the commencement\nof such action by the\ndefendant; must also\npay $1 transmittal fee\n \nMI ST 600.8423\n \n\ns a party removes\nll claims action\ndistrict court\nnt to section\n4), all parties to\nion in the small\n division shall\nsidered to have\nd ... any right\neal, except that\naction is heard\n a district court\ntrate pursuant\ntion 8427, the\n have a right\nppeal to the\nclaims division\n district court as\ned by section\n 600.8412",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "would",
+      "may",
+      "must",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 533
+  },
+  "extracted_date": "2025-11-05T02:38:29.037864",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.438073",
+  "summary": "If a defendant in aUnles small claims actiona sma has a claim againstto the the plaintiff, whichpursua claim is for an amount8408( over the jurisdictionan act of the small claimsclaims division but of a naturebe con which would be subjectwaive to counterclaim inof app accordance with rulesif the of the supreme court,before he may commencemagis an action against theto sec plaintiff in a court ofparties competent jurisdictionto an a and file with the clerksmall or deputy clerk of theof the small claims divisionprovid wherein the plaintiff8427 has commenced his action, at or before theMI ST time set for the trial of the small claims action, an affidavit in a form prescribed by the supreme court setting forth the fact of the commencement of such action by the defendant; must also pay $1 transmittal fee",
+  "summary_method": "sumy",
+  "summary_char_count": 809,
+  "original_char_count": 3179,
+  "compression_ratio": 0.25
+}

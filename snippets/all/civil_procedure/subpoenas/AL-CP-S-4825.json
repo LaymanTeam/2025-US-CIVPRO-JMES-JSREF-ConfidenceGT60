@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-4825",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "He or she shall also\nreceive from the public\n\nt of not more\n1,000.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:34.053755",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.633991",
+  "summary": "He or she shall also receive from the public",
+  "summary_method": "sumy",
+  "summary_char_count": 44,
+  "original_char_count": 66,
+  "compression_ratio": 0.67
+}

@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-S-5245",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Such\nhall be endorsed\n back of the\nment, and if no\n so fixed and\ned, it shall be\nIf the witness is\nrsonally served,\nurt may, by a\nrder him or her\nw cause why\nment should not\ngainst him or\n \u00a7 25-1230\nunishment for the\npt mentioned in\nn 25-1229 shall\nollows: When\ntness fails to\n in obedience to\nbpoena, except in\nf a demand and\n to pay his fees,\nurt or officer\nine the witness\nm not exceeding\nn other cases, the\nor officer may\ne witness in a\not exceeding $50\nss than $5, or\nprison him in\nunty jail, there\nain until he shall\nt to be sworn\nestify.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "should",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 113
+  },
+  "extracted_date": "2025-11-05T02:38:34.118257",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 189,
+      "offset_end": 190,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:01.771315",
+  "summary": "Such hall be endorsed back of the ment, and if no so fixed and ed, it shall be If the witness is rsonally served, urt may, by a rder him or her w cause why ment should not gainst him or \u00a7 25-1230 unishment for the pt mentioned in n 25-1229 shall ollows: When tness fails to in obedience to bpoena, except in f a demand and to pay his fees, urt or officer ine the witness m not exceeding n other cases, the or officer may e witness in a ot exceeding $50 ss than $5, or prison him in unty jail, there ain until he shall t to be sworn estify.",
+  "summary_method": "sumy",
+  "summary_char_count": 539,
+  "original_char_count": 544,
+  "compression_ratio": 0.99
+}

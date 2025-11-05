@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-PJ-2930",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 72,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MN ST \u00a7 518D.201\n \nIn an action for child\nsupport, a court may\nexercise personal\njurisdiction over and\nenter a judgment in\npersonam against a\ndefendant if personal\nservice of process\nis made as provided\nbelow and if the parties\nhad resided in a marital\nrelationship with each\nother in this state for\nthirty (30) days and if\nthe complainant has\ncontinuously resided\nin this state after the\ndefendant has become a\nnonresident.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:31.363282",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:15.863739",
+  "summary": "In an action for child support, a court may exercise personal jurisdiction over and enter a judgment in personam against a defendant if personal service of process is made as provided below and if the parties had resided in a marital relationship with each other in this state for thirty (30) days and if the complainant has continuously resided in this state after the defendant has become a nonresident.",
+  "summary_method": "sumy",
+  "summary_char_count": 405,
+  "original_char_count": 424,
+  "compression_ratio": 0.96
+}

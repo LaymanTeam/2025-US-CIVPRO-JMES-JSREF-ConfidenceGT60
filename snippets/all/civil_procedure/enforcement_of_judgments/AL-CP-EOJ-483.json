@@ -1,0 +1,118 @@
+{
+  "snippet_id": "AL-CP-EOJ-483",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "COLORADO\n \nCO ST \u00a7 13-52-10\nProperty first levie\n \nCO ST \u00a7 13-52-10\nProperty subject to\nexecution--lien--re\nestate\n \nCO ST \u00a7 13-52-10\nChange of name o\ndebtor--record\n \nCO ST \u00a7 13-52-10\nTranscript of feder\njudgment filed--lie\n \nCO ST \u00a7 13-52-10\nLegal and equitabl\ninterests\n \nCO ST \u00a7 13-52-10\nCertificate holders\nincluded\n \nCO ST \u00a7 13-52-10\nWhat moneys may\nlevied on\n \nCO ST \u00a7 13-52-10\nConcerning\ngarnishment and\nattachment prior to\njudgment\n\non\non\non\ntion;\nf\ned,\nNotice of such levy\nor seizure of any\n1property under a writ\nd onof execution, writ of\nattachment, or other\n2order of court shall\nbe served upon the\naldefendant debtor by\ndelivering a copy of\nsuch notice to the\n3defendant debtor\nfpersonally or by\nleaving a copy of\nsuch notice at the\n4usual abode of the\naldefendant debtor with\nnsome member of his\nfamily over the age\n5of fifteen years; in the\neevent the defendant\nis a nonresident, or\nabsent from the state\n6or conceals himself\nso personal service\ncannot be had upon\nhim, then service of\n7such notice of levy or\n beseizure shall be made\nby publication thereof\nfor a period of ten days\n8in some newspaper\npublished in the county\nin which said property\nwas so levied upon or\nseized, or, if there is no\n\nAll goods and chattels,\nlands, tenements,\nand real estate of\nevery person against\nwhom any judgment is\nobtained in any court\nof record in Colorado,\neither at law or in\nequity, or against whom\nany foreign judgment is\nfiled with the clerk of\nany court of this state\nin accordance with\nthe provisions of the\n\"Uniform Enforcement\nof Foreign Judgments\nAct\" which judgment,\nin either case, is for any\ndebt, damages, costs,\nor other sum of money\nare liable to be sold on\nexecution to be issued\nupon such judgment\n \nCO ST \u00a7 13-52-102\n \n\nThe lien of suchPrior t\njudgment shall expireof the\n20 years after the entrya judg\nof judgmentas pro\n and a \nCO ST \u00a7 13-52-102judgm\n such r\ncertifi\nthe co\nrevive\nentere\nin the \nwhich\nthe or\nwas re\n \nCO ST\n \n\no the expiration\n 20 year period,\nment is revived\nvided by law\ntranscript of the\nent record of\nevived judgment,\ned by the clerk of\nurt in which such\nd judgment was\nd, is recorded\nsame county in\n the transcript of\niginal judgment\ncorded\n \u00a7 13-52-102",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 393
+  },
+  "extracted_date": "2025-11-05T02:38:29.505225",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 57,
+      "offset_end": 58,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 123,
+      "offset_end": 124,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 174,
+      "offset_end": 175,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 233,
+      "offset_end": 234,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 281,
+      "offset_end": 282,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 329,
+      "offset_end": 330,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 374,
+      "offset_end": 375,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1729,
+      "offset_end": 1730,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1859,
+      "offset_end": 1860,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2189,
+      "offset_end": 2190,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:20.017931",
+  "summary": "The lien of suchPrior t judgment shall expireof the 20 years after the entrya judg of judgmentas pro and a CO ST \u00a7 13-52-102judgm such r certifi the co revive entere in the which the or was re",
+  "summary_method": "sumy",
+  "summary_char_count": 192,
+  "original_char_count": 2200,
+  "compression_ratio": 0.09
+}

@@ -1,0 +1,28 @@
+{
+  "state": "DC",
+  "state_code": "DC",
+  "domain_count": 6,
+  "subdomain_count": 12,
+  "total_snippets": 12,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/dc/adr.json"
+    },
+    {
+      "$ref": "../domains/dc/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/dc/class_action.json"
+    },
+    {
+      "$ref": "../domains/dc/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/dc/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/dc/service_of_process.json"
+    }
+  ]
+}

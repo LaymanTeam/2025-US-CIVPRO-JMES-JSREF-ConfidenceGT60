@@ -1,0 +1,67 @@
+{
+  "snippet_id": "AL-CP-S-5417",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 77,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OK ST T. 12 \u00a7 400\n \nParty responsible for\nservice and issuance\nmust take reasonable\nsteps to avoid imposing\nundue burden or cost\nto person subject to\nsubpoena; person\ncommanded to produce\nneed not appear unless\ncommanded; person\ncommanded may object\n \nOK ST T. 12 \u00a7 2004.1\n \n\nOK ST T. 12 \u00a7 2004.1is requ\n  \n$10 for each dayOK ST\nof attendance, plus \nreimbursement forWhen\ntravel at rate notto atte\nexceeding that for stateto a su\nemployeesin cas\n and fa\nOK ST T. 28 \u00a7 81fees), \n whom\nis requ\nan atta\nsheriff\nhim to\nthe pe\nnamed\ncourt \nplace \nattach\ntestim\nfor the\nthe att\nnot fo\nbringi\nbefore\nsum m\nwhich\ngive a\nwith s\nappea\nshall b\non the\nattach\nsum is\nendors\n$100.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 125
+  },
+  "extracted_date": "2025-11-05T02:38:34.143924",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 264,
+      "offset_end": 265,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 288,
+      "offset_end": 289,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 466,
+      "offset_end": 467,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:03.821391",
+  "summary": "$10 for each dayOK ST of attendance, plus reimbursement forWhen travel at rate notto atte exceeding that for stateto a su employeesin cas and fa OK ST T. 28 \u00a7 81fees), whom is requ an atta sheriff him to the pe named court place attach testim for the the att not fo bringi before sum m which give a with s appea shall b on the attach sum is endors $100.",
+  "summary_method": "sumy",
+  "summary_char_count": 353,
+  "original_char_count": 666,
+  "compression_ratio": 0.53
+}

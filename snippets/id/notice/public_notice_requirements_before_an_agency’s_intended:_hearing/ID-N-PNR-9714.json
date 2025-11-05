@@ -1,0 +1,49 @@
+{
+  "snippet_id": "ID-N-PNR-9714",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "ID",
+  "domain": "Notice",
+  "subdomain": "Public Notice Requirements before an agency\u2019s intended: Hearing",
+  "text": "Mandatory, if requested by 25 persons, a political subdivision, or an agency; hearing shall be the later of either: (a) within 14 days of rulemaking publication, or (b)within 14 days prior to the end of the comment period, (Idaho Code \u00a7 67-5222)",
+  "confidence_scores": {
+    "actionable": 0.66,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern"
+    ],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:39.783742",
+  "citations": [
+    {
+      "text": "FullLawCitation('Idaho Code \u00a7 67-5222', groups={'reporter': 'Idaho Code', 'section': '67-5222'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 224,
+      "offset_end": 244,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "Idaho Code",
+        "section": "67-5222"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:00.956829",
+  "summary": "Mandatory, if requested by 25 persons, a political subdivision, or an agency; hearing shall be the later of either: (a) within 14 days of rulemaking publication, or (b)within 14 days prior to the end of the comment period, (Idaho Code \u00a7 67-5222)",
+  "summary_method": "sumy",
+  "summary_char_count": 245,
+  "original_char_count": 245,
+  "compression_ratio": 1.0
+}

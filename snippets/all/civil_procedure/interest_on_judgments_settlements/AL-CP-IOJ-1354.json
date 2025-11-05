@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1354",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 101,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(e) A judgment on\na contract bearing\nmore than nine percent\ninterest shall bear\ninterest at the same rate\nprovided in the contract\nas of the date of entry\nof the judgment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:29.824379",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:42.766242",
+  "summary": "(e) A judgment on a contract bearing more than nine percent interest shall bear interest at the same rate provided in the contract as of the date of entry of the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 171,
+  "original_char_count": 171,
+  "compression_ratio": 1.0
+}

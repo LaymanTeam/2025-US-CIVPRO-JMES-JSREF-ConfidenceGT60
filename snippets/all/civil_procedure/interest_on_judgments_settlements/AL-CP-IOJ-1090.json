@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-IOJ-1090",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Computation of am\nof judgment; inter\n \nNV ST 17.620\nPrejudgment and\njudgment interest\n \nNV ST 37.175 Int\npaid by plaintiff;\nposttrial hearing to\ndetermine award o\ninterest\n \n\nountor costs, and in all\nestexecutions issued\nthereon, the amount\nmust be computed,\nas near as may be,\nin dollars and cents,\nrejecting smaller\nerestfractions, and no\njudgment, or other\nproceedings, may be\nfconsidered erroneous\nfor that omission.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:29.790558",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:32.731135",
+  "summary": "ountor costs, and in all estexecutions issued thereon, the amount must be computed, as near as may be, in dollars and cents, rejecting smaller erestfractions, and no judgment, or other proceedings, may be fconsidered erroneous for that omission.",
+  "summary_method": "sumy",
+  "summary_char_count": 245,
+  "original_char_count": 420,
+  "compression_ratio": 0.58
+}

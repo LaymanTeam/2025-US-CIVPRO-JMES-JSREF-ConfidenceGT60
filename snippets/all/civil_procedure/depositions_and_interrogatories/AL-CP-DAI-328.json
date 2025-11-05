@@ -1,0 +1,56 @@
+{
+  "snippet_id": "AL-CP-DAI-328",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Rule 31\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nGU ST SUPER CT\nRCP Rule 31\n \nWithin 10 days after\nservice of notice, the\nparty so served may\nserve cross questions\nupon the party who\nproposed the taking of\nthe deposition; within 5\ndays after being served\nwith cross questions,\na party may serve\nredirect questions upon\na party who has served\nsaid cross questions;\nwithin 3 days after\nbeing served with\nredirect questions, a\nparty may serve recross\nquestions upon the\nparty who proposed the\ntaking of the deposition\n \n32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 144
+  },
+  "extracted_date": "2025-11-05T02:38:29.320680",
+  "citations": [
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 7,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 390,
+      "offset_end": 397,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:16.681370",
+  "summary": "Within 10 days after service of notice, the party so served may serve cross questions upon the party who proposed the taking of the deposition; within 5 days after being served with cross questions, a party may serve redirect questions upon a party who has served said cross questions; within 3 days after being served with redirect questions, a party may serve recross questions upon the party who proposed the taking of the deposition",
+  "summary_method": "sumy",
+  "summary_char_count": 436,
+  "original_char_count": 851,
+  "compression_ratio": 0.51
+}

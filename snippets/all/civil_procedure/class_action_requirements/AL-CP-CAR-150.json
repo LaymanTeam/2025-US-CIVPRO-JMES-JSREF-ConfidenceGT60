@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-CAR-150",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "The relevan\n federal and state statutes and r\nrding required joinder of partie\nPrerequisites\nThe prerequisites for\na member or members\nto sue or be sued on\nnbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\nssesimpracticable; there\nare questions of law\nor fact common to\ntionthe class; the claims\nor defenses of the\nrepresentative parties\n9are typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\n3interests of the class\n \nAL R RCP Rule 23\n \n\n0020 SURVEYS 2\nTORY SURVEYS: Civil Law\nClass Action Requirements\nhomson Reuters August 2023\n people with a common interes\ns must fulfill specific requirem\nd there are rules for dismissal,\nt statutes in many states mirror\nules of civil procedure specific\ns (Rule 19).",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "will",
+      "must"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 136
+  },
+  "extracted_date": "2025-11-05T02:38:29.183368",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 528,
+      "offset_end": 535,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 796,
+      "offset_end": 803,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:05.786552",
+  "summary": "TORY SURVEYS: Civil Law Class Action Requirements homson Reuters August 2023 people with a common interes s must fulfill specific requirem d there are rules for dismissal, t statutes in many states mirror ules of civil procedure specific s (Rule 19).",
+  "summary_method": "sumy",
+  "summary_char_count": 250,
+  "original_char_count": 805,
+  "compression_ratio": 0.31
+}

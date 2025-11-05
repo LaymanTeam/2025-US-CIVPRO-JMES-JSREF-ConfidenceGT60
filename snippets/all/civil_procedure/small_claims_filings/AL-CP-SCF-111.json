@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-SCF-111",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "default judgment\n \nVT R SM CL PROC\nRule 3\n \nThe only motions\npermitted are (a) a\nmotion for judgment\nby default, (b) a motion\nto reopen a default\njudgment, (c) a motion\nto extend the time for\nservice of the summons\nand complaint by a\nsheriff or other person\nauthorized to serve\nprocess, (d) a motion\nfor continuance of\ntrial which will be\ngranted by the court\nonly for good cause,\n(e) a motion to dismiss\nfor lack of personal\njurisdiction over the\ndefendant, (f) a motion\nto dismiss for lack\nof subject matter\njurisdiction, and (g)\nany motion necessary\nto request a procedure\navailable under these\nrules; any of these\npermitted motions must\nbe filed in writing\n \nVT R SM CL PROC\nRule 4\n \nIf a defendant files\nwith the clerk, on or\nbefore the deadline for\nfiling an answer to a\nsmall claim, a written\nrequest for trial by\njury accompanied by\nan affidavit, reciting\nspecific factual issues\nrequiring resolution\nand that the affidavit\nis intended in good\nfaith, and pays the\njury fee specified in\na current schedule\npublished by the Court",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 185
+  },
+  "extracted_date": "2025-11-05T02:38:29.062112",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 35,
+      "offset_end": 41,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 679,
+      "offset_end": 685,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:12.614987",
+  "summary": "If a defendant files with the clerk, on or before the deadline for filing an answer to a small claim, a written request for trial by jury accompanied by an affidavit, reciting specific factual issues requiring resolution and that the affidavit is intended in good faith, and pays the jury fee specified in a current schedule published by the Court",
+  "summary_method": "sumy",
+  "summary_char_count": 347,
+  "original_char_count": 1035,
+  "compression_ratio": 0.34
+}

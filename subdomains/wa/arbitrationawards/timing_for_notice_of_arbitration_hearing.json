@@ -1,0 +1,16 @@
+{
+  "state": "WA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wa/arbitrationawards/timing_for_notice_of_arbitration_hearing/WA-A-TFN-7744.json"
+    },
+    {
+      "$ref": "../../snippets/wa/arbitrationawards/timing_for_notice_of_arbitration_hearing/WA-A-TFN-7745.json"
+    }
+  ]
+}

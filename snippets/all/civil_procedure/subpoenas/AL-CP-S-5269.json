@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5269",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A witness\nying a subpoena\n on the part\nfendant in a\nal action shall\nrfeit to the\nant the sum of\nwhich may be\nred in a civil\n, unless good\ncan be shown for\nnattendance.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "can"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:34.121948",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.015580",
+  "summary": "A witness ying a subpoena on the part fendant in a al action shall rfeit to the ant the sum of which may be red in a civil , unless good can be shown for nattendance.",
+  "summary_method": "sumy",
+  "summary_char_count": 166,
+  "original_char_count": 167,
+  "compression_ratio": 0.99
+}

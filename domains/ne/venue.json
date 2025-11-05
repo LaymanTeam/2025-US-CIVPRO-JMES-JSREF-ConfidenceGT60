@@ -1,0 +1,12 @@
+{
+  "state": "NE",
+  "domain": "Venue",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ne/venue/grounds_for_change_of_venue_(other_than_improper_venue).json"
+    }
+  ]
+}

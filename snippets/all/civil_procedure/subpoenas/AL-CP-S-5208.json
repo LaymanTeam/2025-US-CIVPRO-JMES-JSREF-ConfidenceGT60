@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5208",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When\ninformation subject to\na subpoena is withheld\non a claim that it is\nprivileged or subject\nto protection as trial\npreparation materials,\nthe claim shall be\nmade expressly and\nshall be supported\nby a description\nof the nature of\nthe documents,\ncommunications, or\nthings not produced\n\nNo witness shall bethe su\nobliged to attend courtall dam\nwhen subpoenaed,may s\nunless his mileagefailure\nand fees for 1 day'sattend\nattendance are tenderedand da\nor paid to him onrecove\nhis demanding theaction\nsame or unless his \nfees for attendanceMT S\nthereafter for each day \nare tendered or paid toIn cas\nhim on demand.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 101
+  },
+  "extracted_date": "2025-11-05T02:38:34.112868",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.896997",
+  "summary": "No witness shall bethe su obliged to attend courtall dam when subpoenaed,may s unless his mileagefailure and fees for 1 day'sattend attendance are tenderedand da or paid to him onrecove his demanding theaction same or unless his fees for attendanceMT S thereafter for each day are tendered or paid toIn cas him on demand.",
+  "summary_method": "sumy",
+  "summary_char_count": 321,
+  "original_char_count": 610,
+  "compression_ratio": 0.53
+}

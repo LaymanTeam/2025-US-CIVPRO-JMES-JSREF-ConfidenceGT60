@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4067",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "If at a\nduring respon\nperiod claima\nreceives writ\nnotice from h\nprofessional \nthat settleme\nintended then\nmalpractice a\nmay be comm\napplicable lim\nperiod has no\n \nMI ST 600.2\n \nAffidavit of m\nbe filed with\nin action alle\nmedical malp\nand must be \nby health pro\nwho plaintiff\n\ndefendant;professional\nould haveor employee\nomplyprevented d\n; howclaim or cla\nd claimedpermanent l\names ofdamage to r\ns notifiedorgan causin\n claim.inability to p\n healththen 6 year \nor facilitylimitation pe\nte withnot apply.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:33.008074",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.277628",
+  "summary": "defendant;professional ould haveor employee omplyprevented d ; howclaim or cla d claimedpermanent l ames ofdamage to r s notifiedorgan causin claim.inability to p healththen 6 year or facilitylimitation pe te withnot apply.",
+  "summary_method": "sumy",
+  "summary_char_count": 223,
+  "original_char_count": 502,
+  "compression_ratio": 0.44
+}

@@ -1,0 +1,98 @@
+{
+  "snippet_id": "AL-CP-JOP-1667",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "DISTRICT OF\nCOLUMBIA\n \nDC CODE \u00a7 16-2\nParties\n \nDC CODE \u00a7\n16-4602.05 Notice\nopportunity to be\nheard; joinder\n \nDC R RCP Rule 1\nCounterclaim and\nCrossclaim\n \nDC R RCP Rule 1\nParties Plaintiff an\nDefendant; Capaci\nPublic Officers\n \nDC R RCP Rule 1\nRequired Joinder o\nParties\n \nDC R RCP Rule 2\nPermissive Joinde\nParties\n \nDC R RCP Rule\n21 Misjoinder and\nNonjoinder of Par\n \nDC R RCP Rule 2\nClass Actions\n \n\nA person who is\nsubject to service of\nprocess and whose\n356joinder will not\ndeprive the Court\nof jurisdiction over\nthe subject matter of\n;the action shall be\njoined as a party in\nthe action if (1) in\nthe person's absence\n3complete relief cannot\nbe accorded among\nthose already parties,\nor (2) the person claims\n7an interest relating to\ndthe subject of the action\nty;and is so situated that\nthe disposition of the\naction in the person's\n9absence may (i) as a\nfpractical matter impair\nor impede the person's\nability to protect that\n0interest or (ii) leave\nr ofany of the persons\nalready parties subject\nto a substantial risk\nof incurring double,\nmultiple, or otherwise\ntiesinconsistent obligations\nby reason of the\n3claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 195
+  },
+  "extracted_date": "2025-11-05T02:38:30.518219",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 31,
+      "offset_end": 32,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 56,
+      "offset_end": 57,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 120,
+      "offset_end": 126,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 166,
+      "offset_end": 172,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 239,
+      "offset_end": 245,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 284,
+      "offset_end": 290,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 328,
+      "offset_end": 335,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 380,
+      "offset_end": 386,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:49.477798",
+  "summary": "DC R RCP Rule 1 Parties Plaintiff an Defendant; Capaci Public Officers",
+  "summary_method": "sumy",
+  "summary_char_count": 70,
+  "original_char_count": 1135,
+  "compression_ratio": 0.06
+}

@@ -1,0 +1,96 @@
+{
+  "snippet_id": "AL-T-TR-6908",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Compensatory dam\nfor economic and\nnoneconomic loss\n \nOH ST \u00a7 2323.55\nFuture damages\nin medical, dental,\noptometric or\nchiropractic claim\nlump sum or perio\npayment\n \nOH ST \u00a7 2323.584\nApplication for\napproval in advanc\ntransfer of structur\nsettlement paymen\nrights; hearing; no\n \nOH ST \u00a7 2743.02\nWaiver of immuni\nof state; personal\nimmunity not\navailable to state;\nstate immunity for\nperformance of pu\nduty; hospitals of\npolitical subdivisio\ncollateral recovery\nindemnification of\npersonnel; actions\nagainst state perso\nthird-party compla\nand counterclaims\n \nOH ST \u00a7 4513.263\nSeat belt requirem\nexceptions; fines\n \nOKLAHOMA\n \nOK ST T. 12 \u00a7\n3241 Judicial or\nadministrative app\nof transfer of paym\nRequired findings\n \nOK ST T. 23 \u00a7 9.1\nPunitive damages\nawards by jury\n \n\nages\ns;\ndic\ne of\ned\nt\ntice\nty\nblic\nns;\n;\nnnel;\nints\nents;\nUpon request of a\nparty, the court may\norder that future\ndamages be paid in\nrovalwhole or in part in\nent--periodic payments\nrather than by a lump-\nsum payment\n \nOK ST T. 23 \u00a7 9.3\n \n\nPunitive damages\nmay be awarded if\ndefendant has been\nguilty of reckless\ndisregard for the\nrights of others or the\ndefendant has acted\nintentionally and with\nmalice towards others\n \nOK ST T. 23 \u00a7 9.1\n \n\nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 204
+  },
+  "extracted_date": "2025-11-05T02:38:36.630961",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 59,
+      "offset_end": 60,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 171,
+      "offset_end": 172,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 284,
+      "offset_end": 285,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 563,
+      "offset_end": 564,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 636,
+      "offset_end": 637,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 726,
+      "offset_end": 727,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 998,
+      "offset_end": 999,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1201,
+      "offset_end": 1202,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:41:31.721079",
+  "summary": "Future damages in medical, dental, optometric or chiropractic claim lump sum or perio payment",
+  "summary_method": "sumy",
+  "summary_char_count": 93,
+  "original_char_count": 1218,
+  "compression_ratio": 0.08
+}

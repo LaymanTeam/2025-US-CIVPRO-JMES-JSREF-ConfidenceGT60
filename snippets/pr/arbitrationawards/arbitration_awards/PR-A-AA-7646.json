@@ -1,0 +1,32 @@
+{
+  "snippet_id": "PR-A-AA-7646",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "PR",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "If the term within which the award shall be made is not fixed in the arbitration agreement, the award shall be made within 30 days following the termination of the hearing (32 L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:37.110146",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:12.699518",
+  "summary": "If the term within which the award shall be made is not fixed in the arbitration agreement, the award shall be made within 30 days following the termination of the hearing (32 L.P.R.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 184,
+  "original_char_count": 184,
+  "compression_ratio": 1.0
+}

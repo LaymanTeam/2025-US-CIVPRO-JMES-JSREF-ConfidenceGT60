@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-EOJ-554",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "NE ST \u00a7 25-1504\nes; \n of\nayed\nval;\neties\nStay\ny on\n;\ny, Et\nA transcript of the\noriginal docket or an\nabstract or copy of any\njudgment or decree of\na district court of the\nState of Nevada or the\nripts,District Court or other\ns ofcourt of the United\nn realStates in and for the\n ofDistrict of Nevada, the\nuiredenforcement of which\norhas not been stayed\nenton appeal, certified by\nthe clerk of the court\nwhere the judgment or\ncketdecree was rendered,\nmay be recorded in the\noffice of the county\ningrecorder in any county,\nand when so recorded\ngit becomes a lien upon\nall the real property of\nthe judgment debtor not\nitsexempt from execution\nin that county, owned\nit ofby him at the time,\nionsor which he may\nafterward acquire, until\nthe lien expires\n \nNV ST 17.150\n\nThe docket is a book\nwhich the clerk shall\nkeep in his office, with\neach page divided into\ncolumns: judgment\ndebtors; judgment\ncreditors; judgment;\ntime of entry; appeals;\nwhen taken; judgment\nof appellate court;\nsatisfaction of\njudgment; when\nentered; if judgment\nbe for the recovery of\nmoney or damages, the\namount shall be stated\nin the docket under\nthe head of judgment;\nif the judgment be\nfor any other relief, a\nmemorandum of the\ngeneral character of the\nrelief granted shall be\nstated; names of the\njudgment debtors shall\nbe entered in the docket\nin alphabetical order\n \nNV ST 17.160\n \n\n6 yearsJudgm\n renew\nNV ST 17.150 \n NV ST\n \n\nent may be\ned\n 17.214",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 254
+  },
+  "extracted_date": "2025-11-05T02:38:29.533864",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:21.767663",
+  "summary": "es; of ayed val; eties Stay y on ; y, Et A transcript of the original docket or an abstract or copy of any judgment or decree of a district court of the State of Nevada or the ripts,District Court or other s ofcourt of the United n realStates in and for the ofDistrict of Nevada, the uiredenforcement of which orhas not been stayed enton appeal, certified by the clerk of the court where the judgment or cketdecree was rendered, may be recorded in the office of the county ingrecorder in any county, and when so recorded git becomes a lien upon all the real property of the judgment debtor not itsexempt from execution in that county, owned it ofby him at the time, ionsor which he may afterward acquire, until the lien expires",
+  "summary_method": "sumy",
+  "summary_char_count": 727,
+  "original_char_count": 1422,
+  "compression_ratio": 0.51
+}

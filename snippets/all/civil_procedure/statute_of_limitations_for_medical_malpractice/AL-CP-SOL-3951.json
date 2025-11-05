@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-3951",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "eriod is\nto other\ns for which\nare tolled\n-190a\nperiod\ned for\nys by\nding to\nle defendant\n Intent\nte by\nail, return\nested, to\n regular\nsiness.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:32.981137",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.139160",
+  "summary": "eriod is to other s for which are tolled -190a period ed for ys by ding to le defendant Intent te by ail, return ested, to regular siness.",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 140,
+  "compression_ratio": 0.99
+}

@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5319",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NY CPLR \u00a7 2304\n \nA subpoena duces\ntecum to be served\nd;upon a library, or\nea department or\nbureau of a municipal\ncorporation or of the\nstate, or an officer\nthereof, requiring the\nomproduction of any\nbooks, papers or other\nthings, shall be issued\nby a justice of the\nsupreme court in the\ndistrict in which the\nbook, paper or other\nthing is located or by\na judge of the court\nin which an action for\n\nand custody.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 78
+  },
+  "extracted_date": "2025-11-05T02:38:34.129712",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 8,
+      "offset_end": 9,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:02.187101",
+  "summary": "A subpoena duces tecum to be served d;upon a library, or ea department or bureau of a municipal corporation or of the state, or an officer thereof, requiring the omproduction of any books, papers or other things, shall be issued by a justice of the supreme court in the district in which the book, paper or other thing is located or by a judge of the court in which an action for",
+  "summary_method": "sumy",
+  "summary_char_count": 379,
+  "original_char_count": 410,
+  "compression_ratio": 0.92
+}

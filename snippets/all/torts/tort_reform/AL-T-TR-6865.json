@@ -1,0 +1,111 @@
+{
+  "snippet_id": "AL-T-TR-6865",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Several liability fo\nnon-economic dam\n \nCA CIVIL \u00a7 3333\nNegligence of hea\ncare provider; evid\nof benefits and\npremiums paid;\nsubrogation\n \nCA CIVIL \u00a7 3333\nNegligence of\nhealth care provid\nnoneconomic loss\nlimitation\n \nCA CIV PRO \u00a7 42\nNegligence action\nagainst health care\nproviders; claims f\npunitive damages;\namended pleading\n \nCA CIV PRO \u00a7 66\nAction against hea\ncare provider; peri\npayments of future\ndamages; contemp\nlegislative intent\n \nCA INS \u00a7 10136\nRequired disclosu\nfor transfers of\nstructured settleme\npayment rights; no\nof proposed transf\ntransfer agreement\nrequirements;\ncancellation\n \nCOLORADO\n \nCO ST \u00a7 13-17-20\nLimitation on atto\nfees in class action\nlitigation against p\nentities\n \nCO ST \u00a7 13-20-80\nLimitation of dam\n \n\nrat the request of\nageseither party, enter a\njudgment ordering\n.1that money damages\nlthor its equivalent for\nencefuture damages of the\njudgment creditor be\npaid in whole or in part\nby periodic payments\nrather than by a lump-\n.2sum payment if the\naward equals or\ner;exceeds $50,000 in\nes;future damages\n \nCA CIV PRO \u00a7 667.7\n5.13 \ns\nor\ns\n7.7\nlth\nodic\nt;\nres\nnt\ntice\ners;\nIn any civil action for\ndamages in tort brought\n3against a health care\nrneyprofessional or health\ncare institution, the\nublictrial judge shall enter\na judgment ordering\nthat awards for future\n6damages be paid by\nagesperiodic payments\nrather than lump-sum\npayment, if the award\nfor future damages\n\nIn all civil actions in\nwhich damages are\nassessed by a jury for\na wrong done to the\nperson or to personal\nor real property, and\nthe injury complained\nof is attended by\ncircumstances of fraud,\nmalice, or willful and\nwanton conduct, the\njury, in addiction to\nthe actual damages\n\nCA CIVIL \u00a7 3333.1to $25\n  \nCA C\n \nAfter finder of factNonec\nhas returned its verdictor inju\nstating the amountpecun\nof damages to bewhich\nawarded, the courtrecove\nshall reduce the amountperson\nof the verdict by thedirect \namount by whichor inju\nthe plaintiff has beenpain a\nor will be wholly orinconv\npartially indemnifiedemotio\nor compensated forimpair\nquality\n\n0,000\nIVIL \u00a7 3333.2\nonomic loss\nry means non-\niary harm for\n damages are\nrable by the\n suffering the\nor primary loss\nry, including\nnd suffering,\nenience,\nnal stress, and\nment of the\n of life",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "will"
+    ],
+    "subjects": [
+      "judge",
+      "jury",
+      "plaintiff",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 365
+  },
+  "extracted_date": "2025-11-05T02:38:36.613355",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 49,
+      "offset_end": 50,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 148,
+      "offset_end": 149,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 229,
+      "offset_end": 230,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 340,
+      "offset_end": 341,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 448,
+      "offset_end": 449,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 614,
+      "offset_end": 615,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 703,
+      "offset_end": 704,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1050,
+      "offset_end": 1051,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1688,
+      "offset_end": 1689,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2053,
+      "offset_end": 2054,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:41:30.872039",
+  "summary": "5.13 s or s 7.7 lth odic t; res nt tice ers; In any civil action for damages in tort brought 3against a health care rneyprofessional or health care institution, the ublictrial judge shall enter a judgment ordering that awards for future 6damages be paid by agesperiodic payments rather than lump-sum payment, if the award for future damages",
+  "summary_method": "sumy",
+  "summary_char_count": 340,
+  "original_char_count": 2232,
+  "compression_ratio": 0.15
+}

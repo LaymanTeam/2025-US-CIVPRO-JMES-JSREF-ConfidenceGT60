@@ -1,0 +1,101 @@
+{
+  "snippet_id": "AL-CP-SOL-4494",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "MS ST \u00a7 15-1-29\nActions on an ope\naccount or accoun\nstated; unwritten\ncontracts\n \nMS ST \u00a7 15-1-43\nActions founded o\ndomestic judgmen\nor decree; renewal\njudgment; form\n \nMS ST \u00a7 15-1-45\nActions founded o\nforeign judgments\n \nMS ST \u00a7 15-1-49\nActions without\nprescribed period \nlimitation; actions\ninvolving latent in\nor disease\n \nMS ST \u00a7 75\u20132\u201372\nStatute of Limitati\nin Contracts for Sa\n \nMS ST \u00a7 75\u20132a\u20135\nStatute of Limitati\n(Leases)\n \nMS ST \u00a7 75\u20133\u2013\n118 Statute of\nLimitations (Nego\nInstruments)\n \nMS ST \u00a7 75\u20134\u201311\nStatute of Limitati\n(Bank Deposits an\nCollections)\n \nMS ST \u00a7 75\u20135\u201311\nStatute of Limitati\n(Letters of Credit)\n \nMISSOURI\n \nMO ST 516.110\nWhat Action Shall\nCommenced With\nTen Years\n\n \nUnwritten contract of\nnemployment: 1 year\nt \nn\nt\n of\nn\nof\njury\n5\nons\nle\n06\nons\ntiable\n1\nons\nd\n5\nons\n5 years\n \n be\nin\n\nno other period of\nlimitation is prescribed\nshall be commenced\nwithin three (3) years\n \n10 years\n \n\nof any contract for saleopen a\nmust be commencedaccou\nwithin 6 years.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "must"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 169
+  },
+  "extracted_date": "2025-11-05T02:38:33.617196",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 88,
+      "offset_end": 89,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 175,
+      "offset_end": 176,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 229,
+      "offset_end": 230,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 333,
+      "offset_end": 334,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 391,
+      "offset_end": 392,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 438,
+      "offset_end": 439,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 500,
+      "offset_end": 501,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 569,
+      "offset_end": 570,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:45.925180",
+  "summary": "Actions founded o domestic judgmen or decree; renewal judgment; form",
+  "summary_method": "sumy",
+  "summary_char_count": 68,
+  "original_char_count": 979,
+  "compression_ratio": 0.07
+}

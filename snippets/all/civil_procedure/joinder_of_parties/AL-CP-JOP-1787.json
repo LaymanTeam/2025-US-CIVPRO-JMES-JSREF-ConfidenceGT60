@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-JOP-1787",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "KY ST RCP Rule\n20.01\n \n\nof the\nthe rep\nparties\nadequ\ninteres\n \nKY ST\n23.01\n \nAn ac\nmainta\nclass a\nprereq\n23.01 \nin add\nprosec\naction\nindivi\nof the\ncreate\nincons\nadjudi\nrespec\nmemb\nwhich\nincom\nof con\noppos\n(ii) ad\nrespec\nmemb\nwhich\npractic\ndispos\ninteres\nmemb\nto the \nsubsta\nimped\nprotec\nor (b) \noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\nas a w\ncourt \nquesti\n\n class, and (d)\nresentative\n will fairly and\nately protect the\nts of the class.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 89
+  },
+  "extracted_date": "2025-11-05T02:38:30.538892",
+  "citations": [
+    {
+      "text": "Rule\n20",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:52.572842",
+  "summary": "An ac mainta class a prereq 23.01 in add prosec action indivi of the create incons adjudi respec memb which incom of con oppos (ii) ad respec memb which practic dispos interes memb to the substa imped protec or (b) oppos has ac to act genera to the makin final i or cor declar respec as a w court questi",
+  "summary_method": "sumy",
+  "summary_char_count": 303,
+  "original_char_count": 467,
+  "compression_ratio": 0.65
+}

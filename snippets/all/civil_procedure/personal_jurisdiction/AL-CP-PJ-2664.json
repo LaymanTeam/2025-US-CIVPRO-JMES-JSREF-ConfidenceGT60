@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-PJ-2664",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "If\na nonresident person\nmakes a contract with\nivila resident of Iowa to\nbe performed in whole\nor in part by either\nparty in Iowa, or if\nsuch person commits\na tort in whole or in\npart in Iowa against a\nresident of Iowa, such\nacts shall be deemed\nto be doing business in\nIowa by such person\nfor the purpose of\nservice of process\nor original notice on\nsuch person under this\nsection, and shall be\ndeemed to constitute\nthe appointment of\nthe secretary of state\nof the state of Iowa to\nbe the true and lawful\nattorney of such person\nupon whom may\nbe served all lawful\nprocess or original\nnotice in actions or\nproceedings arising\nfrom or growing out of\nsuch contract or tort.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 127
+  },
+  "extracted_date": "2025-11-05T02:38:31.315828",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:10.225322",
+  "summary": "If a nonresident person makes a contract with ivila resident of Iowa to be performed in whole or in part by either party in Iowa, or if such person commits a tort in whole or in part in Iowa against a resident of Iowa, such acts shall be deemed to be doing business in Iowa by such person for the purpose of service of process or original notice on such person under this section, and shall be deemed to constitute the appointment of the secretary of state of the state of Iowa to be the true and lawful attorney of such person upon whom may be served all lawful process or original notice in actions or proceedings arising from or growing out of such contract or tort.",
+  "summary_method": "sumy",
+  "summary_char_count": 669,
+  "original_char_count": 669,
+  "compression_ratio": 1.0
+}

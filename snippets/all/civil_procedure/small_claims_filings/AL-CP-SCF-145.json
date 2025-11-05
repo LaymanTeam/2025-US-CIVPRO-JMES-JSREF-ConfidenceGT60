@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-SCF-145",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "If\nthe non-moving party\ndoes not waive the\nresponse time allowed\nby the court, then the\ncourt shall set the next\nhearing date not less\nthan five (5) days from\nthat hearing date.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:29.069157",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:33.622044",
+  "summary": "If the non-moving party does not waive the response time allowed by the court, then the court shall set the next hearing date not less than five (5) days from that hearing date.",
+  "summary_method": "sumy",
+  "summary_char_count": 177,
+  "original_char_count": 177,
+  "compression_ratio": 1.0
+}

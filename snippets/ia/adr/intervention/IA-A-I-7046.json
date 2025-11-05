@@ -1,0 +1,31 @@
+{
+  "snippet_id": "IA-A-I-7046",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "Motion for leave to intervene must be filed 20 days before the hearing date at the latest, or earlier where possible (11 IAC 7.19; 721 IAC 9.3)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:36.746249",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:00.787687",
+  "summary": "Motion for leave to intervene must be filed 20 days before the hearing date at the latest, or earlier where possible (11 IAC 7.19; 721 IAC 9.3)",
+  "summary_method": "sumy",
+  "summary_char_count": 143,
+  "original_char_count": 143,
+  "compression_ratio": 1.0
+}

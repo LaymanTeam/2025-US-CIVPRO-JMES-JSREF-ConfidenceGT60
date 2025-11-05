@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-S-5410",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 76,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OH ST RCP Rule 45\n \nSubpoena shall\nstate name of court\nand title of action\nand shall command\nl toperson to attend and\nr asgive testimony or\n asproduce and permit\ninspection and copying\nof designated books,\n\nA witness shall not\nbe liable to be sued\nin a county in which\nhe does not reside,\nby being served with\na summons in such\ncounty, while going,\nreturning or attending,\n\n$5; or\noffice\nsuch w\ncounty\nremain\nto be s\nor giv\n \nOH ST\n \nFailur\nwithou\nexcuse\nsubpo\nthat pe\ndeeme\nthe co\nthe su\nsubpo\nthat pe\nwho f\ndiscov\nrule m\nby the\nreason\ninclud\nattorn\nthe pa\nthe dis\ncourt \nsubpo\nmay im\nparty \nbreach\nimpos\n(C)(1)\napprop\nwhich\nis not \nearnin\nattorn\n \nOH ST\n \nWhen subpoena isDisob\nissued on behalf ofsubpo\nstate department,be sw\nboard, commission, oras a w\nlegislative committee,lawful\nfees and mileage shallmay b\nbe paid to witnesscontem\nat conclusion ofor offi\ntestimony\n\n the court or\nr may imprison\nitness in the\n jail, there to\n until he submits\nworn, testifies,\nes his deposition.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 177
+  },
+  "extracted_date": "2025-11-05T02:38:34.142673",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:03.709825",
+  "summary": "When subpoena isDisob issued on behalf ofsubpo state department,be sw board, commission, oras a w legislative committee,lawful fees and mileage shallmay b be paid to witnesscontem at conclusion ofor offi testimony",
+  "summary_method": "sumy",
+  "summary_char_count": 213,
+  "original_char_count": 985,
+  "compression_ratio": 0.22
+}

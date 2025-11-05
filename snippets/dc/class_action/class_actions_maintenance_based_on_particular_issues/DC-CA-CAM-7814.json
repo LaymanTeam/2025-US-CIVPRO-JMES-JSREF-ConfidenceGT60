@@ -1,0 +1,39 @@
+{
+  "snippet_id": "DC-CA-CAM-7814",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "DC",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "text": "When appropriate, an action may be brought or maintained as a class action with respect to particular issues (D.C. SCR-Civil Rule 23)",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:37.553912",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 125,
+      "offset_end": 132,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:06.912322",
+  "summary": "When appropriate, an action may be brought or maintained as a class action with respect to particular issues (D.C. SCR-Civil Rule 23)",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 133,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-SOL-4602",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "12\nor injury\n of\n arising on\n not herein\n shall be\nin two (2)\n13\nd onLimitation \nort fornot begin to\nmissiona person un\n or failingdisability u\nfessionaldisability is\nothers \nught withinKY ST \u00a7 4\n from the \nccurrence\ndate when\n action was,\ny should\niscovered\n injured.\u201d\n3.245\n\nperiod shall\n run against\nder legal\nntil the\n removed.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "should",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:33.851486",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 192,
+      "offset_end": 193,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:48.465477",
+  "summary": "12 or injury of arising on not herein shall be in two (2) 13 d onLimitation ort fornot begin to missiona person un or failingdisability u fessionaldisability is others ught withinKY ST \u00a7 4 from the ccurrence date when action was, y should iscovered injured.\u201d 3.245",
+  "summary_method": "sumy",
+  "summary_char_count": 264,
+  "original_char_count": 331,
+  "compression_ratio": 0.8
+}

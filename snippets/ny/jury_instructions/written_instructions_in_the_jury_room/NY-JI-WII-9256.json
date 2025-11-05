@@ -1,0 +1,54 @@
+{
+  "snippet_id": "NY-JI-WII-9256",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "If it will expedite or assist the jury\u2019s deliberation, the court, upon motion, may direct that a copy of the instructions be furnished to the jury when it retires to consider the verdict (NY CLS Unif Rules, Juries \u00a7 220.11; see also 22 NYCRR \u00a7 220.11)",
+  "confidence_scores": {
+    "actionable": 0.69,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(see|see also|cf\\.|compare|but see)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern"
+    ],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:39.182651",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 214,
+      "offset_end": 215,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 242,
+      "offset_end": 243,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:58.703185",
+  "summary": "If it will expedite or assist the jury\u2019s deliberation, the court, upon motion, may direct that a copy of the instructions be furnished to the jury when it retires to consider the verdict (NY CLS Unif Rules, Juries \u00a7 220.11; see also 22 NYCRR \u00a7 220.11)",
+  "summary_method": "sumy",
+  "summary_char_count": 251,
+  "original_char_count": 251,
+  "compression_ratio": 1.0
+}

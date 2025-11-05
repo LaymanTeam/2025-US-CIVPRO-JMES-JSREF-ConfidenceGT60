@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-ED-374",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "1424\n \nAnswer to\ninterrogatory may be\nmade by producing\nelectronically stored\nbusiness records\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:29.390794",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:17.604198",
+  "summary": "Answer to interrogatory may be made by producing electronically stored business records",
+  "summary_method": "sumy",
+  "summary_char_count": 87,
+  "original_char_count": 106,
+  "compression_ratio": 0.82
+}

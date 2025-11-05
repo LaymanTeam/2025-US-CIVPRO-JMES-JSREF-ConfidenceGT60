@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-946",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(b) The legal rate of\ninterest on a money\njudgment for rent of\nresidential premises\nshall be at the rate of\n6 percent per annum\non the amount of the\njudgment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:29.772738",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:31.187209",
+  "summary": "(b) The legal rate of interest on a money judgment for rent of residential premises shall be at the rate of 6 percent per annum on the amount of the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 158,
+  "compression_ratio": 1.0
+}

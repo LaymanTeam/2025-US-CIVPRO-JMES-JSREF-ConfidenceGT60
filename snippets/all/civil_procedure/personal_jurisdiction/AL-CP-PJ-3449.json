@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-PJ-3449",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 137,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "SD ST \u00a7 26-5B-201\n \nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal of\nthis state may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator if: (1) The\nindividual is personally\nserved with notice\nwithin this state; (2)\nThe individual submits\nto the jurisdiction of\nthis state by consent,\nby entering a general\nappearance, or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\npersonal jurisdiction;\n(3) The individual\nresided with the child\nin this state; (4) The\nindividual resided in\nthis state and provided\nprenatal expenses or\nsupport for the child;\n(5) The child resides in\nthis state as a result of\nthe acts or directives\nof the individual; (6)\nThe individual engaged\nin sexual intercourse\nin this state and the\nchild may have been\nconceived by that act\nof intercourse; (7) The\nindividual asserted\nparentage in the\nputative father registry\nmaintained in this state\nby the department of\nchildren's services; or\n(8) There is any other\nbasis consistent with\n\nConsumer Protection.Custo\nAny person subjectdesign\nto liability under thisunder \npart shall be deemed,subjec\nas a matter of law,jurisdi\nto have purposefullywith r\navailed himself ofmatter\nthe privileges ofcustod\nconducting activities \nwithin Tennessee,TN ST\nsufficient to subject the \nperson to the personalTruste\njurisdiction of theBenef\ncircuit or chanceryBy ac\ncourt hearing an actiontrustee\nbrought pursuant to thishaving\npart.place \n in this\nTN ST \u00a7 47-18-2702movin\n place \nPrincipals.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 243
+  },
+  "extracted_date": "2025-11-05T02:38:31.465778",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1546,
+      "offset_end": 1547,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:26.554459",
+  "summary": "Consumer Protection.Custo Any person subjectdesign to liability under thisunder part shall be deemed,subjec as a matter of law,jurisdi to have purposefullywith r availed himself ofmatter the privileges ofcustod conducting activities within Tennessee,TN ST sufficient to subject the person to the personalTruste jurisdiction of theBenef circuit or chanceryBy ac court hearing an actiontrustee brought pursuant to thishaving part.place in this TN ST \u00a7 47-18-2702movin place Principals.",
+  "summary_method": "sumy",
+  "summary_char_count": 483,
+  "original_char_count": 1583,
+  "compression_ratio": 0.31
+}

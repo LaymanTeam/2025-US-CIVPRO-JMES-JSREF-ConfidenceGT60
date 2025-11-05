@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-IOJ-942",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "MD CTS & JUD PRO\n\u00a7 11-106\n \n(a) Except as provided\nin \u00a7 11-106 of this\nsubtitle, the legal\nrate of interest on a\njudgment shall be at\n\na court sitting without a\njury shall be separately\nstated in the verdict or\ndecision and included\nin the judgment.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:29.772363",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 54,
+      "offset_end": 55,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:31.081910",
+  "summary": "a court sitting without a jury shall be separately stated in the verdict or decision and included in the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 249,
+  "compression_ratio": 0.46
+}

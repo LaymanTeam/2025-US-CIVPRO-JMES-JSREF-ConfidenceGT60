@@ -1,0 +1,92 @@
+{
+  "snippet_id": "AL-CP-SCF-094",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "\u00a7 7361\n \nMust file a complaint\n \nPA ST RCP Rule 1017\n\ncourt may, upon writtenfiled\napplication and for \ngood cause shown byOK ST\norder in writing, allow \nthe action to remain on\nits docket\n \nOK ST T. 12 \u00a7 1773\n \nThe defendant in anIf the \naction in the smallof the\nclaims department mayexceed\nassert as a counterclaimthe de\nany claim that, ona moti\nthe date of issuancetransfe\nof notice pursuantbe tran\nto ORS 46.445, thecircuit\ndefendant may haveto the \nagainst the plaintiffcontai\nand that arises out ofcounte\nthe same transactioninstruc\nor occurrence that isto file\nthe subject matter ofand se\nthe claim filed by thethe de\nplaintiff20 day\n the ma\nOR ST \u00a7 46.461notice\n counte\nthe pla\nto incr\nof the\nfiled w\nclaims\nan am\nfor the\namoun\nnot re\nan am\nthe pla\n \nOR ST\n \nService proceduresAppea\n magis\nPA ST RCP Rule 440may b\n  \n42 Pa.\n \n42 Pa.\n \n\n T. 12 \u00a7 1757\namount or value\n counterclaim\ns $7,500 and\nfendant files\non requesting\nr, the case shall\nsferred to the\n court; notice\nplaintiff shall\nn a copy of the\nrclaim and shall\nt the plaintiff\n with the court\nrve by mail on\nfendant, within\ns following\niling of the\n, a reply to the\nrclaim and, if\nintiff proposes\nease the amount\n claim originally\nith the small\n department,\nended claim\n increased\nt; defendant is\nquired to answer\nended claim of\nintiff\n \u00a7 46.461\nl from\nterial decisions\ne taken\nC.S.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 242
+  },
+  "extracted_date": "2025-11-05T02:38:29.054116",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1017",
+      "type": "court_rule",
+      "offset_start": 43,
+      "offset_end": 52,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 203,
+      "offset_end": 204,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 656,
+      "offset_end": 657,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 440m",
+      "type": "court_rule",
+      "offset_start": 809,
+      "offset_end": 818,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 852,
+      "offset_end": 853,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1303,
+      "offset_end": 1304,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:12.191548",
+  "summary": "court may, upon writtenfiled application and for good cause shown byOK ST order in writing, allow the action to remain on its docket",
+  "summary_method": "sumy",
+  "summary_char_count": 132,
+  "original_char_count": 1350,
+  "compression_ratio": 0.1
+}

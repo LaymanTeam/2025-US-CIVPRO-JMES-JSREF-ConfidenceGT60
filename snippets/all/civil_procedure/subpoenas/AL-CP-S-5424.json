@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5424",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 78,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OK ST\n \nNothing in this sectionDisob\nrequires the tendersubpo\nor payment of moreto be s\nthan one witness andas a w\nmileage fee or otherpunish\ncharge unless there hasby a c\nbeen agreement to thethe ac\ncontrary.by the\n issuin\nOR R RCP ORCP 55Upon \n if the \nA person is entitled toparty \nreceive $30 for eachsubpo\nday's attendance as abe sw\nwitness and mileagea witn\nreimbursement atcompl\nthe rate of $0.25 areply \nmile if the person \nis required to travelOR R\nfrom a place within \n\nhe court may fine\ntness in a sum\nceeding $50.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 94
+  },
+  "extracted_date": "2025-11-05T02:38:34.145268",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.956694",
+  "summary": "Nothing in this sectionDisob requires the tendersubpo or payment of moreto be s than one witness andas a w mileage fee or otherpunish charge unless there hasby a c been agreement to thethe ac contrary.by the issuin OR R RCP ORCP 55Upon if the A person is entitled toparty receive $30 for eachsubpo day's attendance as abe sw witness and mileagea witn reimbursement atcompl the rate of $0.25 areply mile if the person is required to travelOR R from a place within",
+  "summary_method": "sumy",
+  "summary_char_count": 462,
+  "original_char_count": 525,
+  "compression_ratio": 0.88
+}

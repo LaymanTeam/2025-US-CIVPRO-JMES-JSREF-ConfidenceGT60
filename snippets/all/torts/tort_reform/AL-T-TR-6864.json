@@ -1,0 +1,129 @@
+{
+  "snippet_id": "AL-T-TR-6864",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "remedy; definition\n \nARKANSAS\n \nAR ST \u00a7 16-55-20\nModification of jo\nand several liabilit\n \nAR ST \u00a7 16-55-20\nIncrease in percen\nof several share\n \nAR ST \u00a7 16-55-20\nStandards for awa\npunitive damages\n \nAR ST \u00a7 16-55-20\nBurden of proof fo\naward of punitive\ndamages\n \nAR ST \u00a7 16-55-20\nLimitations on the\namount of punitive\ndamages\n \nAR ST \u00a7 16-55-20\nNo right to punitiv\ndamages\n \nAR ST \u00a7 16-55-21\nlimitation on certa\njudicial duties\n \nAR ST \u00a7 16-55-21\nBifurcated proceed\n \nAR ST \u00a7 16-114-2\nDamages\n \nAR ST \u00a7 16-114-3\nAccountant liabilit\n \nAR ST \u00a7 23-81-70\nApproval of transf\nof structured settle\npayment rights\n \nCALIFORNIA\n \n\nLimit on liability of\naccountants\n1 \nintAR ST \u00a7 16-114-302\ny \n3\ntage\n6\nrd of\n7\nr\n8\n9\ne\n0 No\nin\n1\ning\n08\n02\ny\n4\ners\nment\nIn any action for\ninjury or damages\nagainst a provider of\nhealth care services,\n\nIn order to recover\npunitive damages\nthe plaintiff has the\nburden of proving\nthat the defendant is\nliable for compensatory\ndamages and that either\nof both of the following\naggravating factors\nwere present and\nrelated to the injury for\nwhich compensatory\ndamages were awarded:\ndefendant knew or\nought to have known\nthat his conduct would\nnaturally and probably\nresult in injury of\ndamage and that he\ncontinued the conduct\nwith malice or in\nreckless disregard of\nthe consequences, from\nwhich malice may be\ninferred and/or the\ndefendant intentionally\npursued a course of\nconduct for the purpose\nof causing injury or\ndamage\n \nAR ST \u00a7 16-55-206\n \nNone\n \n\nNoneNone\n  \nCertain collateralNonec\nsource evidencein acti\nadmissible in healthhealth\ncare actionsfor pro\n\nonomic damages\nons against\n care providers\nfessional",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "would",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 274
+  },
+  "extracted_date": "2025-11-05T02:38:36.612521",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 38,
+      "offset_end": 39,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 97,
+      "offset_end": 98,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 152,
+      "offset_end": 153,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 206,
+      "offset_end": 207,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 270,
+      "offset_end": 271,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 335,
+      "offset_end": 336,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 382,
+      "offset_end": 383,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 437,
+      "offset_end": 438,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 475,
+      "offset_end": 476,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 502,
+      "offset_end": 503,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 541,
+      "offset_end": 542,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 669,
+      "offset_end": 670,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1452,
+      "offset_end": 1453,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:41:30.845746",
+  "summary": "Limit on liability of accountants 1 intAR ST \u00a7 16-114-302 y 3 tage 6 rd of 7 r 8 9 e 0 No in 1 ing 08 02 y 4 ers ment In any action for injury or damages against a provider of health care services,",
+  "summary_method": "sumy",
+  "summary_char_count": 197,
+  "original_char_count": 1633,
+  "compression_ratio": 0.12
+}

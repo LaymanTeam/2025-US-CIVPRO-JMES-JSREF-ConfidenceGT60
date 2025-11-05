@@ -1,0 +1,36 @@
+{
+  "snippet_id": "WY-J-JS&-9008",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WY",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "A jury must begin with at least 6 and no more than 12 members; unless parties stipulate otherwise, the verdict must be unanimous and must be returned by a jury of 6 members \n(WY R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:38.205386",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:04.574015",
+  "summary": "A jury must begin with at least 6 and no more than 12 members; unless parties stipulate otherwise, the verdict must be unanimous and must be returned by a jury of 6 members (WY R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 184,
+  "original_char_count": 185,
+  "compression_ratio": 0.99
+}

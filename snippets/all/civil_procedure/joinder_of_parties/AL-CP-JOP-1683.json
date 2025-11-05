@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-JOP-1683",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "inder \nyFL ST RCP Rule 1.210\n \notice;\neal\ninder\n.170\n.210\n.220\nnd\nties\n\nAll persons having an\ninterest in the subject\nof the action and in\nobtaining the relief\ndemanded may join\nas plaintiffs and any\nperson may be made\na defendant who has\nor claims an interest\nadverse to the plaintiff.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:30.520600",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 18,
+      "offset_end": 24,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:49.813057",
+  "summary": "All persons having an interest in the subject of the action and in obtaining the relief demanded may join as plaintiffs and any person may be made a defendant who has or claims an interest adverse to the plaintiff.",
+  "summary_method": "sumy",
+  "summary_char_count": 214,
+  "original_char_count": 286,
+  "compression_ratio": 0.75
+}

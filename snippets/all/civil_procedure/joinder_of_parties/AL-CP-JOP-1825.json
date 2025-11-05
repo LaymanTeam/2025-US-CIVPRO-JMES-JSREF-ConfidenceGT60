@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-1825",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "A plaintiff\nor defendant need\nnot be interested in\nobtaining or defending\nagainst all the relief\n\njustifi\nand bu\nlitigat\nparties\nreques\nunder \nB(3) f\nsettlem\nthe req\nSubpa\nmight\nmet.",
+  "confidence_scores": {
+    "actionable": 0.69,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "might"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:30.543891",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:52.183592",
+  "summary": "justifi and bu litigat parties reques under B(3) f settlem the req Subpa might met.",
+  "summary_method": "sumy",
+  "summary_char_count": 83,
+  "original_char_count": 182,
+  "compression_ratio": 0.46
+}

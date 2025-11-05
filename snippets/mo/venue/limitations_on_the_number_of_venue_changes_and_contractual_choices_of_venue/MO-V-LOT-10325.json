@@ -1,0 +1,41 @@
+{
+  "snippet_id": "MO-V-LOT-10325",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MO",
+  "domain": "Venue",
+  "subdomain": "Limitations on the Number of Venue Changes and Contractual Choices of Venue",
+  "text": "No more than one change of venue may be granted to either party (\u00a7 508.090 R.S.Mo.)",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:40.253936",
+  "citations": [
+    {
+      "text": "UnknownCitation('(\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 64,
+      "offset_end": 66,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:23.457486",
+  "summary": "No more than one change of venue may be granted to either party (\u00a7 508.090 R.S.Mo.)",
+  "summary_method": "sumy",
+  "summary_char_count": 83,
+  "original_char_count": 83,
+  "compression_ratio": 1.0
+}

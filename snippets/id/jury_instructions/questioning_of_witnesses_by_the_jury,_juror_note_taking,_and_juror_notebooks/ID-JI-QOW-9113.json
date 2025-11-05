@@ -1,0 +1,36 @@
+{
+  "snippet_id": "ID-JI-QOW-9113",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ID",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "In the discretion of the court, jurors are individually permitted to submit to the court a written question directed to any witness; a juror may take written notes, which may be taken with him/her when the jury retires for deliberation; in the discretion of the court, jurors may be provided notebooks containing documents to aid them in performing their duties (I.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:39.168793",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:33.871258",
+  "summary": "In the discretion of the court, jurors are individually permitted to submit to the court a written question directed to any witness; a juror may take written notes, which may be taken with him/her when the jury retires for deliberation; in the discretion of the court, jurors may be provided notebooks containing documents to aid them in performing their duties (I.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 371,
+  "original_char_count": 371,
+  "compression_ratio": 1.0
+}

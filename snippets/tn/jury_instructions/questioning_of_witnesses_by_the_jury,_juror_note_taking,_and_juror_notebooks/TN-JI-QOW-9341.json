@@ -1,0 +1,31 @@
+{
+  "snippet_id": "TN-JI-QOW-9341",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "A juror may be permitted to ask a question of a witness (Tenn. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:39.191138",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:37.001118",
+  "summary": "A juror may be permitted to ask a question of a witness (Tenn. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 70,
+  "original_char_count": 70,
+  "compression_ratio": 1.0
+}

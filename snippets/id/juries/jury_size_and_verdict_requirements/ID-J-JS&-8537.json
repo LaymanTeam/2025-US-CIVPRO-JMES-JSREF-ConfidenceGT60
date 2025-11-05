@@ -1,0 +1,36 @@
+{
+  "snippet_id": "ID-J-JS&-8537",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ID",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "A jury shall consist of 12 jurors, unless the parties agree to less than 12; in civil actions involving not more than $500 the jury shall consist of not more than 6;\n 3/4 of the jury may render a verdict \n(Idaho Const.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:38.162725",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:33.734773",
+  "summary": "A jury shall consist of 12 jurors, unless the parties agree to less than 12; in civil actions involving not more than $500 the jury shall consist of not more than 6; 3/4 of the jury may render a verdict (Idaho Const.",
+  "summary_method": "sumy",
+  "summary_char_count": 216,
+  "original_char_count": 218,
+  "compression_ratio": 0.99
+}

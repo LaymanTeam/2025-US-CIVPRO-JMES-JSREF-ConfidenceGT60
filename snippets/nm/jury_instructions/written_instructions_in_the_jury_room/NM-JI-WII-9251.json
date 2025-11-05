@@ -1,0 +1,33 @@
+{
+  "snippet_id": "NM-JI-WII-9251",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NM",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "Written instructions shall go to the jury room (13 Preface NMRA)",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:39.182166",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:58.945288",
+  "summary": "Written instructions shall go to the jury room (13 Preface NMRA)",
+  "summary_method": "sumy",
+  "summary_char_count": 64,
+  "original_char_count": 64,
+  "compression_ratio": 1.0
+}

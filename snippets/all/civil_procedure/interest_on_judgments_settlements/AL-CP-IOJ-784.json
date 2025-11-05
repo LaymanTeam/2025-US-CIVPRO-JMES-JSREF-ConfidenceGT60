@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-IOJ-784",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "terestID ST \u00a7 10-1509\nent \nThe legal rate of\ninterest on money due\nston the judgment of\nany competent court\nor tribunal shall be the\nrate of five percent\n(5%) plus the base rate\nin effect at the time of\nentry of the judgment.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:29.754852",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:27.465970",
+  "summary": "terestID ST \u00a7 10-1509 ent The legal rate of interest on money due ston the judgment of any competent court or tribunal shall be the rate of five percent (5%) plus the base rate in effect at the time of entry of the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 224,
+  "original_char_count": 225,
+  "compression_ratio": 1.0
+}

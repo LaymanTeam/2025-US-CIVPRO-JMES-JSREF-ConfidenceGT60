@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MO-CA-CAI-7937",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "MO",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Interlocutory Appeals of Class Certification",
+  "text": "An appellate court may permit an appeal from an order of a circuit court granting or denying class action certification if a petition is timely filed (Mo.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:37.570016",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:19.058044",
+  "summary": "An appellate court may permit an appeal from an order of a circuit court granting or denying class action certification if a petition is timely filed (Mo.",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 154,
+  "compression_ratio": 1.0
+}

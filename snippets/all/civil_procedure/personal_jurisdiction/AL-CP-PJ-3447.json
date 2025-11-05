@@ -1,0 +1,115 @@
+{
+  "snippet_id": "AL-CP-PJ-3447",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 137,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "TENNESSEE\n \nTN ST \u00a7 20-2-214\nPersonal service;\nunavailability;\njurisdiction\n \nTN ST \u00a7 20-2-222\nPersonal jurisdicti\nbased upon enduri\nrelationship\n \nTN ST \u00a7 20-2-223\nPersonal jurisdicti\nbased on conduct\n \nTN ST \u00a7 35-7-103\nApplicability of pa\njurisdiction; choic\nlaw\n \nTN ST \u00a7 35-15-20\nJurisdiction over t\nand beneficiary\n \nTN ST \u00a7 36-5-220\nBases for jurisdict\nover nonresident\n \nTN ST \u00a7 36-5-220\nDuration of person\njurisdiction\n \nTN ST \u00a7 36-5-231\nLimited immunity\npetitioner\n \nTN ST \u00a7 36-6-212\nPersonal jurisdicti\n \nTN ST \u00a7 36-6-216\nInitial custody\ndetermination;\njurisdiction\n \nTN ST \u00a7 47-18-27\nViolators; persona\njurisdiction of the\n\nA court may exercise\npersonal jurisdiction\nover: (1) A person\ndomiciled in, organized\nunder the laws of,\nor maintaining the\nperson's principal\nplace of business in,\nonthe state as to any\nngclaim for relief; or\n(2) A person who is a\nparty to an action of\ndivorce, annulment or\nonseparate maintenance\nwhen the parties have\nlived in the marital\nrelationship within this\nrt;state, notwithstanding\ne ofone party's subsequent\ndeparture from\nthis state, as to all\n2obligations arising\nrusteefor alimony, custody,\nchild support, child\nvisitation, or marital\n1dissolution agreement,\nionif the other party to the\nmarital relationship\ncontinues to reside in\n2this state.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 196
+  },
+  "extracted_date": "2025-11-05T02:38:31.464766",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 18,
+      "offset_end": 19,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 84,
+      "offset_end": 85,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 154,
+      "offset_end": 155,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 210,
+      "offset_end": 211,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 273,
+      "offset_end": 274,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 328,
+      "offset_end": 329,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 384,
+      "offset_end": 385,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 435,
+      "offset_end": 436,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 482,
+      "offset_end": 483,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 521,
+      "offset_end": 522,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 584,
+      "offset_end": 585,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:40:26.526544",
+  "summary": "A court may exercise personal jurisdiction over: (1) A person domiciled in, organized under the laws of, or maintaining the person's principal place of business in, onthe state as to any ngclaim for relief; or (2) A person who is a party to an action of divorce, annulment or onseparate maintenance when the parties have lived in the marital relationship within this rt;state, notwithstanding e ofone party's subsequent departure from this state, as to all 2obligations arising rusteefor alimony, custody, child support, child visitation, or marital 1dissolution agreement, ionif the other party to the marital relationship continues to reside in 2this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 659,
+  "original_char_count": 1294,
+  "compression_ratio": 0.51
+}

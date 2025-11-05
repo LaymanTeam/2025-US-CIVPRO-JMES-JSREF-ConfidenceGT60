@@ -1,0 +1,13 @@
+{
+  "state": "SD",
+  "domain": "Service of Process",
+  "subdomain": "Bonds/ Expungement",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/sd/service_of_process/bonds__expungement/SD-SOP-BE-10142.json"
+    }
+  ]
+}

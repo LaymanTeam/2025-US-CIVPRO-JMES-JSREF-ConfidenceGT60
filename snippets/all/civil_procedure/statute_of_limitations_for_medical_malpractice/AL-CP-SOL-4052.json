@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4052",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "ovidersmust also file\nof qualified e\nD PROreport of exp\nns withsupport conc\ndefendant de\nfrom applica\nD PROstandards of \nulentthat the depa\ncaused claim\ninjury.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:33.004996",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.070073",
+  "summary": "ovidersmust also file of qualified e D PROreport of exp ns withsupport conc defendant de from applica D PROstandards of ulentthat the depa caused claim injury.",
+  "summary_method": "sumy",
+  "summary_char_count": 159,
+  "original_char_count": 160,
+  "compression_ratio": 0.99
+}

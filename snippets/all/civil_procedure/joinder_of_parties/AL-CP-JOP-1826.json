@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-1826",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "LA C.\n \nMisjoinder of parties(a) Pre\nis not ground forClass \ndismissal of an action.more \nParties may be droppedclass m\nor added by order ofsued a\nthe court on motion ofparties\nany party or of its ownall onl\ninitiative at any stage ofis so n\nthe action and on suchjoinde\nterms as are just.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:30.544017",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:52.205795",
+  "summary": "Misjoinder of parties(a) Pre is not ground forClass dismissal of an action.more Parties may be droppedclass m or added by order ofsued a the court on motion ofparties any party or of its ownall onl initiative at any stage ofis so n the action and on suchjoinde terms as are just.",
+  "summary_method": "sumy",
+  "summary_char_count": 279,
+  "original_char_count": 289,
+  "compression_ratio": 0.97
+}

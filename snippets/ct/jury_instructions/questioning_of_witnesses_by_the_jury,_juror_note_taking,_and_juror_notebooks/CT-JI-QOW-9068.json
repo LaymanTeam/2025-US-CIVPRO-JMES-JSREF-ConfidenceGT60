@@ -1,0 +1,33 @@
+{
+  "snippet_id": "CT-JI-QOW-9068",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CT",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "The members of the jury may, in the discretion of the judicial authority, take notes and submit questions to be asked of witnesses during the trial of a civil action (Conn.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:39.163758",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:56.743825",
+  "summary": "The members of the jury may, in the discretion of the judicial authority, take notes and submit questions to be asked of witnesses during the trial of a civil action (Conn.",
+  "summary_method": "sumy",
+  "summary_char_count": 172,
+  "original_char_count": 172,
+  "compression_ratio": 1.0
+}

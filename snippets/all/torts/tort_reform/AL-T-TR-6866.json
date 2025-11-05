@@ -1,0 +1,141 @@
+{
+  "snippet_id": "AL-T-TR-6866",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Class actions--app\nreview\n \nCO ST \u00a7 13-21-10\nExemplary damag\n \nCO ST \u00a7 13-21-10\nLimitations on dam\nfor noneconomic l\nor injury\n \nCO ST \u00a7 13-21-11\nCivil liability case\npro rata liability of\ndefendants-- shifti\nfinancial responsib\nfor negligence\nin construction\nagreements--legisl\ndeclaration\n \nCO ST \u00a7 13-21-11\nCivil actions--redu\nof damages for\npayment from coll\nsource\n \nCO ST \u00a7 13-21-20\nLimitation on dam\n \nCO ST \u00a7 13-21-20\nAlternative means\nestablishing damag\nsolatium amount\n \nCO ST \u00a7 13-21-20\nAdjustment of dol\nlimitations for effe\nof inflation\n \nCO ST \u00a7 13-23-10\nApproval of transf\nof structured settle\npayment rights\n \nCO ST \u00a7 13-64-20\nLegislative declara\n \nCO ST \u00a7 13-64-20\nPeriodic payments\n \nCO ST \u00a7 13-64-20\nDetermination of\njudgment to be en\n\nellatevalue of $150,000\n \nCO ST \u00a7 13-64-203\n2 \nes\n2.5\nages\noss\n1.5\ns--\nng\nility\native\n1.6\nction\nateral\n3\nages\n3.5\n of\nes--\n3.7\nlar\ncts\n4\ners\nment\n1\ntion\n3\n5\ntered\n\nparty, may award him\nreasonable exemplary\ndamages\n \nCO ST \u00a7 13-21-102\n \n\nsourceCO ST\n  \nCO ST \u00a7 13-21-111.6\n \n\n \u00a7 13-21-102.5",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 173
+  },
+  "extracted_date": "2025-11-05T02:38:36.613796",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 34,
+      "offset_end": 35,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 69,
+      "offset_end": 70,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 135,
+      "offset_end": 136,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 299,
+      "offset_end": 300,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 378,
+      "offset_end": 379,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 415,
+      "offset_end": 416,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 487,
+      "offset_end": 488,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 558,
+      "offset_end": 559,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 632,
+      "offset_end": 633,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 671,
+      "offset_end": 672,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 708,
+      "offset_end": 709,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 787,
+      "offset_end": 788,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 977,
+      "offset_end": 978,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1013,
+      "offset_end": 1014,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1031,
+      "offset_end": 1032,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 15,
+  "last_updated": "2025-11-05T02:41:30.890771",
+  "summary": "Civil actions--redu of damages for payment from coll source",
+  "summary_method": "sumy",
+  "summary_char_count": 59,
+  "original_char_count": 1044,
+  "compression_ratio": 0.06
+}

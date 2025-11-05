@@ -1,0 +1,52 @@
+{
+  "snippet_id": "AL-CP-SCF-026",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "24-16 Answe\nRequests for Time\nPay\n\nFee for entry of small\nclaims case is $95\nourt \nCT ST \u00a7 52-259\n \nThere shall be paid\nto the clerk of the\nt ofSuperior Court upon\nforthe filing of any motion\nto open, set aside,\nmodify or extend any\nFeecivil judgment rendered\nin small claims court\nfee of $75 for any small\nclaims matter\n \nCIVCT ST \u00a7 52-259c\nn \nnic\nCIV\nn of\nons;\non\nCIV\nation\nCIV\nrs;\n to\n\nActions may be\ninstituted at the option\nof the claimant by\nthe procedure herein\nprovided for, or by\nwrit and complaint\nreturnable to the\nregular civil docket\nof the Superior Court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 108
+  },
+  "extracted_date": "2025-11-05T02:38:29.018284",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 89,
+      "offset_end": 90,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 332,
+      "offset_end": 333,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:09.495769",
+  "summary": "Actions may be instituted at the option of the claimant by the procedure herein provided for, or by writ and complaint returnable to the regular civil docket of the Superior Court.",
+  "summary_method": "sumy",
+  "summary_char_count": 180,
+  "original_char_count": 569,
+  "compression_ratio": 0.32
+}

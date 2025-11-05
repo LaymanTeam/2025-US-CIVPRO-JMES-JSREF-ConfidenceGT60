@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2703",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "38-1354\nor 38-1355 and\namendments thereto;\nor (4) no court of any\nother state would have\njurisdiction under the\ncriteria specified in\nparagraph (1), (2), or\n(3).",
+  "confidence_scores": {
+    "actionable": 0.82,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:31.321609",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:11.154204",
+  "summary": "38-1354 or 38-1355 and amendments thereto; or (4) no court of any other state would have jurisdiction under the criteria specified in paragraph (1), (2), or (3).",
+  "summary_method": "sumy",
+  "summary_char_count": 161,
+  "original_char_count": 161,
+  "compression_ratio": 1.0
+}

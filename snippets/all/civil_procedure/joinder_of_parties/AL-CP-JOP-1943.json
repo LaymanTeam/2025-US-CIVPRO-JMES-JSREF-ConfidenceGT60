@@ -1,0 +1,85 @@
+{
+  "snippet_id": "AL-CP-JOP-1943",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "NEW HAMPSHIR\n \nNH ST \u00a7 169-\nC:24-a Petition for\nTermination of Pa\nRights Required;\nReasonable Effort\nReunify\n \nNH ST \u00a7 318-C:10\nJoinder of Parties\n \nNH ST \u00a7 358-A:1\nClass Actions\n \nNH ST \u00a7 458-A:1\nNotice; Opportuni\nbe Heard; Joinder\n \nNH ST \u00a7 514:10 N\njoinder\n \n\nENone\n \nrental\ns to\n0-a\n6\nty to\non-\n\nNone\n \n\naction\n \nNV ST\n \nNo action shall beAn ac\nabated by the pleamainta\nthat there are otheraction\nplaintiffs or defendantsis so n\nwho ought to be joinedjoinde\ntherein, but suchis imp\npersons may be made(b) Th\nparties to the actionof law\nupon such terms as theto the \ncourt shall order, andThe cl\nmay be summoned byof the\nscire facias, or notifiedparties\nby publication, asthe cla\nthe court may order;of the\nand the action shallThe re\nthereafter proceed asparties\nif their names wereadequ\ninserted in the originalinteres\nwrit.and, in\n (1) Th\nNH ST \u00a7 514:10a sepa\n or aga\nmemb\nwould\nof: A.\nvaryin\nwith r\nindivi\nof the\nwould\nincom\nof con\noppos\nB.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "may",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 167
+  },
+  "extracted_date": "2025-11-05T02:38:30.564601",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 117,
+      "offset_end": 118,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 155,
+      "offset_end": 156,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 187,
+      "offset_end": 188,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 241,
+      "offset_end": 242,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 850,
+      "offset_end": 851,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:54.902318",
+  "summary": "No action shall beAn ac abated by the pleamainta that there are otheraction plaintiffs or defendantsis so n who ought to be joinedjoinde therein, but suchis imp persons may be made(b) Th parties to the actionof law upon such terms as theto the court shall order, andThe cl may be summoned byof the scire facias, or notifiedparties by publication, asthe cla the court may order;of the and the action shallThe re thereafter proceed asparties if their names wereadequ inserted in the originalinteres writ.and, in (1) Th NH ST \u00a7 514:10a sepa or aga memb would of: A. varyin with r indivi of the would incom of con oppos",
+  "summary_method": "sumy",
+  "summary_char_count": 615,
+  "original_char_count": 946,
+  "compression_ratio": 0.65
+}

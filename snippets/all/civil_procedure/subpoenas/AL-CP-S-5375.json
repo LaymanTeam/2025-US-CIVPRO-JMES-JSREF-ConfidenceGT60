@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5375",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 72,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NC ST \u00a7 8-63\n \nEvery witness shall\nbe exempt from arrest\nin civil actions or\nspecial proceedings\nduring his attendance\nat any court, or before\na commissioner,\narbitrator, referee, or\nother person authorized\nto command the\nattendance of such\nwitness, and during the\ntime such witness is\ngoing to and returning\nfrom the place of such\nattendance, allowing\none day for every thirty\nmiles such witness has\nto travel to and from\nhis place of residence.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:34.136814",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:03.172919",
+  "summary": "Every witness shall be exempt from arrest in civil actions or special proceedings during his attendance at any court, or before a commissioner, arbitrator, referee, or other person authorized to command the attendance of such witness, and during the time such witness is going to and returning from the place of such attendance, allowing one day for every thirty miles such witness has to travel to and from his place of residence.",
+  "summary_method": "sumy",
+  "summary_char_count": 431,
+  "original_char_count": 446,
+  "compression_ratio": 0.97
+}

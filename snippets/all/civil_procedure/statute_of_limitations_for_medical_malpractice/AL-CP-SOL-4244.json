@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4244",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "01-243.1\nud,\nt, or the\n a foreign\nntended\ngnostic or\n purpose or\nlimitation\nl time\natient\u2019s\nive has\nledge of\nealment,\n of foreign\nthen plaintiff\nr from date\nowledge\ncommence\n6.350\nrequest in\nmediation\noncerning\ned by\nf health\nprior to\nn shall toll\neriod in\n6.350 for\n0.110",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:33.040780",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:41.712166",
+  "summary": "01-243.1 ud, t, or the a foreign ntended gnostic or purpose or limitation l time atient\u2019s ive has ledge of ealment, of foreign then plaintiff r from date owledge commence 6.350 request in mediation oncerning ed by f health prior to n shall toll eriod in 6.350 for 0.110",
+  "summary_method": "sumy",
+  "summary_char_count": 269,
+  "original_char_count": 272,
+  "compression_ratio": 0.99
+}

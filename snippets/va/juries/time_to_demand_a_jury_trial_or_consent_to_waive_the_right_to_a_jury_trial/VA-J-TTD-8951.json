@@ -1,0 +1,32 @@
+{
+  "snippet_id": "VA-J-TTD-8951",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VA",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "In any action where recovery sought is greater than $20, unless parties demands that the case be tried by jury (Va. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:38.198563",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:15.108964",
+  "summary": "In any action where recovery sought is greater than $20, unless parties demands that the case be tried by jury (Va. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 125,
+  "original_char_count": 125,
+  "compression_ratio": 1.0
+}

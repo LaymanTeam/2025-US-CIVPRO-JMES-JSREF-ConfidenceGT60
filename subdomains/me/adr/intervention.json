@@ -1,0 +1,13 @@
+{
+  "state": "ME",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/me/adr/intervention/ME-A-I-7073.json"
+    }
+  ]
+}

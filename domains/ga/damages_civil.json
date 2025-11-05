@@ -1,0 +1,12 @@
+{
+  "state": "GA",
+  "domain": "Damages Civil",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ga/damages_civil/measurement_and_awarding_damages_in_civil_claims.json"
+    }
+  ]
+}

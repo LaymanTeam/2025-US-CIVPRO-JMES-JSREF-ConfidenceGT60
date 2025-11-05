@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-4966",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "elinquent is also\nto the party by\n the delinquent\nbpoenaed for all\nuences of such\nuency, with $50\nnal damages.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:34.078753",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:54.865778",
+  "summary": "elinquent is also to the party by the delinquent bpoenaed for all uences of such uency, with $50 nal damages.",
+  "summary_method": "sumy",
+  "summary_char_count": 109,
+  "original_char_count": 110,
+  "compression_ratio": 0.99
+}

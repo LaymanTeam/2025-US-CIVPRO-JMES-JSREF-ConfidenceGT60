@@ -1,0 +1,111 @@
+{
+  "snippet_id": "AL-CP-RFS-3807",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "KANSAS\n \nKS ST 60-212\nDefenses and\nobjections;\npresentations, whe\nand how; certain\nmotions; waiver\n \nKS ST 60-256\nSummary judgmen\nfiling fee\n \nKENTUCKY\n \nKY ST RCP Rule\n12.01 When prese\n \nKY ST RCP Rule\n12.02 How presen\n \nKY ST RCP Rule\n12.03 Motion for\njudgment on the\npleadings\n \nKY ST RCP Rule\n12.04 Preliminary\nhearing\n \nKY ST RCP Rule\n12.05 Motion for m\ndefinite statement\n \nKY ST RCP Rule\n12.06 Motion to st\n \nKY ST RCP Rule\n12.07 Consolidatio\ndefenses in motion\n \nKY ST RCP Rule\n12.08 Waiver or\npreservation of cer\ndefenses\n\nAt any time after\nthe expiration of\n20 days from the\ncommencement of\nthe action or after\nnservice of a motion for\nsummary judgment by\nthe adverse party\n \nKS ST 60-256\nt; \nAt any time after\nthe expiration of\n20 days from the\nntedcommencement of\nthe action or after\nservice of a motion for\ntedsummary judgment by\nthe adverse party\n \nKY ST RCP Rule\n56.01\n \nore\nrike\nn of\ntain\n\nAt any time\n \nKS ST 60-256\n \nAt any time\n \nKY ST RCP Rule\n56.02\n \n\nless than 20 days after\nthe filing of the motion,\nunless a shorter time is\nordered by the court\n \nIA R 1.981\n \nThe motion shall beNo req\nserved at least 21 daysdocum\nbefore the time fixedadditio\nfor the hearing; adverse \nparty prior to the dayKS ST\nof hearing may serve \nopposing affidavits\n \nKS ST 60-256\n \nThe motion shall beSworn\nserved at least 10 dayscopies\nbefore the time fixedparts t\nfor the hearing; adverseto in a\nparty prior to the daybe atta\nof hearing may serveserved\nopposing affidavits \n KY ST\nKY ST RCP Rule56.05\n56.03 \n \n\nuirement of\nentation in\nn to affidavits\n 60-256\n or certified\n of all papers or\nhereof referred\nffidavit must\nched thereto or\n therewith\n RCP Rule",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 294
+  },
+  "extracted_date": "2025-11-05T02:38:32.777845",
+  "citations": [
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 164,
+      "offset_end": 171,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 198,
+      "offset_end": 205,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 232,
+      "offset_end": 239,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 292,
+      "offset_end": 299,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 335,
+      "offset_end": 342,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 390,
+      "offset_end": 397,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 426,
+      "offset_end": 433,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 481,
+      "offset_end": 488,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 873,
+      "offset_end": 880,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 959,
+      "offset_end": 966,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:32.716349",
+  "summary": "uirement of entation in n to affidavits 60-256 or certified of all papers or hereof referred ffidavit must ched thereto or therewith RCP Rule",
+  "summary_method": "sumy",
+  "summary_char_count": 141,
+  "original_char_count": 1658,
+  "compression_ratio": 0.09
+}

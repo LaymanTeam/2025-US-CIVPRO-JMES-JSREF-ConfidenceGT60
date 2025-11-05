@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4458",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "No differences to timeAn ac\nperiods.the ter\n and pr\nemplo\naction\na writ\n(inclu\nlimite\nthe fai\nsuspen\ndiscip\ndemot\nwages\nyears\n \nAn ac\nfor da\nbroug\nor tort\nprofes\nrender\nshould\nrender\n \nAction\nand co\nwritin\n \nAction\nof any\nof the\nIndian\nstate: \n \nAction\ncountr\nearlier\nduring\njudgem\nin the \nor 10 \ndate th\nbecam\nforeig\n \n\ntion relating to\nms, conditions,\nivileges of\nyment except\ns based upon\nten contract\nding, but not\nd to, hiring or\nlure to hire,\nsion, discharge,\nline, promotion,\nion, retirement,\n, or salary): 2\ntion of any kind\nmages, whether\nht in contract\n, based upon\nsional services\ned or which\n have been\ned: 2 years\ns on accounts\nntracts not in\ng: 6 years\ns on Judgements\n court of record\n United States, of\na, or of any other\n20 years\ns on foreign\ny judgements:\n of the time\n which the\nent is effective\nforeign country\nyears after the\ne judgement\ne effective in the\nn country.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 164
+  },
+  "extracted_date": "2025-11-05T02:38:33.601984",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.257348",
+  "summary": "No differences to timeAn ac periods.the ter and pr emplo action a writ (inclu limite the fai suspen discip demot wages years",
+  "summary_method": "sumy",
+  "summary_char_count": 124,
+  "original_char_count": 888,
+  "compression_ratio": 0.14
+}

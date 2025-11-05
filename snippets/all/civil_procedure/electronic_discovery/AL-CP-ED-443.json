@@ -1,0 +1,73 @@
+{
+  "snippet_id": "AL-CP-ED-443",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Rule 26.1\n \nParty may request\nelectronically stored\ninformation\n \nWY R RCP Rule 34\n \nParty may subpoena\nelectronically stored\ninformation\n \nWY R RCP Rule 45\n \n\nrequired to provide \ndiscovery of any of\nspecified categories of\nelectronically stored\ninformation absent a\nshowing by the moving\nparty of substantial\nneed and good cause\n \nWI ST 804.01\n \nParty need not produceNone\nif burden or cost is \nundue; court may\nnonetheless order\nproduction for good\ncause\n \nWY R RCP Rule 26\n \nParty may object to\nrequest for production\n \nWY R RCP Rule 34",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 88
+  },
+  "extracted_date": "2025-11-05T02:38:29.410897",
+  "citations": [
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 7,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 75,
+      "offset_end": 82,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 149,
+      "offset_end": 156,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 469,
+      "offset_end": 476,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 533,
+      "offset_end": 540,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:19.129101",
+  "summary": "required to provide discovery of any of specified categories of electronically stored information absent a showing by the moving party of substantial need and good cause",
+  "summary_method": "sumy",
+  "summary_char_count": 169,
+  "original_char_count": 540,
+  "compression_ratio": 0.31
+}

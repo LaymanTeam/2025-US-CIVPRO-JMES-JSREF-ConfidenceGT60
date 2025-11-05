@@ -1,0 +1,37 @@
+{
+  "snippet_id": "NV-V-GFC-10340",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NV",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court may, on motion or stipulation, change the place of the proceeding when there is reason to believe that an impartial proceeding cannot be had therein, when the convenience of the witnesses and the ends of justice would be promoted by the change, when any defendant in a case commenced in a county without a business court requests a change to a county with a business court and if originally commenced in such county, would be eligible for assignment to the business court, or with consent of each of the parties (Nev. Rev.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 94
+  },
+  "extracted_date": "2025-11-05T02:38:40.255606",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:19.494058",
+  "summary": "The court may, on motion or stipulation, change the place of the proceeding when there is reason to believe that an impartial proceeding cannot be had therein, when the convenience of the witnesses and the ends of justice would be promoted by the change, when any defendant in a case commenced in a county without a business court requests a change to a county with a business court and if originally commenced in such county, would be eligible for assignment to the business court, or with consent of each of the parties (Nev. Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 532,
+  "original_char_count": 532,
+  "compression_ratio": 1.0
+}

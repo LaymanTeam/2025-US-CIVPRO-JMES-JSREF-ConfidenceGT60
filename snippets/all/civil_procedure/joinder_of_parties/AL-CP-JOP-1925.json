@@ -1,0 +1,104 @@
+{
+  "snippet_id": "AL-CP-JOP-1925",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "NEBRASKA\n \nNE ST \u00a7 25-301 R\nparty in interest\n \nNE ST \u00a7 25-311\nJoinder of plaintiff\n \nNE ST \u00a7 25-318\nNecessary joinder;\ninvoluntary joinde\nprocedure\n \nNE ST \u00a7 25-319 C\nactions; representa\n \nNE ST \u00a7 25-320\nPermissive joinder\ndefendants\n \nNE ST \u00a7 25-705\nJoinder; procedure\nmisjoinder\n \nNE ST \u00a7 25-2141\nParties defendant;\njoinder\n \nNE ST \u00a7 25-21,11\nHolders of conting\ninterests; rights; jo\nin action\n \nNE ST \u00a7 43-1242\nNotice; opportunit\nbe heard; joinder\n \n\nOf the parties to the\naction, those who are\nealunited in interest shall\nbe joined as plaintiffs\nor defendants; but if\nthe consent of one\nswho should have been\njoined as plaintiff\ncannot be obtained, he\nor she may be made a\nr;defendant, the reason\nbeing stated in the\ncomplaint.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "should",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 124
+  },
+  "extracted_date": "2025-11-05T02:38:30.561067",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 54,
+      "offset_end": 55,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 92,
+      "offset_end": 93,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 157,
+      "offset_end": 158,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 196,
+      "offset_end": 197,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 243,
+      "offset_end": 244,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 290,
+      "offset_end": 291,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 335,
+      "offset_end": 336,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 405,
+      "offset_end": 406,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:54.141612",
+  "summary": "Of the parties to the action, those who are ealunited in interest shall be joined as plaintiffs or defendants; but if the consent of one swho should have been joined as plaintiff cannot be obtained, he or she may be made a r;defendant, the reason being stated in the complaint.",
+  "summary_method": "sumy",
+  "summary_char_count": 277,
+  "original_char_count": 732,
+  "compression_ratio": 0.38
+}

@@ -1,0 +1,68 @@
+{
+  "snippet_id": "AL-CP-DAI-274",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "subpoena\n \nIA R 1.716 Costs \ntaking deposition\n \nIA R 1.717\nIrregularities and\nobjections\n \nKANSAS\n \nKS ST 60-216\nPretrial conference\ncase management\nconference\n \nKS ST 60-230\nDepositions by\noral examination;\nrequirements;\nexamination; copie\nattendance\n \nKS ST 60-231\nDepositions by wr\nquestions\n \nKS ST 60-232 Use\ndepositions in cou\nproceedings\n \nKS ST 60-233\nInterrogatories to\nparties\n \nKENTUCKY\n \nKY ST RCP\nRule 30.01 When\ndepositions may b\ntaken\n \nKY ST RCP Rule\n30.02 Notice of\nexamination: gene\nrequirements; spec\nnotice; nonstenogr\nrecording; product\nof documents and\nthings; deposition \norganization\n \n\nof\nLeave of court must\nbe obtained if a party\nseeks discovery from\ns;any source before\nthe parties have met\nand conferred as\nrequired by KS ST\n60-216(b) and before\nthe expiration of 30\ndays after service of the\nsummons and petition\ns; \nKS ST 60-230\n \nitten\n of\nrt\nLeave of court must\nbe obtained only if the\nplaintiff seeks to take\na deposition prior to\nethe expiration of 30\ndays after service of the\nsummons\n \nKY ST RCP Rule\nral30.01\nial \naphic\nion\nof\n\nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross-\nquestions upon all other\nparties; within 14 days\nafter being served with\ncross-questions, a party\nmay serve redirect\nquestions upon all\nother parties; within\n14 days after being\nserved with redirect\nquestions, a party may\nserve recross-questions\nupon all other parties\n \nKS ST 60-231\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within ten days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \n\nIf testimony is inNo lim\nnonstenographic form,prescr\na transcript of the \nportions offered mustKS ST\nbe provided \n \nKS ST 60-232\n \nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in court \nproceedings is notKY ST\nspecified33.01\n  \nKY ST RCP Rule\n32.01\n \n\nit on number\nibed\n 60-233\nre than 30\nt leave of court\n RCP Rule",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 343
+  },
+  "extracted_date": "2025-11-05T02:38:29.302685",
+  "citations": [
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 411,
+      "offset_end": 418,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n30",
+      "type": "court_rule",
+      "offset_start": 463,
+      "offset_end": 470,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n32",
+      "type": "court_rule",
+      "offset_start": 2061,
+      "offset_end": 2068,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:15.402938",
+  "summary": "itten of rt Leave of court must be obtained only if the plaintiff seeks to take a deposition prior to ethe expiration of 30 days after service of the summons",
+  "summary_method": "sumy",
+  "summary_char_count": 157,
+  "original_char_count": 2138,
+  "compression_ratio": 0.07
+}

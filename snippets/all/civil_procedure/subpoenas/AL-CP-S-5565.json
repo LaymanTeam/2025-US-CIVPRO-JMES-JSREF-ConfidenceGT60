@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5565",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Person\nhas at least 14 days\nafter service to comply\nwith subpoena, and\nperson may object\nfor specified reasons;\nserving party may\nmove to compel\ncompliance\n \nUT R RCP Rule 45\n \n\nplace \na cont\n \nUT ST\n \nA witn\na subp\nin add\npenalt\ncontem\nthe pa\nin the \nand al\nhe ma\nfailure\nattend\nand da\nrecove\naction\n \nUT ST\n \nFailur\nwithou\nexcuse\nsubpo\nupon t\npunish\nof cou\nevade\nsubpo\nattend\na subp\nmay is\nthe sh\nto arre\nand br\nbefore\n \nUT R \n \n\nnamed is guilty of\nempt.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 90
+  },
+  "extracted_date": "2025-11-05T02:38:34.166339",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 167,
+      "offset_end": 174,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:06.214966",
+  "summary": "A witn a subp in add penalt contem the pa in the and al he ma failure attend and da recove action",
+  "summary_method": "sumy",
+  "summary_char_count": 97,
+  "original_char_count": 456,
+  "compression_ratio": 0.21
+}

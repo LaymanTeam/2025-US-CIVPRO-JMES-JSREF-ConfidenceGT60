@@ -1,0 +1,103 @@
+{
+  "snippet_id": "AL-CP-ED-435",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "34 Production of\nDocuments and Th\nand Entry Upon L\nfor Inspection and\nOther Purposes\n \nVT R RCP Rule\n37 Failure to Mak\nDiscovery: Sanctio\n \nVT R RCP Rule 4\nSubpoena\n \nVIRGINIA\n \nVA ST \u00a7 17.1-213\nDisposition of pap\nended cases\n \nVA ST \u00a7 17.1-258\nElectronic filing in\nor criminal procee\n \nVA R S CT Rule 4\nGeneral Provision\nGoverning Discov\n \nVA R S CT Rule 4\nStipulations Regar\nDiscovery\n \nVA R S CT Rule 4\nPretrial Procedure\nFormulating Issue\n \n\n \nings\nand\ne\nns\n5\nNone\n \ners in\n.3\n civil\ndings\n:1\ns\nery\n:4\nding\n:13\n;\ns\n\ninformation\n \nVT R RCP Rule 34\n \nParty may subpoena for\nelectronically stored\ninformation\n \nVT R RCP Rule 45\n \nAny clerk of circuit\ncourt may establish and\noperate a system for\nelectronic filing in civil\nor criminal proceedings\nthat shall be governed\nby the Rules of the\nSupreme Court of\nVirginia.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 149
+  },
+  "extracted_date": "2025-11-05T02:38:29.408117",
+  "citations": [
+    {
+      "text": "Rule\n37",
+      "type": "court_rule",
+      "offset_start": 96,
+      "offset_end": 103,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 149,
+      "offset_end": 155,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 184,
+      "offset_end": 185,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 234,
+      "offset_end": 235,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 297,
+      "offset_end": 303,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 351,
+      "offset_end": 357,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 399,
+      "offset_end": 405,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 543,
+      "offset_end": 550,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 621,
+      "offset_end": 628,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:18.958792",
+  "summary": "VA R S CT Rule 4 General Provision Governing Discov",
+  "summary_method": "sumy",
+  "summary_char_count": 51,
+  "original_char_count": 817,
+  "compression_ratio": 0.06
+}

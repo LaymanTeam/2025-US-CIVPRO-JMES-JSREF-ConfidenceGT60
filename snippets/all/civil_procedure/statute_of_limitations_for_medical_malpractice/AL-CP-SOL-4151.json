@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4151",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Plai\nmove for ext\napplicable lim\n\nequired\naph one\nn (d)\nrty-one\nof this\n3012-a\naction\ninjury or\nth must\nunt of\nght but\nuest a\nr for relief\n3017\nlegingAction for m\nracticebased on pe\ne provideror failure to\nissedprofessional\nificallyaccrues at ti\nerson whooccurrence o\n expectedof defendan\nan expertwhich cause\nr Rule 702is based.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:33.023661",
+  "citations": [
+    {
+      "text": "Rule 702i",
+      "type": "court_rule",
+      "offset_start": 312,
+      "offset_end": 321,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:39.597789",
+  "summary": "equired aph one n (d) rty-one of this 3012-a action injury or th must unt of ght but uest a r for relief 3017 legingAction for m racticebased on pe e provideror failure to issedprofessional ificallyaccrues at ti erson whooccurrence o expectedof defendan an expertwhich cause r Rule 702is based.",
+  "summary_method": "sumy",
+  "summary_char_count": 294,
+  "original_char_count": 329,
+  "compression_ratio": 0.89
+}

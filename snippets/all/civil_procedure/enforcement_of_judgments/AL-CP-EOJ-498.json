@@ -1,0 +1,169 @@
+{
+  "snippet_id": "AL-CP-EOJ-498",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "Statute of limitatio\n \nHAWAII\n \nHI ST \u00a7 636-3\nJudgment, orders,\ndecrees; lien when\n \nHI ST \u00a7 636-4\nExamination of\njudgment debtors \nothers\n \nHI ST \u00a7 636-5 Ac\non judgment; pena\nfor failure to credi\npayments\n \nHI ST \u00a7 636-15 D\njudgments\n \nHI ST \u00a7 636-16\nAwarding interest\n \nHI ST \u00a7 641-3 Sta\nproceedings to enf\na judgment\n \nHI ST \u00a7 651-31 Ti\nof issuance\n \nHI ST \u00a7 651-32\nExecution, district\ncourt; form\n \nHI ST \u00a7 651-33\nBond for expenses\nexecution\n \nHI ST \u00a7 651-34 Ti\nwithin which exec\nshall be returnable\n \nHI ST \u00a7 651-35 W\nproperty in circuit\ninsufficient\n \nHI ST \u00a7 651-36\nExecution, courts \nrecord; form\n \nHI ST \u00a7 651-37\nAddress, signature\n\nns\nNo execution shall\nissue upon a judgment\nnor shall proceedings\nbe taken for its\nenforcement until the\nexpiration of ten days\nafter its entry; the\ncourt, upon good cause\nandshown, may allow\nexecution to issue\nor other appropriate\ntionaction to be taken for\nltythe enforcement of the\ntjudgment within the\nten-day period unless,\nwithin such time as\nefaultshall be allowed by the\ncourt, a stay is obtained\n \nHI ST \u00a7 641-3\n \nUnless judgment is\ny ofappealed, district\norcejudge issues execution\nagainst property of\nparty recovered against\nmeand may be directed to\npolice officer, provided\ndefendant is resident of\ncircuit\n \nHI ST \u00a7 651-32\n \n on\nme\nution\nhen\nof\n\nForms of executions\nissued by court are\nsame as have been\nestablished by usage\nand practice of such\ncourts, with alterations\nwhen necessary\n \nHI ST \u00a7 651-36\n \n\nDomestic judgmentsDome\nand decrees last for 10and de\nyearsyears;\n be req\nHI ST \u00a7 657-5years \n judgm\n \nHI ST\n \n\nstic judgments\ncrees last for 10\n extension must\nuested within ten\nof date original\nent was rendered\n \u00a7 657-5",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 287
+  },
+  "extracted_date": "2025-11-05T02:38:29.512446",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 38,
+      "offset_end": 39,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 91,
+      "offset_end": 92,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 147,
+      "offset_end": 148,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 214,
+      "offset_end": 215,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 243,
+      "offset_end": 244,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 278,
+      "offset_end": 279,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 328,
+      "offset_end": 329,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 360,
+      "offset_end": 361,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 409,
+      "offset_end": 410,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 454,
+      "offset_end": 455,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 512,
+      "offset_end": 513,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 564,
+      "offset_end": 565,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 613,
+      "offset_end": 614,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1055,
+      "offset_end": 1056,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1269,
+      "offset_end": 1270,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1449,
+      "offset_end": 1450,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1540,
+      "offset_end": 1541,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1674,
+      "offset_end": 1675,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 18,
+  "last_updated": "2025-11-05T02:39:20.391362",
+  "summary": "Unless judgment is y ofappealed, district orcejudge issues execution against property of party recovered against meand may be directed to police officer, provided defendant is resident of circuit",
+  "summary_method": "sumy",
+  "summary_char_count": 195,
+  "original_char_count": 1681,
+  "compression_ratio": 0.12
+}

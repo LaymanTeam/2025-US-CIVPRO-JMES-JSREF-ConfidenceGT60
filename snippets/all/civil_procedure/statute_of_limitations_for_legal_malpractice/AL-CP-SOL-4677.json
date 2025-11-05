@@ -1,0 +1,106 @@
+{
+  "snippet_id": "AL-CP-SOL-4677",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "Within two ye\n \nUT ST \u00a7 78B\nWithin four y\n \nVERMONT\n \nVT ST T. 12 \u00a7\nCivil action\n \nVT ST T. 12 \u00a7\nAssault and b\nfalse imprison\nslander and lib\ninjuries to per\nproperty\n \nVT ST T. 12 \u00a7\nMinority, insa\nimprisonment\n \nVT ST T. 12 \u00a7\nAbsence from\n \nVT ST T. 12 \u00a7\nMember of ar\nservices; tollin\nof limitations\n \nVT ST T. 12 \u00a7\nAlien enemies\nof war\n \nVT ST T. 12 \u00a7\nFraud\n \nVT ST T. 12 \u00a7\nInjunction sta\naction\n \nVIRGINIA\n \nVA ST \u00a7 8.01\nSuspension or\nof statute of li\neffect of disab\neffect of death\ninjunction; pr\nof service by \ndismissal, non\nabatement; de\npayment of de\n\nars\n-2-307\nears\nNone\n \n 511\n 512\nattery;\nment;\nel;\nson or\n 551\nnity or\n 552\n state\n 553\nmed\ng statute\n 554\n in time\n 555\n 556\nying\nNone\n \n-229\n tolling\nmitations;\nilities;\n;\nevention\ndefendant;\nsuit or\nvise for\nbts; new\n\nAction, \u201cexc\notherwise pr\nshall be com\nwithin six y\nthe cause of\naccrues and\nthereafter.\"",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 170
+  },
+  "extracted_date": "2025-11-05T02:38:33.868866",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 22,
+      "offset_end": 23,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 66,
+      "offset_end": 67,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 95,
+      "offset_end": 96,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 181,
+      "offset_end": 182,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 225,
+      "offset_end": 226,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 254,
+      "offset_end": 255,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 315,
+      "offset_end": 316,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 352,
+      "offset_end": 353,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 374,
+      "offset_end": 375,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 417,
+      "offset_end": 418,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:50.449456",
+  "summary": "511 512 attery; ment; el; son or 551 nity or 552 state 553 med g statute 554 in time 555 556 ying None",
+  "summary_method": "sumy",
+  "summary_char_count": 102,
+  "original_char_count": 871,
+  "compression_ratio": 0.12
+}

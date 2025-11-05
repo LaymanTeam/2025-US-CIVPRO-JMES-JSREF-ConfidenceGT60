@@ -1,0 +1,59 @@
+{
+  "snippet_id": "AL-CP-JOP-2215",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "VIRGINIA\n \nVA ST \u00a7 8.01-5 Ef\nof nonjoinder or\nmisjoinder; limitat\non joinder of insur\ncompany\n \nVA ST \u00a7 8.01-10\nJoinder of tenants \ncommon\n \nVA ST \u00a7 8.01-267\nJoinder and severa\n \n\nA person who is\nsubject to service\nfectof process may be\njoined as a party in\nionthe action if (1) in\nancethe person's absence\ncomplete relief cannot\nbe accorded among\nthose already parties,\ninor (2) the person claims\nan interest relating to\nthe subject of the action\n.5and is so situated that\nncethe disposition of the\naction in the person's\nabsence may (i) as a\n\nNone\n \n\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\nmatter\nthe fin\n(A) th\nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nthe de\nundes\nconce\nlitigat\nin the \nforum\ndifficu\nbe enc\nmanag\naction\n \nVT R \n \nA.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 146
+  },
+  "extracted_date": "2025-11-05T02:38:30.606336",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 102,
+      "offset_end": 103,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 147,
+      "offset_end": 148,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:00.886741",
+  "summary": "memb predom questi indivi and th is sup availa the fai adjudi contro matter the fin (A) th memb indivi the pr defens action and na litigat the co comm agains of the the de undes conce litigat in the forum difficu be enc manag action",
+  "summary_method": "sumy",
+  "summary_char_count": 232,
+  "original_char_count": 799,
+  "compression_ratio": 0.29
+}

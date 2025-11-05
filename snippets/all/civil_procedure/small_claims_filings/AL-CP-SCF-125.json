@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-SCF-125",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "\u00a7 4204 F\n \nGU ST SUPER CT\n5.1.4 Jurisdiction\n \nGU ST SUPER CT\nMR 5.1.5 No Righ\nJury Trial\n \nGU ST SUPER CT\n5.1.6 Removal\n \nGU ST SUPER CT\n5.1.8 Filing Fees\n \nGU ST SUPER CT\n5.1.16 Commence\nof Action; Forms;\nNecessary Informa\n \nGU ST SUPER CT\n5.1.18 Counterclai\n \nGU ST SUPER CT\n5.1.21 Motion Pra\n \n\nNone\n \n3\nr\nThe filing fee for\nfiling a complaint or\neescounterclaim or cross-\nclaim in small claims\n MRcases shall be 1% of\nthe amount claimed\nfor the first $1,000,\nand 2% for all amounts\nt to athereafter; provided,\nthat the total filing fee\ndoes not exceed the\n MRcost of filing a civil\ncase in the Superior\nCourt of Guam\n MR \n7 G.C.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 119
+  },
+  "extracted_date": "2025-11-05T02:38:29.067218",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:12.973247",
+  "summary": "3 r The filing fee for filing a complaint or eescounterclaim or cross- claim in small claims MRcases shall be 1% of the amount claimed for the first $1,000, and 2% for all amounts t to athereafter; provided, that the total filing fee does not exceed the MRcost of filing a civil case in the Superior Court of Guam",
+  "summary_method": "sumy",
+  "summary_char_count": 313,
+  "original_char_count": 635,
+  "compression_ratio": 0.49
+}

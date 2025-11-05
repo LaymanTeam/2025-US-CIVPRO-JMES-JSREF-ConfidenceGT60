@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3040",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Leasing or\noffering to lease or\narrange for a leasing\nof property under\na consumer rental\npurchase agreement\nin this state shall\nconstitute sufficient\ncontact with this state\nfor the exercise of\npersonal jurisdiction\nover the lessor in any\naction arising under\nthe Consumer Rental\nPurchase Agreement\nAct.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:31.387617",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:18.069701",
+  "summary": "Leasing or offering to lease or arrange for a leasing of property under a consumer rental purchase agreement in this state shall constitute sufficient contact with this state for the exercise of personal jurisdiction over the lessor in any action arising under the Consumer Rental Purchase Agreement Act.",
+  "summary_method": "sumy",
+  "summary_char_count": 304,
+  "original_char_count": 304,
+  "compression_ratio": 1.0
+}

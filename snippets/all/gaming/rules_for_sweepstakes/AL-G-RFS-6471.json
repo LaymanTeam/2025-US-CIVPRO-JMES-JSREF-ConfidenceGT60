@@ -1,0 +1,93 @@
+{
+  "snippet_id": "AL-G-RFS-6471",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "UTAH\n \nUT ST \u00a7 13-28-2\nDefinitions\n \nUT ST \u00a7\n54-8b-18\nDefinitions--\nUnauthorized\nchange of\ntelecommunication\nprovider--\nUnauthorized\ncharges--\nProcedures for\nverification--\nPenalties--\nAuthority of\ncommission\n \nVERMONT\n \nVT ST T. 9 \u00a7\n2466 Goods\nand services\nappearing on\ntelephone bill\n \nVT ST T. 13 \u00a7\n2143b Contests\nand sweepstakes\n \n\nPrize noticesNo\nregulated but \n\"prize notice\"\ndoes not include:\n(i) a notice given\nat the request of\nthe individual;\nor (ii) a notice\ninforming the\nindividual that he\nsor she has been\nawarded a prize\nas a result of his\nactual prior entry\nin a sweepstakes\nif the individual\nis awarded the\nprize stated in the\nnotice\n \nUT ST \u00a7 13-28-2\n \nNotwithstandingNo\nthe provisions \nof this chapter,\na person may\norganize, execute\nor participate\nin a contest or\ngame of chance,\nincluding a\nsweepstakes,\nprovided that\npersons who enter\nthe contest or\ngame of chance\nare not required\nto venture money\nor other valuable\nthings; cost\nof mailing an\nentry shall not\nbe considered a\nventure of money\nor other valuable\nthings\n \nVT ST T. 13 \u00a7\n2143b\n \n\nneNone\n \nneNone\n \n\n6\n \nNoneT\n a\na\nc\ni\ni\nt\nf\nc\ns\n \nU\n5\n \nNoneG\n s\na\nt\na\nn\ns\nd\nt\no\nt\nt\nr\ns\nt\nn\nb\na\no\n \nV\n2\n \n\n4.151\nelecommunications:\n written\nuthorization to\nhange provider\ns not valid if it\ns presented to\nhe subscriber\nor signature in\nonnection with a\nweepstakes\nT ST \u00a7\n4-8b-18\noods and\nervices\nppearing on\nelephone bill:\n disclosure\notice shall be\nent as a separate\nocument sent for\nhe sole purpose\nf providing to\nhe consumer\nhe information\nequired by\nubsection (c) of\nhis section; the\notice shall not\ne combined with\nny sweepstakes\nffer\nT ST T. 9 \u00a7\n466",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 291
+  },
+  "extracted_date": "2025-11-05T02:38:35.977533",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 43,
+      "offset_end": 44,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 232,
+      "offset_end": 233,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 300,
+      "offset_end": 301,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 659,
+      "offset_end": 660,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1054,
+      "offset_end": 1055,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1334,
+      "offset_end": 1335,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1615,
+      "offset_end": 1616,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:41:23.362794",
+  "summary": "NotwithstandingNo the provisions of this chapter, a person may organize, execute or participate in a contest or game of chance, including a sweepstakes, provided that persons who enter the contest or game of chance are not required to venture money or other valuable things; cost of mailing an entry shall not be considered a venture of money or other valuable things",
+  "summary_method": "sumy",
+  "summary_char_count": 367,
+  "original_char_count": 1620,
+  "compression_ratio": 0.23
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "ID-JI-WII-9111",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ID",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "Upon retiring for deliberation, the court shall furnish the jury with the original and at least two copies of all written jury instructions (I.R.C.P.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:39.168541",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:39.038935",
+  "summary": "Upon retiring for deliberation, the court shall furnish the jury with the original and at least two copies of all written jury instructions (I.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 149,
+  "original_char_count": 149,
+  "compression_ratio": 1.0
+}

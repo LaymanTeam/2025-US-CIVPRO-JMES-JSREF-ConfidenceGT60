@@ -1,0 +1,94 @@
+{
+  "snippet_id": "AL-CP-QOE-3749",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "5/8-1403 Interpret\nfor civil cases\n \nIL ST CH 735 \u00a7\n5/8-2501 Expert\nWitness Standards\n \nINDIANA\n \nIN ST 25-10-1-15\nAdmissibility of\ntestimony regardin\nphysician records \nreports\n \nIN ST REV Rule 6\nInterpreters\n \nIN ST REV Rule 7\nTestimony by Exp\nWitnesses\n \nIOWA\n \nIA ST \u00a7 147.139\nExpert witness\nstandards\n \nIA ST \u00a7 232B.10\nQualified expert\nwitnesses--standar\nof proof--change o\nplacement\n \nIA R 5.604 Interpr\n \nIA R 5.702 Testim\nby expert witnesse\n \n\ners\nNo; a witness must\nbe qualified as expert\nby knowledge, skill,\nexperience, training, or\ngeducation\nor \nIN ST REV Rule 702\n \n04Chiropractor's\ntestimony may\nbe admissible if\n02chiropractor is\nertqualified as expert\nby knowledge, skill,\nexperience, training,\nor education, and\ncourt is satisfied\nthat information in\ntestimony is reasonably\nrelied upon by other\nchiropractors\n \nIN ST 25-10-1-15\n \nPerson\u2019s medical or\ndental qualifications\nmust relate directly\nto medical problem\nor problems at issue\nand type of treatment\nadministered in the\ncase\nd \nfIA ST \u00a7 147.139\n \neters\nony\ns\n\nNone\n \nNone\n \n\nNoneNone\n  \nFor purposes of theNone\nIndian Child Welfare \nAct, a \u201cqualified expert\nwitness\u201d includes,\nbut is not limited\nto, a social worker,\nsociologist, physician,\npsychologist,\ntraditional tribal\ntherapist and healer,\nspiritual leader,\nhistorian, or elder;\nstatute lists, in\ndescending order, the\npreferred qualified\nexpert witnesses\n \nIA ST \u00a7 232B.10",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 210
+  },
+  "extracted_date": "2025-11-05T02:38:32.701449",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 50,
+      "offset_end": 51,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 6",
+      "type": "court_rule",
+      "offset_start": 190,
+      "offset_end": 196,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 222,
+      "offset_end": 228,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 271,
+      "offset_end": 272,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 314,
+      "offset_end": 315,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 702",
+      "type": "court_rule",
+      "offset_start": 569,
+      "offset_end": 577,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1009,
+      "offset_end": 1010,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1394,
+      "offset_end": 1395,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:31.441624",
+  "summary": "For purposes of theNone Indian Child Welfare Act, a \u201cqualified expert witness\u201d includes, but is not limited to, a social worker, sociologist, physician, psychologist, traditional tribal therapist and healer, spiritual leader, historian, or elder; statute lists, in descending order, the preferred qualified expert witnesses",
+  "summary_method": "sumy",
+  "summary_char_count": 323,
+  "original_char_count": 1403,
+  "compression_ratio": 0.23
+}

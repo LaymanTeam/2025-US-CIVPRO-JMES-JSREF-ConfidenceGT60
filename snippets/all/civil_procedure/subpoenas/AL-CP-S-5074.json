@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5074",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "13:3672\n \nA witness, whether\na party or not, who\nresides or is employed\nin this state may be\nsubpoenaed to attend\na trial or hearing\nwherever held in this\nstate.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:34.092076",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.580390",
+  "summary": "A witness, whether a party or not, who resides or is employed in this state may be subpoenaed to attend a trial or hearing wherever held in this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 151,
+  "original_char_count": 161,
+  "compression_ratio": 0.94
+}

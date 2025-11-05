@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-SOJ-3924",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "\u00a7 1870\n \nVI ST FRCP Rule 47\n \n\u00a9 2023 Thoms\n\nNoneUp to \n may b\n \nGU ST\nRCP R\n \nNoneNone\n  \nEach side is entitledNone\nto 3 peremptory \nchallenges; if more\nthan one defendant,\ncourt may allow\ndefendants additional\nperemptory challenges,\nexercisable separately\nor jointly\n \n5 V.I.C.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:32.903389",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 20,
+      "offset_end": 27,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:34.721902",
+  "summary": "Each side is entitledNone to 3 peremptory challenges; if more than one defendant, court may allow defendants additional peremptory challenges, exercisable separately or jointly",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 278,
+  "compression_ratio": 0.63
+}

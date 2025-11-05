@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-QOE-3750",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "KS ST 23-2212\nGenetic tests to\ndetermine paternit\norder of court; refu\nto submit to tests;\nexpert witnesses\n \nKS ST 60-456\nTestimony in form\nopinion or inferen\n \nKS ST 60-3412\nExpert witnesses,\nqualifications\n \nKENTUCKY\n \nKY ST \u00a7 406.091\nRatification of\nunchallenged\nacknowledgment o\npaternity; genetic\ntests to include\ntests for inherited\ncharacteristics;\nappointment of\nexaminer of genet\nmarkers; genetic te\nin contested patern\ncase; admissibility\ntest results; additio\ntests; costs\n \nKY ST REV Rule\nInterpreters\n \nKY ST REV Rule\nTestimony by expe\n \nLOUISIANA\n \nLA R.S.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:32.702046",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 228,
+      "offset_end": 229,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:31.457025",
+  "summary": "KY ST REV Rule Testimony by expe",
+  "summary_method": "sumy",
+  "summary_char_count": 32,
+  "original_char_count": 571,
+  "compression_ratio": 0.06
+}

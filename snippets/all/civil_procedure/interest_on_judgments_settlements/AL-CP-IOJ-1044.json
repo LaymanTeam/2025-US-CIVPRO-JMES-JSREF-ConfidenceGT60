@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1044",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "On or\nbefore the 20th day\nof December of each\nyear the state court\nadministrator shall\ndetermine the rate from\nthe one-year constant\nmaturity treasury\nyield for the most\nrecent calendar month,\nreported on a monthly\nbasis in the latest\nstatistical release of the\nboard of governors of\nthe Federal Reserve\nSystem.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:29.784318",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.427557",
+  "summary": "On or before the 20th day of December of each year the state court administrator shall determine the rate from the one-year constant maturity treasury yield for the most recent calendar month, reported on a monthly basis in the latest statistical release of the board of governors of the Federal Reserve System.",
+  "summary_method": "sumy",
+  "summary_char_count": 311,
+  "original_char_count": 311,
+  "compression_ratio": 1.0
+}

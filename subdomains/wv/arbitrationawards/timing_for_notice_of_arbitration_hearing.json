@@ -1,0 +1,13 @@
+{
+  "state": "WV",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wv/arbitrationawards/timing_for_notice_of_arbitration_hearing/WV-A-TFN-7755.json"
+    }
+  ]
+}

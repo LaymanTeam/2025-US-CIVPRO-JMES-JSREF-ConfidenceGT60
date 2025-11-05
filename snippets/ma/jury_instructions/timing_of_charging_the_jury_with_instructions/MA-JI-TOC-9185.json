@@ -1,0 +1,34 @@
+{
+  "snippet_id": "MA-JI-TOC-9185",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The court shall instruct the jury after the arguments are completed (ALM R. Civ.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:39.175937",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:58.062325",
+  "summary": "The court shall instruct the jury after the arguments are completed (ALM R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 80,
+  "original_char_count": 80,
+  "compression_ratio": 1.0
+}

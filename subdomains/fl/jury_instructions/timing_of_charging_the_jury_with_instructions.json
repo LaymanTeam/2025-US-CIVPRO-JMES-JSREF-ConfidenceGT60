@@ -1,0 +1,16 @@
+{
+  "state": "FL",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/fl/jury_instructions/timing_of_charging_the_jury_with_instructions/FL-JI-TOC-9081.json"
+    },
+    {
+      "$ref": "../../snippets/fl/jury_instructions/timing_of_charging_the_jury_with_instructions/FL-JI-TOC-9082.json"
+    }
+  ]
+}

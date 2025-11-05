@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-SOL-4577",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "CT ST \u00a7 52\n \nAction base\ncontract mu\ncommenced\nthree years a\nright of actio\n \nCT ST \u00a7 52\n \nAction again\nattorney for\nor miscondu\npreparation \nexecution an\nof attorney\u2019s\ncertificate o\nmust be com\nwithin two y\ndate of disco\ninjury or dat\nreasonably s\nbeen discov\nno action all\nthan ten yea\nof delivery.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:33.845537",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 84,
+      "offset_end": 85,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:47.920566",
+  "summary": "Action base contract mu commenced three years a right of actio",
+  "summary_method": "sumy",
+  "summary_char_count": 62,
+  "original_char_count": 300,
+  "compression_ratio": 0.21
+}

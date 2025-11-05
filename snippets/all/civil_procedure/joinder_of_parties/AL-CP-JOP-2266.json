@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-2266",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Any\nparty asserting a claim\nbased upon subrogation\nto part of the claim\nof another, derivation\nfrom the rights or\nclaim of another, or\nassignment of part of\nthe rights or claim of\nanother shall join as a\nparty to the action the\nperson to whose rights\nthe party is subrogated,\nfrom whose claim the\nparty derives his or her\nrights or claim, or by\nwhose assignment the\nparty acquired his or\nher rights or claim.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:30.614445",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:01.866036",
+  "summary": "Any party asserting a claim based upon subrogation to part of the claim of another, derivation from the rights or claim of another, or assignment of part of the rights or claim of another shall join as a party to the action the person to whose rights the party is subrogated, from whose claim the party derives his or her rights or claim, or by whose assignment the party acquired his or her rights or claim.",
+  "summary_method": "sumy",
+  "summary_char_count": 408,
+  "original_char_count": 408,
+  "compression_ratio": 1.0
+}

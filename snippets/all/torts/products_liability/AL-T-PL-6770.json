@@ -1,0 +1,70 @@
+{
+  "snippet_id": "AL-T-PL-6770",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "KS ST 60-3307\nInadmissible evide\n \nKS ST 60-4501\nAuthority to bring\ncertain civil action\nagainst firearms\nor ammunition\nmanufacturers rese\nto state; exception\nbreach of contract\nwarranty\n \nKS ST 60-4801\nImmunity from lia\nfor claims arising \nweight gain or obe\n \nKS ST 60-4904 Sa\npreclusion of claim\nwhen\n \nKS ST 60-4905 Sa\npremises owner\nliability\n \nKS ST 65-3237\nImmunity\n \nKENTUCKY\n \nKY ST \u00a7 65.045\nCivil action agains\nfirearms or ammun\nmanufacturer, trad\nassociation, or dea\n \nKY ST \u00a7 311.1943\nImmunity for pers\nacting in accordan\nwith KRS 311.191\n311.1959, anatomi\ngift laws of anothe\nstate, or in good fa\n \nKY ST \u00a7 411.240\nDefinitions for KR\n411.240 to 411.24\n \nKY ST \u00a7 411.241\nImmunity from lia\nfor person, gleane\nor representative o\n\nnce\ns\nrved\n for\n or\nbility\nout of\nsity\nme;\ns,\nme;\nThe authority to\nbring suit and right to\nrecover against any\ntfirearms or ammunition\nitionmanufacturer or dealer\neby or on behalf of any\nlergovernment entity for\ndamages, abatement,\nor injunctive relief\nonsresulting from or\ncerelating to the lawful\n1 todesign, manufacture,\ncalmarketing, or sale of\nrfirearms or ammunition\nithto the public shall be\nreserved exclusively to\nthe Commonwealth\nS \n3KY ST \u00a7 65.045\n \nbility\nr,\nf\n\nA person, gleaner,\nor paid or unpaid\nrepresentative of a\nnonprofit organization\nshall not be subject to\nany civil or criminal\nliability arising\nfrom the nature,\nage, packaging, or\ncondition of apparently\nwholesome food or an\napparently fit grocery\nproduct that the person\nor gleaner donates\nin good faith to a\nnonprofit organization\nfor ultimate distribution\nto people, unless\nthe acts constitute\nintentional misconduct.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 264
+  },
+  "extracted_date": "2025-11-05T02:38:36.370537",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 392,
+      "offset_end": 393,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 486,
+      "offset_end": 487,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 618,
+      "offset_end": 619,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 673,
+      "offset_end": 674,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1191,
+      "offset_end": 1192,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:33.955838",
+  "summary": "A person, gleaner, or paid or unpaid representative of a nonprofit organization shall not be subject to any civil or criminal liability arising from the nature, age, packaging, or condition of apparently wholesome food or an apparently fit grocery product that the person or gleaner donates in good faith to a nonprofit organization for ultimate distribution to people, unless the acts constitute intentional misconduct.",
+  "summary_method": "sumy",
+  "summary_char_count": 420,
+  "original_char_count": 1635,
+  "compression_ratio": 0.26
+}

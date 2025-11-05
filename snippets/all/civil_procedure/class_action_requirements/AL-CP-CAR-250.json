@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-CAR-250",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "App.V, \u00a7\n20.1\n.V, \u00a7 \nduct\n.V,\nr\nSThe prerequisites for\na member or members\nlassto sue or be sued on\nbehalf of the class\nare: the class is so\nlassnumerous that joinder\ntsof all members is\nimpracticable; there\n 19are questions of law\nfor fact common to\nthe class; the claims\nor defenses of the\n 23representative parties\nare typical of the claims\nor defenses of the class;\n 23.1and the representative\nparties will fairly and\nadequately protect the\ninterests of the class\nting \nVI ST FRCP Rule 23\n \nCP\ntion\n\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \n32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 131
+  },
+  "extracted_date": "2025-11-05T02:38:29.228475",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 18,
+      "offset_end": 19,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 485,
+      "offset_end": 492,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:14.742951",
+  "summary": "questions of law or fact common to the members of the class predominate over any questions affecting only individual members, and that a class action is superior to other available methods for the fair and efficient adjudication of the controversy",
+  "summary_method": "sumy",
+  "summary_char_count": 247,
+  "original_char_count": 766,
+  "compression_ratio": 0.32
+}

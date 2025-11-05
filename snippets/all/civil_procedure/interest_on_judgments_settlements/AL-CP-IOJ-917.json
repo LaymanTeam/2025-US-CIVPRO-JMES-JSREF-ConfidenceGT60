@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-917",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "When a judgment\nis modified or reversed\nwith a direction\nthat a judgment for\n\nSystem ceases to\npublish the weekly\naverage one-year\nconstant maturity\nTreasury yield or it is\notherwise unavailable,\nthen the Supreme\nJudicial Court shall\nannually establish by\nrule a rate that most\nclosely approximates\nthe rate established\nin this subsection.4.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:29.770183",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:30.565585",
+  "summary": "System ceases to publish the weekly average one-year constant maturity Treasury yield or it is otherwise unavailable, then the Supreme Judicial Court shall annually establish by rule a rate that most closely approximates the rate established in this subsection.4.",
+  "summary_method": "sumy",
+  "summary_char_count": 263,
+  "original_char_count": 341,
+  "compression_ratio": 0.77
+}

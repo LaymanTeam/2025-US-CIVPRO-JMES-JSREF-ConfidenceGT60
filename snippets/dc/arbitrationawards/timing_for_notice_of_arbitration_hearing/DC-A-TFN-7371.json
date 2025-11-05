@@ -1,0 +1,43 @@
+{
+  "snippet_id": "DC-A-TFN-7371",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "DC",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "If an arbitrator orders a hearing, the arbitrator shall give at least 5 days\u2019 notice of the hearing (D.C. Code \u00a7 16-4415)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:37.082174",
+  "citations": [
+    {
+      "text": "FullLawCitation('D.C. Code \u00a7 16-4415', groups={'reporter': 'D.C. Code', 'section': '16-4415'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 101,
+      "offset_end": 120,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "D.C. Code",
+        "section": "16-4415"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:06.865721",
+  "summary": "If an arbitrator orders a hearing, the arbitrator shall give at least 5 days\u2019 notice of the hearing (D.C. Code \u00a7 16-4415)",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 121,
+  "compression_ratio": 1.0
+}

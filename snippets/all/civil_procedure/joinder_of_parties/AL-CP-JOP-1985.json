@@ -1,0 +1,52 @@
+{
+  "snippet_id": "AL-CP-JOP-1985",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "esNY CPLR \u00a7 1001\n \n6-d\ny to\ny\nNA(a) Necessary joinder.--\nSubject to the\nprovisions of Rule 23,\ny tothose who are united\nin interest must be\njoined as plaintiffs\n1,or defendants; but if\naimthe consent of anyone\nwho should have been\njoined as plaintiff\ncannot be obtained\nhe may be made a\n\nor series of transactions\nor occurrences, may\njoin in one action\nas plaintiffs if any\ncommon question of\nlaw or fact would arise.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "should",
+      "may",
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:30.571704",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 86,
+      "offset_end": 93,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:55.981626",
+  "summary": "or series of transactions or occurrences, may join in one action as plaintiffs if any common question of law or fact would arise.",
+  "summary_method": "sumy",
+  "summary_char_count": 129,
+  "original_char_count": 417,
+  "compression_ratio": 0.31
+}

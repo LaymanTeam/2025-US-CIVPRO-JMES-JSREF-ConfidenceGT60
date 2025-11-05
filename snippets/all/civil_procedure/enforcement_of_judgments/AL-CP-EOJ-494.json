@@ -1,0 +1,95 @@
+{
+  "snippet_id": "AL-CP-EOJ-494",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "FL ST \u00a7 55.05\nJudgments; power\nattorney to confess\ninvalid\n \nFL ST \u00a7 55.07\nJudgments; effect \nfailure to record\n \nFL ST \u00a7 55.071\nJudgments; effect \ninvalid affidavit or\n \nFL ST \u00a7 55.081 St\nof limitations, lien\njudgment\n \nFL ST \u00a7 55.10\nJudgments, orders\ndecrees; lien of all\ngenerally; extensio\nliens; transfer of li\nto other security\n \nFL ST \u00a7 55.11\nJudgments; no lien\nagainst municipali\n \nFL ST \u00a7 55.13\nJudgments; rights \nsureties, etc., Et se\n \n\n0\nnt\nIn all actions where\neither party recovers\na sum of money, the\nlamount to which he\nor she is entitled may\nbe awarded by the\njudgment generally,\nwithout any distinction\nbeing therein made\nas to whether such\nsum is recovered\nby way of debt or\ndamages; each final\njudgment shall contain\nthereon the address\nand the social security\n ofnumber, if known to\nthe prevailing party,\nof each person against\nwhom judgment is\nrendered; errors in\nofnames, addresses, or\nsocial security numbers\nor failure to include\nsame shall in no way\nofaffect the validity\n oathor finality of a final\njudgment\natute \n ofFL ST \u00a7 55.01\n \n, and\n,\nn of\nens\nties\nof\nq.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 190
+  },
+  "extracted_date": "2025-11-05T02:38:29.509435",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 67,
+      "offset_end": 68,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 120,
+      "offset_end": 121,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 177,
+      "offset_end": 178,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 227,
+      "offset_end": 228,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 342,
+      "offset_end": 343,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 396,
+      "offset_end": 397,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1051,
+      "offset_end": 1052,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:20.259447",
+  "summary": "0 nt In all actions where either party recovers a sum of money, the lamount to which he or she is entitled may be awarded by the judgment generally, without any distinction being therein made as to whether such sum is recovered by way of debt or damages; each final judgment shall contain thereon the address and the social security ofnumber, if known to the prevailing party, of each person against whom judgment is rendered; errors in ofnames, addresses, or social security numbers or failure to include same shall in no way ofaffect the validity oathor finality of a final judgment atute ofFL ST \u00a7 55.01",
+  "summary_method": "sumy",
+  "summary_char_count": 606,
+  "original_char_count": 1088,
+  "compression_ratio": 0.56
+}

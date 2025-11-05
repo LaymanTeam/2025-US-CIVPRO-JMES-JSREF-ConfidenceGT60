@@ -1,0 +1,16 @@
+{
+  "state": "NV",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nv/juries/jury_size_and_verdict_requirements/NV-J-JS&-8723.json"
+    },
+    {
+      "$ref": "../../snippets/nv/juries/jury_size_and_verdict_requirements/NV-J-JS&-8724.json"
+    }
+  ]
+}

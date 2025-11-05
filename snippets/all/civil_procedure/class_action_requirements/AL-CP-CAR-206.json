@@ -1,0 +1,68 @@
+{
+  "snippet_id": "AL-CP-CAR-206",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "Intervention\n \nNEBRASKA\n \nNE ST \u00a7 25-319 C\nactions; representa\n \nNE R USDCT NE\n23.1 Class Action\nProcedures\n \nNEVADA\n \nNV ST RCP RUL\nRequired Joinder o\nParties\n \nNV ST RCP RUL\nClass Actions\n \nNV ST RCP RUL\n23.1 Derivative A\nby Shareholders\n \nNV ST RCP RUL\n23.2 Actions Rela\nto Unincorporated\nAssociations\n \n\nparties will fairly and\nadequately protect the\ninterests of the class\n \nMT R RCP Rule 23\n \nNone\n \nlass\ntion\nCivR\nThe prerequisites for\na member or members\nE 19to sue or be sued on\nfbehalf of the class\nare: the class is so\nnumerous that joinder\nE 23of all members is\nimpracticable; there\nare questions of law\nEor fact common to\nctionsthe class; the claims\nor defenses of the\nrepresentative parties\nEare typical of the claims\ntingor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nNV ST RCP RULE 23\n \n\nMT R RCP Rule 23\n \nWhen question is of\ncommon or general\ninterest of many\npersons, or parties are\nnumerous, and it may\nbe impracticable to\nbring all before court,\none or more may sue or\ndefend for benefit of all\n \nNE ST \u00a7 25-319\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nNV ST RCP RULE 23\n \n\neffort.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "will",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 253
+  },
+  "extracted_date": "2025-11-05T02:38:29.206240",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 32,
+      "offset_end": 33,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 389,
+      "offset_end": 396,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 887,
+      "offset_end": 894,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1098,
+      "offset_end": 1099,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:13.704379",
+  "summary": "When question is of common or general interest of many persons, or parties are numerous, and it may be impracticable to bring all before court, one or more may sue or defend for benefit of all",
+  "summary_method": "sumy",
+  "summary_char_count": 192,
+  "original_char_count": 1446,
+  "compression_ratio": 0.13
+}

@@ -1,0 +1,18 @@
+{
+  "state": "UT",
+  "domain": "ADR",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ut/adr/alternative_dispute_resolution.json"
+    },
+    {
+      "$ref": "../../subdomains/ut/adr/independent_central_hearing_panel.json"
+    },
+    {
+      "$ref": "../../subdomains/ut/adr/intervention.json"
+    }
+  ]
+}

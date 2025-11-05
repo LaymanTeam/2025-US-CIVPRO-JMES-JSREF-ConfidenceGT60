@@ -1,0 +1,170 @@
+{
+  "snippet_id": "AL-CP-JOC-1541",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "SOUTH CAROLI\n \nSC ST \u00a7 44-54-90\nJoinder of claims a\npersons; recovery\nagainst person join\n \nSC R RCP Rule 18\nJoinder of Claims \nRemedies\n \nSC R RCP Rule\n65 Injunctions;\nMandamus, Habea\nCorpus, and Other\nRemedial Writs\n \nSOUTH DAKOTA\n \nSD ST \u00a7 15-6-18(\nJoinder of claims\n \nSD ST \u00a7 15-6-18(\nJoinder of remedie\nFraudulent\nconveyances\n \nSD ST \u00a7 21-41-2\nJoinder of causes o\naction as to differe\ntracts or parcels--\nCommon interest\nrequired\n \nTENNESSEE\n \nTN ST \u00a7 67-5-210\nFirst liens; persona\ndebt\n \nTN R RCP Rule 1\nJoinder of Claims\n \nTN R RCP Rule 1\nJoinder of Remedi\n \n\nNAA party asserting a\nclaim to join as many\nclaims as the party has\nndagainst the opposing\nparty\ned \nSC R RCP Rule 18\n \nand\ns\nA party asserting a\nclaim may join as many\na)claims as the party has\nagainst the opposing\nparty\nb) \ns--SD ST \u00a7 15-6-18(a)\n \nf\nnt\nA party asserting a\nclaim to join as many\n1claims as the party has\nlagainst the opposing\nparty\n \n8.01TN R RCP Rule 18.01\n \n8.02\nes\n\nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nSC R RCP Rule 18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nSD ST \u00a7 15-6-18(b)\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nTN R RCP Rule 18.02\n \n\nNoneClaim\n writs o\nhabea\nremed\n \nSC R \n \nNoneCertai\n involv\n \nSD ST\n \nNoneCertai\n claims\n \nTN ST\n \n\ns in actions for\nf mandamus,\ns corpus, or other\nial writs\nRCP Rule 65\nn claims\ning real property\n \u00a7 21-41-2\nn property tax\n \u00a7 67-5-2101",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 368
+  },
+  "extracted_date": "2025-11-05T02:38:30.460318",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 101,
+      "offset_end": 108,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n65",
+      "type": "court_rule",
+      "offset_start": 148,
+      "offset_end": 155,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 241,
+      "offset_end": 242,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 278,
+      "offset_end": 279,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 339,
+      "offset_end": 340,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 455,
+      "offset_end": 456,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 503,
+      "offset_end": 509,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 539,
+      "offset_end": 545,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 677,
+      "offset_end": 684,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 802,
+      "offset_end": 803,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 932,
+      "offset_end": 939,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1233,
+      "offset_end": 1240,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1519,
+      "offset_end": 1520,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1813,
+      "offset_end": 1820,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 65",
+      "type": "court_rule",
+      "offset_start": 1989,
+      "offset_end": 1996,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2025,
+      "offset_end": 2026,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2051,
+      "offset_end": 2052,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 18,
+  "last_updated": "2025-11-05T02:39:47.489469",
+  "summary": "SC R RCP Rule 65 Injunctions; Mandamus, Habea Corpus, and Other Remedial Writs",
+  "summary_method": "sumy",
+  "summary_char_count": 78,
+  "original_char_count": 2062,
+  "compression_ratio": 0.04
+}

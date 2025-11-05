@@ -1,0 +1,33 @@
+{
+  "snippet_id": "RI-A-ADR-7195",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "RI",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "A Hearing Officer may offer to provide mediation to the parties\n(220 RICR 050-10-2)",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:36.760974",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:50.549707",
+  "summary": "A Hearing Officer may offer to provide mediation to the parties",
+  "summary_method": "sumy",
+  "summary_char_count": 63,
+  "original_char_count": 83,
+  "compression_ratio": 0.76
+}

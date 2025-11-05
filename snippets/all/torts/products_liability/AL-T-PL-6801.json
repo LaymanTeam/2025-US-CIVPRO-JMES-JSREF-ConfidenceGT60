@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-T-PL-6801",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "Liability Limited;\nManufacturers,\nDistributors,\nDealers, or Import\nof Firearms or\nAmmunition\n \nNEW JERSEY\n \nNJ ST 2A:14-26.1\nLegislative finding\nand declaration; ac\nfor damages in cer\nsuits by blood pro\nrecipients deemed\nto accrue prior to J\n13, 1995\n \nNJ ST 2A:58C-1\nLegislative finding\ndefinitions\n \nNJ ST 2A:58C-2\nLiability of\nmanufacturer or se\nproof by preponde\nof evidence produ\nreasonably fit, suit\nor safe for its inten\npurpose\n \nNJ ST 2A:58C-3\nDefenses\n \nNJ ST 2A:58C-4\nAdequate product\nwarning or instruc\nrebuttable presump\nof adequacy after\napproval\n \nNJ ST 2A:58C-5\nPunitive damages\n \nNJ ST 2A:58C-6\nEnvironmental tor\naction; inapplicabi\nof act\n \nNJ ST 2A:58C-7\nBurden of proof in\nproduct liability ac\nestablishment or\n\ners\nThe manufacturer or\nseller of a product shall\nbe liable in a product\nsliability action only\ntionsif the claimant proves\ntainby a preponderance\nductof this evidence that\n notthe product causing\nulythe harm was not\nreasonably fit, suitable\nor safe for its intended\npurpose because it\ns;deviated from design\nspecifications or\nfailed to contain\nadequate warnings\nor was designed in a\nller;destructive manner\nrance \nct notNJ ST 2A:58C-2\nable \nded\ntion;\ntion\nt\nlity\ntion;\n\nNone\n \n\nProduct liability actionNo ac\nmeans any claim orbased \naction brought by ainjury\nclaimant for harmdeath \ncaused by a productagains\nirrespective of themanuf\ntheory underlying theprodu\nclaim, except actionsinfusio\nfor harm caused byprodu\nbreach of an expresscontra\nwarrantybe dee\n prior t\nNJ ST 2A:58C-8 \n NJ ST\n \nA pers\nshall b\nliabili\ntaken \nwith, o\nfaith a\nin acc\nthe pr\nact or \nanatom\nanothe\n \nNJ ST\n \n\ntion for damages\nupon personal\n or wrongful\nbrought\nt a proprietary\nacturer of blood\nct based on\nn of a blood\nct resulting in\ncting HIV shall\nmed to accrue\no 7/13/95\n 2A:14-26.1\non or entity\ne immune from\nty for actions\nin accordance\nr in a good\nttempt to act\nordance with,\novisions of this\nthe applicable\nical gift law of\nr state\n 26:6-91",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 317
+  },
+  "extracted_date": "2025-11-05T02:38:36.380923",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:29.547407",
+  "summary": "on or entity e immune from ty for actions in accordance r in a good ttempt to act ordance with, ovisions of this the applicable ical gift law of r state 26:6-91",
+  "summary_method": "sumy",
+  "summary_char_count": 160,
+  "original_char_count": 1955,
+  "compression_ratio": 0.08
+}

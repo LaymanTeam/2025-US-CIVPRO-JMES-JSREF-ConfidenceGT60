@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-S-5534",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "SD ST \u00a7 15-6-45(b)\n \nSubpoenas for\nwitnesses in small\nclaims court, if\nrequested, will be\nissued by the clerk and\nserved according to\nthe specifications of \u00a7\n15-6-45(c).",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:34.161121",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 156,
+      "offset_end": 157,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:05.702671",
+  "summary": "Subpoenas for witnesses in small claims court, if requested, will be issued by the clerk and served according to the specifications of \u00a7 15-6-45(c).",
+  "summary_method": "sumy",
+  "summary_char_count": 148,
+  "original_char_count": 169,
+  "compression_ratio": 0.88
+}

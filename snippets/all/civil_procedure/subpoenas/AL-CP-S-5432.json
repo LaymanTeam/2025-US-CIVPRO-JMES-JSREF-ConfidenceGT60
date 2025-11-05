@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-S-5432",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 79,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A subpoena is\nissued as follows: (a)\nto require attendance\nbefore a court, or at\nthe trial of an issue\ntherein or, if separate\n firstfrom a subpoena\ncommanding the\nattendance of a person,\n 55to produce books,\npapers, documents or\ntangible things and\nto permit inspection\nthereof: (i) it may be\nissued in blank by the\nclerk of the court in\nwhich the action is\npending, or if there\nis no clerk, then by\na judge or justice of\nsuch court; or (ii) it\nmay be issued by an\nattorney of record of\nthe party to the action\nin whose behalf the\nwitness is required to\nappear, subscribed by\nthe signature of such\nattorney; (b) to require\nattendance before any\nperson authorized to\ntake the testimony\nof a witness in this\nstate under Rule 38 C,\nor before any officer\nempowered by the laws\nof the United States\nto take testimony,\nit may be issued by\nthe clerk of a circuit\ncourt in the county in\nwhich the witness is\nto be examined.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 172
+  },
+  "extracted_date": "2025-11-05T02:38:34.146237",
+  "citations": [
+    {
+      "text": "Rule 38",
+      "type": "court_rule",
+      "offset_start": 719,
+      "offset_end": 726,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:04.094938",
+  "summary": "A subpoena is issued as follows: (a) to require attendance before a court, or at the trial of an issue therein or, if separate firstfrom a subpoena commanding the attendance of a person, 55to produce books, papers, documents or tangible things and to permit inspection thereof: (i) it may be issued in blank by the clerk of the court in which the action is pending, or if there is no clerk, then by a judge or justice of such court; or (ii) it may be issued by an attorney of record of the party to the action in whose behalf the witness is required to appear, subscribed by the signature of such attorney; (b) to require attendance before any person authorized to take the testimony of a witness in this state under Rule 38 C, or before any officer empowered by the laws of the United States to take testimony, it may be issued by the clerk of a circuit court in the county in which the witness is to be examined.",
+  "summary_method": "sumy",
+  "summary_char_count": 914,
+  "original_char_count": 916,
+  "compression_ratio": 1.0
+}

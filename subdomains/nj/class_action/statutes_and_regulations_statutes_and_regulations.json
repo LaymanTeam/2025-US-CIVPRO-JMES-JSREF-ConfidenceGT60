@@ -1,0 +1,19 @@
+{
+  "state": "NJ",
+  "domain": "Class Action",
+  "subdomain": "Statutes & Regulations Statutes & Regulations",
+  "snippet_count": 3,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nj/class_action/statutes_and_regulations_statutes_and_regulations/NJ-CA-S&R-7963.json"
+    },
+    {
+      "$ref": "../../snippets/nj/class_action/statutes_and_regulations_statutes_and_regulations/NJ-CA-S&R-7964.json"
+    },
+    {
+      "$ref": "../../snippets/nj/class_action/statutes_and_regulations_statutes_and_regulations/NJ-CA-S&R-7965.json"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "state": "NE",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ne/juries/jury_size_and_verdict_requirements/NE-J-JS&-8715.json"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5664",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 109,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "person\ncourt \nto sho\nattach\nissue a\n \nWY S\n \nPunish\ncontem\nin W.S\nas foll\nthe wi\nattend\na subp\nor offi\nnot m\nIn oth\nor offi\nwitnes\n$50 no\nor ma\nin the \nhe sub\ntestifie\ndepos\nis also\nparty \ndamag\nby his\nhis ref\nto test\ndepos\n \nWY S\n \nIf any\nsubpo\nwitnes\nhe is g\nand sh\nall the\nappreh\nhe sho\ncause \nattend\nthe pa\nappea\nthe co\n \nWY S\n \nFailur\nwithou\n\nally served, the\nmay order him\nw cause why an\nment should not\ngainst him.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "should"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 92
+  },
+  "extracted_date": "2025-11-05T02:38:34.182767",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.333588",
+  "summary": "If any subpo witnes he is g and sh all the appreh he sho cause attend the pa appea the co",
+  "summary_method": "sumy",
+  "summary_char_count": 89,
+  "original_char_count": 421,
+  "compression_ratio": 0.21
+}

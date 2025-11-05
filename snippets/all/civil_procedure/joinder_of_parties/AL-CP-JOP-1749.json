@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-JOP-1749",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "IN ST TRIAL P Rule\n20\n \n\nof the action and onmainta\nsuch terms as are justmay b\nand will avoid delay.as a cl\nAny claim against athe pr\nparty may be severedof sub\nand proceeded withare sa\nseparately.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:30.532256",
+  "citations": [
+    {
+      "text": "Rule\n20",
+      "type": "court_rule",
+      "offset_start": 14,
+      "offset_end": 21,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:50.998965",
+  "summary": "of the action and onmainta such terms as are justmay b and will avoid delay.as a cl Any claim against athe pr party may be severedof sub and proceeded withare sa separately.",
+  "summary_method": "sumy",
+  "summary_char_count": 173,
+  "original_char_count": 198,
+  "compression_ratio": 0.87
+}

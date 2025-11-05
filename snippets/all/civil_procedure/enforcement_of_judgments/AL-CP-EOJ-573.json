@@ -1,0 +1,138 @@
+{
+  "snippet_id": "AL-CP-EOJ-573",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "OREGON\n \nOR ST \u00a7 18.042\nJudgment in civil\naction that include\nmoney award\n \nOR ST \u00a7 18.150\nJudgment liens in\ncircuit court\n \nOR ST \u00a7 18.152\nEstablishing judgm\nlien in other count\n \nOR ST \u00a7 18.154\nAppeal; motion to\neliminate lien\n \nOR ST \u00a7 18.158\nJudgment lien bas\non judgment for ch\nsupport or spousal\nsupport entered in\nanother state\n \nOR ST \u00a7 18.162 J\nor municipal court\njudgment lien\n \nOR ST \u00a7 18.165\nPriority of judgme\nlien over real prop\nconveyance\n \nOR ST \u00a7 18.170 F\nof lien record abst\n \nOR ST \u00a7 18.180\nExpiration of judg\n\nvied\nssued\nise,\nA writ of execution\nmust be directed to\na sheriff and must\ncontain the name of\nsthe court, the names\nof the parties to the\naction and the case\nnumber for the action;\nwrit must contain a\nmailing address for\nthe judgment creditor;\nwrit must describe the\nentjudgment and, if the\nieswrit of execution is\nissued for application\nof property of the\njudgment debtor\nagainst a money award,\nthe writ must state the\namount owing on the\nedmoney award when the\nildwrit is issued\n \nOR ST \u00a7 18.862\n \nustice\ns;\nnt\nerty\norm\nract\nment\n\nThe judgment\ndocument for a\njudgment in a civil\naction that includes\na money award must\ncontain a separate\nsection clearly labeled\nas a money award; any\njudgment in a civil\naction that includes\na money award, but\ndoes not contain a\nseparate section clearly\nlabeled as a money\naward, does not create\na judgment lien but\nmay be enforced by\nany other judgment\nremedy\n \nOR ST \u00a7 18.042\n \nIf the judgment\nrequires that specific\nreal or personal\nproperty of the\njudgment debtor be\nsold, the writ must\nparticularly describe\nthe property and direct\nthe sheriff to sell the\nspecified property; if\nthe judgment requires\nthe delivery of the\npossession of real or\npersonal property,\nthe writ must direct\nthe sheriff to deliver\nthe possession of the\nproperty; writ must\n\n10 years; 35 years forJudgm\nspousal support awardfor a j\n extend\nOR ST \u00a7 18.180certifi\n in the \nthe jud\n \nOR ST\n \n\nent remedies\nudgment may be\ned by filing a\ncate of extension\ncourt that entered\ngment\n \u00a7 18.182",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "must",
+      "must",
+      "must",
+      "must",
+      "may",
+      "must",
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 365
+  },
+  "extracted_date": "2025-11-05T02:38:29.543317",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 82,
+      "offset_end": 83,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 131,
+      "offset_end": 132,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 187,
+      "offset_end": 188,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 237,
+      "offset_end": 238,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 343,
+      "offset_end": 344,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 395,
+      "offset_end": 396,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 462,
+      "offset_end": 463,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 501,
+      "offset_end": 502,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1020,
+      "offset_end": 1021,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1436,
+      "offset_end": 1437,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1892,
+      "offset_end": 1893,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2023,
+      "offset_end": 2024,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:22.204172",
+  "summary": "ent remedies udgment may be ed by filing a cate of extension court that entered gment \u00a7 18.182",
+  "summary_method": "sumy",
+  "summary_char_count": 94,
+  "original_char_count": 2031,
+  "compression_ratio": 0.05
+}

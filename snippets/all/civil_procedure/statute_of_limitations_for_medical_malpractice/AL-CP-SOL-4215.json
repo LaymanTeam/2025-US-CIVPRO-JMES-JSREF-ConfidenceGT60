@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4215",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "rs after \nf negligentTN ST \u00a7 29\nion unless \naudulently\ne negligent\nion and\nust be\nin one (1)\nscovery\n of cause\n case\ngligent\n\nnjury is not\n within one\nriod, then\neriod shall\n run until\novery of\n-26-116",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:33.034329",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 27,
+      "offset_end": 28,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:41.067127",
+  "summary": "njury is not within one riod, then eriod shall run until overy of -26-116",
+  "summary_method": "sumy",
+  "summary_char_count": 73,
+  "original_char_count": 201,
+  "compression_ratio": 0.36
+}

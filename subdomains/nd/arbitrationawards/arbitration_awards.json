@@ -1,0 +1,16 @@
+{
+  "state": "ND",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nd/arbitrationawards/arbitration_awards/ND-A-AA-7604.json"
+    },
+    {
+      "$ref": "../../snippets/nd/arbitrationawards/arbitration_awards/ND-A-AA-7605.json"
+    }
+  ]
+}

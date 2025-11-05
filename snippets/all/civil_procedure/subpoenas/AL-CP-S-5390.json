@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5390",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A person responding to\na subpoena to produce\ndocuments shall, at\nthe person's option,\nproduce them as they\nare kept in the usual\ncourse of business or\norganized and labeled\nto correspond with\nthe categories in the\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:34.139558",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.413227",
+  "summary": "A person responding to a subpoena to produce documents shall, at the person's option, produce them as they are kept in the usual course of business or organized and labeled to correspond with the categories in the subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 223,
+  "original_char_count": 223,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-EOJ-606",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 54,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "A judgment entered in\na district court does not\n1create a lien upon or\nentaffect the title to real\nry ofproperty unless the\njudgment is filed in the\nRegistry of Judgments\n2of the office of the\nent--clerk of the district\ncourt of the county\n--in which the property\nent--is located; judgment\nmententered in a district\ncourt does not create a\ndlien upon or affect the\ntitle to real property\nunless the judgment or\n3an abstract of judgment\npartyis recorded in the\n oroffice of the county\nrecorder in which the\nreal property of the\n4judgment debtor is\nlocated\n \nUT ST \u00a7 78B-5-201\nity \n5\nzed\n6\nr\nThe supreme and\nsuperior courts may\n1issue executions\nremeon final judgments\nts;rendered by them,\nwhich shall be made\nreturnable within sixty\ndays from the date\nthereof\n\nA judgment entered\nby a district court or a\njustice court in the state\nbecomes a lien upon\nreal property if: (i) the\njudgment or an abstract\nof the judgment\ncontaining the\ninformation identifying\nthe judgment debtor\nis recorded in the\noffice of the county\nrecorder; or (ii) the\njudgment or an abstract\nof the judgment and a\nseparate information\nstatement of the\njudgment creditor is\nrecorded in the office\nof the county recorder.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 206
+  },
+  "extracted_date": "2025-11-05T02:38:29.551877",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 563,
+      "offset_end": 564,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:22.997278",
+  "summary": "ity 5 zed 6 r The supreme and superior courts may 1issue executions remeon final judgments ts;rendered by them, which shall be made returnable within sixty days from the date thereof",
+  "summary_method": "sumy",
+  "summary_char_count": 182,
+  "original_char_count": 1189,
+  "compression_ratio": 0.15
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5602",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 100,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If the\ntime for compliance\nwith a subpoena duces\ntecum issued by an\nattorney is less than\n14 days after service\nof the subpoena, the\nperson to whom it is\ndirected may serve\nupon the party issuing\nthe subpoena a written\nobjection setting forth\nany grounds upon\nwhich such production,\ninspection or testing\nshould not be had.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "should"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:34.172146",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.272240",
+  "summary": "If the time for compliance with a subpoena duces tecum issued by an attorney is less than 14 days after service of the subpoena, the person to whom it is directed may serve upon the party issuing the subpoena a written objection setting forth any grounds upon which such production, inspection or testing should not be had.",
+  "summary_method": "sumy",
+  "summary_char_count": 323,
+  "original_char_count": 323,
+  "compression_ratio": 1.0
+}

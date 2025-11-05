@@ -1,0 +1,33 @@
+{
+  "snippet_id": "SC-A-ADR-7201",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "SC",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "An administrative law judge may authorize the use of mediation in a manner that does not conflict with other provisions of law and is consistent with the division's rules of procedure\n(S.C. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:36.761756",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:13.272130",
+  "summary": "An administrative law judge may authorize the use of mediation in a manner that does not conflict with other provisions of law and is consistent with the division's rules of procedure (S.C. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 199,
+  "compression_ratio": 1.0
+}

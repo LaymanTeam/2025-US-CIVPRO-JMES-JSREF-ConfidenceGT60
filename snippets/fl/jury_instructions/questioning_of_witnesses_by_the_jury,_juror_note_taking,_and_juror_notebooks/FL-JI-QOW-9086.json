@@ -1,0 +1,33 @@
+{
+  "snippet_id": "FL-JI-QOW-9086",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "P. 1.452)\nThe court may authorize documents and exhibits to be included in notebooks for use by the jurors to aid them in performing their duties (Fla. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:39.166142",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:55.391380",
+  "summary": "The court may authorize documents and exhibits to be included in notebooks for use by the jurors to aid them in performing their duties (Fla. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 149,
+  "original_char_count": 159,
+  "compression_ratio": 0.94
+}

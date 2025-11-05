@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5716",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 113,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "To\noenarequire attendance\nout of court, in cases\nnot provided for\nin subparagraph\n(1), before a judge,\njustice or other\nofficer authorized to\nadminister oaths or to\ntake testimony in any\nmatter under the laws\nof Guam, it is issued\nby the judge, justice\n\npromptly present the\ninformation to the\ncourt under seal for a\ndetermination of the\nclaim.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:34.188685",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:09.201374",
+  "summary": "To oenarequire attendance out of court, in cases not provided for in subparagraph (1), before a judge, justice or other officer authorized to administer oaths or to take testimony in any matter under the laws of Guam, it is issued by the judge, justice",
+  "summary_method": "sumy",
+  "summary_char_count": 252,
+  "original_char_count": 344,
+  "compression_ratio": 0.73
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NV-A-PSO-7121",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NV",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "No final decision until to each party adversely affected is given an opportunity to file, within 20 days, exceptions\n(Nev. Rev.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:36.753691",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:42.909271",
+  "summary": "No final decision until to each party adversely affected is given an opportunity to file, within 20 days, exceptions (Nev. Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 127,
+  "compression_ratio": 1.0
+}

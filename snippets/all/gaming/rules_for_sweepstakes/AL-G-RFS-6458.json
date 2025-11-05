@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-G-RFS-6458",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "(relating\ndministrative\n and\ncedure)\nPA ST \u00a7 2246\nneNone\n \n\nthe Attorney\nGeneral or any\ndistrict attorney\nunder the act of\nDecember 17,\n,1968 (P.L.",
+  "confidence_scores": {
+    "actionable": 0.61,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.7,
+    "modal_verbs": [],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:35.971335",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 43,
+      "offset_end": 44,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:22.779063",
+  "summary": "(relating dministrative and cedure)",
+  "summary_method": "sumy",
+  "summary_char_count": 35,
+  "original_char_count": 147,
+  "compression_ratio": 0.24
+}

@@ -1,0 +1,13 @@
+{
+  "state": "WY",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wy/class_action/class_actions_maintenance_based_on_particular_issues/WY-CA-CAM-8100.json"
+    }
+  ]
+}

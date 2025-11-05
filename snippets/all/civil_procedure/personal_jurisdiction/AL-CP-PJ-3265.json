@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-PJ-3265",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 117,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "OKLAHOMA\n \nOK ST T. 10A \u00a7\n1-4-101 Jurisdictio\nVenue--Residence\nof child--Transfer \nproceedings\n \nOK ST T. 10A \u00a7\n2-2-102 Personal\njurisdiction\n \nOK ST T. 10 \u00a7\n7700-309 Proceed\nto challenge\nacknowledgment o\ndenial--Procedure\n \n\nA court of this\nstate may exercise\njurisdiction on any\nn--basis consistent with\nthe Constitution of\nofthis state and the\nConstitution of the\nUnited States.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:31.430856",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 24,
+      "offset_end": 25,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 110,
+      "offset_end": 111,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 156,
+      "offset_end": 157,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:23.178633",
+  "summary": "1-4-101 Jurisdictio Venue--Residence of child--Transfer proceedings",
+  "summary_method": "sumy",
+  "summary_char_count": 67,
+  "original_char_count": 381,
+  "compression_ratio": 0.18
+}

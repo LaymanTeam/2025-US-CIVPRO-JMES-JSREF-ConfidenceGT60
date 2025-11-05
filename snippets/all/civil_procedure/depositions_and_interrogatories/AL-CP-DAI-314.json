@@ -1,0 +1,96 @@
+{
+  "snippet_id": "AL-CP-DAI-314",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "TEXAS\n \nTX R RCP Rule 1\nInterrogatories\n \nTX R RCP Rule\n197.2 Response to\nInterrogatories\n \nTX R RCP Rule 1\nUse\n \nTX R RCP Rule 1\nOral Examination;\nAlternative Metho\nof Conducting or\nRecording\n \nTX R RCP Rule 1\nProcedure for Not\nOral Deposition\n \nTX R RCP Rule 1\nCompelling Witne\nAttend\n\nte or\n0.05\nness;\n0.06\n0.07\nr\n;\n1.01\n;\nke\npare\n1.03\nt\nAfter commencement\nof the action, any party\n97.1may take a deposition\nupon oral examination\n \nTX R RCP Rule 199.1\n \n97.3\n99.1\nds\n99.2\nicing\n99.3\nss to\n\nWithin 10 days after\nthe notice and direct\nquestions are served,\nany party may object to\nthe direct questions and\nserve cross-questions\non all other parties;\nwithin 5 days after\ncross-questions are\nserved, any party may\nobject to the cross-\nquestions and serve\nredirect questions\non all other parties;\nwithin 3 days after\nredirect questions are\nserved, any party may\nobject to the redirect\nquestions and serve\nrecross questions on all\nother parties; objections\nto recross questions\nmust be served within 5\ndays after the earlier of\nwhen recross questions\n\nIf testimony is inNo lim\nnonstenographic form,prescr\na transcript of the \nportions offered mustTX R \nbe provided \n \nTX R RCP Rule 203.6\n \n\nit on number is\nibed\nRCP 197.1",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 212
+  },
+  "extracted_date": "2025-11-05T02:38:29.316682",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 17,
+      "offset_end": 23,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n197",
+      "type": "court_rule",
+      "offset_start": 51,
+      "offset_end": 59,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 101,
+      "offset_end": 107,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 123,
+      "offset_end": 129,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 204,
+      "offset_end": 210,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 256,
+      "offset_end": 262,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 199",
+      "type": "court_rule",
+      "offset_start": 444,
+      "offset_end": 452,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 203",
+      "type": "court_rule",
+      "offset_start": 1174,
+      "offset_end": 1182,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:16.288446",
+  "summary": "If testimony is inNo lim nonstenographic form,prescr a transcript of the portions offered mustTX R be provided",
+  "summary_method": "sumy",
+  "summary_char_count": 110,
+  "original_char_count": 1218,
+  "compression_ratio": 0.09
+}

@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-5107",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MICHIGAN\n \nMI R RCP MCR 2\nSubpoena; Order T\nAttend\n \n\nRule 1\n \nA party shall not be\nentitled to serve a\nsubpoena on a clerk-\nmagistrate, register,\nrecorder, or other\nofficial keeper of\nrecords of the Trial\nCourt to compel\nthe production of\ncourt records or\nadministrative records\nwhich said court\nofficial holds in his or\nher official capacity\nand said court official\nshall not be required\nto respond to such a\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:34.097127",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 54,
+      "offset_end": 60,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:58.356392",
+  "summary": "A party shall not be entitled to serve a subpoena on a clerk- magistrate, register, recorder, or other official keeper of records of the Trial Court to compel the production of court records or administrative records which said court official holds in his or her official capacity and said court official shall not be required to respond to such a subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 357,
+  "original_char_count": 420,
+  "compression_ratio": 0.85
+}

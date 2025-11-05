@@ -1,0 +1,12 @@
+{
+  "state": "ALL",
+  "domain": "Debtor and Creditor Relations",
+  "subdomain_count": 1,
+  "total_snippets": 121,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/all/debtor_and_creditor_relations/perfecting_security_interests.json"
+    }
+  ]
+}

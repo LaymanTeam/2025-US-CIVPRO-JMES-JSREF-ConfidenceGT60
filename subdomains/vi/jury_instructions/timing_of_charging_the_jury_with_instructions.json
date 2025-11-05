@@ -1,0 +1,16 @@
+{
+  "state": "VI",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/vi/jury_instructions/timing_of_charging_the_jury_with_instructions/VI-JI-TOC-9377.json"
+    },
+    {
+      "$ref": "../../snippets/vi/jury_instructions/timing_of_charging_the_jury_with_instructions/VI-JI-TOC-9378.json"
+    }
+  ]
+}

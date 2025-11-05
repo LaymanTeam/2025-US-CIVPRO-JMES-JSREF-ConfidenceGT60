@@ -1,0 +1,110 @@
+{
+  "snippet_id": "AL-CP-SCF-101",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "SOUTH CAROLI\n \nSC ST \u00a7 8-21-101\nSchedule of fees a\ncosts to be collecte\nmagistrates\n \nSC ST \u00a7 22-3-10\nConcurrent civil\njurisdiction\n \nSC ST \u00a7 22-3-20\nCivil actions in wh\nmagistrate has no\njurisdiction\n \nSC ST \u00a7 22-3-100\nTime for motion fo\nnew trial; appeal;\nexception\n \nSC R MAG CT\nRule 4 Filing Civi\nAction; Action Ag\nCorporation; Long\nStatute\n \nSC R MAG CT Ru\nComplaint\n \nSC R MAG CT\nRule 7 Answer An\nCounterclaim; Tim\nFor Filing\n \nSC R MAG CT Ru\nDelivery And Filin\nPleadings And Oth\nPapers\n \nSC R MAG CT Ru\nCounterclaim\n \nSC R MAG CT Ru\n18 Appeals\n\nNAMagistrate may\ncollect $45 for issuing\n0summons and copy\nndfor defendant, and for\nd bygiving judgment with\nor without hearing\n \nSC ST \u00a7 8-21-1010\n \nich\n0\nr\nl\nainst\n Arm\nle 5\nd\ne\nle 8\ng Of\ner\nle 9\nle\n\nAction is filed in\nmagistrate's court in\ncounty in which at least\none defendant lives\n \nSC R MAG CT Rule 4\n \n\nThe fi\nappea\nclaims\nset by\n \nRI R D\nRule 7\n \nDelivery must be madeAppea\nto partiescircuit\n  \nSC R MAG CT Rule 8SC R \n 18\n \n\nling fee for an\nl from a small\n action shall be\n statute\nIST CT SM CL\n.02\nl may be made to\n court of county\nMAG CT Rule",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 219
+  },
+  "extracted_date": "2025-11-05T02:38:29.056067",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 92,
+      "offset_end": 93,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 140,
+      "offset_end": 141,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 209,
+      "offset_end": 210,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 282,
+      "offset_end": 288,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 386,
+      "offset_end": 392,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 688,
+      "offset_end": 689,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 854,
+      "offset_end": 860,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 900,
+      "offset_end": 906,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 8S",
+      "type": "court_rule",
+      "offset_start": 969,
+      "offset_end": 976,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:39:12.391381",
+  "summary": "NAMagistrate may collect $45 for issuing 0summons and copy ndfor defendant, and for d bygiving judgment with or without hearing",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 1107,
+  "compression_ratio": 0.11
+}

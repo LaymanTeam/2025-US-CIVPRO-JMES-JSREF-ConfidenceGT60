@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-PJ-2651",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "IL ST CH 750 \u00a7 36/201\n \n(a) In a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage\nof a child, an Indiana\ntribunal may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian\nor custodian if: (1)\nthe individual is\npersonally served with\na summons, notice,\nor subpoena within\nthis state; (2) the\nindividual submits\nto the jurisdiction of\nIndiana by consent in\na record, by entering a\ngeneral appearance, or\nby filing a responsive\ndocument having the\neffect of waiving any\ncontest to personal\njurisdiction; (3) the\nindividual resided with\nthe child in Indiana; (4)\nthe individual resided\nin Indiana and provided\nprenatal expenses or\nsupport for the child;\n(5) the child resides in\nIndiana as a result of\nthe acts or directives\nof the individual; (6)\nthe individual engaged\nin sexual intercourse\nin Indiana and the\nchild may have been\nconceived by that act\nof intercourse; (7) the\nindividual asserted\nparentage of a child\nin the putative father\nregistry administered\nin Indiana by the state\ndepartment of health;\n\nDirect wine seller\u2019sGuard\npermit applicantaccept\nsubmits to personala guar\njurisdiction of stateguardi\ncourts and commissionsubmi\n to the \nIN ST 7.1-3-26-7of the\n procee\nCreditors with respectthe gu\nto transactions in state \n IN ST\nIN ST 24-4.5-1-201 \n Foreig\nforeig\nsubmi\nto the \nIndian\nprocee\nto the \nwhich\nis resp\n(1) co\nsectio\nchapte\npayme\nor tak\nproper\nto the \nperson\nIndian\nany ac\nIndian\nIndian\nover t\nindivi\nA pers\nas cus\nchapte\nperson\nIndian\na matt\ncustod\n \nIN ST\n \n\nians.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 255
+  },
+  "extracted_date": "2025-11-05T02:38:31.313585",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:09.302212",
+  "summary": "Direct wine seller\u2019sGuard permit applicantaccept submits to personala guar jurisdiction of stateguardi courts and commissionsubmi to the IN ST 7.1-3-26-7of the procee Creditors with respectthe gu to transactions in state",
+  "summary_method": "sumy",
+  "summary_char_count": 220,
+  "original_char_count": 1552,
+  "compression_ratio": 0.14
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1285",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 91,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Beginning on January 1\nof the next succeeding\ncalendar year until the\nend of that calendar\nyear, or until the\ndate the judgment is\nfiled, whichever first\noccurs, and for each\nsucceeding calendar\nyear thereafter, the\nprejudgment interest\nrate shall be the rate in\neffect for judgments\nrendered during\neach calendar year\nas certified by the\nAdministrative Director\nof the Courts pursuant\nto subsection I of\nthis section.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:29.815441",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.467651",
+  "summary": "Beginning on January 1 of the next succeeding calendar year until the end of that calendar year, or until the date the judgment is filed, whichever first occurs, and for each succeeding calendar year thereafter, the prejudgment interest rate shall be the rate in effect for judgments rendered during each calendar year as certified by the Administrative Director of the Courts pursuant to subsection I of this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 418,
+  "original_char_count": 418,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-JOP-1794",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If a\nparty subject to the\njurisdiction of the\ncourt should join as\na plaintiff but refuses\nor fails to do so, he\nmay be joined as a\ndefendant and required\nto assert his rights\nin the action or be\nprecluded thereafter\nfrom asserting them.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "should",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:30.539835",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.704867",
+  "summary": "If a party subject to the jurisdiction of the court should join as a plaintiff but refuses or fails to do so, he may be joined as a defendant and required to assert his rights in the action or be precluded thereafter from asserting them.",
+  "summary_method": "sumy",
+  "summary_char_count": 237,
+  "original_char_count": 237,
+  "compression_ratio": 1.0
+}

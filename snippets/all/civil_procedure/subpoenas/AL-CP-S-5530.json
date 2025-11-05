@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-5530",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "I\nactually and necessarilycourt \ntraveled.fine a \n not ex\nSD ST \u00a7 19-5-1less th\n impris\nNo officer or employeecounty\nof the State of Southremain\nDakota or of anysubmi\npolitical subdivisiontestify\nthereof including \nmunicipalities ofSD ST\nthe first class shall \nbe paid any fees forThe w\ngiving testimony oralso b\nevidence in any civilparty \nor criminal proceedingdamag\nor action on behalfhis fai\nof the state or anyrefusa\npolitical subdivisiontestify\nthereof, including \nmunicipalities of theSD ST\nfirst class, provided, \nhowever, that whenever\nsuch person is required\nto testify and give\n\ned may issue\nchment to the\n, coroner, or\nble of the county,\nanding him to\nand bring the\n therein named\n the court or\nr, at a time and\nto be fixed in the\nment, to give his\nony and answer\n contempt.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 129
+  },
+  "extracted_date": "2025-11-05T02:38:34.160396",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 64,
+      "offset_end": 65,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:05.606314",
+  "summary": "actually and necessarilycourt traveled.fine a not ex SD ST \u00a7 19-5-1less th impris No officer or employeecounty of the State of Southremain Dakota or of anysubmi political subdivisiontestify thereof including municipalities ofSD ST the first class shall be paid any fees forThe w giving testimony oralso b evidence in any civilparty or criminal proceedingdamag or action on behalfhis fai of the state or anyrefusa political subdivisiontestify thereof, including municipalities of theSD ST first class, provided, however, that whenever such person is required to testify and give",
+  "summary_method": "sumy",
+  "summary_char_count": 577,
+  "original_char_count": 786,
+  "compression_ratio": 0.73
+}

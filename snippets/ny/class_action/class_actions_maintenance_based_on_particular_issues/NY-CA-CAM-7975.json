@@ -1,0 +1,39 @@
+{
+  "snippet_id": "NY-CA-CAM-7975",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "text": "When appropriate, an action may be brought or maintained as a class action with respect to particular issues (NY CLS CPLR \u00a7 906)",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:37.573947",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 122,
+      "offset_end": 123,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:42.957917",
+  "summary": "When appropriate, an action may be brought or maintained as a class action with respect to particular issues (NY CLS CPLR \u00a7 906)",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 128,
+  "compression_ratio": 1.0
+}

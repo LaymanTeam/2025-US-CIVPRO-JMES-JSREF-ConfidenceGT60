@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-S-5755",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 116,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 652\n \nEvery person who has\nbeen, in good faith,\nserved with a subpoena\nto attend as witness\nbefore a court or judge\nis exonerated from\narrest or service of\nsummons in a civil\ncase while going to the\nplace of attendance,\nnecessarily remaining\n\nA witness attendingA witn\nin the district court ofsubpo\nthe Virgin Islands, orshall f\nbefore a district courtrequir\nshall receive $4 forall dam\neach day's attendancemay s\nand for the timefailure\nnecessarily occupied inattend\ngoing to and returningand da\nfrom the same, andrecove\nshall be reimbursedat law\nfor his necessary and \nreasonable expenses5 V.I.C\nof travel in going from \nand returning to hisIn cas\nplace of residence.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 111
+  },
+  "extracted_date": "2025-11-05T02:38:34.193506",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:09.848263",
+  "summary": "A witness attendingA witn in the district court ofsubpo the Virgin Islands, orshall f before a district courtrequir shall receive $4 forall dam each day's attendancemay s and for the timefailure necessarily occupied inattend going to and returningand da from the same, andrecove shall be reimbursedat law for his necessary and reasonable expenses5 V.I.C of travel in going from and returning to hisIn cas place of residence.",
+  "summary_method": "sumy",
+  "summary_char_count": 424,
+  "original_char_count": 671,
+  "compression_ratio": 0.63
+}

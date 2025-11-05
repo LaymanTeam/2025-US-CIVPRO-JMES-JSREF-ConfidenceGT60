@@ -1,0 +1,78 @@
+{
+  "snippet_id": "AL-CP-SOL-4058",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Claim by min\nprovider of he\nlimitations\n \nMA ST 260 \u00a7\ntort or contrac\nfor malpractic\nmistake\n \nMA ST 260 \u00a7\nand incapacita\npersons\n \nMA ST 260 \u00a7\nCitizens of en\ncountry; suspe\nlimitation\n \nMA ST 260 \u00a7\nNonresident d\nsuspension of\n \nMA ST 260 \u00a7\n12 Fraudulent\nconcealment;\ncommenceme\nlimitations\n \nMICHIGAN\n \nMI ST 600.29\nMedical malp\ncommenceme\nactions agains\nprofessionals \nfacilities; writ\nrequirements,\naccess to reco\ntacking of add\ndays; written \nstatute of limi\n \nMI ST 600.29\nMedical malp\naction; duty o\nto furnish secu\nfile affidavit\n \nMI ST 600.58\nInjuries to per\nproperty\n \n\nor againstconsidered b\nalth care; \nMA ST 231 \u00a7\n \n 4 CertainComplaint ag\nt actionshealth care p\ne, error orfor malpracti\nerror or mista\nmay not cont\n 7 Minorsad damnum c\ntedor other mon\namount claim\ndefendant.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 131
+  },
+  "extracted_date": "2025-11-05T02:38:33.006373",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 52,
+      "offset_end": 53,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 105,
+      "offset_end": 106,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 142,
+      "offset_end": 143,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 197,
+      "offset_end": 198,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 625,
+      "offset_end": 626,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:37.145994",
+  "summary": "Medical malp commenceme actions agains professionals facilities; writ requirements, access to reco tacking of add days; written statute of limi",
+  "summary_method": "sumy",
+  "summary_char_count": 143,
+  "original_char_count": 788,
+  "compression_ratio": 0.18
+}

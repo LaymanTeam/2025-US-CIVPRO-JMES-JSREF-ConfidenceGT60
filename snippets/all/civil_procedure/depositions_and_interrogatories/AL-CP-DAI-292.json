@@ -1,0 +1,127 @@
+{
+  "snippet_id": "AL-CP-DAI-292",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "CT Rule 2-415\nDeposition--Proce\n \nMD R RCP CIR\nCT Rule 2-416\nDeposition--Audio\nand Audio-Video\nRecordings\n \nMD R RCP CIR\nCT Rule 2-417\nDeposition--Writte\nQuestions\n \nMD R RCP CIR\nCT Rule 2-418\nDeposition--By\nTelephone Or Oth\nRemote Electronic\nMeans\n \nMD R RCP CIR\nCT Rule 2-419\nDeposition--Use\n \nMD R RCP CIR\nCT Rule 2-421\nInterrogatories To\nParties\n \nMASSACHUSET\n \nMA ST RCP Rule\nDepositions Upon\nExamination\n \nMA ST RCP Rule\n31 Depositions of\nWitnesses Upon\nWritten Questions\n \nMA ST RCP Rule\nUse of Deposition\nCourt Proceedings\n \nMA ST RCP Rule\n33 Interrogatories \nParties\n \nMICHIGAN\n \n\ndure\nn\ner\nTSLeave of court must\nbe obtained only if\n 30the plaintiff seeks to\n Oraltake a deposition prior\nto the expiration of\n30 days after service\nof the summons and\ncomplaint\n \nMA ST RCP Rule 30\n \n 32\ns in\nto\nLeave of court must\nbe obtained only if the\nplaintiff seeks to take\n\nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nMA ST RCP Rule 31\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\n\nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in court \nproceedings is notMA S\nspecified \n \nMA ST RCP Rule 32\n \nForm of presentationNo lim\nof nonstenographicprescr\ntestimony in court \n\nre than 30\nt leave of court\nT RCP Rule 33\nit on number is\nibed",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 266
+  },
+  "extracted_date": "2025-11-05T02:38:29.305465",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 3,
+      "offset_end": 9,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 50,
+      "offset_end": 56,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 124,
+      "offset_end": 130,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 182,
+      "offset_end": 188,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 267,
+      "offset_end": 273,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 312,
+      "offset_end": 318,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n31",
+      "type": "court_rule",
+      "offset_start": 422,
+      "offset_end": 429,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n33",
+      "type": "court_rule",
+      "offset_start": 543,
+      "offset_end": 550,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 781,
+      "offset_end": 788,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1243,
+      "offset_end": 1250,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 1439,
+      "offset_end": 1446,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 1556,
+      "offset_end": 1563,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:39:15.778273",
+  "summary": "dure n er TSLeave of court must be obtained only if 30the plaintiff seeks to Oraltake a deposition prior to the expiration of 30 days after service of the summons and complaint",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 1584,
+  "compression_ratio": 0.11
+}

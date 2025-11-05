@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-JOP-1701",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "may b\nas a cl\nthe pr\nsubsec\nthis C\nare sa\nin add\nprosec\naction\nindivi\nof the\ncreate\nIncons\nadjudi\nrespec\nmemb\nwhich\nincom\nof con\noppos\n(B) A\nrespec\nmemb\nwhich\npractic\ndispos\ninteres\nmemb\nto the \nor sub\nimpair\nability\ninteres\noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\na who\ncourt \nquesti\n\n are typical of\nims or defenses\n class; and (4)\npresentative\n will fairly and\nately protect\nerests of the\n(b) An action\ne maintained\nass action if\nerequisites of\ntion (a) of\node section\ntisfied, and,\nition: (1) The\nution of separate\ns by or against\ndual members\n class would\n a risk of: (A)\nistent or varying\ncations with\nt to individual\ners of the class\n would establish\npatible standards\nduct for the party\ning the class; or\ndjudications with\nt to individual\ners of the class\n would as a\nal matter be\nitive of the\nts of the other\ners not parties\nadjudications\nstantially\n or impede their\n to protect their\nts; (2) The party\ning the class\nted or refused\non grounds\nlly applicable\nclass, thereby\ng appropriate\nnjunctive relief\nresponding\natory relief with\nt to the class as\nle; or (3) The\nfinds that the\nons of law or",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "will",
+      "would",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 214
+  },
+  "extracted_date": "2025-11-05T02:38:30.524080",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:50.103869",
+  "summary": "may b as a cl the pr subsec this C are sa in add prosec action indivi of the create Incons adjudi respec memb which incom of con oppos",
+  "summary_method": "sumy",
+  "summary_char_count": 134,
+  "original_char_count": 1134,
+  "compression_ratio": 0.12
+}

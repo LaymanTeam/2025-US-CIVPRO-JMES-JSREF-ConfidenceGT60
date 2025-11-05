@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-SCF-055",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "documents in the\npossession of or\nunder the control\nof the defendant\nconcerning the claim;\n(7) A statement that\nif the defendant does\nnot wish to dispute\nthe claim he may\nnonetheless appear for\nthe purpose of allowing\nthe court to establish\nthe method by which\nthe judgment shall be\npaid; (8) The name,\nstreet address and\ntelephone number of\nthe person designated\nby the court with\nwhom the defendant\nmay communicate if\ndefendant is unable to\nappear at the time or\nplace designated in the\nnotice; (9) A statement\nthat a default judgment\nmay be entered against\nthe defendant if he\nfails to appear for trial;\n(10) Notice of the\ndefendant's right to a\njury trial and that such\nright is waived unless\na jury trial is requested\nwithin ten (10) days\nafter receipt of the\nnotice of claim; that\nonce a jury trial request\nhas been granted, it\nmay not be withdrawn\nwithout the consent\nof the other party or\nparties; and within\nten (10) days after the\njury trial request has\nbeen granted, the party\nrequesting a jury trial\nshall pay the clerk\nthe additional amount\nrequired by statute to\ntransfer the claim to\nthe plenary docket or,\nin the Marion Small\nClaims Court, the filing",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "defendant",
+      "party",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 209
+  },
+  "extracted_date": "2025-11-05T02:38:29.026708",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:11.184562",
+  "summary": "documents in the possession of or under the control of the defendant concerning the claim; (7) A statement that if the defendant does not wish to dispute the claim he may nonetheless appear for the purpose of allowing the court to establish the method by which the judgment shall be paid; (8) The name, street address and telephone number of the person designated by the court with whom the defendant may communicate if defendant is unable to appear at the time or place designated in the notice; (9) A statement that a default judgment may be entered against the defendant if he fails to appear for trial; (10) Notice of the defendant's right to a jury trial and that such right is waived unless a jury trial is requested within ten (10) days after receipt of the notice of claim; that once a jury trial request has been granted, it may not be withdrawn without the consent of the other party or parties; and within ten (10) days after the jury trial request has been granted, the party requesting a jury trial shall pay the clerk the additional amount required by statute to transfer the claim to the plenary docket or, in the Marion Small Claims Court, the filing",
+  "summary_method": "sumy",
+  "summary_char_count": 1166,
+  "original_char_count": 1166,
+  "compression_ratio": 1.0
+}

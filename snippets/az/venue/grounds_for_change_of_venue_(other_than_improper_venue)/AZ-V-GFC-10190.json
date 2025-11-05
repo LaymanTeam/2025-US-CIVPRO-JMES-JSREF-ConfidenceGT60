@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AZ-V-GFC-10190",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AZ",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "\u00a7 12-405)\nThe parties may request a change of venue on the grounds that: (1) there exists so great a prejudice against the party requesting a change that he/she cannot obtain a fair and impartial trial; (2) the convenience of witnesses and the ends of justice would be promoted by the change; or (3) there is other good and sufficient cause, to be determined by the court (A.R.S.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:40.241330",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:06.023671",
+  "summary": "\u00a7 12-405) The parties may request a change of venue on the grounds that: (1) there exists so great a prejudice against the party requesting a change that he/she cannot obtain a fair and impartial trial; (2) the convenience of witnesses and the ends of justice would be promoted by the change; or (3) there is other good and sufficient cause, to be determined by the court (A.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 379,
+  "original_char_count": 379,
+  "compression_ratio": 1.0
+}

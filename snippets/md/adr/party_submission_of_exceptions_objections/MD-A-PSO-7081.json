@@ -1,0 +1,32 @@
+{
+  "snippet_id": "MD-A-PSO-7081",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MD",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "No final decision until each party is given an opportunity to file exceptions with the agency to the proposed decision\n(Md.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:36.749858",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:18.473595",
+  "summary": "No final decision until each party is given an opportunity to file exceptions with the agency to the proposed decision (Md.",
+  "summary_method": "sumy",
+  "summary_char_count": 123,
+  "original_char_count": 123,
+  "compression_ratio": 1.0
+}

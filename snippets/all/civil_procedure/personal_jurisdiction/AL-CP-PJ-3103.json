@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-PJ-3103",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 96,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "NJ ST 2A:4-30.129\n \nThe Superior Court\nshall have jurisdiction\nof all causes of\ndivorce, dissolution\nof a civil union, bed\nand board divorce,\nlegal separation from\na partner in a civil\nunion couple or nullity\nwhen either party is\na bona fide resident\nof this State.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:31.398036",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:19.443055",
+  "summary": "The Superior Court shall have jurisdiction of all causes of divorce, dissolution of a civil union, bed and board divorce, legal separation from a partner in a civil union couple or nullity when either party is a bona fide resident of this State.",
+  "summary_method": "sumy",
+  "summary_char_count": 245,
+  "original_char_count": 265,
+  "compression_ratio": 0.92
+}

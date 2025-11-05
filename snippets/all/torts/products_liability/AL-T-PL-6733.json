@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-T-PL-6733",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "Statut\nd, \u201cTort Reform.\u201d\nProducts LiabilityOrgan\nActions DefinedDonor\nAny action broughtAny p\nby a natural personin goo\nfor personal injury,with t\ndeath, or propertygift la\ndamage caused byor ano\nthe manufacture,a fore\nconstruction, design,shall n\nformula, preparation,damag\nassembly, installation,action\ntesting, warnings,crimin\ninstructions, marketing, \npackaging, or labelingAL ST\nof a manufactured \nproduct when such\naction is based\non negligence,\ninnocent or negligent\nmisrepresentation,\nmanufacturer\u2019s liability\ndoctrine, breach of\nany implied warranty,\nor breach of any oral\n\nat cause injuries.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 78
+  },
+  "extracted_date": "2025-11-05T02:38:36.355761",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:27.927551",
+  "summary": "Statut d, \u201cTort Reform.\u201d Products LiabilityOrgan Actions DefinedDonor Any action broughtAny p by a natural personin goo for personal injury,with t death, or propertygift la damage caused byor ano the manufacture,a fore construction, design,shall n formula, preparation,damag assembly, installation,action testing, warnings,crimin instructions, marketing, packaging, or labelingAL ST of a manufactured product when such action is based on negligence, innocent or negligent misrepresentation, manufacturer\u2019s liability doctrine, breach of any implied warranty, or breach of any oral",
+  "summary_method": "sumy",
+  "summary_char_count": 579,
+  "original_char_count": 601,
+  "compression_ratio": 0.96
+}

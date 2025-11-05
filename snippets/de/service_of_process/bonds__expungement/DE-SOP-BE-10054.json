@@ -1,0 +1,33 @@
+{
+  "snippet_id": "DE-SOP-BE-10054",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DE",
+  "domain": "Service of Process",
+  "subdomain": "Bonds/ Expungement",
+  "text": "In certain actions, courts may expunge a notice of lis pendens on condition that the defendant post sufficient bond\n25 Del.",
+  "confidence_scores": {
+    "actionable": 0.91,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:40.111320",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.848261",
+  "summary": "In certain actions, courts may expunge a notice of lis pendens on condition that the defendant post sufficient bond 25 Del.",
+  "summary_method": "sumy",
+  "summary_char_count": 123,
+  "original_char_count": 123,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,64 @@
+{
+  "snippet_id": "NY-JI-QOW-9257",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "Before opening statements, the court shall determine if the jurors may take notes at any stage of the proceedings (NY CLS Unif Rules, Juries \u00a7 220.10; 22 NYCRR \u00a7 220.10)\nIn cases of appropriate complexity, the court may authorize the distribution of juror notebooks (NY CLS Unif Rules, Juries \u00a7 220.12; 22 NYCRR \u00a7 220.12)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:39.182823",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 141,
+      "offset_end": 142,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 160,
+      "offset_end": 161,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 293,
+      "offset_end": 294,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 312,
+      "offset_end": 313,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:58.648915",
+  "summary": "Before opening statements, the court shall determine if the jurors may take notes at any stage of the proceedings (NY CLS Unif Rules, Juries \u00a7 220.10; 22 NYCRR \u00a7 220.10) In cases of appropriate complexity, the court may authorize the distribution of juror notebooks (NY CLS Unif Rules, Juries \u00a7 220.12; 22 NYCRR \u00a7 220.12)",
+  "summary_method": "sumy",
+  "summary_char_count": 321,
+  "original_char_count": 321,
+  "compression_ratio": 1.0
+}

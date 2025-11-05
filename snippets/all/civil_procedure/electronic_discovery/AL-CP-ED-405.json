@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-ED-405",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "The ESI protocol will\nvary on a case-by-\ncase basis, but the\ndiscussion about ESI\nshould include at least\nthe following subjects:\n(1) the specific sources,\nlocation, and estimated\nvolume of ESI; (2)\nwhether ESI should\nbe searched on a\ncustodian-by-custodian\nbasis and, if so, (i) the\nidentity and number\nof the custodians\nwhose ESI will be\nsearched, and (ii)\nsearch parameters;\n(3) a method for\ndesignating documents\nas confidential; (4)\nplans and schedules for\nany rolling production;\n(5) deduplication\nof data; (6) whether\nany device(s) need\nto be forensically\nexamined and, if so,\na protocol for the\nexamination(s); (7)\nthe production format\nof documents; (8) the\nfields of metadata to\nbe produced; and (9)\nhow data produced will\nbe transmitted to other\nparties (e.g., in read-\nonly media; segregated\n\nin suc\ndiscus\n \nNY R\nCTS \u00a7\n \nNoneIn Bus\n soon a\nbut no\ndays b\nManag\ncouns\nwith t\nwhich\nhave d\nelectro\ninform\n(b) the\nlocatio\ndiscov\nthe du\npotent\nmateri\nlogisti\nexpen\nand co\nthose \nThese\ndo not\nany su\npreser\nobliga\nbe est\nsource\n \nNC R\n \n\nh e-discovery\nsions.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "will",
+      "should",
+      "should",
+      "will",
+      "will"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 182
+  },
+  "extracted_date": "2025-11-05T02:38:29.399026",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 830,
+      "offset_end": 831,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:18.296642",
+  "summary": "NoneIn Bus soon a but no days b Manag couns with t which have d electro inform (b) the locatio discov the du potent materi logisti expen and co those These do not any su preser obliga be est source",
+  "summary_method": "sumy",
+  "summary_char_count": 197,
+  "original_char_count": 1064,
+  "compression_ratio": 0.19
+}

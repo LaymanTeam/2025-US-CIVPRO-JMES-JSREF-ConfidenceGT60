@@ -1,0 +1,35 @@
+{
+  "snippet_id": "IN-J-JS&-8557",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IN",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "The jury shall consist of 6 persons, unless the parties agree to a lesser number, and the verdict must be unanimous, unless the parties stipulate that a verdict of majority is sufficient (Ind.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:38.164578",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:46.501454",
+  "summary": "The jury shall consist of 6 persons, unless the parties agree to a lesser number, and the verdict must be unanimous, unless the parties stipulate that a verdict of majority is sufficient (Ind.",
+  "summary_method": "sumy",
+  "summary_char_count": 192,
+  "original_char_count": 192,
+  "compression_ratio": 1.0
+}

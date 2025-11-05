@@ -1,0 +1,39 @@
+{
+  "snippet_id": "NJ-DC-S&R-8279",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "Damages Civil",
+  "subdomain": "Statutes & Regulations",
+  "text": "\u00a7 2A:31-5\nN.J. Court Rules, R. 4:42-8\nN.J. Court Rules, R. 6:6-5",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:37.877526",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:35.778627",
+  "summary": "N.J. Court Rules, R. 4:42-8 N.J. Court Rules, R. 6:6-5",
+  "summary_method": "sumy",
+  "summary_char_count": 54,
+  "original_char_count": 64,
+  "compression_ratio": 0.84
+}

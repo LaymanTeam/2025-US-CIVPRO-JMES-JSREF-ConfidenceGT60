@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5184",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MS R RCP Rule 45\n \n\nthe sa\nshall b\nthe fo\nrecogn\ncrimin\n \nMS ST\n \nFailur\nwithou\nexcuse\nsubpo\nhim m\na cont\ncourt \nsubpo\n \nMS R\n \n\nme proceedings\ne had as upon\nrfeiture of a\nizance in a\nal case.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:34.108287",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:59.554676",
+  "summary": "me proceedings e had as upon rfeiture of a izance in a al case.",
+  "summary_method": "sumy",
+  "summary_char_count": 63,
+  "original_char_count": 192,
+  "compression_ratio": 0.33
+}

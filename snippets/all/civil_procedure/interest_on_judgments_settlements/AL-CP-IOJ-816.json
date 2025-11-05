@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-816",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "IN ST 34-51-4-9\n \n\nThe cu\nchild s\nshall b\nfrom t\nthat es\nsuppo\nFedera\nrefund\nany pa\nof the\nchild s\nshall b\nunpaid\nbalanc\nin exc\nmonth\nobliga\nunpaid\nbalanc\nto the \non the\nsuppo\nIntere\nsuppo\nmay b\nany m\nunder \nState l\nregula\nfor the\nchild s\n \nIL ST\n5/12-1\n \nSection 18 of thisNone\nchapter does not apply \nif there is a structured\nsettlement under\nsection 23 of this\nchapter.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:29.759017",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.135042",
+  "summary": "The cu child s shall b from t that es suppo Federa refund any pa of the child s shall b unpaid balanc in exc month obliga unpaid balanc to the on the suppo Intere suppo may b any m under State l regula for the child s",
+  "summary_method": "sumy",
+  "summary_char_count": 217,
+  "original_char_count": 372,
+  "compression_ratio": 0.58
+}

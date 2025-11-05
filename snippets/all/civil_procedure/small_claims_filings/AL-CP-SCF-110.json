@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-SCF-110",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "counterclaim that the\ndefendant has against\nthe plaintiff which\narises from the same\noccurrence as the\nplaintiff's claim\n \nVT R SM CL PROC\nRule 3\n \nIf a defendant fails to\nfile a timely answer\nwith the court clerk, the\ncourt clerk will notify\nthe plaintiff that he or\nshe must file a motion\nfor default judgment,\nwith an accompanying\naffidavit, within 30\ndays from the date\nof the court clerk's\nnotice; court clerk will\nprovide forms for the\nmotion and affidavit;\ncourt may dismiss the\nplaintiff's claim if the\nmotion and affidavit\nare not filed on time\n \nVT R SM CL PROC\nRule 3\n \nA motion to reopen\na default judgment\nis timely if filed in\nwriting with the court\nclerk prior to or at\nthe time of the first\nfinancial disclosure\nhearing relating to the\ndefault judgment; if no\nmotion for a financial\ndisclosure hearing has\nbeen filed, a motion\nto reopen a default\njudgment must be filed\nin writing with the\ncourt clerk no later than\n90 days after entry of\na default judgment,\nunless the judgment\ndebtor proves to the\ncourt that he or she did",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "must",
+      "will",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 189
+  },
+  "extracted_date": "2025-11-05T02:38:29.061642",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 139,
+      "offset_end": 145,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 572,
+      "offset_end": 578,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:12.599481",
+  "summary": "A motion to reopen a default judgment is timely if filed in writing with the court clerk prior to or at the time of the first financial disclosure hearing relating to the default judgment; if no motion for a financial disclosure hearing has been filed, a motion to reopen a default judgment must be filed in writing with the court clerk no later than 90 days after entry of a default judgment, unless the judgment debtor proves to the court that he or she did",
+  "summary_method": "sumy",
+  "summary_char_count": 459,
+  "original_char_count": 1040,
+  "compression_ratio": 0.44
+}

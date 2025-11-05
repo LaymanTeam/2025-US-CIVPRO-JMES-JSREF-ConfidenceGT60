@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5571",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 95,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "On timely motion, the\ncourt from which a\nsubpoena was issued\nshall quash or modify\nthe subpoena if it: fails\nto allow reasonable\ntime for compliance;\nrequires a resident of\nthis state who is not\na party to appear at\ndeposition in a county\nin which the resident\ndoes not reside, or is\nnot employed, or does\nnot transact business in\nperson; requires a non-\nresident of this state to\nappear at deposition\nin a county other than\nthe county in which\nthe person was served;\nrequires disclosure\nof privileged or other\nprotected matter\nand no exception\nor waiver applies;\nrequires disclosure\nof trade secret or\nother confidential\nresearch, development,\nor commercial\ninformation;\nsubjects a person\nto undue burden;\nrequires disclosure\nof electronically\nstored information in\nobjectionable form;\nrequires disclosure\nof electronically\nstored information\nfrom sources not\nreasonably accessible\nbecause of undue\nburden or cost; or\nrequires disclosure of\nan unretained expert's\nopinion or information",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 155
+  },
+  "extracted_date": "2025-11-05T02:38:34.167055",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.569400",
+  "summary": "On timely motion, the court from which a subpoena was issued shall quash or modify the subpoena if it: fails to allow reasonable time for compliance; requires a resident of this state who is not a party to appear at deposition in a county in which the resident does not reside, or is not employed, or does not transact business in person; requires a non- resident of this state to appear at deposition in a county other than the county in which the person was served; requires disclosure of privileged or other protected matter and no exception or waiver applies; requires disclosure of trade secret or other confidential research, development, or commercial information; subjects a person to undue burden; requires disclosure of electronically stored information in objectionable form; requires disclosure of electronically stored information from sources not reasonably accessible because of undue burden or cost; or requires disclosure of an unretained expert's opinion or information",
+  "summary_method": "sumy",
+  "summary_char_count": 987,
+  "original_char_count": 987,
+  "compression_ratio": 1.0
+}

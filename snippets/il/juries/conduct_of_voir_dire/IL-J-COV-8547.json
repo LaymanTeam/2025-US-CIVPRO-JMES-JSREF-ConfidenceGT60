@@ -1,0 +1,35 @@
+{
+  "snippet_id": "IL-J-COV-8547",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IL",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The court shall conduct voir dire examination of prospective jurors and may permit the parties to submit additional questions or supplement the examination (Ill. Sup.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:38.163672",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:55.727150",
+  "summary": "The court shall conduct voir dire examination of prospective jurors and may permit the parties to submit additional questions or supplement the examination (Ill. Sup.",
+  "summary_method": "sumy",
+  "summary_char_count": 166,
+  "original_char_count": 166,
+  "compression_ratio": 1.0
+}

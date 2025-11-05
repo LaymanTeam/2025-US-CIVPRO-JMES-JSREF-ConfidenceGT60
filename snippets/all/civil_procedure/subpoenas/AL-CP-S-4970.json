@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-4970",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The daily compensation\nshall be equal to the\naverage daily wage\npaid to full-time fire\nfighters of the same\nrank within the judicial\ndistrict.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:34.079358",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:54.924352",
+  "summary": "The daily compensation shall be equal to the average daily wage paid to full-time fire fighters of the same rank within the judicial district.",
+  "summary_method": "sumy",
+  "summary_char_count": 142,
+  "original_char_count": 142,
+  "compression_ratio": 1.0
+}

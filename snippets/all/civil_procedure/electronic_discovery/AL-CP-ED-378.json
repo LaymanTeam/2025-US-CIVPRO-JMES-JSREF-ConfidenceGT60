@@ -1,0 +1,75 @@
+{
+  "snippet_id": "AL-CP-ED-378",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Art 1551\n \nParty may request\nproduction of\nelectronically stored\ninformation\n \nME R RCP Rule 34\n \nParty may answer\ninterrogatory by\nproducing business\nrecords, including\nelectronically stored\ninformation\n \nME R RCP Rule 33\n \nParty may request\ndiscovery of\nelectronically stored\ninformation, with\nexceptions for\nelectronically stored\ninformation that is not\nreasonably accessible\nbecause of undue\nburden or cost\n \nMD R RCP CIR CT\nRule 2-402\n \n\nParty need notAbsen\nprovide discovery ofcircum\nelectronically storedmay n\ninformation fromsancti\nsources party identifiesprodu\nas not reasonablystored\naccessible due to undueas resu\nburden or costgood-\n  \nME R RCP Rule 26ME R\n  \nNoneAbsen\n circum\ncourt \nsancti\nRules \nfailing\nelectro\ninform\nlonger\nresult \ngood-\nof an e\ninform\n \n\nt exceptional\nstances, court\not impose\nons for failing to\nce electronically\n information lost\nlt of routine,\nfaith operations\n RCP Rule 37\nt exceptional\nstances, a\nmay not impose\nons under these\non a party for\n to provide\nnically stored\nation that is no\n available as a\nof the routine,\nfaith operations\nlectronic\nation system",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 165
+  },
+  "extracted_date": "2025-11-05T02:38:29.391799",
+  "citations": [
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 88,
+      "offset_end": 95,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 215,
+      "offset_end": 222,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 429,
+      "offset_end": 435,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26M",
+      "type": "court_rule",
+      "offset_start": 657,
+      "offset_end": 665,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 904,
+      "offset_end": 911,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:17.697123",
+  "summary": "Party may answer interrogatory by producing business records, including electronically stored information",
+  "summary_method": "sumy",
+  "summary_char_count": 105,
+  "original_char_count": 1098,
+  "compression_ratio": 0.1
+}

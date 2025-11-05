@@ -1,0 +1,50 @@
+{
+  "snippet_id": "MI-A-AA-7481",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "MI",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "An award must be made within the time specified by the agreement to arbitrate or, if not specified in the agreement, within the time ordered by the court (MCLS \u00a7 691.1699)\nAn arbitrator may award punitive damages or other exemplary relief, reasonable attorney's fees, other reasonable expenses of arbitration, and other remedies considered just (MCLS \u00a7 691.1701)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:37.094289",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 160,
+      "offset_end": 161,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 351,
+      "offset_end": 352,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:09.005584",
+  "summary": "An award must be made within the time specified by the agreement to arbitrate or, if not specified in the agreement, within the time ordered by the court (MCLS \u00a7 691.1699) An arbitrator may award punitive damages or other exemplary relief, reasonable attorney's fees, other reasonable expenses of arbitration, and other remedies considered just (MCLS \u00a7 691.1701)",
+  "summary_method": "sumy",
+  "summary_char_count": 362,
+  "original_char_count": 362,
+  "compression_ratio": 1.0
+}

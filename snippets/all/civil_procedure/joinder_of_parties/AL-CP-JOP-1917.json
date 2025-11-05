@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-JOP-1917",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 50,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Judgment\nmay be given for one\n\nthe co\ncomm\nagains\nof the\nthe de\nundes\nconce\nlitigat\nin the \nforum\ndifficu\nbe enc\nmanag\naction\n \nMO R\n \nMisjoinder of partiesOne o\nis not ground forof a cl\ndismissal of an action.sued a\nParties may be droppedparties\nor added by order ofall onl\nthe court on motion ofis so n\nany party or of its ownjoinde\ninitiative at any stageis imp\nof the action and onthere a\nsuch terms as are just.law or\nAny claim against ato the \nparty may be severedclaims\nand proceeded withof the\nseparately.parties\n the cla\nMT R RCP Rule 21of the\n the rep\nparties\nadequ\ninteres\n \nMT R\n \nAn ac\nmainta\nclass a\nprereq\nsubdiv\nsatisfi\nadditio\nprosec\naction\nindivi\nof the\ncreate\nincons\n\nntroversy already\nenced by or\nt members\n class; (C)\nsirability or\nirability of\nntrating the\nion of the claims\nparticular\n; (D) the\nlties likely to\nountered in the\nement of a class\n.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 161
+  },
+  "extracted_date": "2025-11-05T02:38:30.559160",
+  "citations": [
+    {
+      "text": "Rule 21o",
+      "type": "court_rule",
+      "offset_start": 539,
+      "offset_end": 547,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:53.978346",
+  "summary": "An ac mainta class a prereq subdiv satisfi additio prosec action indivi of the create incons",
+  "summary_method": "sumy",
+  "summary_char_count": 92,
+  "original_char_count": 868,
+  "compression_ratio": 0.11
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-1097",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "and the sum of the\namount awarded for\nthe taking and any\ndamages awarded for\nthe severance of the\nproperty, excluding\ncosts and attorney\u2019s\nfees, from the date\nordered by the district\ncourt pursuant to\nparagraph (a) of\nsubsection 4 until the\ndate the judgment is\nsatisfied, at the rate\nprovided in paragraph\n(b) of subsection 4.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:29.791550",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.190433",
+  "summary": "and the sum of the amount awarded for the taking and any damages awarded for the severance of the property, excluding costs and attorney\u2019s fees, from the date ordered by the district court pursuant to paragraph (a) of subsection 4 until the date the judgment is satisfied, at the rate provided in paragraph (b) of subsection 4.",
+  "summary_method": "sumy",
+  "summary_char_count": 327,
+  "original_char_count": 327,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,41 @@
+{
+  "snippet_id": "FL-V-VTL-10225",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "\u00a7 47.141)\nIf the change of venue is granted on grounds other than the disqualification or prejudice of a judge, the action may be removed to any other county in the same circuit (Fla. Stat.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:40.244526",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:38.862984",
+  "summary": "\u00a7 47.141) If the change of venue is granted on grounds other than the disqualification or prejudice of a judge, the action may be removed to any other county in the same circuit (Fla. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 189,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,115 @@
+{
+  "snippet_id": "AL-CP-JOP-1983",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "NY CPLR \u00a7 1001\nNecessary joinder \nparties\n \nNY CPLR \u00a7 1002\nPermissive joinder\nparties\n \nNY CPLR \u00a7 1003\nNonjoinder and\nmisjoinder of parti\n \nNY CPLR \u00a7 1004\nWhen joinder\nunnecessary\n \nNY CPLR \u00a7 1354\nJoinder of a party\n \nNY DOM REL \u00a7 7\nNotice; opportunit\nbe heard; joinder\n \nNY EXEC \u00a7 813\nPenalties and\nenforcement\n \nNY CT CLMS \u00a7\n22 Determination\nof ownership of\nawards for propert\nappropriated\n \nNORTH CAROLI\n \nNC ST \u00a7 50A-205\nNotice; opportunit\nbe heard; joinder\n \nNC ST RCP \u00a7 1A-\nRule 13 Countercl\nand crossclaim\n \n\nmight be inequitably\nofaffected by a judgment\nin the action shall be\nmade plaintiffs or\ndefendants.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "might",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 105
+  },
+  "extracted_date": "2025-11-05T02:38:30.571470",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 8,
+      "offset_end": 9,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 52,
+      "offset_end": 53,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 96,
+      "offset_end": 97,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 148,
+      "offset_end": 149,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 190,
+      "offset_end": 191,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 229,
+      "offset_end": 230,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 280,
+      "offset_end": 281,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 325,
+      "offset_end": 326,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 415,
+      "offset_end": 416,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 474,
+      "offset_end": 475,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 13",
+      "type": "court_rule",
+      "offset_start": 480,
+      "offset_end": 487,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:55.917751",
+  "summary": "might be inequitably ofaffected by a judgment in the action shall be made plaintiffs or defendants.",
+  "summary_method": "sumy",
+  "summary_char_count": 99,
+  "original_char_count": 615,
+  "compression_ratio": 0.16
+}

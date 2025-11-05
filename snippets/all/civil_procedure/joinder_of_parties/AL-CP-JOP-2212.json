@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-JOP-2212",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 87,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "VT R RCP Rule 20\n \n\nthe cla\nof the\nthe rep\nparties\nadequ\nthe int\nclass.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:30.605501",
+  "citations": [
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:00.814916",
+  "summary": "the cla of the the rep parties adequ the int class.",
+  "summary_method": "sumy",
+  "summary_char_count": 51,
+  "original_char_count": 71,
+  "compression_ratio": 0.72
+}

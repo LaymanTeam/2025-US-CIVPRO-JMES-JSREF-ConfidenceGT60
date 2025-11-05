@@ -1,0 +1,35 @@
+{
+  "snippet_id": "IL-JI-WII-9121",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IL",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "The original written instructions given by the court to the jury shall be taken by the jury to the jury room (735 ILCS 5/2-1107)\nThe court may distribute a written copy of the instructions to each juror (Ill. Sup.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:39.169711",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.461648",
+  "summary": "The original written instructions given by the court to the jury shall be taken by the jury to the jury room (735 ILCS 5/2-1107) The court may distribute a written copy of the instructions to each juror (Ill. Sup.",
+  "summary_method": "sumy",
+  "summary_char_count": 213,
+  "original_char_count": 213,
+  "compression_ratio": 1.0
+}

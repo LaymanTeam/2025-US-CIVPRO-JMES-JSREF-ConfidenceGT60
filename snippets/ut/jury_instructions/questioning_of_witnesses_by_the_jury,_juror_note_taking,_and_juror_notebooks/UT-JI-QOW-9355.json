@@ -1,0 +1,41 @@
+{
+  "snippet_id": "UT-JI-QOW-9355",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "UT",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "A judge may invite jurors to submit written questions to a witness; jurors are entitled to take notes during the trial and to have those notes with them during deliberations (URCP Rule 47)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:39.192997",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 180,
+      "offset_end": 187,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:13.690047",
+  "summary": "A judge may invite jurors to submit written questions to a witness; jurors are entitled to take notes during the trial and to have those notes with them during deliberations (URCP Rule 47)",
+  "summary_method": "sumy",
+  "summary_char_count": 188,
+  "original_char_count": 188,
+  "compression_ratio": 1.0
+}

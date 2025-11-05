@@ -1,0 +1,39 @@
+{
+  "snippet_id": "TN-DC-MAA-8356",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "\u00a7 20-5-113)\nWhen items of special damage are claimed, they shall be specifically stated (Tenn. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:37.887799",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:45.423939",
+  "summary": "\u00a7 20-5-113) When items of special damage are claimed, they shall be specifically stated (Tenn. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 102,
+  "original_char_count": 102,
+  "compression_ratio": 1.0
+}

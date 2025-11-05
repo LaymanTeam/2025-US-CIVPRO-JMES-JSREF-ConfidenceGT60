@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-2403",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "would have furnished\na basis for jurisdiction\nover the deceased\nif living, and it is\nimmaterial under this\nparagraph whether the\naction was commenced\nduring the lifetime\nof the deceased;\n(12) in an action for\nannulment, divorce,\nlegal separation, or\nseparate maintenance\nwhen a personal claim\nis asserted against the\nnonresident party if (A)\nthe parties resided in\nthis state in a marital\nrelationship for not less\nthan six consecutive\nmonths within the six\nyears preceding the\ncommencement of the\naction; (B) the party\nasserting the personal\nclaim has continued\nto reside in this state;\nand (C) the nonresident\nparty receives notice\nas required by law.",
+  "confidence_scores": {
+    "actionable": 0.66,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 106
+  },
+  "extracted_date": "2025-11-05T02:38:31.267778",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:04.873610",
+  "summary": "would have furnished a basis for jurisdiction over the deceased if living, and it is immaterial under this paragraph whether the action was commenced during the lifetime of the deceased; (12) in an action for annulment, divorce, legal separation, or separate maintenance when a personal claim is asserted against the nonresident party if (A) the parties resided in this state in a marital relationship for not less than six consecutive months within the six years preceding the commencement of the action; (B) the party asserting the personal claim has continued to reside in this state; and (C) the nonresident party receives notice as required by law.",
+  "summary_method": "sumy",
+  "summary_char_count": 653,
+  "original_char_count": 653,
+  "compression_ratio": 1.0
+}

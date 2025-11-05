@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2281",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 96,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If\nthe joined party objects\nto venue and joinder of\nthat party would render\nthe venue of the action\n\nreal party in interest or\na party described under\ns.803.03 may join in or\nbe joined in the action.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "would",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:30.616601",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:02.208368",
+  "summary": "If the joined party objects to venue and joinder of that party would render the venue of the action",
+  "summary_method": "sumy",
+  "summary_char_count": 99,
+  "original_char_count": 199,
+  "compression_ratio": 0.5
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-1802",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "64\nJoinder of parties\nneeded for just\nadjudication\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 10
+  },
+  "extracted_date": "2025-11-05T02:38:30.540916",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.849051",
+  "summary": "64 Joinder of parties needed for just adjudication",
+  "summary_method": "sumy",
+  "summary_char_count": 50,
+  "original_char_count": 62,
+  "compression_ratio": 0.81
+}

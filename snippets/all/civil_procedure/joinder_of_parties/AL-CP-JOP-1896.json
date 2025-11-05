@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-JOP-1896",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 48,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "MS R RCP Rule 19\n \nA person shall be\njoined in the action\nif: (1) in the person's\nty toabsence complete relief\ncannot be accorded\namong those already\nparties, or (2) the\nperson claims an\ninterest relating to the\nsubject of the action\ns,and is so situated that\nthe disposition of the\naction in the person's\nabsence may: (i) as a\nointpractical matter impair\nadeor impede the person's\nnts,ability to protect that\ninterest or (ii) leave\nany of the persons\nalready parties subject\n ofto a substantial risk\nialsof incurring double,\nmultiple, or otherwise\ninconsistent obligations\niesby reason of the\nclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 101
+  },
+  "extracted_date": "2025-11-05T02:38:30.556069",
+  "citations": [
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:53.620528",
+  "summary": "A person shall be joined in the action if: (1) in the person's ty toabsence complete relief cannot be accorded among those already parties, or (2) the person claims an interest relating to the subject of the action s,and is so situated that the disposition of the action in the person's absence may: (i) as a ointpractical matter impair adeor impede the person's nts,ability to protect that interest or (ii) leave any of the persons already parties subject ofto a substantial risk ialsof incurring double, multiple, or otherwise inconsistent obligations iesby reason of the claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 591,
+  "original_char_count": 611,
+  "compression_ratio": 0.97
+}

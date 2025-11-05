@@ -1,0 +1,104 @@
+{
+  "snippet_id": "AL-T-TR-6927",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Periodic payment \nfuture damages in\nmalpractice action\n \nUT ST \u00a7 78B-5-81\nComparative\nnegligence\n \nUT ST \u00a7 78B-5-82\nAmount of liabilit\nlimited to proporti\nfault--No contribu\n \nUT ST \u00a7 78B-6-15\nApproval of transf\nof structured settle\npayment rights\n \nUT ST \u00a7 78B-8-20\nBasis for punitive\ndamages awards--\nSection inapplicab\nDUI cases or prov\nillegal controlled\nsubstances--Divisi\naward with state\n \nUT ST \u00a7 78B-15-1\nLimitation on reco\nfrom the obligor\n \nVERMONT\n \nVT ST T. 9 \u00a7 2480\nApproval of transf\nof structured settle\npayment rights\n \nVT ST T. 12 \u00a7\n1036 Comparative\nnegligence\n \nVIRGINIA\n \nVA ST \u00a7 8.01-38 T\nliability of hospita\n \nVA ST \u00a7 8.01-38.1\nLimitation on reco\nof punitive damag\n \n\nof\ns\n8\n0\ny\non of\ntion\n04\ners\nment\n1\nle to\niding\non of\n09\nvery\nNone\n \ndd\ners\nment\nCourt approval\nrequired for transfer of\nortstructured settlement\nlspayment rights\n \nVA ST \u00a7 59.1-476\nvery \nes\n\nNone\n \nNone\n \n\nNoneNone\n  \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 153
+  },
+  "extracted_date": "2025-11-05T02:38:36.638258",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 63,
+      "offset_end": 64,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 105,
+      "offset_end": 106,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 182,
+      "offset_end": 183,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 256,
+      "offset_end": 257,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 403,
+      "offset_end": 404,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 473,
+      "offset_end": 474,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 549,
+      "offset_end": 550,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 598,
+      "offset_end": 599,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 639,
+      "offset_end": 640,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 862,
+      "offset_end": 863,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:41:32.146324",
+  "summary": "dd ers ment Court approval required for transfer of ortstructured settlement lspayment rights",
+  "summary_method": "sumy",
+  "summary_char_count": 93,
+  "original_char_count": 918,
+  "compression_ratio": 0.1
+}

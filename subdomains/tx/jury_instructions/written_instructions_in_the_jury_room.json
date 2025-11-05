@@ -1,0 +1,13 @@
+{
+  "state": "TX",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tx/jury_instructions/written_instructions_in_the_jury_room/TX-JI-WII-9349.json"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-755",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "GA ST \u00a7 7-4-12\nipal \nIn all cases where\njudgment is obtained,\n Lienthe judgment shall\nbe entered for the\nprincipal sum due, with\ninterest, provided the\nclaim upon which it\nent;was obtained draws\ninterest.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:29.750812",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:26.813537",
+  "summary": "ipal In all cases where judgment is obtained, Lienthe judgment shall be entered for the principal sum due, with interest, provided the claim upon which it ent;was obtained draws interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 187,
+  "original_char_count": 204,
+  "compression_ratio": 0.92
+}

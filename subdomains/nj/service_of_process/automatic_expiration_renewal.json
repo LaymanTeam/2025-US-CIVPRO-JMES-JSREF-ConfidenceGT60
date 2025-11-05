@@ -1,0 +1,13 @@
+{
+  "state": "NJ",
+  "domain": "Service of Process",
+  "subdomain": "Automatic Expiration/Renewal",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nj/service_of_process/automatic_expiration_renewal/NJ-SOP-AE-10109.json"
+    }
+  ]
+}

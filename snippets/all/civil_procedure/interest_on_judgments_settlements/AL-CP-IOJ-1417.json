@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-IOJ-1417",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 109,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "action\nor action at law or\nsuit in equity, the final\norder, verdict of the\njury, or if no jury the\njudgment or decree of\nthe court, may provide\nfor interest on any\nprincipal sum awarded,\nor any part thereof,\nand fix the period at\nwhich the interest\nshall commence.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:29.833038",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.080139",
+  "summary": "action or action at law or suit in equity, the final order, verdict of the jury, or if no jury the judgment or decree of the court, may provide for interest on any principal sum awarded, or any part thereof, and fix the period at which the interest shall commence.",
+  "summary_method": "sumy",
+  "summary_char_count": 264,
+  "original_char_count": 264,
+  "compression_ratio": 1.0
+}

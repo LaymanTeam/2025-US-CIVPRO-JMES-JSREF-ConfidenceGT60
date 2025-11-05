@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5222",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MT ST 26-2-103\n \nA subpoena remains in\neffect unless quashed\nor until judgment,\ndismissal, or other final\ndetermination of the\naction by the court in\nwhich the action was\nfiled or to which the\naction was transferred.)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:34.114952",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.107580",
+  "summary": "A subpoena remains in effect unless quashed or until judgment, dismissal, or other final determination of the action by the court in which the action was filed or to which the action was transferred.)",
+  "summary_method": "sumy",
+  "summary_char_count": 200,
+  "original_char_count": 217,
+  "compression_ratio": 0.92
+}

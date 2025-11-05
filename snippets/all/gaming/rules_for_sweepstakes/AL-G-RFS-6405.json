@@ -1,0 +1,150 @@
+{
+  "snippet_id": "AL-G-RFS-6405",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "AZ ST \u00a7\n44-1273 Limited\nexemptions\n \nARKANSAS\n \nAR ST \u00a7\n4-102-101\nLegislative intent\n \nAR ST \u00a7\n4-102-102\nDefinitions\n \nAR ST \u00a7\n4-102-103\nPenalties\n \nAR ST \u00a7\n4-102-104\nExemptions\n \nAR ST \u00a7\n4-102-105\nProhibited actions\n \nAR ST \u00a7\n4-102-106\nWritten prize\nnotices\n \nAR ST \u00a7\n4-102-107\nAwarding of\nprizes\n \nAR ST \u00a7\n4-102-108\nTelephone offers\n \nAR ST \u00a7\n4-102-109 Home\nsolicitation sales\n \n\nExemptions fromNo\nchapter \n \nAR ST \u00a7\n4-102-104\n \nProhibited actions\nset forth in\nsection include\nrepresenting\nthat person is\na finalist or\nmisrepresenting\nthe chances of\nwinning\n \nAR ST \u00a7\n4-102-105\n \nWritten prize\nnotices containing\ncontent and in the\nform required by\nthis section must\nbe issued before a\nvalid prize award\nis made\n \nAR ST \u00a7\n4-102-106\n \nAwarding of\nprizes must\nbe completed\nwithin 30 days of\nnotifying a prize\nwinner\n \nAR ST \u00a7\n4-102-107\n \nAll provisions\nof this chapter\napply to prize\noffers made by\nway of telephone\ncommunication or\nhome solicitation\nsales\n\nneA violation is al\na violation of th\nDeceptive Trade\nPractices Act\n \nAR ST \u00a7\n4-102-103\n \n\nsoRemedies areN\nenot limited to \nthose under this\nchapter, and a\nperson injured\nby an intentional\nviolation may\nbring a civil\naction and\nrecover costs,\nreasonable\nattorney's fees,\nand the greater of:\n(i) five hundred\ndollars ($500);\nor (ii) twice the\namount of the\npecuniary loss\n \nAR ST \u00a7\n4-102-103\n \n\none",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 222
+  },
+  "extracted_date": "2025-11-05T02:38:35.954366",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 54,
+      "offset_end": 55,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 93,
+      "offset_end": 94,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 125,
+      "offset_end": 126,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 155,
+      "offset_end": 156,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 186,
+      "offset_end": 187,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 225,
+      "offset_end": 226,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 267,
+      "offset_end": 268,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 306,
+      "offset_end": 307,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 343,
+      "offset_end": 344,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 417,
+      "offset_end": 418,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 568,
+      "offset_end": 569,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 722,
+      "offset_end": 723,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 824,
+      "offset_end": 825,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1034,
+      "offset_end": 1035,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1337,
+      "offset_end": 1338,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:41:21.828322",
+  "summary": "soRemedies areN enot limited to those under this chapter, and a person injured by an intentional violation may bring a civil action and recover costs, reasonable attorney's fees, and the greater of: (i) five hundred dollars ($500); or (ii) twice the amount of the pecuniary loss",
+  "summary_method": "sumy",
+  "summary_char_count": 278,
+  "original_char_count": 1355,
+  "compression_ratio": 0.21
+}

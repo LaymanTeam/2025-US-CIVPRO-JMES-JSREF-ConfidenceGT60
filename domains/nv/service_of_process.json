@@ -1,0 +1,12 @@
+{
+  "state": "NV",
+  "domain": "Service of Process",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nv/service_of_process/bonds__expungement.json"
+    }
+  ]
+}

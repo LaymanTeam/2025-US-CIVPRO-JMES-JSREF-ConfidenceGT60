@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-S-4752",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AL ST RCP Rule 45\n \nNo subpoena shall\nissue for witness\nresiding more than\n100 miles from place\nof trial, unless person\nrequesting subpoena\nmakes affidavit stating\nit is necessary\n \nAL ST \u00a7 12-21-180\n \nA person who has been\nserved in good faith\nwith a subpoena to\nattend as a witness\nbefore a court, judge,\nreferee, or other official\nis exonerated from\narrest in a civil action\nwhile going to the\nplace of attendance,\nnecessarily remaining\nthere, and returning\nfrom there.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:34.039811",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 188,
+      "offset_end": 189,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:51.447219",
+  "summary": "A person who has been served in good faith with a subpoena to attend as a witness before a court, judge, referee, or other official is exonerated from arrest in a civil action while going to the place of attendance, necessarily remaining there, and returning from there.",
+  "summary_method": "sumy",
+  "summary_char_count": 270,
+  "original_char_count": 472,
+  "compression_ratio": 0.57
+}

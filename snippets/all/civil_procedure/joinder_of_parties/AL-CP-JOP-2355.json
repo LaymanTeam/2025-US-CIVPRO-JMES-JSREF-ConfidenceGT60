@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-2355",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 104,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If\nthe joined party objects\nto venue and joinder of\nthat party would render\nthe venue of the action\n\nAll persons may join in\none action as plaintiffs\nif they assert any\nright to relief jointly,\nseverally, or in the\nalternative in respect\nof or arising out of\nthe same transaction,\noccurrence, or series\nof transactions or\noccurrences and if any\nquestion of law or fact\ncommon to all these\npersons will arise in\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "would",
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:30.626552",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:03.546530",
+  "summary": "All persons may join in one action as plaintiffs if they assert any right to relief jointly, severally, or in the alternative in respect of or arising out of the same transaction, occurrence, or series of transactions or occurrences and if any question of law or fact common to all these persons will arise in the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 321,
+  "original_char_count": 422,
+  "compression_ratio": 0.76
+}

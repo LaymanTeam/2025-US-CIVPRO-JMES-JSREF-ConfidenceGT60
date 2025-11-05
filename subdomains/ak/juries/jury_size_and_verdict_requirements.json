@@ -1,0 +1,19 @@
+{
+  "state": "AK",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 3,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ak/juries/jury_size_and_verdict_requirements/AK-J-JS&-8414.json"
+    },
+    {
+      "$ref": "../../snippets/ak/juries/jury_size_and_verdict_requirements/AK-J-JS&-8415.json"
+    },
+    {
+      "$ref": "../../snippets/ak/juries/jury_size_and_verdict_requirements/AK-J-JS&-8416.json"
+    }
+  ]
+}

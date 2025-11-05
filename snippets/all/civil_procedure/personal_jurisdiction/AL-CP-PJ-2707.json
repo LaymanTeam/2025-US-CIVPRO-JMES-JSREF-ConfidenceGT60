@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2707",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "KS ST 60-308\n \nA court may exercise\npersonal jurisdiction\nover a person who\n ofacts directly or by an\nagent, as to a claim\narising from the\n40person's: 1.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:31.322340",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:11.268403",
+  "summary": "A court may exercise personal jurisdiction over a person who ofacts directly or by an agent, as to a claim arising from the 40person's: 1.",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 154,
+  "compression_ratio": 0.9
+}

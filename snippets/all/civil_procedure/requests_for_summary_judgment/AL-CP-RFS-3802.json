@@ -1,0 +1,170 @@
+{
+  "snippet_id": "AL-CP-RFS-3802",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "On Pleadings\n \nCO ST RCP Rule \nSummary Judgme\nAnd Rulings On\nQuestions Of Law\n \nCONNECTICUT\n \nCT R SUPER CT \n\u00a7 11-10 Requirem\nthat Memorandum\nLaw Be Filed With\nCertain Motions\n \nCT R SUPER CT \n\u00a7 17-44 Summary\nJudgments; Scope\nRemedy\n \nCT R SUPER CT \n\u00a7 17-45 --Proceed\nUpon Motion for\nSummary Judgme\nRequest for Exten\nof Time to Respon\n \nCT R SUPER CT\nCIV \u00a7 17-47 --\nWhen Appropriate\nDocuments Are\nUnavailable\n \nCT R SUPER CT \n\u00a7 17-49 --Judgmen\n \nCT R SUPER CT \n\u00a7 17-51 --Judgmen\nPart of Claim\n \nCT R SUPER CT \n\u00a7 19-3 Reference t\nJudge Trial Refere\n \nDELAWARE\n \nDE R CH CT Rule\n12 Defenses And\nObjections--When\nHow Presented--B\n\nthe court, any motion\nfor summary judgment\n56shall be filed no later\nntthan eighty-five (85)\ndays prior to trial\n \nCO ST RCP Rule 56\n \nAt any time, except that\nthe party must obtain\nCIVthe judicial authority's\nentpermission to file a\n ofmotion for summary\njudgment after the case\nhas been assigned for\ntrial\nCIV \nCT R SUPER CT CIV\n of\u00a7 17-44\n \nCIV\nings\nnt;\nsion\nd\nCIV\nt\nCIV\nt for\nCIV\no\ne\nAny time after\nthe expiration of\n20 days from the\ncommencement of\n Andthe action or after\nyservice of a motion for\n\nthe court, any motion\nfor summary judgment\nshall be filed no later\nthan eighty-five (85)\ndays prior to trial\n \nCO ST RCP Rule 56\n \nAt any time, except that\nthe party must obtain\nthe judicial authority's\npermission to file a\nmotion for summary\njudgment after the case\nhas been assigned for\ntrial\n \nCT R SUPER CT CIV\n\u00a7 17-44\n \nAt any time\n \nDE R CH CT Rule 56\n \nDE R SUPER CT RCP\nRule 56\n\nfile and serve opposing\naffidavits within the\ntime allowed for the\nresponsive brief, unless\nthe court orders some\nlesser or greater time\n \nCO ST RCP Rule 56\n \nAny adverse party may,A mem\nwithin 10 days of thelaw br\nfiling of the motionthe cla\nwith the court, file aauthor\nrequest for extensionthereto\nof time to respond to \nsaid motion; clerk shallCT R \ngrant such request and\u00a7 11-1\ncause the motion to \nappear on the short\ncalendar not less than\n30 days from the filing\nof the request; any\nadverse party shall at\nleast 5 days before the\ndate the motion is to be\nconsidered on the short\ncalendar file opposing\naffidavits and other\navailable documentary\nevidence\n \nCT R SUPER CT CIV\n\u00a7 17-45\n \nThe motion shall beNo req\nserved at least 10 daysdocum\nbefore the time fixedadditio\nfor the hearing; adverse \nparty prior to the dayDE R \n \n\norandum of\niefly outlining\nims of law and\nity pertinent\nSUPER CT CIV\n0\nuirement of\nentation in\nn to affidavits\nCH CT Rule 56",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "shall",
+      "must",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 452
+  },
+  "extracted_date": "2025-11-05T02:38:32.771888",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 109,
+      "offset_end": 110,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 193,
+      "offset_end": 194,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 250,
+      "offset_end": 251,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 355,
+      "offset_end": 356,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 426,
+      "offset_end": 427,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 461,
+      "offset_end": 462,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 510,
+      "offset_end": 511,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 572,
+      "offset_end": 579,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 753,
+      "offset_end": 760,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('of\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 960,
+      "offset_end": 963,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1253,
+      "offset_end": 1260,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1447,
+      "offset_end": 1448,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1482,
+      "offset_end": 1489,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1510,
+      "offset_end": 1517,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1668,
+      "offset_end": 1675,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('and\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1892,
+      "offset_end": 1896,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2201,
+      "offset_end": 2202,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2469,
+      "offset_end": 2476,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 18,
+  "last_updated": "2025-11-05T02:40:32.394447",
+  "summary": "At any time, except that the party must obtain CIVthe judicial authority's entpermission to file a ofmotion for summary judgment after the case has been assigned for trial",
+  "summary_method": "sumy",
+  "summary_char_count": 171,
+  "original_char_count": 2476,
+  "compression_ratio": 0.07
+}

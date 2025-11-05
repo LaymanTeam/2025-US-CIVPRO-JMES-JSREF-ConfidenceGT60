@@ -1,0 +1,102 @@
+{
+  "snippet_id": "AL-CP-QOE-3759",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "702\nTestimony by expe\n \nMAINE\n \nME ST T. 19-A \u00a7 \nSelection of exper\n \nME R REV Rule 6\nInterpreters\n \nME R REV Rule 7\nTestimony by Exp\nWitnesses\n \nMARYLAND\n \nMD CTS & JUD P\n\u00a7 3-2A-02 Claims\nagainst health care\nproviders with dam\nmore than required\njurisdictional amo\n \nMD HEALTH GE\n4-307 Confidentia\nof mental health\nrecords; disclosure\n \nMD R REV Rule 5\nTestimony By Exp\n \nMASSACHUSET\n\nn\nge;\nn\nrts\nNone\n \n1559\nts\n04\n02\nert\nNone\n \nRO\nages\nunt\nN \u00a7\nlity\n-702\nerts\nTSNone\n\nNone\n \nYes: witness must have\nhad clinical, consulting,\nor teaching experience\nin the defendant\u2019s\nspecialty or a related\nfield of health care\nwithin the five years\npreceding the alleged\noccurrence\n \nMD CTS & JUD PRO\n\u00a7 3-2A-02\n \nRaw test data of\npsychological test\nis discoverable or\nadmissible only if\ncourt or hearing officer\ndetermines witness is\nqualified by appropriate\ntraining, education, or\nexperience to interpret\nresults\n \nMD HEALTH GEN \u00a7\n4-307\n \nNone\n\ncertify\nin a sw\nand m\ntestify\nexami\n \nLA R.\n \nNoneBlood\n tests t\npatern\nperfor\nqualif\nof blo\ntypes;\nbe cal\n \nME S\n \nNoneNone\n  \nNoneNone\n\n the results\norn affidavit\nay be called to\n under cross-\nnation\nS. 9:397.3\n or tissue typing\no determine\nity must be\nmed by an expert\nied as examiner\nod or tissue\n such expert may\nled to testify\nT T. 19-A \u00a7 1559",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 226
+  },
+  "extracted_date": "2025-11-05T02:38:32.704119",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 46,
+      "offset_end": 47,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 6",
+      "type": "court_rule",
+      "offset_start": 79,
+      "offset_end": 85,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 110,
+      "offset_end": 116,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 172,
+      "offset_end": 173,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 347,
+      "offset_end": 353,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 444,
+      "offset_end": 445,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 685,
+      "offset_end": 686,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 915,
+      "offset_end": 916,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1274,
+      "offset_end": 1275,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:31.651620",
+  "summary": "Yes: witness must have had clinical, consulting, or teaching experience in the defendant\u2019s specialty or a related field of health care within the five years preceding the alleged occurrence",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 1280,
+  "compression_ratio": 0.15
+}

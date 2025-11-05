@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-1735",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "An action may\nintained as a class\n in any court of\nate and a party\nue or be sued\npresentative\nof the class only\ncourt finds:\ne class is so\nous that joinder\nmembers is\ncticable.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:30.529888",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:50.774697",
+  "summary": "An action may intained as a class in any court of ate and a party ue or be sued presentative of the class only court finds: e class is so ous that joinder members is cticable.",
+  "summary_method": "sumy",
+  "summary_char_count": 175,
+  "original_char_count": 176,
+  "compression_ratio": 0.99
+}

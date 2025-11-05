@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1163",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 71,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Interest on payments\nof principal or interest\non any bonds in default\nshall accrue at the\nrate or rates set forth\nin such bonds from\nthe due date thereof\nuntil paid or otherwise\nsatisfied.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:29.799540",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:36.604893",
+  "summary": "Interest on payments of principal or interest on any bonds in default shall accrue at the rate or rates set forth in such bonds from the due date thereof until paid or otherwise satisfied.",
+  "summary_method": "sumy",
+  "summary_char_count": 188,
+  "original_char_count": 188,
+  "compression_ratio": 1.0
+}

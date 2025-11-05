@@ -1,0 +1,153 @@
+{
+  "snippet_id": "AL-CP-CAR-212",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "Actions conducted\npartially as class\nactions\n \nNY CPLR Rule 90\nOrders in conduct \nclass actions\n \nNY CPLR Rule\n908 Dismissal,\ndiscontinuance or\ncompromise\n \nNY CPLR Rule 90\nAttorneys' fees\n \nNY CPLR Rule 10\nNecessary joinder \nparties\n \nNORTH CAROLI\n \nNC ST \u00a7 1-267.10\nDistribution of unp\nresiduals in class a\nlitigation\n \nNC ST RCP \u00a7 1A-\nRule 19 Necessary\njoinder of parties\n \nNC ST RCP \u00a7 1A-\nRule 23 Class acti\n \nNORTH DAKOTA\n \nND R RCP Rule 1\nRequired Joinder o\nParties\n \nND R RCP Rule 2\nClass Actions\n \n\nNY CPLR \u00a7 901\n \n7\nof\n9\n01\nof\nNAIf persons constituting\na class are so\nnumerous as to make\naidit impracticable to\nctionbring them all before\nthe court, such of\nthem, one or more, as\n1,will fairly insure the\nadequate representation\nof all may, on behalf of\nall, sue or be sued\n1, \nonsNC ST RCP \u00a7 1A-1,\nRule 23\n \nOne or more members\nof a class may sue or be\n9sued as representative\nfparties on behalf of all\nin a class action if: the\nclass is so numerous\n3or so constituted\nthat joinder of all\nmembers, whether\nor not otherwise\nrequired or permitted,\nis impracticable; and\nthere is a question of\nlaw or fact common to\nthe class\n \n\nagainst members of the\nclass; the desirability\nor undesirability of\nconcentrating the\nlitigation of the claim\nin the particular\nforum; and the\ndifficulties likely to\nbe encountered in the\nmanagement of a class\naction\n \nNY CPLR \u00a7 902\n \nNone\n \nUnless deferred by\nthe court, as soon as\npracticable after the\ncommencement of a\nclass action the court\nshall hold a hearing\nand determine whether\nor not the action is\nto be maintained as\na class action and by\norder certify or refuse\nto certify it as a class\naction\n \nND R RCP Rule 23\n \n\nNoneA clas\n not be\ncompr\nthe ap\njudge.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 310
+  },
+  "extracted_date": "2025-11-05T02:38:29.211549",
+  "citations": [
+    {
+      "text": "Rule 90",
+      "type": "court_rule",
+      "offset_start": 55,
+      "offset_end": 62,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n908",
+      "type": "court_rule",
+      "offset_start": 106,
+      "offset_end": 114,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 90",
+      "type": "court_rule",
+      "offset_start": 165,
+      "offset_end": 172,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 10",
+      "type": "court_rule",
+      "offset_start": 199,
+      "offset_end": 206,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 257,
+      "offset_end": 258,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 332,
+      "offset_end": 333,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 338,
+      "offset_end": 345,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 387,
+      "offset_end": 388,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 393,
+      "offset_end": 400,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 438,
+      "offset_end": 444,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 483,
+      "offset_end": 489,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 515,
+      "offset_end": 516,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 799,
+      "offset_end": 800,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 807,
+      "offset_end": 814,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1362,
+      "offset_end": 1363,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1654,
+      "offset_end": 1661,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:39:13.824034",
+  "summary": "7 of 9 01 of NAIf persons constituting a class are so numerous as to make aidit impracticable to ctionbring them all before the court, such of them, one or more, as 1,will fairly insure the adequate representation of all may, on behalf of all, sue or be sued 1, onsNC ST RCP \u00a7 1A-1, Rule 23",
+  "summary_method": "sumy",
+  "summary_char_count": 290,
+  "original_char_count": 1703,
+  "compression_ratio": 0.17
+}

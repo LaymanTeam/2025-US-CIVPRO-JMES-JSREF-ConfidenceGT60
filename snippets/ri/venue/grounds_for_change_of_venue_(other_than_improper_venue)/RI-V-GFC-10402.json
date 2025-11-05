@@ -1,0 +1,37 @@
+{
+  "snippet_id": "RI-V-GFC-10402",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "RI",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court may refer an action to another county in the interest of obtaining a more speedy trial (R.I. Gen. Laws Section 8-2-27)\nWhenever it appears to the superior court, by either party, that by reason of local prejudice or other cause the parties cannot have a full, fair, and impartial trial in the court where the action was commenced or pending, the court shall order the cause to be removed for trial to such other county as shall be deemed most fair and equitable for the parties (R.I. Gen. Laws Section 8-2-29)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 93
+  },
+  "extracted_date": "2025-11-05T02:38:40.262059",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:13.223891",
+  "summary": "The court may refer an action to another county in the interest of obtaining a more speedy trial (R.I. Gen. Laws Section 8-2-27) Whenever it appears to the superior court, by either party, that by reason of local prejudice or other cause the parties cannot have a full, fair, and impartial trial in the court where the action was commenced or pending, the court shall order the cause to be removed for trial to such other county as shall be deemed most fair and equitable for the parties (R.I. Gen. Laws Section 8-2-29)",
+  "summary_method": "sumy",
+  "summary_char_count": 519,
+  "original_char_count": 519,
+  "compression_ratio": 1.0
+}

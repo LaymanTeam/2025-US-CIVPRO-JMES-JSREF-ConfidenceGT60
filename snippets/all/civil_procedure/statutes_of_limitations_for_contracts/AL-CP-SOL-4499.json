@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4499",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "If no demandprovis\nfor payment is madeLabor\nto the maker, an action1938: \nto enforce the note \nis barred if neitherAction\nprincipal nor interestcontra\non the note has been \npaid for a continuousEvery\nperiod of 10 years; MOor dec\nST 400.3-118of rec\n States\nother \nor cou\nany ju\ndecree\nsuppo\nor div\nretirem\ninsura\nemplo\nin con\ndissol\nlegal s\nannulm\nmanda\npayme\nof tim\nin the \npresum\nand sa\nthe ex\nyears \nthe or\nthereo\nhas be\nperson\nhad up\nor def\nthen a\nfrom a\nreviva\npayme\non suc\norder \nduly e\nrecord\nthe ex\n\nson of the\nyment of\num wages or\nme compensation,\nr the recovery\n amount under\n virtue of the\nions of the Fair\n Standards Act of\n2 years\n for wages under\nct: 3 years\n judgment, order\nree of any court\nord of the United\n, or of this or any\nstate, territory\nntry, except for\ndgment, order, or\n awarding child\nrt or maintenance\niding pension,\nent, life\nnce, or other\nyee benefits\nnection with a\nution of marriage,\neparation or\nent which\ntes the making of\nnts over a period\ne or payments\nfuture, shall be\ned to be paid\ntisfied after\npiration of ten\nfrom the date of\niginal rendition\nf, or if the same\nen revived upon\nal service duly\non the defendant\nendants therein,\nfter ten years\nnd after such\nl, or in case a\nnt has been made\nh judgment,\nor decree, and\nntered upon the\n thereof, after\npiration of ten",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 250
+  },
+  "extracted_date": "2025-11-05T02:38:33.619536",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:46.041726",
+  "summary": "son of the yment of um wages or me compensation, r the recovery amount under virtue of the ions of the Fair Standards Act of 2 years for wages under ct: 3 years judgment, order ree of any court ord of the United , or of this or any state, territory ntry, except for dgment, order, or awarding child rt or maintenance iding pension, ent, life nce, or other yee benefits nection with a ution of marriage, eparation or ent which tes the making of nts over a period e or payments future, shall be ed to be paid tisfied after piration of ten from the date of iginal rendition f, or if the same en revived upon al service duly on the defendant endants therein, fter ten years nd after such l, or in case a nt has been made h judgment, or decree, and ntered upon the thereof, after piration of ten",
+  "summary_method": "sumy",
+  "summary_char_count": 790,
+  "original_char_count": 1304,
+  "compression_ratio": 0.61
+}

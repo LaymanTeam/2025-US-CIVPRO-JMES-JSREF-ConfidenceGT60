@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-SCF-103",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "In\nereof, defendant\nive days prior to\nte upon which the\nant is notified\near or answer,\n the court in\n the action is\ng, a petition to\ne the action to\nular civil docket\n circuit court or\ntrate court and\nherein whether\nfendant intends\nceed with a trial\ny or a trial to the\n failure to make\nuest within the\nrovided shall be\nd an acceptance\n defendant to the\nction of small\n court; petition\ne supported by\nidavit that makes\ning that there\nod reasons why\nrmal civil trial\ns is justified\ne defendant\neritorious\ne; sum of $35\ntry of the action\nal in the circuit\ngistrate court,\n case may be,\nccompany the\nn and affidavit.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 117
+  },
+  "extracted_date": "2025-11-05T02:38:29.057610",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:12.460807",
+  "summary": "In ereof, defendant ive days prior to te upon which the ant is notified ear or answer, the court in the action is g, a petition to e the action to ular civil docket circuit court or trate court and herein whether fendant intends ceed with a trial y or a trial to the failure to make uest within the rovided shall be d an acceptance defendant to the ction of small court; petition e supported by idavit that makes ing that there od reasons why rmal civil trial s is justified e defendant eritorious e; sum of $35 try of the action al in the circuit gistrate court, case may be, ccompany the n and affidavit.",
+  "summary_method": "sumy",
+  "summary_char_count": 606,
+  "original_char_count": 613,
+  "compression_ratio": 0.99
+}

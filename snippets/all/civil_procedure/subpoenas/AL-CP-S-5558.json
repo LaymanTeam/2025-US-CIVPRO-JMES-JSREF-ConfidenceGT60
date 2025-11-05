@@ -1,0 +1,64 @@
+{
+  "snippet_id": "AL-CP-S-5558",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "TX R RCP Rule 176.7\n \nA witness served\nwith a subpoena must\nattend at the time\n\nor who may be found\nwithin that distance at\ntime of trial may be\nsubpoenaed\n \nTX CIV PRAC &\nREM \u00a7 22.002\n \nFees for Witnesses\nSummoned by a State\nAgency\n \nTX CIV PRAC &\nREM \u00a7 22.003\n \nFee for production\nor certification of\ndocuments\n \nTX CIV PRAC &\nREM \u00a7 22.004\n \nNoneAny s\n person\ninterp\n\nubpoenaed\n acting as an\nreter who fails to",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 79
+  },
+  "extracted_date": "2025-11-05T02:38:34.165083",
+  "citations": [
+    {
+      "text": "Rule 176",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 17,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 176,
+      "offset_end": 177,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 253,
+      "offset_end": 254,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 333,
+      "offset_end": 334,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:06.098875",
+  "summary": "Fees for Witnesses Summoned by a State Agency",
+  "summary_method": "sumy",
+  "summary_char_count": 45,
+  "original_char_count": 412,
+  "compression_ratio": 0.11
+}

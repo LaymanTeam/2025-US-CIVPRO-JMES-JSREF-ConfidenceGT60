@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-PJ-2980",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 79,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MT ST 40-5-231\n \nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal of\nthis state may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator if: (1) the\nindividual is personally\nserved with notice\nwithin this state; (2)\nthe individual submits\n\nand agreement that\nservice of process on\nthe secretary of state\nwill have the same\nlegal effect and validity\nas personal service\nof process upon the\nperson in this state.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 83
+  },
+  "extracted_date": "2025-11-05T02:38:31.374519",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.009625",
+  "summary": "and agreement that service of process on the secretary of state will have the same legal effect and validity as personal service of process upon the person in this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 170,
+  "original_char_count": 516,
+  "compression_ratio": 0.33
+}

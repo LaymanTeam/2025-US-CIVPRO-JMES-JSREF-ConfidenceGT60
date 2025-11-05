@@ -1,0 +1,13 @@
+{
+  "state": "NY",
+  "domain": "Service of Process",
+  "subdomain": "Automatic Expiration/Renewal",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ny/service_of_process/automatic_expiration_renewal/NY-SOP-AE-10117.json"
+    }
+  ]
+}

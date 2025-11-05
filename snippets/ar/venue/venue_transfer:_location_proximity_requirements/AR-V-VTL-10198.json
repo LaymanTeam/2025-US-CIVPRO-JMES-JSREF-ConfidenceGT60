@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AR-V-VTL-10198",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AR",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "The judge may order a change of venue to a county to which there is no valid objection and is the most convenient to the parties and their witnesses (A.C.A.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:40.241917",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:21.444764",
+  "summary": "The judge may order a change of venue to a county to which there is no valid objection and is the most convenient to the parties and their witnesses (A.C.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 156,
+  "original_char_count": 156,
+  "compression_ratio": 1.0
+}

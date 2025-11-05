@@ -1,0 +1,158 @@
+{
+  "snippet_id": "AL-CP-DAI-303",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "NEW MEXICO\n \nNM R DIST CT\nRCP Rule 1-030\nDepositions Upon\nExamination\n \nNM R DIST CT\nRCP Rule 1-030.1\nAudiotaped And\nVideotaped Depos\n \nNM R DIST CT R\nRule 1-031 Depos\non Written Questio\n \nNM R DIST CT R\nRule 1-032 Use O\nDepositions In Co\nProceedings\n \nNM R DIST CT\nRCP Rule 1-033\nInterrogatories To\nParties\n \nNEW YORK\n \nNY CPLR Rule\n3106 Priority of\ndepositions; witne\nprisoners; designa\nof deponent\n \nNY CPLR Rule 31\nNotice of taking o\nquestions\n \nNY CPLR Rule 31\nWritten questions;\nwhen permitted\n \nNY CPLR Rule 31\nNotice of taking\ndeposition on writ\nquestions\n \n\n Et\nLeave of court shall\nbe obtained only if\nthe plaintiff seeks to\ntake a deposition prior\n Oralto the expiration of\n30 days after service\nof the summons and\ncomplaint\n \nNM R DIST CT RCP\nitionsRule 1-030\n \nCP\nitions\nns\nCP\nf\nurt\nLeave of the court,\ngranted on motion,\nshall be obtained if\nnotice of the taking\nsses;of the deposition of a\ntionparty is served by the\nplaintiff before that\nparty's time for serving\n07a responsive pleading\nralhas expired\n \nNY CPLR Rule 3106\n08 \n09\nten\n\nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross-\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross-questions, a party\nmay serve redirect\nquestions upon all\nother parties; within\n10 days after being\nserved with redirect\nquestions, a party may\nserve recross-questions\nupon all other parties\n \nNM R DIST CT RCP\nRule 1-031\n \nWithin 15 days\nthereafter a party so\nserved may serve\nwritten cross-questions\nupon each party; within\n7 days thereafter the\noriginal party may\nserve written redirect\nquestions upon each\nparty; within 5 days\nafter being served\nwith written redirect\nquestions, a party may\nserve written recross-\nquestions upon each\nparty\n \nNY CPLR Rule 3109\n \n\nIf testimony is inNo mo\nnonstenographic form,withou\na transcript of the \nportions offered mustNM R\nbe providedRule 1\n  \nNM R DIST CT RCP\nRule 1-032\n \nAudiotaped and\nvideotaped depositions\n \nNM R DIST CT RCP\nRule 1-030.1\n \nForm of presentationNo lim\nof nonstenographicprescr\ntestimony in court \nproceedings is notNY C\nspecified \n \nNY CPLR Rule 3117\n \n\nre than 50\nt leave of court\n DIST CT RCP\n-033\nit on number is\nibed\nPLR Rule 3130",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 377
+  },
+  "extracted_date": "2025-11-05T02:38:29.311918",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 30,
+      "offset_end": 36,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 89,
+      "offset_end": 95,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 151,
+      "offset_end": 157,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 204,
+      "offset_end": 210,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 270,
+      "offset_end": 276,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n3106",
+      "type": "court_rule",
+      "offset_start": 329,
+      "offset_end": 338,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 411,
+      "offset_end": 418,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 458,
+      "offset_end": 465,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 510,
+      "offset_end": 517,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3106",
+      "type": "court_rule",
+      "offset_start": 1028,
+      "offset_end": 1037,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1429,
+      "offset_end": 1435,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3109",
+      "type": "court_rule",
+      "offset_start": 1772,
+      "offset_end": 1781,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1922,
+      "offset_end": 1928,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1992,
+      "offset_end": 1998,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3117",
+      "type": "court_rule",
+      "offset_start": 2123,
+      "offset_end": 2132,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3130",
+      "type": "court_rule",
+      "offset_start": 2207,
+      "offset_end": 2216,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:39:16.028642",
+  "summary": "Et Leave of court shall be obtained only if the plaintiff seeks to take a deposition prior Oralto the expiration of 30 days after service of the summons and complaint",
+  "summary_method": "sumy",
+  "summary_char_count": 166,
+  "original_char_count": 2216,
+  "compression_ratio": 0.07
+}

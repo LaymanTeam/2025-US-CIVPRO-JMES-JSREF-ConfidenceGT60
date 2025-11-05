@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4493",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "s upon an\ntion arising out\nnsumer debt\nrily for personal,\n, or household\nses shall be\nenced within six\ncovery of\n or overtime\nages, fees, or\nies accruing\nany federal or\naw respecting the\nnt of wages or\nme or damages,\nr penalties\nt, that if the\nyer fails to\nt payroll records\npecified date\nequest of the\ntment of Labor\ndustry or if\nnpayment is\nl and not the\nof mistake or\nrtence, the\ntion is 3 years.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:33.616349",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.903596",
+  "summary": "s upon an tion arising out nsumer debt rily for personal, , or household ses shall be enced within six covery of or overtime ages, fees, or ies accruing any federal or aw respecting the nt of wages or me or damages, r penalties t, that if the yer fails to t payroll records pecified date equest of the tment of Labor dustry or if npayment is l and not the of mistake or rtence, the tion is 3 years.",
+  "summary_method": "sumy",
+  "summary_char_count": 398,
+  "original_char_count": 399,
+  "compression_ratio": 1.0
+}

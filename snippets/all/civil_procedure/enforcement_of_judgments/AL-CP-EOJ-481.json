@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-CP-EOJ-481",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "(11)\nMinerals or the like\n(including oil and gas)\nto be extracted\n \nCA CIV PRO \u00a7\n487.010\n \n\nextinguishedwas en\n otherw\nCA CIV PRO \u00a7this ar\n683.020of the\n renew\nand ex\nof enf\njudgm\nfor a p\nyears \napplic\n \nCA C\n683.12\n \nIf cred\nwrit fo\nmore \nafter j\nentere\nmust i\nstating\nwrit is\n \nCA C\n683.04\n \n\ntered; except as\nise provided in\nticle, the filing\n application\ns the judgment\ntends the period\norceability of the\nent as renewed\neriod of 10\nfrom the date the\nation is filed\nIV PRO \u00a7\n0\nitor applies for\nr enforcement\nthan 10 years\nudgment was\nd or renewed,\nnclude affidavit\n facts showing\n not barred\nIV PRO \u00a7\n0",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 116
+  },
+  "extracted_date": "2025-11-05T02:38:29.504269",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 79,
+      "offset_end": 80,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7this', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 130,
+      "offset_end": 135,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 477,
+      "offset_end": 478,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 603,
+      "offset_end": 604,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:19.958536",
+  "summary": "extinguishedwas en otherw CA CIV PRO \u00a7this ar 683.020of the renew and ex of enf judgm for a p years applic",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 606,
+  "compression_ratio": 0.17
+}

@@ -1,0 +1,13 @@
+{
+  "state": "NJ",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Statutes & Regulations",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nj/arbitrationawards/statutes_and_regulations/NJ-A-S&R-7552.json"
+    }
+  ]
+}

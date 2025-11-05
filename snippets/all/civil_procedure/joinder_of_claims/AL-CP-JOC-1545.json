@@ -1,0 +1,80 @@
+{
+  "snippet_id": "AL-CP-JOC-1545",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "WISCONSIN\n \nWI ST 799.40 Evi\nactions\n \nWI ST 799.41\nComplaint in evict\nactions\n \nWI ST 799.44 Ord\nfor judgment; writ\nrestitution\n \nWI ST 801.05 Per\njurisdiction, groun\nfor generally\n \nWI ST 803.02 Join\nof claims and reme\n \nWYOMING\n \nWY R RCP Rule 1\nJoinder of Claims\n \nUNITED STATES\n \n28 U.S.C.A., FRC\nRule 18 Joinder of\nClaims\n \n\nA party asserting a\nclaim may join as many\nctionclaims as the party has\nagainst the opposing\nparty\n \nionWI ST 803.02\n \ner\n of\nsonal\nds\nder\ndies\nA party asserting a\nclaim may join as many\n8claims as the party has\nagainst the opposing\nparty\n \nWY R RCP Rule 18\n \nA party asserting a\nclaim may join as many\nPclaims as the party has\nagainst the opposing\nparty\n \n28 U.S.C.A., FRCP\nRule 18\n \n\nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nWI ST 803.02\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nWY R RCP Rule 18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 255
+  },
+  "extracted_date": "2025-11-05T02:38:30.462210",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 242,
+      "offset_end": 248,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 302,
+      "offset_end": 309,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 581,
+      "offset_end": 588,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 706,
+      "offset_end": 713,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1281,
+      "offset_end": 1288,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:47.557582",
+  "summary": "WI ST 799.44 Ord for judgment; writ restitution",
+  "summary_method": "sumy",
+  "summary_char_count": 47,
+  "original_char_count": 1436,
+  "compression_ratio": 0.03
+}

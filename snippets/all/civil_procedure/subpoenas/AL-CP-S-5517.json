@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5517",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The fact of suchcourt \npayment, or the signedsubpo\nwaiver thereof by thebeen i\nperson named in the \nsubpoena, shall beSD ST\nstated in the return.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:34.158374",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:05.421064",
+  "summary": "The fact of suchcourt payment, or the signedsubpo waiver thereof by thebeen i person named in the subpoena, shall beSD ST stated in the return.",
+  "summary_method": "sumy",
+  "summary_char_count": 143,
+  "original_char_count": 145,
+  "compression_ratio": 0.99
+}

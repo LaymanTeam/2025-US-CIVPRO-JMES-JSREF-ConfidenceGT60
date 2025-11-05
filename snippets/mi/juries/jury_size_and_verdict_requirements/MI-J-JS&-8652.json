@@ -1,0 +1,42 @@
+{
+  "snippet_id": "MI-J-JS&-8652",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MI",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "A jury shall consist of 6 persons, and except in cases involving the possible commitment of a person to a mental, correctional or training institution, a verdict is received when 5 jurors agree; where 12 jurors try a case, verdict shall be received when 10 jurors agree (MCR 2.514; MCLS \u00a7 600.1352; MCLS Const.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:38.173339",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 287,
+      "offset_end": 288,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:44.191995",
+  "summary": "A jury shall consist of 6 persons, and except in cases involving the possible commitment of a person to a mental, correctional or training institution, a verdict is received when 5 jurors agree; where 12 jurors try a case, verdict shall be received when 10 jurors agree (MCR 2.514; MCLS \u00a7 600.1352; MCLS Const.",
+  "summary_method": "sumy",
+  "summary_char_count": 310,
+  "original_char_count": 310,
+  "compression_ratio": 1.0
+}

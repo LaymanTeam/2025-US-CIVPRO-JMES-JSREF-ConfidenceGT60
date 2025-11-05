@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-PJ-2974",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 78,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Every\nperson who engages\nin the regular or\nsystematic solicitation\nof consumers in this\nstate to purchase\ntobacco products in\nany manner without a\nlicense as required by\nthis chapter must, by\nso doing, be considered\nto appoint the secretary\nof state as its agent\nupon whom all lawful\nprocess may be served.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:31.373321",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:16.903528",
+  "summary": "Every person who engages in the regular or systematic solicitation of consumers in this state to purchase tobacco products in any manner without a license as required by this chapter must, by so doing, be considered to appoint the secretary of state as its agent upon whom all lawful process may be served.",
+  "summary_method": "sumy",
+  "summary_char_count": 306,
+  "original_char_count": 306,
+  "compression_ratio": 1.0
+}

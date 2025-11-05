@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1445",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 115,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Once\nthe rate of interest\nis established by a\njudgment or decree\nas provided in this\nsection, that established\nrate shall thereafter\nremain constant for that\nparticular judgment or\ndecree, notwithstanding\nchanges in the Federal\nReserve District\ndiscount rate in effect\nin subsequent years.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:29.837660",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:45.065349",
+  "summary": "Once the rate of interest is established by a judgment or decree as provided in this section, that established rate shall thereafter remain constant for that particular judgment or decree, notwithstanding changes in the Federal Reserve District discount rate in effect in subsequent years.",
+  "summary_method": "sumy",
+  "summary_char_count": 289,
+  "original_char_count": 289,
+  "compression_ratio": 1.0
+}

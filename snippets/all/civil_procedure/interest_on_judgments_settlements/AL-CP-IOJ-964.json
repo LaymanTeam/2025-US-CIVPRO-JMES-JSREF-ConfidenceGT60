@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-964",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "A judgment,\nwhether against the\ncommonwealth or any\nother body politic or\ncorporate, shall bear\ninterest at the rate\ncalculated pursuant\nto the provisions of\nthis section from the\ndate of the entry of\nsuch judgment to and\nincluding the last day\nof the month prior to\nthe month in which\nsuch judgment is\nsatisfied, except that a\njudgment against the\ncommonwealth shall\nnot bear interest if it is\nsatisfied within thirty\ndays of such entry.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:29.775007",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:31.655343",
+  "summary": "A judgment, whether against the commonwealth or any other body politic or corporate, shall bear interest at the rate calculated pursuant to the provisions of this section from the date of the entry of such judgment to and including the last day of the month prior to the month in which such judgment is satisfied, except that a judgment against the commonwealth shall not bear interest if it is satisfied within thirty days of such entry.",
+  "summary_method": "sumy",
+  "summary_char_count": 438,
+  "original_char_count": 438,
+  "compression_ratio": 1.0
+}

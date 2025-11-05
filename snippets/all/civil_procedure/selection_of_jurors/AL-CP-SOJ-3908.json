@@ -1,0 +1,161 @@
+{
+  "snippet_id": "AL-CP-SOJ-3908",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "\u00a7 45\nAlternate jurors\n \nPA ST RCP Rule 2\nVoir Dire\n \nPA ST RCP Rule 2\nPeremptory Challe\n \nRHODE ISLAND\n \nRI ST \u00a7 9-10-13\nAlternate jurors\n \nRI R RCP Rule 47\nJurors\n \nSOUTH CAROLI\n \nSC ST \u00a7 14-7-105\nImpaneling jury; i\ncourt of common p\n \nSC ST \u00a7 14-7-107\nObjections for cau\nto be made before\nstriking; requireme\nof additional jury \nwhere disqualifica\nare discovered afte\nstriking\n \nSC ST \u00a7 14-7-112\nChallenges and str\nof alternate jurors\n \nSC R RCP Rule 47\nJurors\n \nSOUTH DAKOTA\n \n\nThe court may permit\nthe parties or their\n64attorneys to conduct\nthe examination or\nmay itself conduct the\n20.3examination\n \nPA ST RCP Rule 220.1\n21 \nnges\nThe court may permit\nthe parties or their\nattorneys to conduct\nthe examination or\nmay itself conduct the\nexamination\n \nRI R RCP Rule 47\n \nNAThe court may permit\nthe parties or their\n0attorneys to conduct\nnthe examination of\nleasprospective jurors or\nmay itself conduct the\n0examination\nse \nSC R RCP Rule 47\nnt \nlist\ntions\nr\n0\nikes\nThe parties or their\nattorneys conduct the\nexamination\n\nand permit them to be\nexercised separately or\njointly\n \nOR R RCP ORCP 57\n \n4 peremptory\nchallenges per party,\nbut the court may allow\nadditional peremptory\nchallenges and allocate\nthem among multiple\nparties\n \nPA ST RCP Rule 221\n \nNone\n \nOne strike for each\nalternate juror\n \nSC ST \u00a7 14-7-1120\n \n3 peremptory\nchallenges per party;\nwhen the parties on\n\nPeremptory challengesAltern\nshall be exercised inimpan\nturn beginning with the \nplaintiff and following42 Pa.\nin the order in which \nthe party was named or\nbecame a party to the\naction\n \nPA ST RCP Rule 221\n \nNoneUp to \n may b\n \nRI ST\n \nThe parties or theirUp to \nattorneys shallmay b\nalternately strike from \nthe jury list until thereSC R \nare but twelve left \n In cou\nSC ST \u00a7 14-7-1050pleas\n  \nSC ST\n \nPeremptory challengesIn add\nare taken by theidentif\nparties alternately,15-6-4\n\nate jurors may be\neled\nC.S.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 320
+  },
+  "extracted_date": "2025-11-05T02:38:32.898177",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 34,
+      "offset_end": 40,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 63,
+      "offset_end": 69,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 111,
+      "offset_end": 112,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 149,
+      "offset_end": 156,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 187,
+      "offset_end": 188,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 243,
+      "offset_end": 244,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 387,
+      "offset_end": 388,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 448,
+      "offset_end": 455,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 220",
+      "type": "court_rule",
+      "offset_start": 616,
+      "offset_end": 624,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 764,
+      "offset_end": 771,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 935,
+      "offset_end": 942,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 221",
+      "type": "court_rule",
+      "offset_start": 1243,
+      "offset_end": 1251,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1305,
+      "offset_end": 1306,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 221",
+      "type": "court_rule",
+      "offset_start": 1572,
+      "offset_end": 1580,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1750,
+      "offset_end": 1751,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:40:34.451469",
+  "summary": "The parties or theirUp to attorneys shallmay b alternately strike from the jury list until thereSC R are but twelve left In cou SC ST \u00a7 14-7-1050pleas",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 1887,
+  "compression_ratio": 0.08
+}

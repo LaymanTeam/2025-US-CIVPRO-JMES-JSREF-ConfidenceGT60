@@ -1,0 +1,33 @@
+{
+  "snippet_id": "NC-DC-MAA-8291",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NC",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "In any medical malpractice action in which the plaintiff is entitled to an award of noneconomic damages, the total amount of noneconomic damages for which judgment is entered against all defendants shall not exceed $500,000 (N.C. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:37.879453",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:48.254201",
+  "summary": "In any medical malpractice action in which the plaintiff is entitled to an award of noneconomic damages, the total amount of noneconomic damages for which judgment is entered against all defendants shall not exceed $500,000 (N.C. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 240,
+  "original_char_count": 240,
+  "compression_ratio": 1.0
+}

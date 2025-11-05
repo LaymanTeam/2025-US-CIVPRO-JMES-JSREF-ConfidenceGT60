@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-SCF-099",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "\u00a7\n-1, the plaintiff\ns the right to\nl from any\ne decision\ned in a small\n action; the\nant may, within\n, exclusive of\nays, Sundays,\ngal holidays,\nan appeal\nny adverse\non other than\ndescribed in\n 10-16-14.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:29.055293",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:12.325955",
+  "summary": "\u00a7 -1, the plaintiff s the right to l from any e decision ed in a small action; the ant may, within , exclusive of ays, Sundays, gal holidays, an appeal ny adverse on other than described in 10-16-14.",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 201,
+  "compression_ratio": 0.99
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "OK-V-VTL-10385",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OK",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "A change of venue shall be made to a county where objections based on the inability to get a fair and impartial trial do not exist (12 Okl.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:40.260185",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:12.111801",
+  "summary": "A change of venue shall be made to a county where objections based on the inability to get a fair and impartial trial do not exist (12 Okl.",
+  "summary_method": "sumy",
+  "summary_char_count": 139,
+  "original_char_count": 139,
+  "compression_ratio": 1.0
+}

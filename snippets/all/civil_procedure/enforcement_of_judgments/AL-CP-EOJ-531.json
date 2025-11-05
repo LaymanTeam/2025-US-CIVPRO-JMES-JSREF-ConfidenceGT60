@@ -1,0 +1,142 @@
+{
+  "snippet_id": "AL-CP-EOJ-531",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "3501\nActions for arreara\nof child support\n \nMAINE\n \nME ST T. 14 \u00a7 75\nyears\n \nME ST T. 14 \u00a7 86\nPresumption of\npayment after 20 y\n \nME ST T. 14 \u00a7 16\nEntry of judgment\nattachments and ri\nto disclose preserv\ndeath of party\n \nME ST T. 14 \u00a7 19\nExpenses part of\nexecution\n \nME ST T. 14 \u00a7 19\nCreditor or debtor\nact by representati\n \nME ST T. 14 \u00a7 19\nLands of debtor to\nState sold on exec\n \nME ST T. 14 \u00a7 19\nAttachment of righ\nto conveyance effe\npremises\n \nME ST T. 14 \u00a7 19\nDeed given to assi\nright sold; remedy\npurchaser\n \nME ST T. 14 \u00a7 19\nAlleged assignmen\ncontested\n \n\nvival\nts\n.1\nges\nA judgment creditor,\nfor the purpose of\n2 Sixdetermining the ability\nof the judgment debtor\nto satisfy the judgment,\n4may subpoena the\njudgment debtor by\nearsdisclosure subpoena to\nappear before a judge\n01of the District Court;\n;subpoenas shall be\nghtsissued in blank by the\ned;clerks of the District\nCourt; subpoena shall\nset forth the title of\n51the action; the date\nand place where the\njudgment debtor is\nordered to appear for\n52the disclosure hearing;\n mayan order to produce any\nvedocuments requested\nby the judgment\n54creditor; a warning\nthat failure to obey\nutionthe subpoena may\nresult in the arrest\n55of that person or an\ntorder to the debtor's\nctsemployer to withhold a\nportion of the debtor's\nwage, or both; and a\n56notification that the\ngnee;debtor is entitled to\n ofbe heard on issues\nconcerning his ability\nto pay the judgment\n57and whether his income\ntor assets are exempt\nfrom court order\n \n\nAn order entered\npursuant to this section\nconstitutes a lien\nagainst the property\nwhich is the subject\nof the order and\nagainst the proceeds\nof any disposition of\nthe property by the\njudgment debtor which\noccurs at any time after\nentry of the order; lien\nextends to proceeds\nof any disposition of\nthe property, real or\npersonal, subject to the\nlien of the judgment\ncreditor; the lien must\nbe for the full amount\nof the unpaid judgment,\ninterest and costs\n \nME ST T. 14 \u00a7 3131\n \n\nGenerally, 6 yearsAlias \n execu\nME ST T. 14 \u00a7 752issued\n after d\nHowever, everyof pre\njudgment and decree ofand no\nany court of record of \nthe United States, or ofME S\nany state, or justice of \nthe peace in this StateFirst e\nshall be presumed to bebe don\npaid and satisfied at thejudgm\nend of 20 years after \nany duty or obligationsME S\naccrued by virtue of \nsuch judgment or\ndecree\n \nME ST T. 14 \u00a7 864\n \n\nor pluries\ntion may be\n within 10 years\nay of issuance\nceding execution\nt afterwards\nT T. 14 \u00a7 4653\nxecution must\ne within year of\nent\nT T. 14 \u00a7 4652",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "must",
+      "shall",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 465
+  },
+  "extracted_date": "2025-11-05T02:38:29.522466",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 64,
+      "offset_end": 65,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 89,
+      "offset_end": 90,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 142,
+      "offset_end": 143,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 233,
+      "offset_end": 234,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 279,
+      "offset_end": 280,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 337,
+      "offset_end": 338,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 394,
+      "offset_end": 395,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 460,
+      "offset_end": 461,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 527,
+      "offset_end": 528,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1956,
+      "offset_end": 1957,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2010,
+      "offset_end": 2011,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2363,
+      "offset_end": 2364,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2465,
+      "offset_end": 2466,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2515,
+      "offset_end": 2516,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:39:21.190602",
+  "summary": "Generally, 6 yearsAlias execu ME ST T. 14 \u00a7 752issued after d However, everyof pre judgment and decree ofand no any court of record of the United States, or ofME S any state, or justice of the peace in this StateFirst e shall be presumed to bebe don paid and satisfied at thejudgm end of 20 years after any duty or obligationsME S accrued by virtue of such judgment or decree",
+  "summary_method": "sumy",
+  "summary_char_count": 375,
+  "original_char_count": 2521,
+  "compression_ratio": 0.15
+}

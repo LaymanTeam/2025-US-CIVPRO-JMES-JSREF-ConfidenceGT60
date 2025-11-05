@@ -1,0 +1,40 @@
+{
+  "state": "MI",
+  "state_code": "MI",
+  "domain_count": 10,
+  "subdomain_count": 19,
+  "total_snippets": 20,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/mi/adr.json"
+    },
+    {
+      "$ref": "../domains/mi/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/mi/class_action.json"
+    },
+    {
+      "$ref": "../domains/mi/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/mi/juries.json"
+    },
+    {
+      "$ref": "../domains/mi/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/mi/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/mi/notice.json"
+    },
+    {
+      "$ref": "../domains/mi/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/mi/venue.json"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "state": "SD",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/sd/juries/conduct_of_voir_dire/SD-J-COV-8871.json"
+    }
+  ]
+}

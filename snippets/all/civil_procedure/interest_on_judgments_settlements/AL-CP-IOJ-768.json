@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-IOJ-768",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "HI ST \u00a7 478-3\n \nest,The plaintiff shall\nwithin two years after\nfinal judgment pay\nthe amount assessed\nas compensation or\ndamages and upon\nfailure so to do all\nrestrights which may have\nbeen obtained by the\njudgment shall be\nlost to the plaintiff;\nand if such payment\nis delayed more than\nthirty days after final\njudgment, then interest\nshall be added at the\nrate of five per cent\na year.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 70
+  },
+  "extracted_date": "2025-11-05T02:38:29.752964",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:27.142820",
+  "summary": "est,The plaintiff shall within two years after final judgment pay the amount assessed as compensation or damages and upon failure so to do all restrights which may have been obtained by the judgment shall be lost to the plaintiff; and if such payment is delayed more than thirty days after final judgment, then interest shall be added at the rate of five per cent a year.",
+  "summary_method": "sumy",
+  "summary_char_count": 371,
+  "original_char_count": 387,
+  "compression_ratio": 0.96
+}

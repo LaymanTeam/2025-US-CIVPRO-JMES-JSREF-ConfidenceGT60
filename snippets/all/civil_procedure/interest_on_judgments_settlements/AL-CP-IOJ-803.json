@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-803",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "When judgment\nis entered upon any\naward, report or\nverdict, interest shall be\ncomputed at the above\nrate, from the time\nwhen made or rendered\nto the time of entering\njudgment upon the\nsame, and included in\nthe judgment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:29.757252",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:27.863853",
+  "summary": "When judgment is entered upon any award, report or verdict, interest shall be computed at the above rate, from the time when made or rendered to the time of entering judgment upon the same, and included in the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 219,
+  "original_char_count": 219,
+  "compression_ratio": 1.0
+}

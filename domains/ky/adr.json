@@ -1,0 +1,18 @@
+{
+  "state": "KY",
+  "domain": "ADR",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ky/adr/alternative_dispute_resolution.json"
+    },
+    {
+      "$ref": "../../subdomains/ky/adr/intervention.json"
+    },
+    {
+      "$ref": "../../subdomains/ky/adr/party_submission_of_exceptions_objections.json"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "snippet_id": "AL-CP-ED-411",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "26.1\n \nParty may request\ndiscovery of\nelectronically stored\ninformation\n \nND R RCP Rule 34\n \nOne subject for\nconsideration at pretrial\nconference is discovery\nof electronically stored\ninformation\n \nND R RCP Rule 16\n \nBusiness records,\nincluding electronically\nstored information,\nmay be produced\nin response to\ninterrogatory\n \nND R RCP Rule 33\n \nIn U.S. District\nCourt for Northern\nDistrict, agenda for\nCase Management\nConference must\ninclude discussion of\nelectronic discovery\nissues\n \nOH R USDCTND LR\n16.3\n \nIn U.S. District Court\nfor Southern District,\nparties are encouraged\n\nParty need notNone\nprovide discovery of \nelectronically store\ninformation due to\nundue burden or cost\n \nND R RCP Rule 26\n \nAbsent exceptional\ncircumstances, court\nmay not impose\nsanctions for failing to\nproduce electronically\nstored information lost\nas result of routine,\ngood-faith operations\n \nND R RCP Rule 37\n \nParty need notAbsen\nprovide electronicallycircum\nstored information ifmay n\nproduction imposessancti\nundue burden or cost;provid\nother party may movestored\nto compel or move foras resu\nprotective order; courtgood-\nmay order production \nfor good cause uponOH ST\nconsideration of four \nfactors\n \nOH ST RCP Rule 26\n \n\nt exceptional\nstances, court\not impose\nons for failing to\ne electronically\n information lost\nlt of routine,\nfaith operation\n RCP Rule 37",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "must",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 198
+  },
+  "extracted_date": "2025-11-05T02:38:29.400223",
+  "citations": [
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 83,
+      "offset_end": 90,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 207,
+      "offset_end": 214,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 336,
+      "offset_end": 343,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 693,
+      "offset_end": 700,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 885,
+      "offset_end": 892,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 1199,
+      "offset_end": 1206,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 1339,
+      "offset_end": 1346,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:18.487686",
+  "summary": "t exceptional stances, court ot impose ons for failing to e electronically information lost lt of routine, faith operation RCP Rule 37",
+  "summary_method": "sumy",
+  "summary_char_count": 134,
+  "original_char_count": 1346,
+  "compression_ratio": 0.1
+}

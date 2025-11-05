@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5218",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MT ST 26-2-301\n \nA witness must answer\nquestions legal and\npertinent to the matter\nin issue though his\nanswer may establish a\nclaim against himself,\nbut he need not give an\nanswer which will have\na tendency to subject\nhim to punishment\nfor a felony, nor need\nhe give an answer\nwhich will have a direct\ntendency to degrade his\ncharacter unless it be to\nthe very fact in issue or\nto a fact from which the\nfact in issue would be\npresumed.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "will",
+      "will",
+      "would"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 83
+  },
+  "extracted_date": "2025-11-05T02:38:34.114264",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.033783",
+  "summary": "A witness must answer questions legal and pertinent to the matter in issue though his answer may establish a claim against himself, but he need not give an answer which will have a tendency to subject him to punishment for a felony, nor need he give an answer which will have a direct tendency to degrade his character unless it be to the very fact in issue or to a fact from which the fact in issue would be presumed.",
+  "summary_method": "sumy",
+  "summary_char_count": 418,
+  "original_char_count": 435,
+  "compression_ratio": 0.96
+}

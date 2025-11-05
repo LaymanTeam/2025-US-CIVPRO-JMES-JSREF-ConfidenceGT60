@@ -1,0 +1,52 @@
+{
+  "snippet_id": "AL-CP-SCF-029",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "24-8\n \n\nperjury\n \nCO ST SM CL CTS\nRule 506\n \nEach defendant shall\nfile a written and\nsigned response on or\nbefore the trial date; at\nthe time of filing the\nresponse or appearing,\nwhichever occurs first,\neach defendant shall\npay the docket fee\nprescribed by law\n \nCO ST SM CL CTS\nRule 507\n \nA defendant, unlessExcep\nthe judicial authorityin Sec\nshall otherwise order,the jud\nshall be defaulteddecisi\nand judgment shallin the \nenter in accordancesessio\nwith the provisionsconclu\nof Section 24-24,Gener\nunless such defendant51-19\nshall, personally or by \nrepresentative, not laterCT R \nthan the answer date,Sec.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 95
+  },
+  "extracted_date": "2025-11-05T02:38:29.018868",
+  "citations": [
+    {
+      "text": "Rule 506",
+      "type": "court_rule",
+      "offset_start": 34,
+      "offset_end": 42,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 507",
+      "type": "court_rule",
+      "offset_start": 279,
+      "offset_end": 287,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:09.607442",
+  "summary": "A defendant, unlessExcep the judicial authorityin Sec shall otherwise order,the jud shall be defaulteddecisi and judgment shallin the enter in accordancesessio with the provisionsconclu of Section 24-24,Gener unless such defendant51-19 shall, personally or by representative, not laterCT R than the answer date,Sec.",
+  "summary_method": "sumy",
+  "summary_char_count": 315,
+  "original_char_count": 608,
+  "compression_ratio": 0.52
+}

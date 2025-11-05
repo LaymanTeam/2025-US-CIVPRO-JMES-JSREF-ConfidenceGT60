@@ -1,0 +1,122 @@
+{
+  "snippet_id": "AL-T-TR-6893",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Provision for struc\nawards\n \nME ST T. 24-A \u00a7 \nTransfer of structu\nsettlement paymen\nrights\n \nME ST T. 24-A \u00a7 \nCarrier liability; ca\nof action\n \nMARYLAND\n \nMD CTS & JUD\nPRO \u00a7 3-2A-09\nNoneconomic dam\nmedical expenses,\nfuture loss of earn\n \nMD CTS & JUD P\n\u00a7 5-1102 Direct or\nindirect transfer of\nstructured settleme\npayment rights\n \nMD CTS & JUD P\n\u00a7 10-913 Actions \npunitive damages\n \nMD CTS & JUD P\n\u00a7 11-108 Nonecon\ndamages related to\npersonal injury or\nwrongful death\n \nMD CTS & JUD P\n\u00a7 11-109 Economi\ndamages for perso\ninjury or wrongful\ndeath\n \nMASSACHUSET\n \nMA ST 231 \u00a7 60G\nReduction of awar\nof damages; collat\nsources of benefits\n\nturedexclusive of litigation\nexpenses, be paid in\nwhole or in part by\n2243periodic payments\nredrather than by a lump-\ntsum payment if the\naward equals or\nexceeds $250,000\n4313in future damages,\nuseincluding, but not\nlimited to, expert\nwitness fees, attorneys'\nfees and court costs\n \nME ST T. 24 \u00a7 2951\n \nIn medical malpractice\nactions, a court may\nemploy a neutral\nexpert witness to\nages,testify on the issue\n andof plaintiff\u2019s future\ningsmedical expenses or\nfuture loss of earnings\nRO \nMD CTS & JUD PRO\n\u00a7 3-2A-09\nnt \nRO\nfor\nRO\nomic\nRO\nc\nnal\nTSNone\n \nd\neral\n\nNone\n \nNone\n \n\nIn any action forNonec\npunitive damagesin an a\nfor personal injury,person\nevidence of thepain a\ndefendant's financialinconv\nmeans is not admissiblephysic\nuntil there has been adisfigu\nfinding of liability andof con\nthat punitive damagesother \nare supportable underinjury\nthe factsdamag\n for wr\nMD CTS & JUD PROinclud\n\u00a7 10-913anguis\n pain a\nloss o\ncompa\ncomfo\ncare, m\nparent\ncare, a\ncouns\nguidan\n \nMD C\n\u00a7 11-1\n \nIn any action forIn any\nmalpractice, if courtmedic\nfinds that any cost orbroug\nexpense was replaced,provid\ncompensated, orthe co\nindemnified from anyany aw\n\nonomic damages\nction for\nal injury include\nnd suffering,\nenience,\nal impairment,\nrement, loss\nsortium, or\nnon-pecuniary\n.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 317
+  },
+  "extracted_date": "2025-11-05T02:38:36.622937",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 43,
+      "offset_end": 44,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 107,
+      "offset_end": 108,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 172,
+      "offset_end": 173,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 253,
+      "offset_end": 254,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 345,
+      "offset_end": 346,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 397,
+      "offset_end": 398,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 484,
+      "offset_end": 485,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 570,
+      "offset_end": 571,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 929,
+      "offset_end": 930,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1138,
+      "offset_end": 1139,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1525,
+      "offset_end": 1526,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1610,
+      "offset_end": 1611,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:41:31.437482",
+  "summary": "In any action forNonec punitive damagesin an a for personal injury,person evidence of thepain a defendant's financialinconv means is not admissiblephysic until there has been adisfigu finding of liability andof con that punitive damagesother are supportable underinjury the factsdamag for wr MD CTS & JUD PROinclud \u00a7 10-913anguis pain a loss o compa comfo care, m parent care, a couns guidan",
+  "summary_method": "sumy",
+  "summary_char_count": 391,
+  "original_char_count": 1897,
+  "compression_ratio": 0.21
+}

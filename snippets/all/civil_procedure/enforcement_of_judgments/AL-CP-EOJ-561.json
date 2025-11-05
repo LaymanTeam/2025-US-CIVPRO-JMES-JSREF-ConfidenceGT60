@@ -1,0 +1,82 @@
+{
+  "snippet_id": "AL-CP-EOJ-561",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "NEW MEXICO\n \nNM ST \u00a7 39-1-6\nMoney judgment;\ndocketing; transcri\njudgment; lien on \nestate; supersedeas\n \nNM ST \u00a7 39-1-20\nExecution after\njudgment\n \nNM ST \u00a7 39-4-1\nRight to execution\nissuance; levy and\njurisdiction\n \n\necosts or sum of money\nonsto be made of the real\nriorestate whereof such\neparty was seized on\nthe day when such real\nestate became liable\nto such debt, damages\nsputeand costs or sum of\nfmoney, specifying the\ntionsday particularly, or at\nurtsany time afterwards, in\nthe hands of any person\nthen having the same\nment \nonNJ ST 2A:17-1\nipal \nent\nent\nding\nppeal\ny\nwith\nion\nThe party in whose\nfavor any judgment,\norder or decree in\nany court may be\npt ofreturned, shall have\nrealexecution therefor in\nconformity to the order,\njudgment or decree;\nsaid execution may be\nissued to the sheriff\nof any county of the\nstate, and levy and sale\nmade in any county\n;wherein the judgment\n sale;debtor may have\nproperty subject to\nexecution; court where\nthe judgment or decree\nwas rendered shall have\n\nAny money judgment\nrendered in the\nsupreme court, court of\nappeals, district court\nor metropolitan court\nshall be docketed by\nthe clerk of the court\nand a transcript or\nabstract of judgment\nmay be issued by the\nclerk upon request of\nthe parties; judgment\nshall be a lien on\nthe real estate of the\njudgment debtor from\nthe date of the filing\nof the transcript of the\njudgment in the office\nof the county clerk of\n\n14 yearsAn ex\n at any\nNM ST \u00a7 39-1-6of any\n in a ju\nseven \nrendit\nthe jud\n \nNM S\n \n\necution may issue\n time, on behalf\none interested\ndgment, within\nyears after the\nion or revival of\ngment\nT \u00a7 39-1-20",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 287
+  },
+  "extracted_date": "2025-11-05T02:38:29.536585",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 19,
+      "offset_end": 20,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 111,
+      "offset_end": 112,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 154,
+      "offset_end": 155,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1442,
+      "offset_end": 1443,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1605,
+      "offset_end": 1606,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:21.915613",
+  "summary": "ecosts or sum of money onsto be made of the real riorestate whereof such eparty was seized on the day when such real estate became liable to such debt, damages sputeand costs or sum of fmoney, specifying the tionsday particularly, or at urtsany time afterwards, in the hands of any person then having the same ment onNJ ST 2A:17-1 ipal ent ent ding ppeal y with ion The party in whose favor any judgment, order or decree in any court may be pt ofreturned, shall have realexecution therefor in conformity to the order, judgment or decree; said execution may be issued to the sheriff of any county of the state, and levy and sale made in any county ;wherein the judgment sale;debtor may have property subject to execution; court where the judgment or decree was rendered shall have",
+  "summary_method": "sumy",
+  "summary_char_count": 779,
+  "original_char_count": 1614,
+  "compression_ratio": 0.48
+}

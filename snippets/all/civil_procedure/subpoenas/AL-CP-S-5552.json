@@ -1,0 +1,76 @@
+{
+  "snippet_id": "AL-CP-S-5552",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "TX R RCP Rule 1\nLimitations\n \nTX R RCP Rule 1\nWho May Issue\n \nTX R RCP Rule 1\nService\n \nTX R RCP Rule 1\nResponse\n \nTX R RCP Rule 1\nProtection of Perso\nfrom Undue Burde\nand Expense\n \nTX R RCP Rule\n176.8 Enforcemen\nSubpoena\n \nUTAH\n \n\n76.3an officer of the court.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:34.164366",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 15,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 39,
+      "offset_end": 45,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 71,
+      "offset_end": 77,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 97,
+      "offset_end": 103,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 124,
+      "offset_end": 130,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n176",
+      "type": "court_rule",
+      "offset_start": 191,
+      "offset_end": 199,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:41:06.001898",
+  "summary": "TX R RCP Rule 1 Protection of Perso from Undue Burde and Expense",
+  "summary_method": "sumy",
+  "summary_char_count": 64,
+  "original_char_count": 260,
+  "compression_ratio": 0.25
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2720",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Having an interest in,\nusing, or possessing\nreal property in this\nCommonwealth,\nproviding the claim\narises from the interest\nin, use of, or possession\nof the real property,\nprovided, however,\nthat such in personam\njurisdiction shall\nnot be imposed on\na nonresident who\ndid not himself\nvoluntarily institute\nthe relationship, and\ndid not knowingly\nperform, or fail to\nperform, the act or acts\nupon which jurisdiction\nis predicated; 7.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 69
+  },
+  "extracted_date": "2025-11-05T02:38:31.324637",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:11.585199",
+  "summary": "Having an interest in, using, or possessing real property in this Commonwealth, providing the claim arises from the interest in, use of, or possession of the real property, provided, however, that such in personam jurisdiction shall not be imposed on a nonresident who did not himself voluntarily institute the relationship, and did not knowingly perform, or fail to perform, the act or acts upon which jurisdiction is predicated; 7.",
+  "summary_method": "sumy",
+  "summary_char_count": 433,
+  "original_char_count": 433,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5606",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 101,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "of failure to attend\n \nWA ST 5.56.061\nFailure to attend\nconsidered contem\ncourt\n \nWA ST 5.56.070\nAttachment of wit\n \nWA ST 12.16.015\nDistrict court may\ncompel attendance\nwitness\n \nWA ST 12.16.030\nAttachment for\nnonappearance\n \nWA ST 12.16.050\nDamages for\nnonappearance\n \nWA R SUPER CT\nCR 45 Subpoena\n \nWA R CIV LTD JU\nCRLJ 45 Subpoen\n \n\nthis state.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:34.172860",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.313719",
+  "summary": "Failure to attend considered contem court",
+  "summary_method": "sumy",
+  "summary_char_count": 41,
+  "original_char_count": 348,
+  "compression_ratio": 0.12
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "IN-A-PSO-7041",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IN",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "To preserve an objection to an order of an administrative law judge for judicial review, a party must not be in default and must submit a written objection \n(Burns Ind.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "judge",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:36.745795",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.790600",
+  "summary": "To preserve an objection to an order of an administrative law judge for judicial review, a party must not be in default and must submit a written objection (Burns Ind.",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 168,
+  "compression_ratio": 0.99
+}

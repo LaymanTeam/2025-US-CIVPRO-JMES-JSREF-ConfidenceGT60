@@ -1,0 +1,151 @@
+{
+  "snippet_id": "AL-CP-JOC-1518",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "DE R CH CT Rule\nJoinder of Claims \nRemedies\n \nDE R SUPER CT \nRule 18 Joinder of\nClaims and Remed\n \nDE R COM PL CT\nCIV Rule 18 Joind\nClaims and Remed\n \nDE R FAM CT RC\nRule 18 Joinder of\nClaims and Remed\n \nDE R JP CTS CIV\nRule 18 Joinder of\nClaims and Remed\n \nDISTRICT OF\nCOLUMBIA\n \nDC CODE \u00a7 16-11\nSeparate action fo\nor damages\n \nDC CODE \u00a7 42-3\nAction in ejectmen\nClaims for arrears\nrent, double rent, a\nwaste; jurisdiction\ncourt; money judg\n \nDC R RCP Rule 1\nJoinder of Claims\n \nFLORIDA\n \n\n 18has against opposing\nandparty\n \nDE R SUPER CT RCP\nRCPRule 18\n \niesIn Court of Common\nPleas, party asserting a\nclaim may join, either\ner ofas independent or\niesalternate claims, as\nmany claims as party\nPhas against opposing\nparty\nies \nDE R COM PL CT\nCIV Rule 18\n \niesStatute allows an\nassociation to join in\na single action any\nnumber of claims\narising from the sale,\nhandling or delivery\nof its products or\ncommodities, which its\nstockholders or patrons\nmay have against any\nbuyer\n \nDE ST TI 3 \u00a7 8545\n \nA party asserting a\nclaim may join as many\nclaims as the party has\n11against the opposing\nr rentparty\n \nDC R RCP Rule 18\n211 \nt--\n of\nnd\n of\nment\n8\nA party may join all of\nthe party\u2019s claims or\n\nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nDC R RCP Rule 18\n \nNone\n \n\nhas ag\nparty\n \nDE R \n \nIn Fam\nparty \nclaim \nas ind\nalterna\nmany \nhas ag\nparty\n \nDE R \nRule 1\n \nIn Cou\nof the\nasserti\nmay jo\nas ind\nalterna\nmany \nhas ag\nparty\n \nDE R \nRule 1\n \nNoneA land\n with a\nposses\npremi\nunpaid\n \nDC C\n \nNoneDeriva\n in cert\n\nainst opposing\nCH CT Rule 18\nily Court,\nasserting a\nmay join, either\nependent or\nte claims, as\nclaims as party\nainst opposing\nFAM CT RCP\n8\nrt of Justices\n Peace, party\nng a claim\nin, either\nependent or\nte claims, as\nclaims as party\nainst opposing\nJP CTS CIV\n8\nlord may join\n claim to recover\nsion of the leased\nses a claim for\n rent\nODE \u00a7 42-3211\ntive claims\nain actions",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 401
+  },
+  "extracted_date": "2025-11-05T02:38:30.450894",
+  "citations": [
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 61,
+      "offset_end": 68,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 118,
+      "offset_end": 125,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 166,
+      "offset_end": 173,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 220,
+      "offset_end": 227,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 289,
+      "offset_end": 290,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 337,
+      "offset_end": 338,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 452,
+      "offset_end": 458,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 746,
+      "offset_end": 753,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 987,
+      "offset_end": 988,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1109,
+      "offset_end": 1116,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1470,
+      "offset_end": 1477,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1574,
+      "offset_end": 1580,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1654,
+      "offset_end": 1660,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1753,
+      "offset_end": 1760,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2069,
+      "offset_end": 2070,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 15,
+  "last_updated": "2025-11-05T02:39:35.033928",
+  "summary": "iesStatute allows an association to join in a single action any number of claims arising from the sale, handling or delivery of its products or commodities, which its stockholders or patrons may have against any buyer",
+  "summary_method": "sumy",
+  "summary_char_count": 217,
+  "original_char_count": 2102,
+  "compression_ratio": 0.1
+}

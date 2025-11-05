@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-PJ-3167",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 106,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "ANC ST\nprincipal who is not a \nresident of this StateCusto\nwho contracts with adesign\nsales representative tounder \nsolicit orders in thissubjec\nState shall be subjectjurisdi\nto personal jurisdictionwith r\nas provided in G.S.matter\n1-75.4.custod\n  \nNC ST \u00a7 66-192NC ST\n  \nS Corporations.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:31.412744",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 255,
+      "offset_end": 256,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:20.555602",
+  "summary": "principal who is not a resident of this StateCusto who contracts with adesign sales representative tounder solicit orders in thissubjec State shall be subjectjurisdi to personal jurisdictionwith r as provided in G.S.matter 1-75.4.custod",
+  "summary_method": "sumy",
+  "summary_char_count": 236,
+  "original_char_count": 287,
+  "compression_ratio": 0.82
+}

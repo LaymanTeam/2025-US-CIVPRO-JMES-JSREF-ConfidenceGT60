@@ -1,0 +1,36 @@
+{
+  "snippet_id": "WA-JI-TOC-9385",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "After counsel have completed their objections to any proposed instructions and the court has made any modifications, the court will provide each counsel with a copy of the final instructions and will read the instructions to the jury (Wash. CR 51)",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:39.195483",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:14.173724",
+  "summary": "After counsel have completed their objections to any proposed instructions and the court has made any modifications, the court will provide each counsel with a copy of the final instructions and will read the instructions to the jury (Wash. CR 51)",
+  "summary_method": "sumy",
+  "summary_char_count": 247,
+  "original_char_count": 247,
+  "compression_ratio": 1.0
+}

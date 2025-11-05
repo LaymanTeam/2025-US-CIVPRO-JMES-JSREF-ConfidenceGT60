@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2905",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(d) No court of\nanother state would\nhave jurisdiction under\nsubdivision (a), (b),\nor (c).",
+  "confidence_scores": {
+    "actionable": 0.82,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:31.358001",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:15.346700",
+  "summary": "(d) No court of another state would have jurisdiction under subdivision (a), (b), or (c).",
+  "summary_method": "sumy",
+  "summary_char_count": 89,
+  "original_char_count": 89,
+  "compression_ratio": 1.0
+}

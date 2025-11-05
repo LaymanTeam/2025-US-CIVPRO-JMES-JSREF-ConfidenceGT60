@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-4943",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "IL R S CT Rule 237\n \nFor good cause shown,\nthe court on motion\nmay quash or modify\n\nIn the event that aNone\nparty has subpoenaed \nan expert witness\nincluding, but not\nlimited to physicians\nor medical providers,\nand the expert witness\nappears in court, and a\nconflict arises between\nthe party subpoenaing\nthe expert witness and\nthe expert witness over\nthe fees charged by the",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 66
+  },
+  "extracted_date": "2025-11-05T02:38:34.075086",
+  "citations": [
+    {
+      "text": "Rule 237",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 18,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.551062",
+  "summary": "For good cause shown, the court on motion may quash or modify",
+  "summary_method": "sumy",
+  "summary_char_count": 61,
+  "original_char_count": 374,
+  "compression_ratio": 0.16
+}

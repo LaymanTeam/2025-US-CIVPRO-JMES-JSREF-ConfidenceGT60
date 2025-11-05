@@ -1,0 +1,21 @@
+{
+  "state": "WY",
+  "domain": "Jury Instructions",
+  "subdomain_count": 4,
+  "total_snippets": 4,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/wy/jury_instructions/questioning_of_witnesses_by_the_jury,_juror_note_taking,_and_juror_notebooks.json"
+    },
+    {
+      "$ref": "../../subdomains/wy/jury_instructions/timing_for_submission_of_jury_instructions_by_the_parties.json"
+    },
+    {
+      "$ref": "../../subdomains/wy/jury_instructions/timing_of_charging_the_jury_with_instructions.json"
+    },
+    {
+      "$ref": "../../subdomains/wy/jury_instructions/written_instructions_in_the_jury_room.json"
+    }
+  ]
+}

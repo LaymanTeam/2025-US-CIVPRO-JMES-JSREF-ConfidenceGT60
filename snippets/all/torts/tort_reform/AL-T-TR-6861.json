@@ -1,0 +1,107 @@
+{
+  "snippet_id": "AL-T-TR-6861",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "intent\n \nAL ST \u00a7 6-5-545\nEvidence admissib\nthat medical expen\nwill be reimbursed\ninformation subjec\ndiscovery\n \nAL ST \u00a7 6-5-641\nCertification of cla\n \nAL ST \u00a7 6-5-642\nAppeal of certifica\norder\n \nAL ST \u00a7 6-11-3 Fu\ndamages; requirem\nif damages greater\nthan $150,000;\nattorney's fees; per\npayments over per\nof years; specific\nfindings; evidence\nof financial ability\nto make payments\nevidence of presen\nvalue inadmissible\n \nAL ST \u00a7 6-11-20\nPunitive damages \nto be awarded othe\nthan where clear a\nconvincing eviden\nproven; definition\n \nAL ST \u00a7 6-11-21\nPunitive damages \nto exceed certain l\n \nAL ST \u00a7 6-11-51\nDefinitions\n \nAL ST \u00a7 6-11-52\nDisclosure stateme\n \nAL ST \u00a7 6-11-53\nAdvance approval\ncourt required; hea\n \nAL ST \u00a7 6-11-54\nEffects of transfer\nrights\n \n\nle\nses\n;\nt to\nsses\ntion\nture\nents\niodic\niod\n;\nt\nnot\nr\nnd\nce\ns\nnot\nimits\nnt\n by\nring\n of",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 145
+  },
+  "extracted_date": "2025-11-05T02:38:36.610129",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 118,
+      "offset_end": 119,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 157,
+      "offset_end": 158,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 201,
+      "offset_end": 202,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 426,
+      "offset_end": 427,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 537,
+      "offset_end": 538,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 593,
+      "offset_end": 594,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 623,
+      "offset_end": 624,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 660,
+      "offset_end": 661,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 715,
+      "offset_end": 716,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:41:30.780013",
+  "summary": "le ses ; t to sses tion ture ents iodic iod ; t not r nd ce s not imits nt by ring of",
+  "summary_method": "sumy",
+  "summary_char_count": 85,
+  "original_char_count": 842,
+  "compression_ratio": 0.1
+}

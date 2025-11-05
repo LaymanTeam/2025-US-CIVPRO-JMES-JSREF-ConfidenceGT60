@@ -1,0 +1,33 @@
+{
+  "snippet_id": "FL-J-NOP-8494",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "text": "3 challenges;\n Plus an additional 1 challenge in the selection of the alternate juror(s); additional peremptory challenges accruing to multiple parties on the opposing side must be divided equally among them \n (Fla. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:38.159242",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:46.136287",
+  "summary": "3 challenges; Plus an additional 1 challenge in the selection of the alternate juror(s); additional peremptory challenges accruing to multiple parties on the opposing side must be divided equally among them (Fla. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 220,
+  "original_char_count": 223,
+  "compression_ratio": 0.99
+}

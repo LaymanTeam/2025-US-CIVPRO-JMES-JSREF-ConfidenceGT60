@@ -1,0 +1,36 @@
+{
+  "snippet_id": "WI-JI-QOW-9402",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WI",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "After the jury is sworn, the court shall determine if the jurors may take notes of the proceedings, which if permitted, may be used during deliberations (Wis. Stat.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:39.197818",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:16.271901",
+  "summary": "After the jury is sworn, the court shall determine if the jurors may take notes of the proceedings, which if permitted, may be used during deliberations (Wis. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 164,
+  "compression_ratio": 1.0
+}

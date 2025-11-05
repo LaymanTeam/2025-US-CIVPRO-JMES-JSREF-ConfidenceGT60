@@ -1,0 +1,86 @@
+{
+  "snippet_id": "AL-CP-EOJ-537",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "lt;MA ST 235 \u00a7 8\n \nIf a judgment is\nrendered for the\nplaintiff by a court in\nnts;an action founded on\nsa judgment rendered\nby a court outside of\nterestthe commonwealth,\nrantexecution shall not\nissue until the plaintiff\nfiles with the court\nrendering the judgment\nltyin the later action a\ntranscript of the record\nof the judgment in\nthe earlier case under\nlthe seal of the court\nrendering it, attested\nby the clerk of such\ncourt; if a judgment\nis rendered for the\nplaintiff by a court in\nan action founded on a\njudgment rendered by a\ndifferent court, within\nionsthe commonwealth,\nsexecution shall not\n\nEvery judgment or\norder of the supreme\njudicial, superior or\nland court shall bear\ndate of the year, month\nand day when entered;\nbut the court may order\nit to be entered as of\nan earlier day than that\nof entry; all property\nwhich by common law\nis liable to be taken\non execution, may be\ntaken and sold thereon,\nexcept as otherwise\nexpressly provided\n \nMA ST 235 \u00a7 31\n \n\nJudgment lasts for 20If judg\nyearsunsati\n expira\nMA ST 260 \u00a7 20taking\n thereo\nAlias or successiveobtain\nexecution shall notby mo\nissue after expiration ofmay b\nfive years from returnthereo\nday of that whichdone w\npreceded itrender\n  \nMA ST 235 \u00a7 17MA S\n  \nMA S\n \n\nment remains\nsfied after\ntion of time for\n out execution\nn, creditor may\n new execution\ntion to court or\nring civil action\nn, provided it is\nithin 20 years of\ning\nT 235 \u00a7 19\nT 260 \u00a7 20",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 258
+  },
+  "extracted_date": "2025-11-05T02:38:29.525567",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 963,
+      "offset_end": 964,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1030,
+      "offset_end": 1031,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1215,
+      "offset_end": 1216,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1404,
+      "offset_end": 1405,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1415,
+      "offset_end": 1416,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:21.377720",
+  "summary": "Judgment lasts for 20If judg yearsunsati expira MA ST 260 \u00a7 20taking thereo Alias or successiveobtain execution shall notby mo issue after expiration ofmay b five years from returnthereo day of that whichdone w preceded itrender",
+  "summary_method": "sumy",
+  "summary_char_count": 228,
+  "original_char_count": 1419,
+  "compression_ratio": 0.16
+}

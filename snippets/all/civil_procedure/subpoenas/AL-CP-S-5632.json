@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5632",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 104,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Every subpoena shall\nrun in the name of the\nState, and shall (A)\nstate the name of the\ncourt from which it is\nissued; (B) state the\ntitle of the action, the\nname of the court in\nwhich it is pending,\nand its civil action\nnumber; (C) command\neach person to whom\nit is directed to attend\nand give testimony\nor to produce and\npermit inspection and\ncopying of designated\nbooks, documents\nor tangible things\nin the possession,\ncustody or control\nof that person, or to\npermit inspection of\npremises, at a time and\nplace therein specified;\nand (D) set forth the\ntext of subdivisions\n(c), (d) and (e) of this\nrule.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 112
+  },
+  "extracted_date": "2025-11-05T02:38:34.177541",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.722525",
+  "summary": "Every subpoena shall run in the name of the State, and shall (A) state the name of the court from which it is issued; (B) state the title of the action, the name of the court in which it is pending, and its civil action number; (C) command each person to whom it is directed to attend and give testimony or to produce and permit inspection and copying of designated books, documents or tangible things in the possession, custody or control of that person, or to permit inspection of premises, at a time and place therein specified; and (D) set forth the text of subdivisions (c), (d) and (e) of this rule.",
+  "summary_method": "sumy",
+  "summary_char_count": 605,
+  "original_char_count": 605,
+  "compression_ratio": 1.0
+}

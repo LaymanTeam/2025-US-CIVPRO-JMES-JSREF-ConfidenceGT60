@@ -1,0 +1,32 @@
+{
+  "snippet_id": "NM-A-I-7142",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NM",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "Any person showing that he will be substantially affected may intervene \n(N.M. Stat.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "will",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:36.755584",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:20.295073",
+  "summary": "Any person showing that he will be substantially affected may intervene (N.M. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 83,
+  "original_char_count": 84,
+  "compression_ratio": 0.99
+}

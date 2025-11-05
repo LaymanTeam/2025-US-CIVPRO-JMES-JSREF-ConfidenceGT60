@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4953",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Such tenderupon h\nshall not be requireddeeme\nto be made to a partyof the\nwho is subpoenaed orwhich\nto an officer, employee,issued\nagent or representativethe co\nof a party whichwitnes\nis an organization,thereu\nincluding the estateor act.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:34.076566",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.087426",
+  "summary": "Such tenderupon h shall not be requireddeeme to be made to a partyof the who is subpoenaed orwhich to an officer, employee,issued agent or representativethe co of a party whichwitnes is an organization,thereu including the estateor act.",
+  "summary_method": "sumy",
+  "summary_char_count": 236,
+  "original_char_count": 236,
+  "compression_ratio": 1.0
+}

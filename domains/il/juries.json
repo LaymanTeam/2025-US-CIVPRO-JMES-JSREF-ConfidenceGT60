@@ -1,0 +1,18 @@
+{
+  "state": "IL",
+  "domain": "Juries",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/il/juries/conduct_of_voir_dire.json"
+    },
+    {
+      "$ref": "../../subdomains/il/juries/jury_size_and_verdict_requirements.json"
+    },
+    {
+      "$ref": "../../subdomains/il/juries/time_to_demand_a_jury_trial_or_consent_to_waive_the_right_to_a_jury_trial.json"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "state": "VT",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/vt/jury_instructions/timing_of_charging_the_jury_with_instructions/VT-JI-TOC-9360.json"
+    },
+    {
+      "$ref": "../../snippets/vt/jury_instructions/timing_of_charging_the_jury_with_instructions/VT-JI-TOC-9361.json"
+    }
+  ]
+}

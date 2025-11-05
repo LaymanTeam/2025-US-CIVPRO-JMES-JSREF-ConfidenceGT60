@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-S-5294",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 65,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NEW MEXICO\n \nNM ST \u00a7 38-6-4 P\ndiem and mileage \nwitnesses\n \nNM R DIST CT R\nRule 1-045 Subpo\n \nNM R MUN CT P\n8-602 Subpoenas\n \n\nportions of them to be\ninspected by the parties\nand their attorneys\nand, in matrimonial\nactions and juvenile\nproceedings, by a\nprobation officer or\nother person designated\nby the court.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:34.125946",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 19,
+      "offset_end": 20,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 75,
+      "offset_end": 81,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:01.497625",
+  "summary": "portions of them to be inspected by the parties and their attorneys and, in matrimonial actions and juvenile proceedings, by a probation officer or other person designated by the court.",
+  "summary_method": "sumy",
+  "summary_char_count": 185,
+  "original_char_count": 312,
+  "compression_ratio": 0.59
+}

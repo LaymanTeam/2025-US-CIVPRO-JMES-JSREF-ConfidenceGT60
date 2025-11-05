@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-CAR-151",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "Class Actions\nMaintainable\nClass actions are\nmaintainable if the\nprosecution of separate\nactions would create\na risk of inconsistent\nadjudications or\nadjudications that\nwould be dispositive\nof the interests of other\nmembers not parties\nto the adjudications;\nthe party opposing\nthe class has acted\nor refuses to act on\ngrounds generally\napplicable to the class;\nor the court finds that\nthe questions of law\nor fact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members\n \nAL R RCP Rule 23\n \n\ns: Civil Procedure\nt to collectively file a claim in \nents and be certified by the co\n compromise, and judgment.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 106
+  },
+  "extracted_date": "2025-11-05T02:38:29.183653",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 525,
+      "offset_end": 532,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:05.814126",
+  "summary": "s: Civil Procedure t to collectively file a claim in ents and be certified by the co compromise, and judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 110,
+  "original_char_count": 648,
+  "compression_ratio": 0.17
+}

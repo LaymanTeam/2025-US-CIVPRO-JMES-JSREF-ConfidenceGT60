@@ -1,0 +1,71 @@
+{
+  "snippet_id": "AL-CP-QOE-3760",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "MA ST 233 \u00a7 82 C\nproceedings; out-\nof-court statement\ndescribing sexual\ncontact; admissibi\n \nMA R EVID Secti\n604 Interpreters\n \nMA R EVID Secti\n702 Testimony by\nExpert Witnesses\n \nMICHIGAN\n \nMI ST 600.2169\nMedical malpracti\naction; expert\nwitnesses; criteria\nand qualifications;\ncontingency fee\n \nMI R REV MRE 6\nInterpreters\n \nMI R REV MRE 7\nTestimony By Exp\n \nMINNESOTA\n \nMN ST \u00a7 518.582\nProcedure for valu\npension benefits o\nrights\n \nMN ST REV Rule\nInterpreters\n \nMN ST REV Rule\nTestimony By Exp\n \nMN ST JUV PRO\nRule 49.03 Standa\nProof\n \nMISSISSIPPI\n \nMS ST \u00a7 11-1-61\nAction against\nphysician; expert\nwitness\n\nivil\ns\nlity\non\non\nYes\n \nMI ST 600.2169\nce \n04\n02\nerts\nNone\n \ning\nr\n 604\n 702\nerts\nT\nrd of\nIn action against\nphysician arising out\nof failure to provide\nhealth care services,\nperson may qualify\nas expert witness on\n\nYes, a majority of his\nor her professional\ntime during the year\npreceding the alleged\noccurrence\n \nMI ST 600.2169\n \nNone\n \nNone\n \n\nNoneNone\n  \nPursuant to Minn. Stat.None\n\u00a7 260C.163, subd.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 170
+  },
+  "extracted_date": "2025-11-05T02:38:32.704833",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 379,
+      "offset_end": 380,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 49",
+      "type": "court_rule",
+      "offset_start": 514,
+      "offset_end": 521,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 560,
+      "offset_end": 561,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 998,
+      "offset_end": 999,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:31.682258",
+  "summary": "rd of In action against physician arising out of failure to provide health care services, person may qualify as expert witness on",
+  "summary_method": "sumy",
+  "summary_char_count": 129,
+  "original_char_count": 1015,
+  "compression_ratio": 0.13
+}

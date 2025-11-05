@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5253",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When thetheref\nsubpoena is issued on \nbehalf of the State orNV ST\nan officer or agency \nthereof, fees andRefus\nmileage need not beto ans\ntendered.may b\n contem\nNV ST J CTS RCPIn a ci\nRULE 45person\n a party\nNV ST RCP RULE 45strike \n on his\nWitnesses receive $25may e\nper day; witnesses alsoagains\nreceive standard federaldisobe\nincome tax mileagein a ci\n\nposed by the\nr shall be for\ne of the party\nom the witness\nbpoenaed.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:34.119850",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.727818",
+  "summary": "When thetheref subpoena is issued on behalf of the State orNV ST an officer or agency thereof, fees andRefus mileage need not beto ans tendered.may b contem NV ST J CTS RCPIn a ci RULE 45person a party NV ST RCP RULE 45strike on his Witnesses receive $25may e per day; witnesses alsoagains receive standard federaldisobe income tax mileagein a ci",
+  "summary_method": "sumy",
+  "summary_char_count": 346,
+  "original_char_count": 421,
+  "compression_ratio": 0.82
+}

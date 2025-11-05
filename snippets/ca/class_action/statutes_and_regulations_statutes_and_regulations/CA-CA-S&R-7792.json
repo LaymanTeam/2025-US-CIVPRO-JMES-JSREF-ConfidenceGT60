@@ -1,0 +1,60 @@
+{
+  "snippet_id": "CA-CA-S&R-7792",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Class Action",
+  "subdomain": "Statutes & Regulations Statutes & Regulations",
+  "text": "Cal Code Civ Proc \u00a7\u00a7 378 through 389.5Cal Code Civ Proc \u00a7\u00a7 404 through 404.9Cal Code Civ Proc \u00a7\u00a7 427.10 through 428.80Cal Code Civ Proc \u00a7 1048Cal Rules of Court, Rules 3.350 through 3.550Cal Rules of Court, Rules 3.760 through 3.771",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:37.550812",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 18,
+      "offset_end": 20,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 56,
+      "offset_end": 58,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 94,
+      "offset_end": 96,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 136,
+      "offset_end": 137,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:42:06.330594",
+  "summary": "Cal Code Civ Proc \u00a7\u00a7 378 through 389.5Cal Code Civ Proc \u00a7\u00a7 404 through 404.9Cal Code Civ Proc \u00a7\u00a7 427.10 through 428.80Cal Code Civ Proc \u00a7 1048Cal Rules of Court, Rules 3.350 through 3.550Cal Rules of Court, Rules 3.760 through 3.771",
+  "summary_method": "sumy",
+  "summary_char_count": 232,
+  "original_char_count": 232,
+  "compression_ratio": 1.0
+}

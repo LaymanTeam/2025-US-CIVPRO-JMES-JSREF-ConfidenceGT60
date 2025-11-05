@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5416",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 77,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OK ST T. 12 \u00a7 399\n \nAt the commencement\nof each day after the\nfirst day, a witness\nmay demand his\nfees for that day's\nattendance in obedience\nto a subpoena; and\nif the same be not\npaid, he shall not be\nrequired to remain,\nexcept witnesses\nsubpoenaed by any\nstate department,\nboard, commission or\nlegislative committee\nauthorized by law\nto issue subpoenas\nshall be paid for\ntheir attendance and\nnecessary travel as\nprovided by law in\nother cases at the time\ntheir testimony is\ncompleted.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 86
+  },
+  "extracted_date": "2025-11-05T02:38:34.143662",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:06.431033",
+  "summary": "At the commencement of each day after the first day, a witness may demand his fees for that day's attendance in obedience to a subpoena; and if the same be not paid, he shall not be required to remain, except witnesses subpoenaed by any state department, board, commission or legislative committee authorized by law to issue subpoenas shall be paid for their attendance and necessary travel as provided by law in other cases at the time their testimony is completed.",
+  "summary_method": "sumy",
+  "summary_char_count": 466,
+  "original_char_count": 486,
+  "compression_ratio": 0.96
+}

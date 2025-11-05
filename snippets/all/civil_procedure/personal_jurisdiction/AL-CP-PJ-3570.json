@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3570",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 153,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "WA ST 26.21A.100\n \nA court of this state\nhaving jurisdiction to\nadjudicate parentage\nmay exercise personal\njurisdiction over a\nnonresident individual,\nor the guardian or\nconservator of the\nindividual, if the\nconditions prescribed\nin RCW 26.21A.100\nare fulfilled.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:31.493723",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:28.789340",
+  "summary": "A court of this state having jurisdiction to adjudicate parentage may exercise personal jurisdiction over a nonresident individual, or the guardian or conservator of the individual, if the conditions prescribed in RCW 26.21A.100 are fulfilled.",
+  "summary_method": "sumy",
+  "summary_char_count": 243,
+  "original_char_count": 262,
+  "compression_ratio": 0.93
+}

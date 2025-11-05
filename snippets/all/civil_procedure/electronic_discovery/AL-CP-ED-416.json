@@ -1,0 +1,75 @@
+{
+  "snippet_id": "AL-CP-ED-416",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "K\n \nParty may subpoena\nelectronically stored\ninformation\n \nOH ST RCP Rule 45\n \nPretrial conference may\naddress discovery of\nelectronically stored\ninformation\n \nOH ST RCP Rule 16\n \nIf no form is specified\nin request, producing\nparty must produce in\nreasonable usable form\n \nOH ST RCP Rule 34\n \nRequest to produce\nmay specify the form\nor forms in which\nelectronically stored\ninformation is to be\nproduced\n \nOK ST T. 12 \u00a7 3234\n \n\nA party is not requiredNone\nto provide discovery \nof electronically\nstored information\nfrom sources that the\nparty identifies as not\nreasonably accessible\nbecause of undue\nburden or cost\n \nOK ST T. 12 \u00a7 3226\n \nIf objection is made to\nthe requested form or\nforms for producing\nelectronically stored\ninformation, or if no\nform was specified\nin the request, the\nresponding party shall",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "must",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 132
+  },
+  "extracted_date": "2025-11-05T02:38:29.401142",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 69,
+      "offset_end": 76,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 170,
+      "offset_end": 177,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 283,
+      "offset_end": 290,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 417,
+      "offset_end": 418,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 628,
+      "offset_end": 629,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:18.569574",
+  "summary": "Pretrial conference may address discovery of electronically stored information",
+  "summary_method": "sumy",
+  "summary_char_count": 78,
+  "original_char_count": 808,
+  "compression_ratio": 0.1
+}

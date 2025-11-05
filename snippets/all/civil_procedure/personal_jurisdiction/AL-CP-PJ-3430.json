@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-PJ-3430",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 134,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "SC ST \u00a7 63-17-20\n \nIn a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage\nof a child, a tribunal of\nthis state may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator if: (1) The\nindividual is personally\nserved with notice\nwithin this state; (2)\nThe individual submits\nto the jurisdiction of\nthis state by consent in\na record, by entering a\ngeneral appearance, or\nby filing a responsive\ndocument having the\neffect of waiving any\ncontest to personal\n\nrepresentative to solicitthe co\norders in this State isregard\ndeemed to be doinginvolv\nbusiness in this State(c) Th\nfor purposes of thenot pr\nexercise of personalmetho\njurisdiction overjurisdi\nnonresidents under Parttrustee\n8, Chapter 2, Title 36.other \n proper\nSC ST \u00a7 39-65-50 \n SC ST\n \nForeig\nRepre\nadditio\nconfer\n62-4-3\nperson\nis sub\njurisdi\ncourts\nto the \nthat hi\nsubjec\nimmed\ndeath.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 147
+  },
+  "extracted_date": "2025-11-05T02:38:31.458213",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 798,
+      "offset_end": 799,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:26.284872",
+  "summary": "Foreig Repre additio confer 62-4-3 person is sub jurisdi courts to the that hi subjec immed death.",
+  "summary_method": "sumy",
+  "summary_char_count": 98,
+  "original_char_count": 918,
+  "compression_ratio": 0.11
+}

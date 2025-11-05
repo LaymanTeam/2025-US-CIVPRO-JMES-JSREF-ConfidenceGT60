@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-JOP-1857",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Judgment\nmay be given for one\nor more of the plaintiffs\naccording to their\nrespective rights to\n\nthe de\nundes\nconce\nlitigat\nin the \nforum\ndifficu\nbe enc\nmanag\naction\n \nMD R\nRule 2\n \nMisjoinder of parties(a) Pre\nis not ground forClass \ndismissal of an action.more \nParties may be droppedclass m\nor added by order ofsued a\nthe court on motionparties\nof any party or of itsall onl\nown initiative, afteris so n\nhearing, at any stagejoinde\nof the action and onis imp\nsuch terms as are just.there a\nAny claim against alaw or\nparty may be severedto the \nand proceeded withclaims\nseparately.of the\n parties\nMA ST RCP Rule 21the cla\n of the\nthe rep\nparties\nadequ\nthe int\nclass.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 120
+  },
+  "extracted_date": "2025-11-05T02:38:30.548886",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 173,
+      "offset_end": 179,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 21t",
+      "type": "court_rule",
+      "offset_start": 609,
+      "offset_end": 617,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:53.062493",
+  "summary": "the de undes conce litigat in the forum difficu be enc manag action",
+  "summary_method": "sumy",
+  "summary_char_count": 67,
+  "original_char_count": 668,
+  "compression_ratio": 0.1
+}

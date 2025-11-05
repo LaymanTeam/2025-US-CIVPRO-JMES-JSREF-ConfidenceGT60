@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4551",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "By the original \nagreement the parties,An ac\nif they are merchants,judgm\nmay reduce the periodof rec\nof limitation to not \nless than one year.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:33.638733",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:47.316021",
+  "summary": "By the original agreement the parties,An ac if they are merchants,judgm may reduce the periodof rec of limitation to not less than one year.",
+  "summary_method": "sumy",
+  "summary_char_count": 140,
+  "original_char_count": 142,
+  "compression_ratio": 0.99
+}

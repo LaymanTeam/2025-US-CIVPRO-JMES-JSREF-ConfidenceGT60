@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5258",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A witness\nying a subpoena\nvil action shall",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 8
+  },
+  "extracted_date": "2025-11-05T02:38:34.120221",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.811267",
+  "summary": "A witness ying a subpoena vil action shall",
+  "summary_method": "sumy",
+  "summary_char_count": 42,
+  "original_char_count": 42,
+  "compression_ratio": 1.0
+}

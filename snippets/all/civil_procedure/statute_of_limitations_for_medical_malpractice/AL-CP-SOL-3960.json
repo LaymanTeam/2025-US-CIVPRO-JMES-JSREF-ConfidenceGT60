@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-SOL-3960",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "e given at\nndant\u2019s\nddress\nplicable\nhority\n16-2802\nst conductAction for m\ntigationmalpractice \nthat therecommenced\ne groundsyears from d\nt anyon which ac\nefendantbased occur\nt in care orwithin 2 yea\n\nssaultIf notice of\nmay notfile action i\ned afterwithin 90 d\nm accrualexpiration o\nction.limitation p\nhichthe time pe\ntation iscommence\n prescribedaction will \nbrought90 days fro\niration ofnotice was \nrom the \ne right toDC CODE\n action \n12-301\nedicalClaimant m\nmust beaction for 9\n within 2after mailin\nate incidentof intent; a\ntion islimitation p\nred ortolled durin\nrs fromperiod for d\n\n intent to\ns served\nays of\nf applicable\neriod then\nriod for\nment of\nbe extended\nm date\nserved\n \u00a716-2803\nay not file\n0 days\ng of notice\npplicable\neriod is\ng 90-day\nefendant",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "will",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 125
+  },
+  "extracted_date": "2025-11-05T02:38:32.983918",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a716-2803', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 681,
+      "offset_end": 689,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:35.264803",
+  "summary": "e given at ndant\u2019s ddress plicable hority 16-2802 st conductAction for m tigationmalpractice that therecommenced e groundsyears from d t anyon which ac efendantbased occur t in care orwithin 2 yea",
+  "summary_method": "sumy",
+  "summary_char_count": 196,
+  "original_char_count": 757,
+  "compression_ratio": 0.26
+}

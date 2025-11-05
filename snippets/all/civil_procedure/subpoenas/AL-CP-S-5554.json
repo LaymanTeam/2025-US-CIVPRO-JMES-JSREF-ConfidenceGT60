@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-S-5554",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "76.7TX R RCP Rule 176.7\nn \nn\nt of\nAny person may\nbe subpoenaed by\nany court or judge\n\nwithhold material or\ninformation claimed\nto be privileged\nbut must comply\nwith Rule 193.3.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:34.164538",
+  "citations": [
+    {
+      "text": "Rule 176",
+      "type": "court_rule",
+      "offset_start": 13,
+      "offset_end": 21,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 193",
+      "type": "court_rule",
+      "offset_start": 165,
+      "offset_end": 173,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:06.553662",
+  "summary": "withhold material or information claimed to be privileged but must comply with Rule 193.3.",
+  "summary_method": "sumy",
+  "summary_char_count": 90,
+  "original_char_count": 176,
+  "compression_ratio": 0.51
+}

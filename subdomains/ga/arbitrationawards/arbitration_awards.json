@@ -1,0 +1,13 @@
+{
+  "state": "GA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ga/arbitrationawards/arbitration_awards/GA-A-AA-7396.json"
+    }
+  ]
+}

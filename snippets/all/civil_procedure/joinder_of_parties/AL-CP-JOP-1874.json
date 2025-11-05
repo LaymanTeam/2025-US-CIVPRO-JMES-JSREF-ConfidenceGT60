@@ -1,0 +1,83 @@
+{
+  "snippet_id": "AL-CP-JOP-1874",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "MINNESOTA\n \nMN ST \u00a7 119B.16\nhearing process\n \nMN ST \u00a7 518D.20\nNotice; opportunit\nbe heard; joinder\n \nMN ST RCP Rule\n13.08 Joinder of\nAdditional Parties\n \nMN ST RCP Rule\n17.01 Real Party i\nInterest\n \nMN ST RCP Rule\n19.01 Persons to b\nJoined if Feasible\n \nMN ST RCP Rule\n19.02 Determinati\nby Court Wheneve\nJoinder Not Feasib\n \n\nA person who is\nsubject to service\n Fairof process shall be\njoined as a party in\nthe action if (a) in\n5the person's absence\ny tocomplete relief cannot\nbe accorded among\nthose already parties,\nor (b) the person claims\nan interest relating to\nthe subject of the action\nand is so situated that\nthe disposition of the\nnaction in the person's\nabsence may (1) as a\npractical matter impair\nor impede the person's\neability to protect that\ninterest or (2) leave\nany one already a party\nsubject to a substantial\nonrisk or incurring\nrdouble, multiple, or\nleotherwise inconsistent\nobligations by reason\n\nAll persons may join in\none action as plaintiffs\nif they assert any\nright to relief, jointly,\nseverally, or in the\nalternative with respect\nto or arising out of\nthe same transaction,\noccurrence, or series\nof transactions or\noccurrences and if any\nquestion of fact or law\ncommon to all these\npersons will arise in\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 215
+  },
+  "extracted_date": "2025-11-05T02:38:30.552383",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 18,
+      "offset_end": 19,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 52,
+      "offset_end": 53,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n13",
+      "type": "court_rule",
+      "offset_start": 111,
+      "offset_end": 118,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n17",
+      "type": "court_rule",
+      "offset_start": 164,
+      "offset_end": 171,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n19",
+      "type": "court_rule",
+      "offset_start": 209,
+      "offset_end": 216,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n19",
+      "type": "court_rule",
+      "offset_start": 264,
+      "offset_end": 271,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:53.300300",
+  "summary": "All persons may join in one action as plaintiffs if they assert any right to relief, jointly, severally, or in the alternative with respect to or arising out of the same transaction, occurrence, or series of transactions or occurrences and if any question of fact or law common to all these persons will arise in the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 324,
+  "original_char_count": 1242,
+  "compression_ratio": 0.26
+}

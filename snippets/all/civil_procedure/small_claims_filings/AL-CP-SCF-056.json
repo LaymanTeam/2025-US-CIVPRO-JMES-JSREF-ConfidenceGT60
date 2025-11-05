@@ -1,0 +1,125 @@
+{
+  "snippet_id": "AL-CP-SCF-056",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "IOWA\n \nIA ST \u00a7 631.3\nCommencement o\nactions--clerk to fu\nforms--subpoena\n \nIA ST \u00a7 631.6 Fee\ncosts\n \nIA ST \u00a7 631.7 Par\npleadings, and mo\n \nIA ST \u00a7 631.13\nAppeals\n \n\nThe clerk of the district\ncourt shall collect the\nfollowing fees and\nfcosts in small claims\nrnishactions, which shall be\npaid in advance and\nassessed as costs in the\ns andaction: fees for filing\nand docketing shall be\n$95; fees for service of\nties,notice on nonresidents\ntionsare as provided in\nsection 617.3; postage\ncharged for the mailing\nof original notice\nshall be $20; fees for\npersonal service by\npeace officers or other\nofficials of the state are\nthe amounts specified\nby law\n \nIA ST \u00a7 631.6\n \n\ncase in the appropriate\ncourt of the county;\notherwise, the party\nrequesting a jury trial\nshall be deemed to have\nwaived the request;\n(11) Any additional\ninformation which\nmay facilitate proper\nservice; all claims and\nattachments thereto\nshall be filed in such\nquantity that one copy\nmay remain on file with\nthe clerk, one copy\nmay be delivered to the\nclaimant, and one copy\nmay be served on each\ndefendant; documents\nand information\nexcluded from public\naccess pursuant to\nAdministrative Rule\n9(G)(1) shall be filed in\naccordance with Trial\nRule 5(G)\n \nIN ST SM CL Rule 2\n \nAll actions shall be\ncommenced by the\nfiling of an original\nnotice with the clerk;\nat the time of filing,\nthe clerk shall enter on\nthe original notice and\nthe copies to be served,\nthe file number and the\ndate the action is filed\n \nIA ST \u00a7 631.3\n \n\nExcept as providedAn ap\nin section 631.8,judgm\nsubsection 4, aclaims\ncounterclaim, cross-by any\npetition or interventionoral n\nshall be in writingat the \nand in the formhearin\npromulgated underwritte\nsection 631.15with t\n days a\nIA ST \u00a7 631.7render\n the ap\nshall p\nwithin\nthe us\ndocke\nthe ap\nshall b\ndays.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "defendant",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 311
+  },
+  "extracted_date": "2025-11-05T02:38:29.027632",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 81,
+      "offset_end": 82,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 107,
+      "offset_end": 108,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 145,
+      "offset_end": 146,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 657,
+      "offset_end": 658,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n9(G)",
+      "type": "court_rule",
+      "offset_start": 1157,
+      "offset_end": 1166,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5(G)",
+      "type": "court_rule",
+      "offset_start": 1210,
+      "offset_end": 1219,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 1234,
+      "offset_end": 1240,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1480,
+      "offset_end": 1481,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1726,
+      "offset_end": 1727,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:39:11.213253",
+  "summary": "case in the appropriate court of the county; otherwise, the party requesting a jury trial shall be deemed to have waived the request; (11) Any additional information which may facilitate proper service; all claims and attachments thereto shall be filed in such quantity that one copy may remain on file with the clerk, one copy may be delivered to the claimant, and one copy may be served on each defendant; documents and information excluded from public access pursuant to Administrative Rule 9(G)(1) shall be filed in accordance with Trial Rule 5(G)",
+  "summary_method": "sumy",
+  "summary_char_count": 551,
+  "original_char_count": 1796,
+  "compression_ratio": 0.31
+}

@@ -1,0 +1,19 @@
+{
+  "state": "TN",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "snippet_count": 3,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tn/venue/grounds_for_change_of_venue_(other_than_improper_venue)/TN-V-GFC-10414.json"
+    },
+    {
+      "$ref": "../../snippets/tn/venue/grounds_for_change_of_venue_(other_than_improper_venue)/TN-V-GFC-10415.json"
+    },
+    {
+      "$ref": "../../snippets/tn/venue/grounds_for_change_of_venue_(other_than_improper_venue)/TN-V-GFC-10417.json"
+    }
+  ]
+}

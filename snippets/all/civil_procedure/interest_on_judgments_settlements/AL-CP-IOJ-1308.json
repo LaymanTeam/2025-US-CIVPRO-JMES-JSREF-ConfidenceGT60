@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1308",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Beginning\non the first day of\nJanuary of the next\nsucceeding calendar\nyear until the end of\nthat calendar year, or\nuntil the judgment\nis paid, whichever\nfirst occurs, the\njudgment, together with\npostjudgment interest\npreviously accrued,\nshall bear interest at\nthe rate in effect for\njudgments rendered\nduring that calendar\nyear as certified by\nthe Administrative\nDirector of the Courts\npursuant to subsection I\nof this section.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:29.818615",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.855295",
+  "summary": "Beginning on the first day of January of the next succeeding calendar year until the end of that calendar year, or until the judgment is paid, whichever first occurs, the judgment, together with postjudgment interest previously accrued, shall bear interest at the rate in effect for judgments rendered during that calendar year as certified by the Administrative Director of the Courts pursuant to subsection I of this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 427,
+  "original_char_count": 427,
+  "compression_ratio": 1.0
+}

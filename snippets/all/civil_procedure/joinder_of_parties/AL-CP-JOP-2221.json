@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-JOP-2221",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "VA R S CT Rule 3:12\n \nA person who is\nsubject to service of\nprocess and whose\n,joinder will not deprive\nthe court of jurisdiction\n ofover the subject matter\nof the action shall be\njoined as a party in\nthe action if (1) in his\nty toabsence complete relief\ncannot be accorded\namong those already\n0parties, or (2) he claims\nan interest relating\nto the subject of the\naction and is so situated\ndthat the disposition\nartyof the action in his\nabsence may (A) as a\npractical matter impair\n CIVor impede his ability\nimto protect that interest\nor (B) leave any of the\npersons already parties\n CIVsubject to a substantial\nntiffrisk of incurring\ndouble, multiple, or\notherwise inconsistent\nobligations by reason\nof his claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 125
+  },
+  "extracted_date": "2025-11-05T02:38:30.607481",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:01.001762",
+  "summary": "A person who is subject to service of process and whose ,joinder will not deprive the court of jurisdiction ofover the subject matter of the action shall be joined as a party in the action if (1) in his ty toabsence complete relief cannot be accorded among those already 0parties, or (2) he claims an interest relating to the subject of the action and is so situated dthat the disposition artyof the action in his absence may (A) as a practical matter impair CIVor impede his ability imto protect that interest or (B) leave any of the persons already parties CIVsubject to a substantial ntiffrisk of incurring double, multiple, or otherwise inconsistent obligations by reason of his claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 700,
+  "original_char_count": 725,
+  "compression_ratio": 0.97
+}

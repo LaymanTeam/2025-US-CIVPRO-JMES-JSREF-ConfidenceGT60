@@ -1,0 +1,53 @@
+{
+  "snippet_id": "OR-N-SCF-9912",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "OR",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Must reduce the economic impact through specified methods including cost of compliance(ORS \u00a7 183.540; ORS \u00a7 183.335; ORS \u00a7 183.336; OAR 137-001-0070; OAR 137-001-0018)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:39.799085",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 91,
+      "offset_end": 92,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 106,
+      "offset_end": 107,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 121,
+      "offset_end": 122,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:42:24.215268",
+  "summary": "Must reduce the economic impact through specified methods including cost of compliance(ORS \u00a7 183.540; ORS \u00a7 183.335; ORS \u00a7 183.336; OAR 137-001-0070; OAR 137-001-0018)",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 167,
+  "compression_ratio": 1.0
+}

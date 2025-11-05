@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NJ-A-I-7134",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "A motion for leave to intervene may be filed at any time after a case is initiated\n(N.J.A.C.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:36.754809",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:47.780207",
+  "summary": "A motion for leave to intervene may be filed at any time after a case is initiated",
+  "summary_method": "sumy",
+  "summary_char_count": 82,
+  "original_char_count": 92,
+  "compression_ratio": 0.89
+}

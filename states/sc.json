@@ -1,0 +1,37 @@
+{
+  "state": "SC",
+  "state_code": "SC",
+  "domain_count": 9,
+  "subdomain_count": 16,
+  "total_snippets": 16,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/sc/adr.json"
+    },
+    {
+      "$ref": "../domains/sc/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/sc/class_action.json"
+    },
+    {
+      "$ref": "../domains/sc/juries.json"
+    },
+    {
+      "$ref": "../domains/sc/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/sc/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/sc/notice.json"
+    },
+    {
+      "$ref": "../domains/sc/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/sc/venue.json"
+    }
+  ]
+}

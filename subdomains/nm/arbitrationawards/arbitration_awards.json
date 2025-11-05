@@ -1,0 +1,16 @@
+{
+  "state": "NM",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nm/arbitrationawards/arbitration_awards/NM-A-AA-7570.json"
+    },
+    {
+      "$ref": "../../snippets/nm/arbitrationawards/arbitration_awards/NM-A-AA-7571.json"
+    }
+  ]
+}

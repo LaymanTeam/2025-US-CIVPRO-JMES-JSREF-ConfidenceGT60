@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5348",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Any judge\nof the superior court,\njudge of the district\ncourt, magistrate, or\nattorney, as officer\nof the court, may\nalso issue and sign\na subpoena.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:34.133480",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.331165",
+  "summary": "Any judge of the superior court, judge of the district court, magistrate, or attorney, as officer of the court, may also issue and sign a subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 147,
+  "original_char_count": 147,
+  "compression_ratio": 1.0
+}

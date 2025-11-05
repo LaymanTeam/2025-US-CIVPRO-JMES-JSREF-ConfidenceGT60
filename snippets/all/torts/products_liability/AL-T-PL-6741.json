@@ -1,0 +1,113 @@
+{
+  "snippet_id": "AL-T-PL-6741",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "AZ ST \u00a7 12-717\nLiquefied petroleu\ngas provider; liabi\ndefinitions\n \nAZ ST \u00a7 12-721\nProhibited\ncommencement of\nqualified civil liab\nactions; firearm\nmanufacturers and\nsellers; applicabili\nattorney fees and c\ndefinitions\n \nAZ ST \u00a7 28-907 C\nrestraint system; c\npenalty; exemption\nnotice; child restra\nfund; definitions\n \nAZ ST \u00a7 32-1481\nLimitation of liabi\n \nAZ ST \u00a7 32-1909\nDonated medicine\ndonors; authorized\nrecipients;\nrequirements;\nimmunity; definiti\n \nAZ ST \u00a7 36-856\nImmunity\n \nAZ ST \u00a7 36-1151\nDefinition of bloo\nservices\n \nARKANSAS\n \nAR ST \u00a7 14-16-50\nRegulation by loca\nunit of governmen\n \nAR ST \u00a7 14-54-14\nFirearms and\nammunition\n \nAR ST \u00a7 16-116-1\nLiability of suppli\n \nAR ST \u00a7 16-116-2\nDefinitions\n\nm\nlity;\nility\nty;\nosts;\nhild\nivil\ns;\nint\nlity\n;\nons\nd\nA local unit of\ngovernment shall\n4have no authority\nlto bring suit and\ntshall have no right to\nrecover against any\n11firearm or ammunition\nmanufacturer or\ndealer for damages,\nabatement, or\n01injunctive relief\nerresulting from or\nrelating to the lawful\n02design, manufacture,\nmarketing, or sale of\n\nNone\n \n\nProduct liabilityNo ph\naction includes allhospit\nactions brought forbank, \nor on account ofor oth\npersonal injury, death,entity \nor property damageobtain\ncaused by or resultingtransp\nfrom the manufacture,transfu\nconstruction, design,transfe\nformula, preparation,or par\nassembly, testing,obtain\nservice, warning,transp\ninstruction, marketing,transfu\npackaging, or labelingtransfe\nof any producttissue,\n\nysician, surgeon,\nal, blood\ntissue bank,\ner person or\nwho donates,\ns, prepares,\nlants, injects,\nses, or otherwise\nrs or who assists\nticipates in\ning, preparing,\nlanting, injecting,\nsing, or\nrring any\n organ, blood,",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 246
+  },
+  "extracted_date": "2025-11-05T02:38:36.359509",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 74,
+      "offset_end": 75,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 227,
+      "offset_end": 228,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 324,
+      "offset_end": 325,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 362,
+      "offset_end": 363,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 461,
+      "offset_end": 462,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 487,
+      "offset_end": 488,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 544,
+      "offset_end": 545,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 600,
+      "offset_end": 601,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 643,
+      "offset_end": 644,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 682,
+      "offset_end": 683,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:41:28.068715",
+  "summary": "Product liabilityNo ph action includes allhospit actions brought forbank, or on account ofor oth personal injury, death,entity or property damageobtain caused by or resultingtransp from the manufacture,transfu construction, design,transfe formula, preparation,or par assembly, testing,obtain service, warning,transp instruction, marketing,transfu packaging, or labelingtransfe of any producttissue,",
+  "summary_method": "sumy",
+  "summary_char_count": 398,
+  "original_char_count": 1682,
+  "compression_ratio": 0.24
+}

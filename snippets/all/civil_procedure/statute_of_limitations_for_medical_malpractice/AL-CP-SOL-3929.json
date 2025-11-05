@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-SOL-3929",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "ndRequiremen\nFiling Medic\nMalpractice\nAd damnum \nin complaint \n8medical liabi\nbe eliminated\nisabilitiesinstead of cla\nspecific mon\n10damages com\nof time --must contain\nrson fromclaim for reli\n \nAL ST \u00a7 6-5\n12 \nof time --Complaint in\nction orfor injury, da\nibitionor wrongful d\nbased on con\n13tort, against a\nof time --care provider\ning warbreach of sta\nof care, cause\n482acts or omiss\n time\u201cproviding h\nment ofor the hiring,\nsupervision, \nor terminatio\n483givers\u201d must\nf ada detailed spe\nse infactual descr\neach act and \nalleged by pl\n551that makes h\ndetailcare provider\n\n0020 SURVEYS 15\nTORY SURVEYS: Civil Law\nf Limitations For Medical Ma\nhomson Reuters August 2023\nicable to medical malpractice a\ntes governing computation of t\ning of a particular limitation p\nts forLength of L\nalPeriod App\n ActionMedical Ma\nAction\nclauseAll actions a\nallegingphysicians, \nlity mustdentists, me\n andinstitutions,\nim forhealth care p\netaryfor liability,\nplaintmistake, or \n generalcure, whethe\nefcontract or t\ncommenced\n-483years next a\nor omission\n actiongiving rise t\nmages,and not afte\neath,provided, th\ntract orcause of act\n healthnot discover\n allegingcould not re\nndardhave been d\nd bywithin such \nions inthen the acti\nealth care,commenced\n training,months from\nretention,of such disc\nn of carethe date of d\n containof facts whi\ncific andreasonably l\niption ofdiscovery, w\nomissionearlier; no a\naintiffbe be comm\nealththan four ye\n liable\n\ns: Civil Procedure\nlpractice\nctions (whether statutes of gen\nime for bringing an action with\neriod.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 235
+  },
+  "extracted_date": "2025-11-05T02:38:32.972503",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 200,
+      "offset_end": 201,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:34.787520",
+  "summary": "TORY SURVEYS: Civil Law f Limitations For Medical Ma homson Reuters August 2023 icable to medical malpractice a tes governing computation of t ing of a particular limitation p ts forLength of L alPeriod App ActionMedical Ma Action clauseAll actions a allegingphysicians, lity mustdentists, me andinstitutions, im forhealth care p etaryfor liability, plaintmistake, or generalcure, whethe efcontract or t commenced -483years next a or omission actiongiving rise t mages,and not afte eath,provided, th tract orcause of act healthnot discover allegingcould not re ndardhave been d d bywithin such ions inthen the acti ealth care,commenced training,months from retention,of such disc n of carethe date of d containof facts whi cific andreasonably l iption ofdiscovery, w omissionearlier; no a aintiffbe be comm ealththan four ye liable",
+  "summary_method": "sumy",
+  "summary_char_count": 831,
+  "original_char_count": 1532,
+  "compression_ratio": 0.54
+}

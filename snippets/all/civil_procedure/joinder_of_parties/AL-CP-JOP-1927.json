@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-JOP-1927",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "NE ST \u00a7 25-311\n \n\nagains\nof the\nthe de\nundes\nconce\nlitigat\nin the \nforum\ndifficu\nbe enc\nmanag\naction\n \nMT R\n \nMisjoinder of partiesWhen\nis not ground foris one\ndismissal of an action.or gen\nParties may be droppedmany \nor added by order ofthe pa\nthe court on motion ofnumer\nany party or of its ownbe imp\ninitiative at any stagebring \nof the action and onthe co\nsuch terms as are just.may s\nAny claim against athe be\nparty may be severed \nand proceeded withNE ST\nseparately.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 87
+  },
+  "extracted_date": "2025-11-05T02:38:30.561488",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:54.242555",
+  "summary": "agains of the the de undes conce litigat in the forum difficu be enc manag action",
+  "summary_method": "sumy",
+  "summary_char_count": 81,
+  "original_char_count": 472,
+  "compression_ratio": 0.17
+}

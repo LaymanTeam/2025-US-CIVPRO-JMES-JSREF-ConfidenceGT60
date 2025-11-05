@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-CP-SOJ-3912",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "VT R RCP Rule 4\nJurors\n \nVIRGINIA\n \nVA ST \u00a7 8.01-358\ndire examination o\npersons called as j\n \nVA ST \u00a7 8.01-359\nTrial; numbers of \nin civil cases; how\njurors selected fro\npanel\n \nVA ST \u00a7 8.01-360\nAdditional jurors\nwhen trial likely to\nprotracted\n \nWASHINGTON\n \nWA ST 4.44.120\nImpanelling jury--\nVoir dire, challeng\ncause--Number\n \nWA ST 4.44.130\nChallenges--Kind \nnumber\n \nWA ST 4.44.140\nPeremptory challe\ndefined\n \nWA ST 4.44.210\nPeremptory challe\nhow taken\n \nWA ST 4.44.220 O\nof taking challeng\n\nexamined by written\n7questionnaires.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 83
+  },
+  "extracted_date": "2025-11-05T02:38:32.900691",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 15,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 42,
+      "offset_end": 43,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 100,
+      "offset_end": 101,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 184,
+      "offset_end": 185,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:34.533235",
+  "summary": "Trial; numbers of in civil cases; how jurors selected fro panel",
+  "summary_method": "sumy",
+  "summary_char_count": 63,
+  "original_char_count": 533,
+  "compression_ratio": 0.12
+}

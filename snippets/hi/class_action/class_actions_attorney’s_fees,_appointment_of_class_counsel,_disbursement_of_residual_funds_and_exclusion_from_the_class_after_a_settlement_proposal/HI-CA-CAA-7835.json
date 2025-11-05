@@ -1,0 +1,32 @@
+{
+  "snippet_id": "HI-CA-CAA-7835",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "HI",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Residual Funds: Unless otherwise required by governing law, it is within the discretion of the court to approve the timing and method of distribution of residual funds and to approve the recipient(s) of residual funds, as agreed to by the parties, including certain nonprofit tax exempt organizations (Haw.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:37.557131",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:38.219728",
+  "summary": "Residual Funds: Unless otherwise required by governing law, it is within the discretion of the court to approve the timing and method of distribution of residual funds and to approve the recipient(s) of residual funds, as agreed to by the parties, including certain nonprofit tax exempt organizations (Haw.",
+  "summary_method": "sumy",
+  "summary_char_count": 306,
+  "original_char_count": 306,
+  "compression_ratio": 1.0
+}

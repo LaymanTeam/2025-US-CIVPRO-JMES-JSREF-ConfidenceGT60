@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-SOJ-3896",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "1763\nnges \n65\nse\n66\ns;\n69\n\nstrikes\n \nIA R 1.915\n \n3 peremptory\nchallenges per party,\nbut if there is a good\nfaith controversy\nexisting between\nmultiple plaintiffs or\nmultiple defendants,\nthe court may allow\nadditional peremptory\nchallenges\n \nKS ST 60-247\n \n3 peremptory\nchallenges per side,\nbut co-parties having\nantagonistic interests\nshall have three\nperemptory challenges\neach\n \nKY ST RCP Rule\n47.03\n \nIf trial is by a jury of 6,\neach side is allowed 3\nperemptory challenges;\nif there is more than\none party on any side,\nthe court may allow\neach side additional\nperemptory challenges,\nnot to exceed 2; if\ntrial is by a jury of 12,\neach side is allowed 6\nperemptory challenges;\nif there is more than\none party on any side,\nthe court may allow\neach side additional\nperemptory challenges,\nnot to exceed 4\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 140
+  },
+  "extracted_date": "2025-11-05T02:38:32.891584",
+  "citations": [
+    {
+      "text": "Rule\n47",
+      "type": "court_rule",
+      "offset_start": 392,
+      "offset_end": 399,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:34.223990",
+  "summary": "3 peremptory challenges per party, but if there is a good faith controversy existing between multiple plaintiffs or multiple defendants, the court may allow additional peremptory challenges",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 816,
+  "compression_ratio": 0.23
+}

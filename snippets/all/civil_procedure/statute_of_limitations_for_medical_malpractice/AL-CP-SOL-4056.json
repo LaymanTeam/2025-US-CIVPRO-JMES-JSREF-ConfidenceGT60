@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-SOL-4056",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "App\nof sections \n5-203 shall\nlimited by \n \nMD CTS &\n\u00a7 5-109\n \nd onAction by m\nort forhealth care\n error orarising from\ninst certainof professio\nrovidersor health ca\nmmencedon contract\nthree yearsstemming f\ne causeact, omissio\nrues\u201dmust be bro\nn may bethree years\n more thancause of ac\n\n period\nnder 11\ne at time\nrred shall\n run until\nes 11\ne. Where\nunger than\n age and\nlves either\nroductive\noreign\nigently left\nbody then\nperiod shall\n run until\nes 16 years\nlication\n5-201 and\n not be\nthis section.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "must",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 87
+  },
+  "extracted_date": "2025-11-05T02:38:33.005814",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 52,
+      "offset_end": 53,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:37.126716",
+  "summary": "d onAction by m ort forhealth care error orarising from inst certainof professio rovidersor health ca mmencedon contract three yearsstemming f e causeact, omissio rues\u201dmust be bro n may bethree years more thancause of ac",
+  "summary_method": "sumy",
+  "summary_char_count": 220,
+  "original_char_count": 497,
+  "compression_ratio": 0.44
+}

@@ -1,0 +1,19 @@
+{
+  "state": "TX",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 3,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tx/juries/jury_size_and_verdict_requirements/TX-J-JS&-8904.json"
+    },
+    {
+      "$ref": "../../snippets/tx/juries/jury_size_and_verdict_requirements/TX-J-JS&-8905.json"
+    },
+    {
+      "$ref": "../../snippets/tx/juries/jury_size_and_verdict_requirements/TX-J-JS&-8906.json"
+    }
+  ]
+}

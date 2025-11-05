@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-ED-375",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "1460\n \n\nNoneDurin\n any st\npursua\nunless\nordere\nany pa\nwith a\nof the\ncontai\ncompl\nall doc\ncompi\nelectro\nor stor\ntangib\nare in \ncontro\nand th\nto the \nas if th\nsubjec\nreques\nof doc\noppos\nthe Ke\nCivil P\n \nKY ST\n \nNoneNone\n  \n\ng the pendency of\nay of discovery\nnt to this section,\n otherwise\nd by the court,\nrty to the action\nctual notice\n allegations\nned in the\naint shall treat\numents, data,\nlations, including\nnically recorded\ned data, and\nle objects that\nthe custody or\nl of that party\nat are relevant\nallegations,\ney were the\nt of a continuing\nt for production\numents from an\ning party under\nntucky Rules of\nrocedure\n \u00a7 411.630",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 118
+  },
+  "extracted_date": "2025-11-05T02:38:29.391053",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 618,
+      "offset_end": 619,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:17.624810",
+  "summary": "g the pendency of ay of discovery nt to this section, otherwise d by the court, rty to the action ctual notice allegations ned in the aint shall treat uments, data, lations, including nically recorded ed data, and le objects that the custody or l of that party at are relevant allegations, ey were the t of a continuing t for production uments from an ing party under ntucky Rules of rocedure \u00a7 411.630",
+  "summary_method": "sumy",
+  "summary_char_count": 402,
+  "original_char_count": 627,
+  "compression_ratio": 0.64
+}

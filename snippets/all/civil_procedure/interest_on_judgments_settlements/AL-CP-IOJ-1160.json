@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1160",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "NY PUB AUTH \u00a7\n1198-o\n \nThe rate of interest to\nbe paid by the authority\nupon any judgment\nfor which it is liable,\nother than a judgment\nagainst the authority on\nbonds, shall be the rate\nprescribed by section\nfive thousand four of\nthe civil practice law\nand rules.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:29.799201",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:36.510571",
+  "summary": "The rate of interest to be paid by the authority upon any judgment for which it is liable, other than a judgment against the authority on bonds, shall be the rate prescribed by section five thousand four of the civil practice law and rules.",
+  "summary_method": "sumy",
+  "summary_char_count": 240,
+  "original_char_count": 263,
+  "compression_ratio": 0.91
+}

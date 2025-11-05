@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-JOP-2000",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "NC ST RCP \u00a7 1A-1,\nRule 19\n \nA person who is\nsubject to service of\nprocess and whose\nty tojoinder will not deprive\nthe court of jurisdiction\n\nparties will arise in\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:30.573624",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 18,
+      "offset_end": 25,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:56.354228",
+  "summary": "A person who is subject to service of process and whose ty tojoinder will not deprive the court of jurisdiction",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 174,
+  "compression_ratio": 0.64
+}

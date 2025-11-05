@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-CP-IOJ-698",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The rate of intere\nrate of interest app\nagain as a genera\ndebt, and after tha\nWhere the rate of\njudgment which f\nfor damages for a\na judgment or de\napplied to judgme\nThis table covers \nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST \u00a7 8-8-1\nMaximum rates of\ninterest -- General\n \nAL ST \u00a7 8-8-10\nInterest on money\njudgments and cos\n \nALASKA\n \nAK ST \u00a7 09.30.07\nInterest on judgme\nprejudgment intere\n \n\n50 STATE STATU\nInt\nT\nst on judgments is largely set b\nlies, and an award of post-judg\nl rule, debt bears interest at th\nt date, the total indebtedness b\n interest which a judgment shal\nixes a greater amount of intere\n tort or breach of a contract oth\ncree is silent as to the rate of i\nnts fixing awards for child sup\nfederal and state statutes regar\nJudgment Interest\nRule\nJudgments for the\npayment of money,\nother than costs, if\nbased upon a contract\nlyaction, bear interest\nfrom the day of the\ncause of action, at the\nsame rate of interest as\ntsstated in said contract;\nall other judgments\nshall bear interest at the\nrate of 12 percent per\nannum\n \nAL ST \u00a7 8-8-10\n \nNotwithstanding\nAS 45.45.010, the\n0rate of interest on\nnts;judgments and decrees\nstfor the payment of\nmoney, including\n\n0020 SURVEYS 6\nTORY SURVEYS: Civil Law\nerest on Judgments, Settlemen\nhomson Reuters August 2023\ny statute.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 232
+  },
+  "extracted_date": "2025-11-05T02:38:29.743580",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 231,
+      "offset_end": 232,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 284,
+      "offset_end": 285,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 346,
+      "offset_end": 347,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1055,
+      "offset_end": 1056,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:46.676014",
+  "summary": "TORY SURVEYS: Civil Law erest on Judgments, Settlemen homson Reuters August 2023 y statute.",
+  "summary_method": "sumy",
+  "summary_char_count": 91,
+  "original_char_count": 1292,
+  "compression_ratio": 0.07
+}

@@ -1,0 +1,13 @@
+{
+  "state": "CA",
+  "domain": "Venue",
+  "subdomain": "Statutes & Regulations",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ca/venue/statutes_and_regulations/CA-V-S&R-10202.json"
+    }
+  ]
+}

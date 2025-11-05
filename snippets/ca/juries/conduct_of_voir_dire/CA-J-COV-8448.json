@@ -1,0 +1,52 @@
+{
+  "snippet_id": "CA-J-COV-8448",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The trial judge shall examine the prospective jurors and upon completion, counsel for each party shall examine them (Cal Code Civ Proc \u00a7 222.5; Cal Rules of Court, Rule 3.1540)",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:38.154094",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 135,
+      "offset_end": 136,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 164,
+      "offset_end": 170,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:06.399945",
+  "summary": "The trial judge shall examine the prospective jurors and upon completion, counsel for each party shall examine them (Cal Code Civ Proc \u00a7 222.5; Cal Rules of Court, Rule 3.1540)",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 176,
+  "compression_ratio": 1.0
+}

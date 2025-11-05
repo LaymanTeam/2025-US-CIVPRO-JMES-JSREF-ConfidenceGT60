@@ -1,0 +1,13 @@
+{
+  "state": "WV",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wv/adr/alternative_dispute_resolution/WV-A-ADR-7277.json"
+    }
+  ]
+}

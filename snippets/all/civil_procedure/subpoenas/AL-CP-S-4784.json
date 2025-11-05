@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4784",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Such\nan order to compel\nproduction shall protect\nany person who is not\na party or an officer of\na party from significant\nexpense resulting from\nthe inspection and\ncopying commanded.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:34.044445",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.033790",
+  "summary": "Such an order to compel production shall protect any person who is not a party or an officer of a party from significant expense resulting from the inspection and copying commanded.",
+  "summary_method": "sumy",
+  "summary_char_count": 181,
+  "original_char_count": 181,
+  "compression_ratio": 1.0
+}

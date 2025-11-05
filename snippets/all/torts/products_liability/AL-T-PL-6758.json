@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-T-PL-6758",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "Liability of produc\nseller as manufact\nin product liability\n\ns inmanufacturer or\nationdealer for damages,\nabatement, or\ninjunctive relief\nresulting from\nettlethe lawful design,\nymanufacture,\normarketing, sale to the\npublic shall be reserved\nexclusively to the state\n \nGA ST \u00a7 16-11-173\n \n3\nand\nity\nst\nc.;\npal\nil\ner\n1\nt\nurer\n\nwith o\nthe do\neyes\n \nGA ST\n \nA pers\nin acc\nthis ar\napplic\ngift la\nstate, \ngood f\nis not \nact in \ncrimin\nor adm\nprocee\n \nGA ST\n \n\nr resulting from\nnation of donor\u2019s\n \u00a7 31-23-7\non that acts\nordance with\nticle or with the\nable anatomical\nw of another\nor attempts in\naith to do so,\nliable for the\na civil action,\nal prosecution,\ninistrative\nding\n \u00a7 44-5-156",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 122
+  },
+  "extracted_date": "2025-11-05T02:38:36.365483",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 274,
+      "offset_end": 275,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 490,
+      "offset_end": 491,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 668,
+      "offset_end": 669,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:28.695788",
+  "summary": "s inmanufacturer or ationdealer for damages, abatement, or injunctive relief resulting from ettlethe lawful design, ymanufacture, ormarketing, sale to the public shall be reserved exclusively to the state",
+  "summary_method": "sumy",
+  "summary_char_count": 204,
+  "original_char_count": 678,
+  "compression_ratio": 0.3
+}

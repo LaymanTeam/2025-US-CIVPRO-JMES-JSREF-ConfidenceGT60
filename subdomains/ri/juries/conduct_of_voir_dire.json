@@ -1,0 +1,13 @@
+{
+  "state": "RI",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ri/juries/conduct_of_voir_dire/RI-J-COV-8848.json"
+    }
+  ]
+}

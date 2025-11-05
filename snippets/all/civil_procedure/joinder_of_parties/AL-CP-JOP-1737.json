@@ -1,0 +1,89 @@
+{
+  "snippet_id": "AL-CP-JOP-1737",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "parties\n \nIL ST CH 735 \u00a7\n5/2-801 Prerequisi\nfor the maintenanc\na class action\n \nIL ST CH 735 \u00a7\n5/6-105 Joinder of\nplaintiffs\n \nIL ST CH 735 \u00a7\n5/6-106 Joinder of\ndefendants\n \nIL ST CH 735 \u00a7\n5/9-113 Joinder of\nseveral tenants\n \nIL ST CH 735 \u00a7\n5/15-1501 Parties\n \nIL ST CH 740 \u00a7 5\nJoinder of parties\n \nIL ST CH 750 \u00a7 3\nNotice; Opportuni\nBe Heard; Joinder\n \nINDIANA\n \nIN ST 8-4-29-4 Jo\nof parties; service \nprocess\n \nIN ST 25-36.5-1-3\nAdjudicative\nproceeding agains\ntimber buyer or cu\n \nIN ST 31-21-5-5\nNotice; opportunit\nbe heard; joinder\n \nIN ST 34-24-4-7\nJoinder of parties;\njudgement\n \nIN ST TRIAL P R\n13 Counterclaim a\nCross-Claim\n\ntes\ne of\n7/45\n6/205\nty To\nA person who is\nsubject to service of\ninderprocess shall be joined\nofas a party in the action\nif: (1) in his absence\ncomplete relief cannot\n.2be accorded among\nthose already parties;\ntor (2) he claims an\ntterinterest relating to the\nsubject of the action\nand is so situated\ny tothat the disposition\nof the action in his\nabsence may: (a) as a\npractical matter impair\nor impede his ability\nto protect that interest,\nor (b) leave any of the\nulepersons already parties\nndsubject to a substantial\nrisk of incurring\n\n(a) Any person may be\nmade a defendant who,\neither jointly, severally\nor in the alternative,\nis alleged to have or\nclaim an interest in\nthe controversy, or in\nany part thereof, or\nin the transaction or\nseries of transactions\nout of which the\ncontroversy arose, or\nwhom it is necessary\nto make a party for the\ncomplete determination\nor settlement of any\nquestion involved\ntherein, or against\nwhom a liability\nis asserted either\njointly, severally or\nin the alternative\narising out of the same\ntransaction or series of\ntransactions, regardless\nof the number of causes\nof action joined.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 308
+  },
+  "extracted_date": "2025-11-05T02:38:30.530718",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 23,
+      "offset_end": 24,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 93,
+      "offset_end": 94,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 140,
+      "offset_end": 141,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 187,
+      "offset_end": 188,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 274,
+      "offset_end": 275,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 312,
+      "offset_end": 313,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:50.814586",
+  "summary": "tes e of 7/45 6/205 ty To A person who is subject to service of inderprocess shall be joined ofas a party in the action if: (1) in his absence complete relief cannot .2be accorded among those already parties; tor (2) he claims an tterinterest relating to the subject of the action and is so situated y tothat the disposition of the action in his absence may: (a) as a practical matter impair or impede his ability to protect that interest, or (b) leave any of the ulepersons already parties ndsubject to a substantial risk of incurring",
+  "summary_method": "sumy",
+  "summary_char_count": 535,
+  "original_char_count": 1753,
+  "compression_ratio": 0.31
+}

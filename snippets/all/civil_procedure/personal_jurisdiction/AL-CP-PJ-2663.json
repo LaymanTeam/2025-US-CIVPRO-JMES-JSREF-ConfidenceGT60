@@ -1,0 +1,79 @@
+{
+  "snippet_id": "AL-CP-PJ-2663",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Limited immunity\nmovant\n \nIA ST \u00a7 562B.6\nJurisdiction and se\nof process\n \nIA ST \u00a7 565B.2 S\nand jurisdiction\n \nIA ST \u00a7 598B.109\nAppearance and li\nimmunity\n \nIA ST \u00a7 598B.201\nInitial child-custod\njurisdiction\n \nIA ST \u00a7 617.3\nForeign corporatio\nor nonresidents\ncontracting or\ncommitting torts in\nIowa\n \nIA ST \u00a7 716A.6 C\nrelief--damages\n \n\n ofIowa by such foreign\ncorporation for the\npurpose of service of\nprocess or original\nrvicenotice on such foreign\ncorporation under\nthis section, and, if\ncopethe corporation does\nnot have a registered\nagent or agents in the\nstate of Iowa, shall be\nmiteddeemed to constitute\nthe appointment of the\nsecretary of state of the\nstate of Iowa to be its\nytrue and lawful attorney\nupon whom may\nbe served all lawful\nprocess or original\nnsnotice in actions or\nproceedings arising\nfrom or growing out of\nsuch contract or tort.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 142
+  },
+  "extracted_date": "2025-11-05T02:38:31.315557",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 32,
+      "offset_end": 33,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 80,
+      "offset_end": 81,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 116,
+      "offset_end": 117,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 162,
+      "offset_end": 163,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 215,
+      "offset_end": 216,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 306,
+      "offset_end": 307,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:09.709292",
+  "summary": "ofIowa by such foreign corporation for the purpose of service of process or original rvicenotice on such foreign corporation under this section, and, if copethe corporation does not have a registered agent or agents in the state of Iowa, shall be miteddeemed to constitute the appointment of the secretary of state of the state of Iowa to be its ytrue and lawful attorney upon whom may be served all lawful process or original nsnotice in actions or proceedings arising from or growing out of such contract or tort.",
+  "summary_method": "sumy",
+  "summary_char_count": 515,
+  "original_char_count": 852,
+  "compression_ratio": 0.6
+}

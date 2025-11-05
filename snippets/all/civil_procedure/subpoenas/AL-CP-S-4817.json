@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-S-4817",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "CA CIV PRO \u00a7 1992\n \n\nbeing required toto app\ntestify.to a co\n court,\nCA CIV PRO \u00a7 1987of the\n subpo\nIn making an orderissue a\npursuant to motionsheriff\nmade under subdivisionin whi\n(c) of Section 1987 oror per\nunder Section 1987.1,locate\nthe court may in itsshall, \ndiscretion awardof fee\nthe amount of thefor in \nreasonable expensesof the\nincurred in making orCode,\nopposing the motion,or per\nincluding reasonablehim o\nattorneys' fees, if thecourt.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:34.051742",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 11,
+      "offset_end": 12,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 80,
+      "offset_end": 81,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:55.835044",
+  "summary": "being required toto app testify.to a co court, CA CIV PRO \u00a7 1987of the subpo In making an orderissue a pursuant to motionsheriff made under subdivisionin whi (c) of Section 1987 oror per under Section 1987.1,locate the court may in itsshall, discretion awardof fee the amount of thefor in reasonable expensesof the incurred in making orCode, opposing the motion,or per including reasonablehim o attorneys' fees, if thecourt.",
+  "summary_method": "sumy",
+  "summary_char_count": 424,
+  "original_char_count": 449,
+  "compression_ratio": 0.94
+}

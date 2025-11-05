@@ -1,0 +1,35 @@
+{
+  "snippet_id": "NJ-J-TTD-8750",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "Either party must demand a jury trial in accordance with the specific court rules, and is not thereafter waived (N.J. Court Rules, R. 1:8-1)",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:38.182272",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:49.395645",
+  "summary": "Either party must demand a jury trial in accordance with the specific court rules, and is not thereafter waived (N.J. Court Rules, R. 1:8-1)",
+  "summary_method": "sumy",
+  "summary_char_count": 140,
+  "original_char_count": 140,
+  "compression_ratio": 1.0
+}

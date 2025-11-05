@@ -1,0 +1,58 @@
+{
+  "snippet_id": "AL-CP-SOL-4643",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "Cumulative d\n \nNC ST \u00a7 1-21\nDefendant ou\nwhen action b\njudgment enfo\n \nNC ST \u00a7 1-23\nstay by injunc\nprohibition\n \nNC ST \u00a7 1-34\ntime of war\n \nNORTH DAK\n \nND ST 28-01\nActions havin\nyear limitation\n \nND ST 28-01\nLimitations on\n\nisabilities\nt of State;\negun or\nrced\n Time of\ntion or\n Aliens in\nOTANone\n \n-18\ng two-\ns\n-24\n claims\n\nlast act of th\ngiving rise t\nof action: Pr\nthat whenev\nis bodily inj\nthe person, e\nor monetary\nor a defect i\ndamage to p\nwhich origin\nunder circum\nmaking the \ndefect or da\nreadily appa\nclaimant at t\nof its origin,\ninjury, loss, \ndamage is d\nor should re\nbe discovere\nthe claimant\nmore years a\noccurrence o\nact of the de\ngiving rise t\nof action, su\nbe commenc\none year fro\ndiscovery is\nProvided no\nshall be con\nreduce the s\nlimitation in\ncase below t\nProvided fu\nno event sha\nbe commenc\nthan four ye\nlast act of th\ngiving rise t\nof action.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "should",
+      "shall"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 172
+  },
+  "extracted_date": "2025-11-05T02:38:33.862194",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 77,
+      "offset_end": 78,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 119,
+      "offset_end": 120,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:49.399723",
+  "summary": "last act of th giving rise t of action: Pr that whenev is bodily inj the person, e or monetary or a defect i damage to p which origin under circum making the defect or da readily appa claimant at t of its origin, injury, loss, damage is d or should re be discovere the claimant more years a occurrence o act of the de giving rise t of action, su be commenc one year fro discovery is Provided no shall be con reduce the s limitation in case below t Provided fu no event sha be commenc than four ye last act of th giving rise t of action.",
+  "summary_method": "sumy",
+  "summary_char_count": 536,
+  "original_char_count": 863,
+  "compression_ratio": 0.62
+}

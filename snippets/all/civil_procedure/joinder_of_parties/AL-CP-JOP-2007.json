@@ -1,0 +1,82 @@
+{
+  "snippet_id": "AL-CP-JOP-2007",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "ND ST 32-13-10\nJoinder of several\nclaimants\n \nND ST 32-17-03\nJoinder of plaintiff\n \nND ST 32-17-05\nJoinder of defenda\n \nND ST 57-30-03\nJoinder of parties\ndefendant\n \nND R RCP Rule 1\nCounterclaim and\nCrossclaim\n \nND R RCP Rule\n17 Plaintiff and\nDefendant; Capaci\n \nND R RCP Rule 1\nRequired Joinder o\nParties\n \nND R RCP Rule 2\nPermissive Joinde\nParties\n \nND R RCP Rule 2\nMisjoinder and No\nJoinder of Parties\n \nND R RCP Rule 2\nClass Actions\n \n\nof the action must\nbe joined as a party\nin the action if (1) in\nthe person's absence\ncomplete relief cannot\nsbe accorded among\nthose already parties,\nor (2) the person claims\nntsan interest relating to\nthe subject of the action\nand is so situated that\nthe disposition of the\naction in the person's\nabsence may (i) as a\n3practical matter impair\nor impede the person's\nability to protect that\ninterest or (ii) leave\nany of the persons\nalready parties subject\ntyto a substantial risk\nof incurring double,\n9multiple or otherwise\nfinconsistent obligations\nby reason of the\nclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 177
+  },
+  "extracted_date": "2025-11-05T02:38:30.574629",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 175,
+      "offset_end": 181,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n17",
+      "type": "court_rule",
+      "offset_start": 221,
+      "offset_end": 228,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 272,
+      "offset_end": 278,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 317,
+      "offset_end": 323,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 361,
+      "offset_end": 367,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 416,
+      "offset_end": 422,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:56.512557",
+  "summary": "of the action must be joined as a party in the action if (1) in the person's absence complete relief cannot sbe accorded among those already parties, or (2) the person claims ntsan interest relating to the subject of the action and is so situated that the disposition of the action in the person's absence may (i) as a 3practical matter impair or impede the person's ability to protect that interest or (ii) leave any of the persons already parties subject tyto a substantial risk of incurring double, 9multiple or otherwise finconsistent obligations by reason of the claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 585,
+  "original_char_count": 1025,
+  "compression_ratio": 0.57
+}

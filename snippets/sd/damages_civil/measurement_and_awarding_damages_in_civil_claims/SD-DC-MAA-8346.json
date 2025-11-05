@@ -1,0 +1,31 @@
+{
+  "snippet_id": "SD-DC-MAA-8346",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "SD",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "When special damage are claimed, they shall be specifically stated (S.D.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:37.886487",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:36.526397",
+  "summary": "When special damage are claimed, they shall be specifically stated (S.D.",
+  "summary_method": "sumy",
+  "summary_char_count": 72,
+  "original_char_count": 72,
+  "compression_ratio": 1.0
+}

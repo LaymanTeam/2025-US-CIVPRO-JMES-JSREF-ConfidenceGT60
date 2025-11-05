@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-S-4743",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When\ninformation subject to\na subpoena is withheld\non a claim that it is\nprivileged or subject\nto protection as trial\npreparation materials,\nthe claim shall be\n\nmileage allowed byin a su\nlaw to witnesses under$300.0\nthe same rules andshall m\nregulations by whichexcuse\nhe can be compelled toto be j\nappear and testify as tocourt;\nhis knowledge of factsshall, \nrelevant to the samesubjec\nissue.at the \n party \nAL ST \u00a7 12-21-181was su\n any da\nWitnesses get $1.50 persuch p\nday and $0.05 per milesustain\nfor travelsuch f\n  \nAL ST \u00a7 12-19-131AL ST\n  \nAny w\nbeing \nfails to\nto the \nsubpo\nuntil h\nis give\ndischa\n$100.0\nthe pa\nhim, a\nof suc\nmay b\nby atta\ncondit\nmust, \nsuch p\nagains\nand a \nhim th\nwill b\nunless\nwithin\nthe da\nof suc\nrender\nfor his\nhe fail\nrender\nexcuse\nsuch j\nbe ma\nreduce\nmay d\nfailing\nmay m\n\nm not exceeding\n0 unless he\nake a sufficient\n for such failure,\nudged of by the\n but such person\nnevertheless, be\nt to an action\ninstance of the\nby whom he\nbpoenaed, for\nmages which\narty may have\ned by reason of\nailure.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "can",
+      "may",
+      "must",
+      "will",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 193
+  },
+  "extracted_date": "2025-11-05T02:38:34.038347",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 415,
+      "offset_end": 416,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 527,
+      "offset_end": 528,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:51.259917",
+  "summary": "m not exceeding 0 unless he ake a sufficient for such failure, udged of by the but such person nevertheless, be t to an action instance of the by whom he bpoenaed, for mages which arty may have ed by reason of ailure.",
+  "summary_method": "sumy",
+  "summary_char_count": 217,
+  "original_char_count": 1022,
+  "compression_ratio": 0.21
+}

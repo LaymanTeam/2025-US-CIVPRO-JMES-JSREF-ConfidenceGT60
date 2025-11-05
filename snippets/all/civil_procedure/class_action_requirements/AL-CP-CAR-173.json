@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-CAR-173",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "ID R RCP Rule 77\n \nNone\n \n\nUpon a determinationAny a\nthat an action may beas a cl\nmaintained as a classnot be\naction, or at any timeor dism\nduring the conduct ofwith t\nthe action, the courtthe co\nin its discretion mayexcuse\norder such notice thatshown\nit deems necessary tothe co\nprotect the interests of \nthe class and the partiesIL ST\n 5/2-80\nIL ST CH 735 \u00a7 \n5/2-803\n \n\nction brought\nass action shall\n compromised\nissed except\nhe approval of\nurt and, unless\nd for good cause\n, upon notice as\nurt may direct\n CH 735 \u00a7\n6",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 97
+  },
+  "extracted_date": "2025-11-05T02:38:29.194867",
+  "citations": [
+    {
+      "text": "Rule 77",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 358,
+      "offset_end": 359,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 517,
+      "offset_end": 518,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:37.478667",
+  "summary": "Upon a determinationAny a that an action may beas a cl maintained as a classnot be action, or at any timeor dism during the conduct ofwith t the action, the courtthe co in its discretion mayexcuse order such notice thatshown it deems necessary tothe co protect the interests of the class and the partiesIL ST 5/2-80",
+  "summary_method": "sumy",
+  "summary_char_count": 315,
+  "original_char_count": 520,
+  "compression_ratio": 0.61
+}

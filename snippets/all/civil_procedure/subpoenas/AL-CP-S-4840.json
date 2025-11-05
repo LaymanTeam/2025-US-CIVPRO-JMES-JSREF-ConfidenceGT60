@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-S-4840",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "urt \nCT ST \u00a7 52-143\n \nSubpoenas for\ndepositions\no \nCT R SUPER CT CIV\nired\u00a7 13-28\n \nA pro se litigant in\nany civil matter,\nincluding a habeas\ncorpus proceeding,\ngshall notify the clerk of\nthe court if such litigant\nlfhas been convicted\ndof a family violence\ncrime, as defined in\nsection 46b-38a, or a\nCIVviolation of section\nns--53-21, 53a-70, 53a-70a,\nhom53a-70b, 53a-71,\n53a-72a, 53a-72b,\n53a-73a, 53a-181c,\n53a-181d or 53a-181e\nand if the subject\nof a subpoena to be\n\npersonnel of such\nagency.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "litigant",
+      "clerk",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 82
+  },
+  "extracted_date": "2025-11-05T02:38:34.057052",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 11,
+      "offset_end": 12,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('ired\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 69,
+      "offset_end": 74,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:52.896006",
+  "summary": "A pro se litigant in any civil matter, including a habeas corpus proceeding, gshall notify the clerk of the court if such litigant lfhas been convicted dof a family violence crime, as defined in section 46b-38a, or a CIVviolation of section ns--53-21, 53a-70, 53a-70a, hom53a-70b, 53a-71, 53a-72a, 53a-72b, 53a-73a, 53a-181c, 53a-181d or 53a-181e and if the subject of a subpoena to be",
+  "summary_method": "sumy",
+  "summary_char_count": 385,
+  "original_char_count": 495,
+  "compression_ratio": 0.78
+}

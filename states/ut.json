@@ -1,0 +1,37 @@
+{
+  "state": "UT",
+  "state_code": "UT",
+  "domain_count": 9,
+  "subdomain_count": 21,
+  "total_snippets": 23,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/ut/adr.json"
+    },
+    {
+      "$ref": "../domains/ut/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/ut/class_action.json"
+    },
+    {
+      "$ref": "../domains/ut/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/ut/juries.json"
+    },
+    {
+      "$ref": "../domains/ut/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/ut/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/ut/notice.json"
+    },
+    {
+      "$ref": "../domains/ut/venue.json"
+    }
+  ]
+}

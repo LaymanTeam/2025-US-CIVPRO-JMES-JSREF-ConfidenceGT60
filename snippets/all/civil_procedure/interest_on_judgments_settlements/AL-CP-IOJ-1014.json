@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1014",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(3) For\ncomplaints filed on\nor after October 1,\n1986, interest shall\nnot be allowed on\nfuture damages from\nthe date of filing the\ncomplaint to the date of\nentry of the judgment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:29.780861",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:25.760269",
+  "summary": "(3) For complaints filed on or after October 1, 1986, interest shall not be allowed on future damages from the date of filing the complaint to the date of entry of the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 177,
+  "original_char_count": 177,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3051",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Obtaining a license\nunder sections 81-1901\nto 81-1936 shall\nconstitute sufficient\ncontact with this state\nfor the exercise of\npersonal jurisdiction\nover such licensee in\nany action arising out",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:31.388655",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:18.360025",
+  "summary": "Obtaining a license under sections 81-1901 to 81-1936 shall constitute sufficient contact with this state for the exercise of personal jurisdiction over such licensee in any action arising out",
+  "summary_method": "sumy",
+  "summary_char_count": 192,
+  "original_char_count": 192,
+  "compression_ratio": 1.0
+}

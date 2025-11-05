@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-DAI-287",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Art 1437\ntion; \ncum\n39\n40\nf\nngs\n42\n43\nross-\nd\nth;\n44\nte;\n45\nness;\n46\nficer;\n\nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:29.304082",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:15.637019",
+  "summary": "Art 1437 tion; cum 39 40 f ngs 42 43 ross- d th; 44 te; 45 ness; 46 ficer;",
+  "summary_method": "sumy",
+  "summary_char_count": 74,
+  "original_char_count": 447,
+  "compression_ratio": 0.17
+}

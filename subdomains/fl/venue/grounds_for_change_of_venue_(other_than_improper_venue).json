@@ -1,0 +1,19 @@
+{
+  "state": "FL",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "snippet_count": 3,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/fl/venue/grounds_for_change_of_venue_(other_than_improper_venue)/FL-V-GFC-10221.json"
+    },
+    {
+      "$ref": "../../snippets/fl/venue/grounds_for_change_of_venue_(other_than_improper_venue)/FL-V-GFC-10222.json"
+    },
+    {
+      "$ref": "../../snippets/fl/venue/grounds_for_change_of_venue_(other_than_improper_venue)/FL-V-GFC-10223.json"
+    }
+  ]
+}

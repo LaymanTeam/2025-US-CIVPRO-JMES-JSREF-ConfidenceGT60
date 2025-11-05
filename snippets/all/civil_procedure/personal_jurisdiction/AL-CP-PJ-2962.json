@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-PJ-2962",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 76,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "se and operation\notor vehicle or\n in this state on\nblic highways\nf by a person\n a nonresident\n state shall\nmed: (1) An\nent by him\n, his executor,\nistrator or other\nepresentative\ne subject to\nisdiction of the\n of this state\nivil actions\noceedings\nht against\nis executor,\nistrator or other\nepresentative by\na resident or a\nident plaintiff,\nmages to person\nperty, including\ns for death,\nng or arising\n such use and\nion; and (2)\npointment by\nonresident, his\ntor, administrator\ner legal\nentative of the\nary of state of\nuri as his lawful\ney and agent\nhom may be\n all process\ns pertaining\nh actions and\ndings; (3) An\nent by such\nident that any\ns in any suit so\n shall be of the\nlegal force and\ny as if personally\n in this state.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 137
+  },
+  "extracted_date": "2025-11-05T02:38:31.369928",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:16.690602",
+  "summary": "se and operation otor vehicle or in this state on blic highways f by a person a nonresident state shall med: (1) An ent by him , his executor, istrator or other epresentative e subject to isdiction of the of this state ivil actions oceedings ht against is executor, istrator or other epresentative by a resident or a ident plaintiff, mages to person perty, including s for death, ng or arising such use and ion; and (2) pointment by onresident, his tor, administrator er legal entative of the ary of state of uri as his lawful ey and agent hom may be all process s pertaining h actions and dings; (3) An ent by such ident that any s in any suit so shall be of the legal force and y as if personally in this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 713,
+  "original_char_count": 721,
+  "compression_ratio": 0.99
+}

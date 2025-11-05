@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5122",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If the hospital wishes\nthe record returned\nwhen it is no longer\nneeded in the action,\nthat fact must be stated\non the container, and,\nwith the record, the\nhospital must provide\nthe clerk with a self-\naddressed, stamped\nenvelope that the clerk\nmay use to return the\nrecord.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.6,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:34.099187",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:58.609944",
+  "summary": "If the hospital wishes the record returned when it is no longer needed in the action, that fact must be stated on the container, and, with the record, the hospital must provide the clerk with a self- addressed, stamped envelope that the clerk may use to return the record.",
+  "summary_method": "sumy",
+  "summary_char_count": 272,
+  "original_char_count": 272,
+  "compression_ratio": 1.0
+}

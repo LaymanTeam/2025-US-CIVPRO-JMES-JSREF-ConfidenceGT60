@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4847",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Whenever\nsuch pro se litigant\nintends to issue a\nsubpoena to any such\nvictim, such litigant\nshall provide the clerk\nof the court with notice\nof such intention.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "litigant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:34.058132",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.989734",
+  "summary": "Whenever such pro se litigant intends to issue a subpoena to any such victim, such litigant shall provide the clerk of the court with notice of such intention.",
+  "summary_method": "sumy",
+  "summary_char_count": 159,
+  "original_char_count": 159,
+  "compression_ratio": 1.0
+}

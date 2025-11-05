@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3281",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 118,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Court shall\nhave jurisdiction of the\nparent, legal guardian,\nlegal custodian,\nstepparent of the\nchild, or any adult\nperson living in home,\nregardless of where\nthe parent, guardian,\ncustodian, or stepparent\nis found.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:31.433367",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:23.497115",
+  "summary": "Court shall have jurisdiction of the parent, legal guardian, legal custodian, stepparent of the child, or any adult person living in home, regardless of where the parent, guardian, custodian, or stepparent is found.",
+  "summary_method": "sumy",
+  "summary_char_count": 215,
+  "original_char_count": 215,
+  "compression_ratio": 1.0
+}

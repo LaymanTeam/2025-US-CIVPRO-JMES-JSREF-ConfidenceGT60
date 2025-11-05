@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-R-PD-6583",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "Two\n) of\nnt's net\n defendant\north of\nn Dollars\n00.00) or\n purposes\ning the\n net\nmount\north\nermined\nce with\nccepted\n Principles;\nn the\npunitive\nall not be\n the trier\n shall be\nthe court to\ne damages\nitation on\n of punitive\nposed shall\n actions\n damages\n resulting\n or failure\ne defendant\nfendant\nted of a\nr the laws\n or under\n which\ndamages or\nii) while the\nas under\ne of alcohol\ne influence\nher than\nescribed\nnistered",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:36.095150",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:25.148734",
+  "summary": "Two ) of nt's net defendant orth of n Dollars 00.00) or purposes ing the net mount orth ermined ce with ccepted Principles; n the punitive all not be the trier shall be the court to e damages itation on of punitive posed shall actions damages resulting or failure e defendant fendant ted of a r the laws or under which damages or ii) while the as under e of alcohol e influence her than escribed nistered",
+  "summary_method": "sumy",
+  "summary_char_count": 404,
+  "original_char_count": 417,
+  "compression_ratio": 0.97
+}

@@ -1,0 +1,51 @@
+{
+  "snippet_id": "VA-DC-MAA-8376",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VA",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "\u00a7 8.01-581.15)\nThe jury or the court, as the case may be, in any such action under \u00a7 8.01-50 may award such damages as to it may seem fair and just (Va. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:37.889851",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 83,
+      "offset_end": 84,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:40.047359",
+  "summary": "\u00a7 8.01-581.15) The jury or the court, as the case may be, in any such action under \u00a7 8.01-50 may award such damages as to it may seem fair and just (Va. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 162,
+  "compression_ratio": 1.0
+}

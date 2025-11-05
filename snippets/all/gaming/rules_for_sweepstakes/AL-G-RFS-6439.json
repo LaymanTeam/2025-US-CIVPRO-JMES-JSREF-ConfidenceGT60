@@ -1,0 +1,76 @@
+{
+  "snippet_id": "AL-G-RFS-6439",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "NEW MEXICO\n \nNM ST \u00a7\n63-9G-2\nDefinitions\n \nNM ST \u00a7\n63-9G-4 Rules to\nimplement act\n \nNM ST \u00a7\n63-9G-8 Sales\nto be in clear\nlanguage; false\nor misleading\ninformation;\nverification;\nunauthorized\ncharge or\nchange; written\nnotification\n \nNM ST \u00a7\n63-9G-9\nCramming\nor slamming;\ndamage to credit;\npenalty; civil\naction barred\n \n\nNoneNo\n  \n\nneNone\n \n\nn\np\ns\np\nc\nf\nt\nb\no\ns\nw\n \nN\n \nNoneT\n s\nt\nl\no\ni\np\nv\nu\nc\ni\nn\nr\n \nN\n6\n \nA\nn\nt\na\nc\nt\nr\nc\nf\no\na\nb\nb\na\na\nt\nc\nf\ns\n \nN\n6\n\not request the\nrovision of such\nweepstakes\nrizes as a\nondition\nor selling\nhe alcoholic\neverage products\nf a manufacturer,\nupplier or\nholesaler\nJ ST 33:1-43.2\nelecommunications\nervices: sales\no be in clear\nanguage, false\nr misleading\nnformation\nrohibited,\nerification;\nnauthorized\nharge or change\nn service, written\notification\nequired\nM ST \u00a7\n3-9G-8\n person shall\not injure or\nhreaten to injure\n customer's\nredit because\nhe customer\nefuses to pay\nharges resulting\nrom cramming\nr slamming;\n person is\narred from\nringing a civil\nction against\n customer\no collect for\nharges resulting\nrom cramming or\nlamming\nM ST \u00a7\n3-9G-9",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 198
+  },
+  "extracted_date": "2025-11-05T02:38:35.967438",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 19,
+      "offset_end": 20,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 49,
+      "offset_end": 50,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 90,
+      "offset_end": 91,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 238,
+      "offset_end": 239,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 793,
+      "offset_end": 794,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1063,
+      "offset_end": 1064,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:41:22.466210",
+  "summary": "elecommunications ervices: sales o be in clear anguage, false r misleading nformation rohibited, erification; nauthorized harge or change n service, written otification equired",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 1071,
+  "compression_ratio": 0.16
+}

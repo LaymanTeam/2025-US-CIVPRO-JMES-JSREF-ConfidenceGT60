@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-4940",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "ID R RCP Rule 45\n \nThe clerk of any court\nin which an action is\npending shall, from\nastime to time, issue\nsubpoenas for those\nwitnesses and to those\ncounties in the State\nas may be required\nby either party.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:34.074690",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.508547",
+  "summary": "The clerk of any court in which an action is pending shall, from astime to time, issue subpoenas for those witnesses and to those counties in the State as may be required by either party.",
+  "summary_method": "sumy",
+  "summary_char_count": 187,
+  "original_char_count": 206,
+  "compression_ratio": 0.91
+}

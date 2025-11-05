@@ -1,0 +1,104 @@
+{
+  "snippet_id": "AL-CP-SOL-4545",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "3\u2013118 Statute of\nLimitations (Nego\nInstruments)\n \nVT ST T. 9A \u00a7 4\u2013\nStatute of Limitati\n(Bank Deposits an\nCollections)\n \nVT ST T. 9A \u00a7 5\u2013\nStatute of Limitati\n(Letters of Credit)\n \nVIRGINIA\n \nVA ST \u00a7 8.01-246\nPersonal actions b\non contracts\n \nVA ST \u00a7 8.01-247\nWhen action on\ncontract governed \nthe law of another\nor country barred \nVirginia\n \nVA ST \u00a7 8.01-251\nLimitations on\nenforcement of\njudgments\n \nVA ST \u00a7 8.2\u2013725\nStatute of Limitati\nin Contracts for Sa\n \nVA ST \u00a7 8.2a\u2013506\nStatute of Limitati\n(Leases)\n \nVA ST \u00a7 8.3a\u2013\n118 Statute of\nLimitations (Nego\nInstruments)\n \nVA ST \u00a7 8.3A-118\nStatute of limitatio\non deposit accoun\ncertificates of depo\n \nVA ST \u00a7 8.4\u2013111\nStatute of Limitati\n(Bank Deposits an\nCollections)\n\ntiable\n111\nons\nd\n115\nons\n3 years\n \nased\nby\n state\nin\nons\nle\non\ntiable\n.1\nns\nts and\nsit\nons\nd\n\n5 years\n \nIn writing but not\nsigned: 3 years\n \n\nNo differences to timeNo ac\nperiods.mainta\n contra\ngovern\nanothe\nif the \nthereo\nby the\nstate o\nthis C\n \nAction\nyears\n \n\ntion shall be\nined on any\nct which is\ned by the law of\nr state or country\nright of action\nn is barred either\n laws of such\nr country or of\nommonwealth.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 205
+  },
+  "extracted_date": "2025-11-05T02:38:33.635732",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 62,
+      "offset_end": 63,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 132,
+      "offset_end": 133,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 196,
+      "offset_end": 197,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 247,
+      "offset_end": 248,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 347,
+      "offset_end": 348,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 406,
+      "offset_end": 407,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 464,
+      "offset_end": 465,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 512,
+      "offset_end": 513,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 574,
+      "offset_end": 575,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 653,
+      "offset_end": 654,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:47.179643",
+  "summary": "When action on contract governed the law of another or country barred Virginia",
+  "summary_method": "sumy",
+  "summary_char_count": 78,
+  "original_char_count": 1128,
+  "compression_ratio": 0.07
+}

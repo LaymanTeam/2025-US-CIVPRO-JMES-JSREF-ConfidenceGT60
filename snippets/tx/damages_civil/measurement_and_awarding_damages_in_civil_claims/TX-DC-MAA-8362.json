@@ -1,0 +1,32 @@
+{
+  "snippet_id": "TX-DC-MAA-8362",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TX",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "Limit of civil liability for noneconomic damages of the physician or health care provider other than a health care institution, inclusive of all persons and entities for which vicarious liability theories may apply, shall be limited to an amount not to exceed $250,000 for each claimant (Tex.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:37.888595",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:42.358065",
+  "summary": "Limit of civil liability for noneconomic damages of the physician or health care provider other than a health care institution, inclusive of all persons and entities for which vicarious liability theories may apply, shall be limited to an amount not to exceed $250,000 for each claimant (Tex.",
+  "summary_method": "sumy",
+  "summary_char_count": 292,
+  "original_char_count": 292,
+  "compression_ratio": 1.0
+}

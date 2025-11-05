@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5380",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The\ncourt may require the\nparty requesting the\nnessissuance of a subpoena\nto pay a fee to cover the\nCostsactual cost of issuance\nand service.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:34.137658",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.245648",
+  "summary": "The court may require the party requesting the nessissuance of a subpoena to pay a fee to cover the Costsactual cost of issuance and service.",
+  "summary_method": "sumy",
+  "summary_char_count": 141,
+  "original_char_count": 141,
+  "compression_ratio": 1.0
+}

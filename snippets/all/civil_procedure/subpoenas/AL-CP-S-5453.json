@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5453",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 81,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "No\npapers, effects or\nwork premises of a\nperson connected\nwith, employed by or\nengaged in any medium\nof communication\nto the public shall be\nsubject to a search by a\nlegislative, executive or\njudicial officer or body,\nor any other authority\nhaving power to\ncompel the production\nof evidence, by search\nwarrant or otherwise.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:34.149191",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.438342",
+  "summary": "No papers, effects or work premises of a person connected with, employed by or engaged in any medium of communication to the public shall be subject to a search by a legislative, executive or judicial officer or body, or any other authority having power to compel the production of evidence, by search warrant or otherwise.",
+  "summary_method": "sumy",
+  "summary_char_count": 323,
+  "original_char_count": 323,
+  "compression_ratio": 1.0
+}

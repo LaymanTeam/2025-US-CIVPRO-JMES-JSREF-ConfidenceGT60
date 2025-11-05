@@ -1,0 +1,34 @@
+{
+  "snippet_id": "NE-DC-MAA-8266",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NE",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "Whenever damages are recoverable, the plaintiff may claim and recover any rate of damages to which he may be entitled for the cause of action established (R.R.S.",
+  "confidence_scores": {
+    "actionable": 0.91,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:37.875753",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:35.564953",
+  "summary": "Whenever damages are recoverable, the plaintiff may claim and recover any rate of damages to which he may be entitled for the cause of action established (R.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 161,
+  "original_char_count": 161,
+  "compression_ratio": 1.0
+}

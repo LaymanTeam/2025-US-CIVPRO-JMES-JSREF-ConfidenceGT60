@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-S-4876",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "On\na timely motion, the\nCourt shall quash or\nmodify the subpoena\nif it: (i) fails to allow\nreasonable time for\ncompliance; (ii)\nrequires a person who\nis not a party or an\nofficer of a party to\ntravel to a place more\nthan 25 miles from the\nplace where that person\nresides, is employed\nor regularly transacts\nbusiness in person,\nexcept that, subject to\nthe provisions of clause\n(c)(3)(B)(iii) of this\nRule, such a person\nmay in order to attend\ntrial be commanded\nto travel from any\nsuch place to the\nplace of trial, or (iii)\nrequires disclosure\nof privileged or other\nprotected matter\nand no exception or\nwaiver applies, or(iv)\nsubjects a person\nto undue burden.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 118
+  },
+  "extracted_date": "2025-11-05T02:38:34.063653",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.408140",
+  "summary": "On a timely motion, the Court shall quash or modify the subpoena if it: (i) fails to allow reasonable time for compliance; (ii) requires a person who is not a party or an officer of a party to travel to a place more than 25 miles from the place where that person resides, is employed or regularly transacts business in person, except that, subject to the provisions of clause (c)(3)(B)(iii) of this Rule, such a person may in order to attend trial be commanded to travel from any such place to the place of trial, or (iii) requires disclosure of privileged or other protected matter and no exception or waiver applies, or(iv) subjects a person to undue burden.",
+  "summary_method": "sumy",
+  "summary_char_count": 660,
+  "original_char_count": 660,
+  "compression_ratio": 1.0
+}

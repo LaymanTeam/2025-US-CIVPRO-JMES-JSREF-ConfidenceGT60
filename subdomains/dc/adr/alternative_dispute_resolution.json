@@ -1,0 +1,13 @@
+{
+  "state": "DC",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/dc/adr/alternative_dispute_resolution/DC-A-ADR-6995.json"
+    }
+  ]
+}

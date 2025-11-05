@@ -1,0 +1,154 @@
+{
+  "snippet_id": "AL-T-PL-6804",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "NORTH CAROLI\n \nNC ST \u00a7 14-409.4\nStatewide uniform\nlocal regulation\n \nNC ST \u00a7 20-135.2\nSeat belt use mand\n \nNC ST \u00a7 99B-1\nDefinitions\n \nNC ST \u00a7 99B-1.1 \nliability\n \nNC ST \u00a7 99B-1.2\nBreach of warrant\n \nNC ST \u00a7 99B-2 Se\nopportunity to insp\nprivity requiremen\nwarranty claims\n \nNC ST \u00a7 99B-3\nAlteration or\nmodification of pr\n \nNC ST \u00a7 99B-4\nKnowledge or\nreasonable care\n \nNC ST \u00a7 99B-5 C\nbased on inadequa\nwarning or instruc\n \nNC ST \u00a7 99B-6 C\nbased on inadequa\ndesign or formulat\n \nNC ST \u00a7 99B-10\nImmunity for dona\nfood\n \nNC ST \u00a7 99B-11\nClaims based on\ndefective design o\nfirearms\n \n\nNAA products liability\naction may be brought\n0against a firearm\nity ofor ammunition\nmanufacturer or retailer\nthat alleges a design\nAdefect\natory \nNC ST \u00a7 99B-11\n \nStrict\ny\nller's\nect;\nts for\noduct\nlaims\nte\ntion\nlaims\nte\nion\nted\nf\n\nAny person who\ndonates an item\nof food for use or\ndistribution by a\nnonprofit organization\nshall not be liable\nfor civil damages or\ncriminal penalties\nresulting from death or\ninjury unless an injury\nor death is caused\nby gross negligence,\nrecklessness, or\nintentional misconduct\nof the donor\n \nNC ST \u00a7 99B-10\n \n\ngiving rise to claim\noccurred\n \nNY INS \u00a7 5902\n \nProduct liabilityA pers\naction includes anydue ca\naction brought forwith t\npersonal injury,anatom\ndeath, or propertythis st\ndamage caused bystate, \nthe manufacture,good f\nconstruction,is not \ndesign, formulation,act in \ndevelopment ofcrimin\nstandards, preparation,or adm\nprocessing, assembly,procee\ntesting, listing, \ncertifying, warning,NC ST\ninstructing, marketing, \nselling, advertising, or\nlabeling of any product\n \nNC ST \u00a7 99B-1\n \n\non that acts with\nre in accordance\nhe applicable\nical gift law of\nate or another\nor attempts in\naith to do so,\nliable for the\na civil action,\nal prosecution,\ninistrative\nding\n \u00a7 130A-412.20",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 295
+  },
+  "extracted_date": "2025-11-05T02:38:36.382905",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 75,
+      "offset_end": 76,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 113,
+      "offset_end": 114,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 141,
+      "offset_end": 142,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 170,
+      "offset_end": 171,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 206,
+      "offset_end": 207,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 280,
+      "offset_end": 281,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 329,
+      "offset_end": 330,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 374,
+      "offset_end": 375,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 429,
+      "offset_end": 430,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 484,
+      "offset_end": 485,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 524,
+      "offset_end": 525,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 732,
+      "offset_end": 733,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1111,
+      "offset_end": 1112,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1162,
+      "offset_end": 1163,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1597,
+      "offset_end": 1598,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1784,
+      "offset_end": 1785,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 17,
+  "last_updated": "2025-11-05T02:41:29.604776",
+  "summary": "Product liabilityA pers action includes anydue ca action brought forwith t personal injury,anatom death, or propertythis st damage caused bystate, the manufacture,good f construction,is not design, formulation,act in development ofcrimin standards, preparation,or adm processing, assembly,procee testing, listing, certifying, warning,NC ST instructing, marketing, selling, advertising, or labeling of any product",
+  "summary_method": "sumy",
+  "summary_char_count": 412,
+  "original_char_count": 1797,
+  "compression_ratio": 0.23
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-3952",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "t contain\notential\n, name\n and\n of issue\ntigation\n\u2019s counsel.",
+  "confidence_scores": {
+    "actionable": 0.61,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.7,
+    "modal_verbs": [],
+    "subjects": [
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:32.981234",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.152024",
+  "summary": "t contain otential , name and of issue tigation \u2019s counsel.",
+  "summary_method": "sumy",
+  "summary_char_count": 59,
+  "original_char_count": 61,
+  "compression_ratio": 0.97
+}

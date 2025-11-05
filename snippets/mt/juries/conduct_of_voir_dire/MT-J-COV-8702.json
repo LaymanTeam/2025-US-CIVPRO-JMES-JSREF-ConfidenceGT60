@@ -1,0 +1,35 @@
+{
+  "snippet_id": "MT-J-COV-8702",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MT",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The court shall permit the parties, or their attorneys to conduct the examination of prospective jurors and may supplement the examination as it deems proper (Title 25, Ch.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:38.178404",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:44.502723",
+  "summary": "The court shall permit the parties, or their attorneys to conduct the examination of prospective jurors and may supplement the examination as it deems proper (Title 25, Ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 172,
+  "original_char_count": 172,
+  "compression_ratio": 1.0
+}

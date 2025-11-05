@@ -1,0 +1,31 @@
+{
+  "snippet_id": "OK-A-TFN-7617",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "OK",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "If an arbitrator orders a hearing, the arbitrator shall set a time and place and give not less than 5 days\u2019 notice of the hearing (12 Okl.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:37.107317",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:11.817023",
+  "summary": "If an arbitrator orders a hearing, the arbitrator shall set a time and place and give not less than 5 days\u2019 notice of the hearing (12 Okl.",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 138,
+  "compression_ratio": 1.0
+}

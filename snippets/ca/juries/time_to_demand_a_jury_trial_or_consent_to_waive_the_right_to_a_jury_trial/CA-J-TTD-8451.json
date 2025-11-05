@@ -1,0 +1,42 @@
+{
+  "snippet_id": "CA-J-TTD-8451",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "At least one party must demand a jury on each side on or before the date for the initial case management conference (Cal Code Civ Proc \u00a7 631)",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:38.154818",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 135,
+      "offset_end": 136,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:55.107506",
+  "summary": "At least one party must demand a jury on each side on or before the date for the initial case management conference (Cal Code Civ Proc \u00a7 631)",
+  "summary_method": "sumy",
+  "summary_char_count": 141,
+  "original_char_count": 141,
+  "compression_ratio": 1.0
+}

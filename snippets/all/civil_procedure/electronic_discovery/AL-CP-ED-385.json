@@ -1,0 +1,61 @@
+{
+  "snippet_id": "AL-CP-ED-385",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "45\nSubpoena\n \nMISSOURI\n \nMO ST 537.595\nCitation--definitio\nimmunity from lia\nfor claims relating\n\ncally\nNone\n \n6\ns\nery\nings\nand\nNone\n \nns--\nbility\n to\n\n16.02\n \nDiscovery conference\nmay, on motion,\ninclude issues\nrelating to disclosure\nor discovery of\nelectronically stored\ninformation, including\nform in which it should\nbe produced\n \nMN ST RCP Rule\n26.06\n \nIf request does not\nspecify form, party\nmust produce in form\nthat is reasonably\nusable\n \nMN ST RCP Rule\n45.04\n \nParty must specifically\nrequest production of\nelectronic or magnetic\ndata and specify form if\nparty wants it produced\n \nMS R RCP Rule 34\n \nProcedures in federal\ncourt\n \nMS R USDCT\nL.U.Civ.R.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "should",
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 105
+  },
+  "extracted_date": "2025-11-05T02:38:29.393741",
+  "citations": [
+    {
+      "text": "Rule\n26",
+      "type": "court_rule",
+      "offset_start": 344,
+      "offset_end": 351,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n45",
+      "type": "court_rule",
+      "offset_start": 456,
+      "offset_end": 463,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 598,
+      "offset_end": 605,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:17.854781",
+  "summary": "Citation--definitio immunity from lia for claims relating",
+  "summary_method": "sumy",
+  "summary_char_count": 57,
+  "original_char_count": 659,
+  "compression_ratio": 0.09
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-T-TR-6894",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Noneconomic\nes in an action\nongful death\ne mental\nh, emotional\nnd suffering,\nf society,\nnionship,\nrt, protection,\narital care,\nal care, filial\nttention, advice,\nel, training,\nce or education\nTS & JUD PRO\n08\n action for\nal malpractice\nht against\ner of health care,\nurt shall limit\nard for pain",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:36.623089",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:31.451867",
+  "summary": "08 action for al malpractice ht against er of health care, urt shall limit ard for pain",
+  "summary_method": "sumy",
+  "summary_char_count": 87,
+  "original_char_count": 292,
+  "compression_ratio": 0.3
+}

@@ -1,0 +1,52 @@
+{
+  "snippet_id": "OR-A-TFN-7626",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "OR",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "If an arbitrator orders a hearing, the arbitrator shall set a time and place and give not less than 5 days\u2019 notice of the hearing (ORS \u00a7 36.665); see also ORS \u00a7 36.420 for court ordered arbitration program)",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(see|see also|cf\\.|compare|but see)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern"
+    ],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:37.108027",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 135,
+      "offset_end": 136,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 159,
+      "offset_end": 160,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:12.319916",
+  "summary": "If an arbitrator orders a hearing, the arbitrator shall set a time and place and give not less than 5 days\u2019 notice of the hearing (ORS \u00a7 36.665); see also ORS \u00a7 36.420 for court ordered arbitration program)",
+  "summary_method": "sumy",
+  "summary_char_count": 206,
+  "original_char_count": 206,
+  "compression_ratio": 1.0
+}

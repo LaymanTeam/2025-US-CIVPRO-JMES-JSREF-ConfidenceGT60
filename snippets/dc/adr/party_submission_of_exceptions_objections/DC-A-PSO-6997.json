@@ -1,0 +1,43 @@
+{
+  "snippet_id": "DC-A-PSO-6997",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DC",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "No final order or decision until an opportunity has been afforded to each party adversely affected to file exceptions\n(D.C. Code \u00a7 2-509)",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:36.741141",
+  "citations": [
+    {
+      "text": "FullLawCitation('D.C. Code \u00a7 2-509', groups={'reporter': 'D.C. Code', 'section': '2-509'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 119,
+      "offset_end": 136,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "D.C. Code",
+        "section": "2-509"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:06.813490",
+  "summary": "No final order or decision until an opportunity has been afforded to each party adversely affected to file exceptions (D.C. Code \u00a7 2-509)",
+  "summary_method": "sumy",
+  "summary_char_count": 137,
+  "original_char_count": 137,
+  "compression_ratio": 1.0
+}

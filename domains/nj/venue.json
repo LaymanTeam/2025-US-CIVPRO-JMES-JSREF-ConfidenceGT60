@@ -1,0 +1,15 @@
+{
+  "state": "NJ",
+  "domain": "Venue",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nj/venue/grounds_for_change_of_venue_(other_than_improper_venue).json"
+    },
+    {
+      "$ref": "../../subdomains/nj/venue/statutes_and_regulations.json"
+    }
+  ]
+}

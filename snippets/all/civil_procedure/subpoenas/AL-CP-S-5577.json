@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-CP-S-5577",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 96,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A person\ncommanded to produce\nand permit inspection,\ncopying, testing or\nsampling may, within\n14 days after service of\nthe subpoena or before\n\nIn arbitration, fees forWhen\nattendance as witnesswhom\nare same as for witnesslegally\nin superior courtappea\n such s\nVT ST T. 12 \u00a7 5662reason\n he sha\nService must includeparty \nfees for one day'ssubpo\nattendance and mileagebehalf\nallowed by law.sum s\n but no\nVT R RCP Rule 45$100.0\n of litig\nIn district court orby tha\nsuperior court, witnessof the\ngets $30 per day plusnonco\nmileage at rate ofinclud\nreimbursement given tolimite\nstate employeesissuin\n and in\nVT ST T. 32 \u00a7 1551expen\n witnes\nshall a\nparty \nto be r\naction\nstatute\n \nVT ST\n \n\n a person upon\n a subpoena is\n served fails to\nr according to\nubpoena, without\nable excuse,\nll forfeit to the\nwhich issued the\nena or on whose\n it was issued a\net by the court,\nt exceeding\n0 plus all costs\nation incurred\nt party as a result\n respondent's\nmpliance,\ning but not\nd to costs of\ng new subpoenas\ncurring additional\nses for expert\nses.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 179
+  },
+  "extracted_date": "2025-11-05T02:38:34.168600",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 272,
+      "offset_end": 273,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 411,
+      "offset_end": 418,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 615,
+      "offset_end": 616,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:06.901058",
+  "summary": "a person upon a subpoena is served fails to r according to ubpoena, without able excuse, ll forfeit to the which issued the ena or on whose it was issued a et by the court, t exceeding 0 plus all costs ation incurred t party as a result respondent's mpliance, ing but not d to costs of g new subpoenas curring additional ses for expert ses.",
+  "summary_method": "sumy",
+  "summary_char_count": 340,
+  "original_char_count": 1029,
+  "compression_ratio": 0.33
+}

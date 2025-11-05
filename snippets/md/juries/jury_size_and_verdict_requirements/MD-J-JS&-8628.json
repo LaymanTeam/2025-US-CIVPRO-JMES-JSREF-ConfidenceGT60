@@ -1,0 +1,34 @@
+{
+  "snippet_id": "MD-J-JS&-8628",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MD",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "The jury shall consist of 6 persons; the parties are entitled to a jury of at least 6 jurors \n(Md.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:38.171172",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:46.860225",
+  "summary": "The jury shall consist of 6 persons; the parties are entitled to a jury of at least 6 jurors (Md.",
+  "summary_method": "sumy",
+  "summary_char_count": 97,
+  "original_char_count": 98,
+  "compression_ratio": 0.99
+}

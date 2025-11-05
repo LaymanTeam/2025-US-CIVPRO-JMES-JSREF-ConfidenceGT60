@@ -1,0 +1,117 @@
+{
+  "snippet_id": "AL-CP-SCF-085",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "NM ST \u00a7 35-13-2\nAppeals; district c\nproceedings; dock\nfees; judgment\n \nNM ST \u00a7 35-13-3\nAppeals; amendm\non trial de novo\n \nNEW YORK\n \nNY R UNIF TRIA\nCTS \u00a7 208.41 Sma\nClaims Procedure\n \nNY CTY CIV CT\n1803 Commencem\nof action upon sm\nclaim\n \nNORTH CAROLI\n \nNC ST \u00a7 7A-27\nAppeals of right fr\nthe courts of the tr\ndivisions\n\nourt\net\nents\n$15 for case of $1,000\nor less, $20 for claim of\nLmore than $1,000\nll \nNY CTY CIV CT \u00a7\n1803\n \u00a7 \nent\nall\nNAFee assessed for action\nassigned to magistrate\nis $80, plus $4 fee for\nomcounty courthouse\nialtelecommunications\nand data connectivity,\n\nA small claims action\nshall be instituted by\na plaintiff or someone\non his or her behalf\npaying the filing fee as\nprovided in NYCCCA\n1803, and by supplying\nto the clerk the\nfollowing information:\n(1) plaintiff's name and\nresidence address; (2)\ndefendant's name and\nplace of residence, or\nplace of business or\nemployment; and (3)\nthe nature and amount\nof the plaintiff's claim,\ngiving dates and other\nrelevant information;\nclerk shall reduce\nthis information to a\nwritten statement on a\nform provided therefor\nand shall record it\nin his or her office;\nstatement shall be in\nnontechnical, concise\nand simple language,\nand shall be signed\nby the person who\nshall have supplied the\ninformation contained\ntherein\n \nNY R UNIF TRIAL\nCTS \u00a7 208.41\n \nPlaintiff files complaint\nin office of clerk\nof superior court\nof county wherein\ndefendant or one of\ndefendants resides; if\n\nA defendant whoWhere\nwishes to file aappea\ncounterclaim shallcase m\ndo so by filing withto the \nthe clerk a statementcounty\ncontaining suchCivil C\ncounterclaim withinof New\nfive days of receivingclaima\nthe notice of claimadditio\n requir\nNY CTY CIV CT \u00a7 \n1803NY R\n CTS \u00a7\n \nNoneAppea\n appell\n \nNC ST\n \n\n all parties\nr by attorneys, the\nay be transferred\nappropriate\n division of the\nourt of the City\n York, and the\nnt shall pay any\nnal filing fees\ned by law\n UNIF TRIAL\n 208.41\nl may be taken to\nate division\n \u00a7 7A-27",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 340
+  },
+  "extracted_date": "2025-11-05T02:38:29.047652",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 77,
+      "offset_end": 78,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 152,
+      "offset_end": 153,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 260,
+      "offset_end": 261,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 418,
+      "offset_end": 419,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 426,
+      "offset_end": 427,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1306,
+      "offset_end": 1307,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1693,
+      "offset_end": 1694,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1710,
+      "offset_end": 1711,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1950,
+      "offset_end": 1951,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:39:11.940702",
+  "summary": "all parties r by attorneys, the ay be transferred appropriate division of the ourt of the City York, and the nt shall pay any nal filing fees ed by law",
+  "summary_method": "sumy",
+  "summary_char_count": 151,
+  "original_char_count": 1957,
+  "compression_ratio": 0.08
+}

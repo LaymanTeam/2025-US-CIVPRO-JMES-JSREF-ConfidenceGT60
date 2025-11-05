@@ -1,0 +1,33 @@
+{
+  "snippet_id": "CO-JI-WII-9054",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CO",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "Jury instructions shall be taken by the jury when it retires (C.R.C.P.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:39.162807",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.325006",
+  "summary": "Jury instructions shall be taken by the jury when it retires (C.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 70,
+  "original_char_count": 70,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5242",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When a subpoena isNE ST\nissued at the request \nof any agency ofThe p\nstate government, thecontem\nwitness shall not besectio\nentitled to demandbe as f\nhis traveling feesthe wi\nand fee for one day'sattend\nattendance but shall bethe su\nrequired to obey thecase o\nsubpoena if, at the timefailure\nof service upon him, hethe co\nis furnished a statementmay f\nprepared by the agencyin a su\nadvising him of the rate$50.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:34.117779",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.439839",
+  "summary": "When a subpoena isNE ST issued at the request of any agency ofThe p state government, thecontem witness shall not besectio entitled to demandbe as f his traveling feesthe wi and fee for one day'sattend attendance but shall bethe su required to obey thecase o subpoena if, at the timefailure of service upon him, hethe co is furnished a statementmay f prepared by the agencyin a su advising him of the rate$50.",
+  "summary_method": "sumy",
+  "summary_char_count": 409,
+  "original_char_count": 410,
+  "compression_ratio": 1.0
+}

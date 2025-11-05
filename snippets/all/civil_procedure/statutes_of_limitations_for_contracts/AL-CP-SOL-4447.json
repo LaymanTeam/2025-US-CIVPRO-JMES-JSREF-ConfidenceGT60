@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4447",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "5\nons\nle\n06\nons\ntiable\n\n6 years\n \n\nprovid\n \nNo differences to timeAction\nperiods.recove\n found\ncontra\nliabili\n \nAction\njudgm\nrender\nnot of\nState, \nsectio\ncourt \nforeig\nyears\n \nEvery\ndecree\nof the\npresum\nand di\nexpira\nafter t\ndecree\nNo ac\ncomm\n\ned for: 4 years\ns for the\nry of any debt\ned upon any\nct, obligation, or\nty: 6 years\ns upon\nents or decrees\ned in any court\n record in the\nor, subject to\nn 657-9, in any\nof record in any\nn jurisdiction: 6\n judgment and\n of any court\n State shall be\ned to be paid\nscharged at the\ntion of 10 years\nhe judgment or\n was rendered.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 111
+  },
+  "extracted_date": "2025-11-05T02:38:33.596940",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.076965",
+  "summary": "Action judgm render not of State, sectio court foreig years",
+  "summary_method": "sumy",
+  "summary_char_count": 59,
+  "original_char_count": 568,
+  "compression_ratio": 0.1
+}

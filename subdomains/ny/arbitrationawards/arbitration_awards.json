@@ -1,0 +1,13 @@
+{
+  "state": "NY",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ny/arbitrationawards/arbitration_awards/NY-A-AA-7577.json"
+    }
+  ]
+}

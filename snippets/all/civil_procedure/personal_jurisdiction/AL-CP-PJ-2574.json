@@ -1,0 +1,88 @@
+{
+  "snippet_id": "AL-CP-PJ-2574",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "GEORGIA\n \nGA ST \u00a7 9-10-33\nCitizens of anothe\nstate\n \nGA ST \u00a7 9-10-90\n\"Nonresident\" def\n \nGA ST \u00a7 9-10-91\nPersonal jurisdicti\nover nonresidents \nstate\n \nGA ST \u00a7 9-10-92\nEffect of appearan\n \nGA ST \u00a7 10-1-704\nJurisdiction over\nnonresidents\n \nGA ST \u00a7 19-9-61\nInitial child custod\njurisdiction\n \nGA ST \u00a7 19-11-11\nBases for jurisdict\nover nonresident\n \n\nrelief on causes of\naction unrelated to the\ntransaction forming the\nbasis of the plaintiff's\nclaim, the defendant\nshall thereafter in that\naction be subject to the\njurisdiction of the court\nfor any cause of action,\nregardless of its basis,\nwhich the plaintiff may\nby amendment assert\nagainst the defendant.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 105
+  },
+  "extracted_date": "2025-11-05T02:38:31.298316",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 59,
+      "offset_end": 60,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 95,
+      "offset_end": 96,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 158,
+      "offset_end": 159,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 195,
+      "offset_end": 196,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 245,
+      "offset_end": 246,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 297,
+      "offset_end": 298,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:07.776970",
+  "summary": "relief on causes of action unrelated to the transaction forming the basis of the plaintiff's claim, the defendant shall thereafter in that action be subject to the jurisdiction of the court for any cause of action, regardless of its basis, which the plaintiff may by amendment assert against the defendant.",
+  "summary_method": "sumy",
+  "summary_char_count": 306,
+  "original_char_count": 654,
+  "compression_ratio": 0.47
+}

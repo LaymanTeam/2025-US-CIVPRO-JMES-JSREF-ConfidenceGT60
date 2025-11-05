@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5705",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 112,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If information is\nproduced in response\nto a subpoena that\nis subject to a claim\nof privilege or of\nprotection as trial-\npreparation material,\nthe person making the\nclaim may notify any\nparty that received\nthe information of the\nclaim and the basis for\nit.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:34.187562",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:09.017170",
+  "summary": "If information is produced in response to a subpoena that is subject to a claim of privilege or of protection as trial- preparation material, the person making the claim may notify any party that received the information of the claim and the basis for it.",
+  "summary_method": "sumy",
+  "summary_char_count": 255,
+  "original_char_count": 255,
+  "compression_ratio": 1.0
+}

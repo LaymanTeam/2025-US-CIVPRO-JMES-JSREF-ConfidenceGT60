@@ -1,0 +1,65 @@
+{
+  "snippet_id": "AL-CP-ED-447",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "App\n\u00a7 23.1 Scope of\ndiscovery\n \nVIRGIN ISLAND\n \nVI ST FRCP Rule\nPretrial Conferenc\nScheduling;\nManagement\n \nVI ST FRCP Rule\n26 Duty to Disclos\nGeneral Provision\nGoverning Discov\n \nVI ST FRCP Rule\nProducing Docum\nElectronically Stor\nInformation, and\nTangible Things, o\nEntering Onto Lan\nfor Inspection and\nOther Purposes\n \nVI ST FRCP Rule\n37 Failure to Mak\nDisclosures or\nto Cooperate in\nDiscovery; Sanctio\n \nVI ST FRCP Rule\nSubpoena\n \nEnd of Document\n\nNone\n \nNone\n \n.V,\nS\"Electronically\nstored information\"\n 16includes writings,\nes;drawings, graphs,\ncharts, photographs,\nsound recordings,\nimages, and other data\nthat can be translated\ne;into reasonably usable\nsform\nery \nVI ST FRCP Rule 34\n 34 \nents,\ned\nr\nd,\ne\nns\n 45\n\nNone\n \nParties may discover\ninformation\nelectronically stored.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "can",
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 119
+  },
+  "extracted_date": "2025-11-05T02:38:29.412604",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 4,
+      "offset_end": 5,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n26",
+      "type": "court_rule",
+      "offset_start": 119,
+      "offset_end": 126,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n37",
+      "type": "court_rule",
+      "offset_start": 333,
+      "offset_end": 340,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 682,
+      "offset_end": 689,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:19.245526",
+  "summary": "S\"Electronically stored information\" 16includes writings, es;drawings, graphs, charts, photographs, sound recordings, images, and other data that can be translated e;into reasonably usable sform ery VI ST FRCP Rule 34 34 ents, ed r d, e ns 45",
+  "summary_method": "sumy",
+  "summary_char_count": 242,
+  "original_char_count": 781,
+  "compression_ratio": 0.31
+}

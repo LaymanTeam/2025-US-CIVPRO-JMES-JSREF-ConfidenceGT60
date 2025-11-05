@@ -1,0 +1,45 @@
+{
+  "snippet_id": "DC-CA-CAA-7816",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "DC",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Class Counsel: An order certifying a class action must appoint class counselAttorney\u2019s Fees: Subject to certain procedures, the court may award reasonable attorney's fees and nontaxable costs that are authorized by law or by the parties' agreement (D.C. SCR-Civil Rule 23)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "attorney",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:37.554345",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 264,
+      "offset_end": 271,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:06.884901",
+  "summary": "Class Counsel: An order certifying a class action must appoint class counselAttorney\u2019s Fees: Subject to certain procedures, the court may award reasonable attorney's fees and nontaxable costs that are authorized by law or by the parties' agreement (D.C. SCR-Civil Rule 23)",
+  "summary_method": "sumy",
+  "summary_char_count": 272,
+  "original_char_count": 272,
+  "compression_ratio": 1.0
+}

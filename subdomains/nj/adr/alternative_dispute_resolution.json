@@ -1,0 +1,13 @@
+{
+  "state": "NJ",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nj/adr/alternative_dispute_resolution/NJ-A-ADR-7133.json"
+    }
+  ]
+}

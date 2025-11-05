@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-EOJ-585",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "Venu\n \nPA ST RCP Rule\n3025.1 Consolidat\nof Judgments\n \nPA ST RCP Rule 3\nParties, Generally\n \nPA ST RCP Rule\n3026.1 Parties.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:29.544589",
+  "citations": [
+    {
+      "text": "Rule\n3025",
+      "type": "court_rule",
+      "offset_start": 17,
+      "offset_end": 26,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 65,
+      "offset_end": 71,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n3026",
+      "type": "court_rule",
+      "offset_start": 103,
+      "offset_end": 112,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:22.438334",
+  "summary": "PA ST RCP Rule 3 Parties, Generally",
+  "summary_method": "sumy",
+  "summary_char_count": 35,
+  "original_char_count": 123,
+  "compression_ratio": 0.28
+}

@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-4737",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AL ST \u00a7 12-21-2\nt \nThe court may,\nupon affidavit of\n2their necessity and\nmateriality, upon\naedmotion, compel, by\nndorder, either party to\nproduce, at or before\nthe trial, any book,\npaper or document\nin his possession or\n45power.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:34.037139",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:51.176661",
+  "summary": "t The court may, upon affidavit of 2their necessity and materiality, upon aedmotion, compel, by ndorder, either party to produce, at or before the trial, any book, paper or document in his possession or 45power.",
+  "summary_method": "sumy",
+  "summary_char_count": 211,
+  "original_char_count": 228,
+  "compression_ratio": 0.93
+}

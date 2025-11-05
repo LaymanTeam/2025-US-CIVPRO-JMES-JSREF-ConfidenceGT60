@@ -1,0 +1,128 @@
+{
+  "snippet_id": "AL-CP-SCF-109",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "VT R SM CL PRO\nRule 3 Pleadings;\nService Of Pleadin\n \nVT R SM CL PRO\nRule 4 Motions\n \nVT R SM CL PRO\nRule 5 Limited\nAvailability Of Jur\nTrial\n \nVT R SM CL PRO\nRule 10 Appeals\n \nVT R SM CL PRO\nRule 11 Waiver Of\nCourt Costs\n \n\nCAdministrator, must be\npaid\ngs \nVT R SM CL PROC\nCRule 2\n \nVT R SM CL PROC\nCRule 3\n \nyVT R SM CL PROC\nRule 10\n \nCA plaintiff or defendant\nmay obtain relief\nfrom filing fees and\nCother court costs\nby submitting an\napplication on a form\nprovided by the court\nclerk; form must be\nfilled out and filed\nwith the court clerk;\neligibility for relief is\ngoverned by Rule 3.1\nof the Vermont Rules\nof Civil Procedure;\nclerk will make a\ndecision based on the\napplication; decision\nof the court clerk may\nbe appealed to the\npresiding judge of\nthe superior court by\ngiving written notice to\nthe court clerk within\nseven days from the\ndecision\n \nVT R SM CL PROC\nRule 11\n \n\ndocument is attached\nto the complaint, the\nplaintiff must supply\nthe court clerk with a\ncopy for the defendant\n \nVT R SM CL PROC\nRule 3\n \n\ndefendant must signAny p\nthe acknowledgment ofto sup\nreceipt of the summonssmall \nand complaint and fileby fili\nthis acknowledgmentof app\nwith the court clerkclerk o\nwithin 20 days from thecourt \ndate of mailing by the(exten\ncourt clerkbusine\n court \nVT R SM CL PROCnot a w\nRule 3federa\n from t\nThe return of servicejudgm\nfrom the process serverappea\nmust be filed by thea state\nplaintiff with the courtbasis o\nclerk within 30 daysbut su\nfrom the mailing bynot re\nthe court clerk to thethe ap\nplaintiff of notice ofthe no\nthe need for serviceis ava\nby a process server;court \nthis time limit mayfiling \nbe extended by thein a cu\ncourt if an extension ispublis\nrequested in writing byAdmin\nthe plaintiff; court maypaid\ndismiss the plaintiff's \nclaim if the return ofVT R \nservice is not filedRule 1\nwithin the 30-day \ntime limit, or within a\nlonger time period if an\nextension is allowed by\nthe court\n \nVT R SM CL PROC\nRule 3\n \nIf the defendant\nacknowledges receipt\nfrom the court clerk\nof a summons and\ncomplaint, or is served\nby a process server\nwith a summons\nand complaint, the\ndefendant then has 20\ndays in which to fill\nout and file with the\ncourt clerk an answer\nto the complaint;\ndefendant may include\n\narty may appeal\nerior court from a\nclaims judgment\nng a notice\neal with the\nf the superior\nwithin 30 days\nded to the next\nss day of the\nif the last day is\neekday or is a\nl or state holiday)\nhe entry of the\nent; notice of\nl should contain\nment of the\nf the appeal,\nch a statement is\nquired to initiate\npeal; form for\ntice of appeal\nilable from the\nclerk; required\nfee, as specified\nrrent schedule\nhed by the Court\nistrator, must be\nSM CL PROC\n0",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "must",
+      "will",
+      "may",
+      "must",
+      "must",
+      "must",
+      "may",
+      "may",
+      "should",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "plaintiff",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 504
+  },
+  "extracted_date": "2025-11-05T02:38:29.061204",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 15,
+      "offset_end": 21,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 69,
+      "offset_end": 75,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 101,
+      "offset_end": 107,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 10",
+      "type": "court_rule",
+      "offset_start": 159,
+      "offset_end": 166,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 11",
+      "type": "court_rule",
+      "offset_start": 192,
+      "offset_end": 199,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 10",
+      "type": "court_rule",
+      "offset_start": 327,
+      "offset_end": 334,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 583,
+      "offset_end": 589,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 11",
+      "type": "court_rule",
+      "offset_start": 873,
+      "offset_end": 880,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 1013,
+      "offset_end": 1019,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3f",
+      "type": "court_rule",
+      "offset_start": 1297,
+      "offset_end": 1304,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 1941,
+      "offset_end": 1947,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:12.583251",
+  "summary": "arty may appeal erior court from a claims judgment ng a notice eal with the f the superior within 30 days ded to the next ss day of the if the last day is eekday or is a l or state holiday) he entry of the ent; notice of l should contain ment of the f the appeal, ch a statement is quired to initiate peal; form for tice of appeal ilable from the clerk; required fee, as specified rrent schedule hed by the Court istrator, must be",
+  "summary_method": "sumy",
+  "summary_char_count": 430,
+  "original_char_count": 2676,
+  "compression_ratio": 0.16
+}

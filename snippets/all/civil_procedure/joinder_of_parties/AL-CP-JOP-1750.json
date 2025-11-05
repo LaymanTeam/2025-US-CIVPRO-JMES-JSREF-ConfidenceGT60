@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-1750",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Incorrectin add\nnames and misnomersprosec\nmay be corrected byaction\namendment under Ruleindivi\n15 at any time.of the\n create\nIN ST TRIAL P Ruleincons\n21adjudi\n respec\nmemb\nwhich\nincom\nof con\noppos\n(b) ad\nrespec\nmemb\nwhich\npractic\ndispos\ninteres\nmemb\nto the \nsubsta\nimped\nprotec\nor (2) \noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\nas a w\ncourt \nquesti\nfact co\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\n\ninable.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 79
+  },
+  "extracted_date": "2025-11-05T02:38:30.532445",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.013523",
+  "summary": "Incorrectin add names and misnomersprosec may be corrected byaction amendment under Ruleindivi 15 at any time.of the create IN ST TRIAL P Ruleincons 21adjudi respec memb which incom of con oppos (b) ad respec memb which practic dispos interes memb to the substa imped protec or (2) oppos has ac to act genera to the makin final i or cor declar respec as a w court questi fact co memb predom questi indivi and th is sup availa",
+  "summary_method": "sumy",
+  "summary_char_count": 425,
+  "original_char_count": 441,
+  "compression_ratio": 0.96
+}

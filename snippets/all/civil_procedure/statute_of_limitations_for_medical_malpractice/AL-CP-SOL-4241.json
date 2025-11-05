@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4241",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "tion may \ned moreWA ST 4.1\nears after \nion.Good faith \nwriting for \n.350of dispute c\ninjury caus\nprovision o\ncare made \nfiling actio\nlimitation p\nSection 4.1\none year.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:33.040511",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:41.661289",
+  "summary": "tion may ed moreWA ST 4.1 ears after ion.Good faith writing for .350of dispute c injury caus provision o care made filing actio limitation p Section 4.1 one year.",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 167,
+  "compression_ratio": 0.97
+}

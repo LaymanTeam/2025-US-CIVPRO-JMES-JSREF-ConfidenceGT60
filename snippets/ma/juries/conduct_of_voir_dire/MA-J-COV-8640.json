@@ -1,0 +1,35 @@
+{
+  "snippet_id": "MA-J-COV-8640",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MA",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The judge shall examine jurors and may submit additional questions from the parties or permit parties or their attorneys to make further inquiry (ALM R. Civ.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "judge",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:38.171960",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:44.060074",
+  "summary": "The judge shall examine jurors and may submit additional questions from the parties or permit parties or their attorneys to make further inquiry (ALM R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 157,
+  "original_char_count": 157,
+  "compression_ratio": 1.0
+}

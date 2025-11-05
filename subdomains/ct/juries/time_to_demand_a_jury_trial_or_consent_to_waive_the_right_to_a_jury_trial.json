@@ -1,0 +1,16 @@
+{
+  "state": "CT",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ct/juries/time_to_demand_a_jury_trial_or_consent_to_waive_the_right_to_a_jury_trial/CT-J-TTD-8481.json"
+    },
+    {
+      "$ref": "../../snippets/ct/juries/time_to_demand_a_jury_trial_or_consent_to_waive_the_right_to_a_jury_trial/CT-J-TTD-8482.json"
+    }
+  ]
+}

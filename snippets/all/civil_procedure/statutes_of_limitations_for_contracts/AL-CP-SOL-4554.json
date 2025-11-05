@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4554",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "on judgment: 10\n upon a\nent or decree of\nt of record of any\nr of the United\n: 20 years\ntion upon a\nent of a court not\nord: 6 years",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:33.639101",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:47.378588",
+  "summary": "on judgment: 10 upon a ent or decree of t of record of any r of the United : 20 years tion upon a ent of a court not ord: 6 years",
+  "summary_method": "sumy",
+  "summary_char_count": 129,
+  "original_char_count": 130,
+  "compression_ratio": 0.99
+}

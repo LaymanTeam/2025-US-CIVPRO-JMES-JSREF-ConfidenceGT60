@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-1441",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 114,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "If an obligation\nis based upon a\nwritten agreement,\nthe obligation shall\nbear a prejudgment\ninterest at the rate set\nforth in the written\nagreement until the\ndate the judgment or\ndecree is entered and,\nthereafter, the judgment\ninterest rate shall be the\nsame rate as provided\nfor in this section.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:29.836846",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.674838",
+  "summary": "If an obligation is based upon a written agreement, the obligation shall bear a prejudgment interest at the rate set forth in the written agreement until the date the judgment or decree is entered and, thereafter, the judgment interest rate shall be the same rate as provided for in this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 296,
+  "original_char_count": 296,
+  "compression_ratio": 1.0
+}

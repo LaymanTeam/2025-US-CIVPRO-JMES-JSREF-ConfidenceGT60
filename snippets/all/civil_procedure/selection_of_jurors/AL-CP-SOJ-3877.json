@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOJ-3877",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "Generally,\ng for trial in the\nsuit with the one\nuspected may be\nallenges allowed\nictions, the court\nch a practice is\nject to the same\nharged when the\nonal peremptory\nf alternate jurors\nticipating\" in the\ntions.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:32.885999",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.515873",
+  "summary": "Generally, g for trial in the suit with the one uspected may be allenges allowed ictions, the court ch a practice is ject to the same harged when the onal peremptory f alternate jurors ticipating\" in the tions.",
+  "summary_method": "sumy",
+  "summary_char_count": 210,
+  "original_char_count": 210,
+  "compression_ratio": 1.0
+}

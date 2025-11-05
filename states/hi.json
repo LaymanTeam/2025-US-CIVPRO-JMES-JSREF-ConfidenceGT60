@@ -1,0 +1,31 @@
+{
+  "state": "HI",
+  "state_code": "HI",
+  "domain_count": 7,
+  "subdomain_count": 15,
+  "total_snippets": 16,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/hi/adr.json"
+    },
+    {
+      "$ref": "../domains/hi/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/hi/class_action.json"
+    },
+    {
+      "$ref": "../domains/hi/juries.json"
+    },
+    {
+      "$ref": "../domains/hi/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/hi/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/hi/venue.json"
+    }
+  ]
+}

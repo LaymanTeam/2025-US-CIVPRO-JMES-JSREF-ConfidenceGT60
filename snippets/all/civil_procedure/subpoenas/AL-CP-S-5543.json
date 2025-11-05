@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5543",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 91,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "TN R RCP Rule 45.02\n \nAt the request of any\nparty, subpoenas for\nattendance at a hearing\nor trial shall be issued\nby the clerk of the court\nin which the action is\npending.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:34.162709",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:05.843171",
+  "summary": "At the request of any party, subpoenas for attendance at a hearing or trial shall be issued by the clerk of the court in which the action is pending.",
+  "summary_method": "sumy",
+  "summary_char_count": 149,
+  "original_char_count": 171,
+  "compression_ratio": 0.87
+}

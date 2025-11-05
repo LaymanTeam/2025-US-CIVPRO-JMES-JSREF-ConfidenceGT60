@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SCF-040",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "24-9\n \nCivil action is\ncommenced by filing\ncomplaint and praecipe\nwith Justice of Peace\ncourt in such form as\ncourt prescribes\n \nDE R JP CTS CIV\nRule 3\n \n\nSec.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:29.020704",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 145,
+      "offset_end": 151,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:09.957000",
+  "summary": "Civil action is commenced by filing complaint and praecipe with Justice of Peace court in such form as court prescribes",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 159,
+  "compression_ratio": 0.75
+}

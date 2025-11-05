@@ -1,0 +1,13 @@
+{
+  "state": "IL",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/il/juries/conduct_of_voir_dire/IL-J-COV-8547.json"
+    }
+  ]
+}

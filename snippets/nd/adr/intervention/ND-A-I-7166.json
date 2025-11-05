@@ -1,0 +1,35 @@
+{
+  "snippet_id": "ND-A-I-7166",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "An administrative agency may grant intervention where the intervention will not cause a significant disruption and where the petitioning party has a demonstrated substantial interest\n(N.D.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "party",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:36.757806",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:11.340914",
+  "summary": "An administrative agency may grant intervention where the intervention will not cause a significant disruption and where the petitioning party has a demonstrated substantial interest",
+  "summary_method": "sumy",
+  "summary_char_count": 182,
+  "original_char_count": 188,
+  "compression_ratio": 0.97
+}

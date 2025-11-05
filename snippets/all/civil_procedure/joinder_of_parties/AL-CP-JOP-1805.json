@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-JOP-1805",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "64\nParty plaintiff who\nrefuses or fails to s\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "plaintiff",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:30.541076",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:52.611609",
+  "summary": "64 Party plaintiff who refuses or fails to s",
+  "summary_method": "sumy",
+  "summary_char_count": 44,
+  "original_char_count": 56,
+  "compression_ratio": 0.79
+}

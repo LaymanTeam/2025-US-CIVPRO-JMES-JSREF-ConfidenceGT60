@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-DAI-299",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "NH R\nRule 2\n \nForm of presentationIn all \nof nonstenographicrecove\ntestimony in courtdamag\nproceedings is notand in\nspecifiedinjury\n wrong\ntorts, c\n\nre than 40\nt leave of court\n RCP Rule 33\ntal number of\ngatories shall\nceed 25, unless\nurt otherwise\n for good\nshown after the\nsed additional\ngatories have\niled with the\n SUPER CT CIV\n3\nactions seeking\nry for property\ne to automobiles\n all personal\n cases other than\nful death, toxic\nases involving",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:29.309868",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 5,
+      "offset_end": 11,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 182,
+      "offset_end": 189,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:15.944578",
+  "summary": "3 actions seeking ry for property e to automobiles all personal cases other than ful death, toxic ases involving",
+  "summary_method": "sumy",
+  "summary_char_count": 112,
+  "original_char_count": 446,
+  "compression_ratio": 0.25
+}

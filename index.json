@@ -1,0 +1,181 @@
+{
+  "version": "1.0",
+  "generated_date": "2025-11-05T02:55:45.172995",
+  "description": "Civil Procedure Legal Snippets - High-Confidence (\u22650.6) Production Dataset",
+  "confidence_threshold": 0.6,
+  "quality_note": "Only includes snippets with actionable confidence \u2265 0.6 for reliable legal AI use",
+  "usage": "Suitable for providing general legal guidance. Not a replacement for legal advice.",
+  "structure": "Nested $ref: State \u2192 Domain \u2192 Subdomain \u2192 Snippet",
+  "query_library": "JMESPath with jsonref lazy loading",
+  "total_states": 55,
+  "total_domains": 451,
+  "total_subdomains": 959,
+  "total_snippets": 4519,
+  "states": [
+    {
+      "$ref": "states/ak.json"
+    },
+    {
+      "$ref": "states/al.json"
+    },
+    {
+      "$ref": "states/all.json"
+    },
+    {
+      "$ref": "states/ar.json"
+    },
+    {
+      "$ref": "states/az.json"
+    },
+    {
+      "$ref": "states/ca.json"
+    },
+    {
+      "$ref": "states/co.json"
+    },
+    {
+      "$ref": "states/ct.json"
+    },
+    {
+      "$ref": "states/dc.json"
+    },
+    {
+      "$ref": "states/de.json"
+    },
+    {
+      "$ref": "states/fl.json"
+    },
+    {
+      "$ref": "states/ga.json"
+    },
+    {
+      "$ref": "states/gu.json"
+    },
+    {
+      "$ref": "states/hi.json"
+    },
+    {
+      "$ref": "states/ia.json"
+    },
+    {
+      "$ref": "states/id.json"
+    },
+    {
+      "$ref": "states/il.json"
+    },
+    {
+      "$ref": "states/in.json"
+    },
+    {
+      "$ref": "states/ks.json"
+    },
+    {
+      "$ref": "states/ky.json"
+    },
+    {
+      "$ref": "states/la.json"
+    },
+    {
+      "$ref": "states/ma.json"
+    },
+    {
+      "$ref": "states/md.json"
+    },
+    {
+      "$ref": "states/me.json"
+    },
+    {
+      "$ref": "states/mi.json"
+    },
+    {
+      "$ref": "states/mn.json"
+    },
+    {
+      "$ref": "states/mo.json"
+    },
+    {
+      "$ref": "states/ms.json"
+    },
+    {
+      "$ref": "states/mt.json"
+    },
+    {
+      "$ref": "states/nc.json"
+    },
+    {
+      "$ref": "states/nd.json"
+    },
+    {
+      "$ref": "states/ne.json"
+    },
+    {
+      "$ref": "states/nh.json"
+    },
+    {
+      "$ref": "states/nj.json"
+    },
+    {
+      "$ref": "states/nm.json"
+    },
+    {
+      "$ref": "states/nv.json"
+    },
+    {
+      "$ref": "states/ny.json"
+    },
+    {
+      "$ref": "states/oh.json"
+    },
+    {
+      "$ref": "states/ok.json"
+    },
+    {
+      "$ref": "states/or.json"
+    },
+    {
+      "$ref": "states/pa.json"
+    },
+    {
+      "$ref": "states/pr.json"
+    },
+    {
+      "$ref": "states/ri.json"
+    },
+    {
+      "$ref": "states/sc.json"
+    },
+    {
+      "$ref": "states/sd.json"
+    },
+    {
+      "$ref": "states/tn.json"
+    },
+    {
+      "$ref": "states/tx.json"
+    },
+    {
+      "$ref": "states/ut.json"
+    },
+    {
+      "$ref": "states/va.json"
+    },
+    {
+      "$ref": "states/vi.json"
+    },
+    {
+      "$ref": "states/vt.json"
+    },
+    {
+      "$ref": "states/wa.json"
+    },
+    {
+      "$ref": "states/wi.json"
+    },
+    {
+      "$ref": "states/wv.json"
+    },
+    {
+      "$ref": "states/wy.json"
+    }
+  ]
+}

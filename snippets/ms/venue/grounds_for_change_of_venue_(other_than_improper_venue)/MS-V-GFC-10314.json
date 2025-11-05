@@ -1,0 +1,42 @@
+{
+  "snippet_id": "MS-V-GFC-10314",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "Rule 82)\nWhen a party has good reason to believe, and does believe, that from the undue influence of the adverse party, prejudice existing in the public mind, or for some other sufficient cause to be stated in the petition, he cannot obtain a fair and impartial trial, the court may award a change of venue (Miss.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:40.253066",
+  "citations": [
+    {
+      "text": "Rule 82",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 7,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:09.496992",
+  "summary": "Rule 82) When a party has good reason to believe, and does believe, that from the undue influence of the adverse party, prejudice existing in the public mind, or for some other sufficient cause to be stated in the petition, he cannot obtain a fair and impartial trial, the court may award a change of venue (Miss.",
+  "summary_method": "sumy",
+  "summary_char_count": 313,
+  "original_char_count": 313,
+  "compression_ratio": 1.0
+}

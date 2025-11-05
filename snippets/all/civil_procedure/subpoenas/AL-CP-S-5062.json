@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5062",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nmileage allowance at\nthe rate designated\nby the division of\nadministration shall\nalso be paid to any\nperson described in\nR.S.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:34.090849",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:57.157607",
+  "summary": "mileage allowance at the rate designated by the division of administration shall also be paid to any person described in",
+  "summary_method": "sumy",
+  "summary_char_count": 120,
+  "original_char_count": 127,
+  "compression_ratio": 0.94
+}

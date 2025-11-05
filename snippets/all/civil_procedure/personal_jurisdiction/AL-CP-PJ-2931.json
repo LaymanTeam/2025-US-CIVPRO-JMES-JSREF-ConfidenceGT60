@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-2931",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 72,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MS ST \u00a7 93-11-67\n \nIn a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage,\na tribunal of this state\nmay exercise personal\njurisdiction over a\nnonresident individual\nor the individual's\nguardian or conservator\nif: (a) The individual\nis personally served\nwith process within\nthis state; (b) The\nindividual submits\nto the jurisdiction of\nthis state by consent,\nby entering a general\nappearance or by filing\na responsive document\nhaving the effect of\n\nS Corporations.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 78
+  },
+  "extracted_date": "2025-11-05T02:38:31.363558",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:15.886248",
+  "summary": "In a proceeding to establish or enforce a support order or to determine parentage, a tribunal of this state may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if: (a) The individual is personally served with process within this state; (b) The individual submits to the jurisdiction of this state by consent, by entering a general appearance or by filing a responsive document having the effect of",
+  "summary_method": "sumy",
+  "summary_char_count": 454,
+  "original_char_count": 490,
+  "compression_ratio": 0.93
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4667",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "ded on\nligation\nased on\nment,\nr otherwise,\no another\nriod must\ned within\n.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:33.865946",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:50.233896",
+  "summary": "ded on ligation ased on ment, r otherwise, o another riod must ed within .",
+  "summary_method": "sumy",
+  "summary_char_count": 74,
+  "original_char_count": 74,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5130",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 48,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nsubpoena commanding\nattendance at a\ntrial or hearing or\nfor production or\ninspection, copying,\ntesting or sampling\nshall be issued in the\nname of the court\nwhere the action is\npending.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:34.100460",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:58.750307",
+  "summary": "subpoena commanding attendance at a trial or hearing or for production or inspection, copying, testing or sampling shall be issued in the name of the court where the action is pending.",
+  "summary_method": "sumy",
+  "summary_char_count": 184,
+  "original_char_count": 186,
+  "compression_ratio": 0.99
+}

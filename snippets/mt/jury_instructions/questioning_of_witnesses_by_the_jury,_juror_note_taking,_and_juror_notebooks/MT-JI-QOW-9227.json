@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MT-JI-QOW-9227",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MT",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "Upon retiring for deliberation, jurors may take with them notes of the testimony or other proceedings on the trial taken by themselves (25-7-404, MCA)",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:39.179740",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:47.361764",
+  "summary": "Upon retiring for deliberation, jurors may take with them notes of the testimony or other proceedings on the trial taken by themselves (25-7-404, MCA)",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 150,
+  "compression_ratio": 1.0
+}

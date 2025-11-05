@@ -1,0 +1,16 @@
+{
+  "state": "MS",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ms/arbitrationawards/timing_for_notice_of_arbitration_hearing/MS-A-TFN-7504.json"
+    },
+    {
+      "$ref": "../../snippets/ms/arbitrationawards/timing_for_notice_of_arbitration_hearing/MS-A-TFN-7505.json"
+    }
+  ]
+}

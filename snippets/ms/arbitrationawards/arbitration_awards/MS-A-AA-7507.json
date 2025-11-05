@@ -1,0 +1,37 @@
+{
+  "snippet_id": "MS-A-AA-7507",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "An award shall be made within the time fixed by the agreement or provision for arbitration or, if not so fixed, within such time as the court may order on application of a party to the arbitration; an arbitrator may award attorney\u2019s fees and costs to a prevailing party\nMiss.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:37.097538",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:23.502469",
+  "summary": "An award shall be made within the time fixed by the agreement or provision for arbitration or, if not so fixed, within such time as the court may order on application of a party to the arbitration; an arbitrator may award attorney\u2019s fees and costs to a prevailing party Miss.",
+  "summary_method": "sumy",
+  "summary_char_count": 275,
+  "original_char_count": 275,
+  "compression_ratio": 1.0
+}

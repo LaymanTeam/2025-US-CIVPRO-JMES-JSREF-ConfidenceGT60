@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-2116",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(f) In anyrespec\naction to enforce a jointmemb\nand several liability,which\nthe entry of a judgmentpractic\nagainst one or more ofdispos\nthe defendants shall notinteres\nbar recovery againstmemb\nthe other defendants into the \nthe same or separatesubsta\nactions or bar recoveryimped\nin a separate actionprotec\nagainst any other(4) the\nperson jointly andnature\nseverally liable withalread\nthe defendants.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:30.589169",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.678830",
+  "summary": "(f) In anyrespec action to enforce a jointmemb and several liability,which the entry of a judgmentpractic against one or more ofdispos the defendants shall notinteres bar recovery againstmemb the other defendants into the the same or separatesubsta actions or bar recoveryimped in a separate actionprotec against any other(4) the person jointly andnature severally liable withalread the defendants.",
+  "summary_method": "sumy",
+  "summary_char_count": 398,
+  "original_char_count": 399,
+  "compression_ratio": 1.0
+}

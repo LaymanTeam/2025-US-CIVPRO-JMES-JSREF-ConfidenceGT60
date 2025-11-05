@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-SOJ-3886",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "CO ST RCP Rule 47\n \nNone2 or m\n jurors\nimpan\n \nCT ST\n \n\nate jurors may be\neled\n RCP Rule 47\nore alternate\n may be\neled\n \u00a7 51-243",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:32.888546",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 84,
+      "offset_end": 91,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 120,
+      "offset_end": 121,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:34.074038",
+  "summary": "ate jurors may be eled RCP Rule 47 ore alternate may be eled \u00a7 51-243",
+  "summary_method": "sumy",
+  "summary_char_count": 69,
+  "original_char_count": 128,
+  "compression_ratio": 0.54
+}

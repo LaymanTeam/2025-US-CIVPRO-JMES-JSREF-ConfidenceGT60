@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-ED-396",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "NH R USDCT LPR 3.1\n \nCase Management\nConference and\nresulting order may\naddress discovery of\nelectronically stored\ninformation\n \nNJ R SUPER TAX\nSURR CTS CIV R.\n4:5B-2\n \nParty may request\nproduction of\nelectronically stored\ninformation\n \nNJ R SUPER TAX\nSURR CTS CIV R.\n4:10-2\n \nNJ R SUPER TAX\nSURR CTS CIV R.\n4:18-1\n \nIn U.S. District Court,\nparty seeking discovery\nof digital information,\nincluding computer-\nbased information,\nmust notify opposing\nparty as soon as\npossible, and before\nRule 26(f) conference\n \nNJ R USDCT L.Civ.R.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:29.397048",
+  "citations": [
+    {
+      "text": "Rule 26(f)",
+      "type": "court_rule",
+      "offset_start": 487,
+      "offset_end": 497,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:18.136550",
+  "summary": "Case Management Conference and resulting order may address discovery of electronically stored information",
+  "summary_method": "sumy",
+  "summary_char_count": 105,
+  "original_char_count": 530,
+  "compression_ratio": 0.2
+}

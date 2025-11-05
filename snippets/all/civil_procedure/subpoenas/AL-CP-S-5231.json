@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5231",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 25-1229\n a witness fails\nnd in obedience\nbpoena, except\ne of a demand\nilure to pay his\n fee, the court or\nr before whom\nher attendance\nired may issue\nchment to the\n or coroner of the\n commanding\nr her to arrest\ning the person\n named before",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:34.116158",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:00.238933",
+  "summary": "\u00a7 25-1229 a witness fails nd in obedience bpoena, except e of a demand ilure to pay his fee, the court or r before whom her attendance ired may issue chment to the or coroner of the commanding r her to arrest ing the person named before",
+  "summary_method": "sumy",
+  "summary_char_count": 236,
+  "original_char_count": 241,
+  "compression_ratio": 0.98
+}

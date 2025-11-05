@@ -1,0 +1,46 @@
+{
+  "snippet_id": "TX-A-PSO-7240",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TX",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "Gov't Code \u00a7 2001.062)\nExceptions shall be filed within 15 days after the date the proposal for decision is issued\n(1 TAC \u00a7 155.507)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:36.766096",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 11,
+      "offset_end": 12,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 122,
+      "offset_end": 123,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:04.190018",
+  "summary": "Gov't Code \u00a7 2001.062) Exceptions shall be filed within 15 days after the date the proposal for decision is issued",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 132,
+  "compression_ratio": 0.86
+}

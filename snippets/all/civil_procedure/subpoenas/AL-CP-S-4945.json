@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-4945",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "IL ST CH 735 \u00a7\n5/2-1101\n \nThe clerk shall\nissue a subpoena,\nor a subpoena for\ninthe production of\ndocumentary evidence,\nsigned and sealed but\notherwise in blank, to\na party requesting it or\ncivilhis or her attorney, who\nshall fill it in before\nservice.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:34.075606",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.577229",
+  "summary": "The clerk shall issue a subpoena, or a subpoena for inthe production of documentary evidence, signed and sealed but otherwise in blank, to a party requesting it or civilhis or her attorney, who shall fill it in before service.",
+  "summary_method": "sumy",
+  "summary_char_count": 226,
+  "original_char_count": 252,
+  "compression_ratio": 0.9
+}

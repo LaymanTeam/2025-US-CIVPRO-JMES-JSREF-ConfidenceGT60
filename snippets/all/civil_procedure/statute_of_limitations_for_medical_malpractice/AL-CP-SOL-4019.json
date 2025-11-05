@@ -1,0 +1,64 @@
+{
+  "snippet_id": "AL-CP-SOL-4019",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "IA ST \u00a7 614.1\n \nIA ST \u00a7 614.6\nNonresident o\nunknown defe\n \nIA ST \u00a7 614.8\nand persons w\nmental illness\n \nIA ST \u00a7 614.1\nInjunction\n \nKANSAS\n \nKS ST 60-513\nlimited to two\n \nKS ST 60-515\nunder legal di\n \nKS ST 60-517\ndefendant out\n \nKS ST 60-519\nstayed by inju\n \n\n \n Period\nr\nndant\n Minors\nith\n3\nNone\n \n Actions\n years\n Persons\nsability\n When\n of state\n Suits\nnction\n\ninjuries to p\nor wrongful\nagainst certa\nproviders ar\npatient care \nbrought with\nyears after t\nof the date c\nknew or rea\nshould have\nof injury or \nor received \nnotice of ex\nof injury or \nwhich dama\nbut no actio\ncommenced\nsix years aft\noccurrence o\nomission all\nhave caused\ndeath unless\nor death was\nby foreign o\nunintentiona\nthe body.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 128
+  },
+  "extracted_date": "2025-11-05T02:38:33.000414",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 22,
+      "offset_end": 23,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 65,
+      "offset_end": 66,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 110,
+      "offset_end": 111,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:36.509640",
+  "summary": "injuries to p or wrongful against certa providers ar patient care brought with years after t of the date c knew or rea should have of injury or or received notice of ex of injury or which dama but no actio commenced six years aft occurrence o omission all have caused death unless or death was by foreign o unintentiona the body.",
+  "summary_method": "sumy",
+  "summary_char_count": 329,
+  "original_char_count": 697,
+  "compression_ratio": 0.47
+}

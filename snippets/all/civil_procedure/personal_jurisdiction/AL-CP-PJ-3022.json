@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3022",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 86,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Every nonadmitted\ninsurer accepting\nbusiness under\nthe Surplus Lines\nInsurance Act shall be\nheld to have sufficient\ncontact with this state\nfor the exercise of\npersonal jurisdiction\nover such insurer (1)\nupon any cause of\naction arising out of",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:31.385472",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.730643",
+  "summary": "Every nonadmitted insurer accepting business under the Surplus Lines Insurance Act shall be held to have sufficient contact with this state for the exercise of personal jurisdiction over such insurer (1) upon any cause of action arising out of",
+  "summary_method": "sumy",
+  "summary_char_count": 243,
+  "original_char_count": 243,
+  "compression_ratio": 1.0
+}

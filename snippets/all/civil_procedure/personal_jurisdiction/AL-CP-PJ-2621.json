@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-2621",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "ID ST \u00a7 7-1005\n \n(a) Except as otherwise\nprovided in section\n32-11-204, Idaho Code,\na court of this state has\njurisdiction to make\nan initial child custody\ndetermination only\nif: (1) This state is\nthe home state of the\nchild on the date of\nthe commencement\nof the proceeding, or\nwas the home state of\nthe child within six\n(6) months before the\ncommencement of the\nproceeding and the\nchild is absent from\nthis state but a parent\nor person acting as a\nparent continues to live\nin this state; (2) A court\nof another state does\nnot have jurisdiction\nunder paragraph (1)\nof this subsection, or\na court of the home\nstate of the child has\ndeclined to exercise\njurisdiction on the\nground that this state\nis the more appropriate\n\nID ST\n \nTruste\nBenef\nBy reg\ntrust, o\nthe tru\na regis\nthe tru\nperson\njurisdi\nin any\nunder \nof this\nto the \nbe init\ninteres\nwhile \nregiste\nany pr\ndelive\nor ma\nordina\nat his \nin the \nas the\nto the \naddres\nto the \nTo the\ninteres\nbenefi\nproper\nthis st\nthe jur\ncourt \nfor the\nprocee\nsectio\ncode, \nis give\nsectio\ncode.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 195
+  },
+  "extracted_date": "2025-11-05T02:38:31.307592",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:08.657264",
+  "summary": "Truste Benef By reg trust, o the tru a regis the tru person jurisdi in any under of this to the be init interes while registe any pr delive or ma ordina at his in the as the to the addres to the To the interes benefi proper this st the jur court for the procee sectio code, is give sectio code.",
+  "summary_method": "sumy",
+  "summary_char_count": 294,
+  "original_char_count": 1032,
+  "compression_ratio": 0.28
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "FL-A-ADR-7002",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "Announcement of an agency action shall advise whether mediation of the administrative dispute is available; choosing mediation does not affect the right to an administrative hearing\n(Fla. Stat.",
+  "confidence_scores": {
+    "actionable": 0.91,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:36.742180",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.942388",
+  "summary": "Announcement of an agency action shall advise whether mediation of the administrative dispute is available; choosing mediation does not affect the right to an administrative hearing (Fla. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 193,
+  "original_char_count": 193,
+  "compression_ratio": 1.0
+}

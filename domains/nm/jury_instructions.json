@@ -1,0 +1,18 @@
+{
+  "state": "NM",
+  "domain": "Jury Instructions",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nm/jury_instructions/questioning_of_witnesses_by_the_jury,_juror_note_taking,_and_juror_notebooks.json"
+    },
+    {
+      "$ref": "../../subdomains/nm/jury_instructions/timing_for_submission_of_jury_instructions_by_the_parties.json"
+    },
+    {
+      "$ref": "../../subdomains/nm/jury_instructions/written_instructions_in_the_jury_room.json"
+    }
+  ]
+}

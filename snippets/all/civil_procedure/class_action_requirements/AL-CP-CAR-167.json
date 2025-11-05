@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-CAR-167",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "llowing\nures apply to a\nsed settlement,\nary dismissal, or\nomise: (1) the\nmust direct notice\nasonable manner\nlass members\nould be bound",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:29.192606",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:37.346694",
+  "summary": "llowing ures apply to a sed settlement, ary dismissal, or omise: (1) the must direct notice asonable manner lass members ould be bound",
+  "summary_method": "sumy",
+  "summary_char_count": 134,
+  "original_char_count": 134,
+  "compression_ratio": 1.0
+}

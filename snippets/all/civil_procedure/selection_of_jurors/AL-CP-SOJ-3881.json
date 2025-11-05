@@ -1,0 +1,120 @@
+{
+  "snippet_id": "AL-CP-SOJ-3881",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "AR ST \u00a7 16-33-20\nCause\n \nAR ST \u00a7 16-33-20\nPeremptory challe\n \nAR R RCP Rule 4\nJurors\n \nCALIFORNIA\n \nCA CIV PRO \u00a7\n222.5 Prospective\njurors; examinatio\nopening statement\nquestionnaires\n \nCA CIV PRO \u00a7 22\nChallenges; defini\nclasses and types\n \nCA CIV PRO \u00a7\n226 Challenges to\nindividual jurors; t\nform; exclusion on\nperemptory challe\n \nCA CIV PRO \u00a7 22\nChallenges for cau\ntime; order\n \nCA CIV PRO \u00a7 22\nChallenges for gen\ndisqualification;\ngrounds\n \nCA CIV PRO \u00a7 22\nChallenges for imp\nbias; causes\n \nCA CIV PRO \u00a7 23\nChallenges for cau\ntrial; witnesses\n \nCA CIV PRO \u00a7 23\nPeremptory challe\njoint defendants;\npassing peremptor\nchallenges\n \nCA CIV PRO \u00a7 23\nPeremptory challe\n\n2\n3\nnge\n7\nThe trial judge\nshall examine the\nprospective jurors.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 125
+  },
+  "extracted_date": "2025-11-05T02:38:32.887196",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 31,
+      "offset_end": 32,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 71,
+      "offset_end": 77,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 111,
+      "offset_end": 112,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 196,
+      "offset_end": 197,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 251,
+      "offset_end": 252,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 342,
+      "offset_end": 343,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 391,
+      "offset_end": 392,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 454,
+      "offset_end": 455,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 504,
+      "offset_end": 505,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 558,
+      "offset_end": 559,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 641,
+      "offset_end": 642,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:40:33.998474",
+  "summary": "226 Challenges to individual jurors; t form; exclusion on peremptory challe",
+  "summary_method": "sumy",
+  "summary_char_count": 75,
+  "original_char_count": 728,
+  "compression_ratio": 0.1
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5068",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "This\nallowance shall be paid\nat the rate designated\nby the division of\nadministration.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:34.091285",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:57.320000",
+  "summary": "This allowance shall be paid at the rate designated by the division of administration.",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 86,
+  "compression_ratio": 1.0
+}

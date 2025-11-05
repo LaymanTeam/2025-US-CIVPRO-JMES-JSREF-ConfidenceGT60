@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-890",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The notice\nin the daily newspapers\nshall be published on\ntwo separate occasions,\nwith at least one week\nbetween publications,\nduring the month\nof December.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:29.767484",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.708472",
+  "summary": "The notice in the daily newspapers shall be published on two separate occasions, with at least one week between publications, during the month of December.",
+  "summary_method": "sumy",
+  "summary_char_count": 155,
+  "original_char_count": 155,
+  "compression_ratio": 1.0
+}

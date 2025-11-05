@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-3657",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 165,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "4WY ST \u00a7 5-1-107\nent \n;\nions\n9\nenge\n4\non\n2\non\n6\nive\n4\n of\n9\nmited\n1\ny\n15\ntion\n\nA court of this state\nhaving jurisdiction to\nadjudicate parentage\nmay exercise personal\njurisdiction over a\nnonresident individual,\nor the guardian or\nconservator of the\nindividual, if the\nconditions prescribed\nin W.S.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:31.506769",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:30.092580",
+  "summary": "A court of this state having jurisdiction to adjudicate parentage may exercise personal jurisdiction over a nonresident individual, or the guardian or conservator of the individual, if the conditions prescribed in W.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 218,
+  "original_char_count": 297,
+  "compression_ratio": 0.73
+}

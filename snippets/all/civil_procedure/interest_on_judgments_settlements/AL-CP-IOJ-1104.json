@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1104",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "NV ST 37.175\n \nEThe annual simple\nrate of interest on\nte ofjudgments, including\nprejudgment interest,\nshall be a rate\nme ofdetermined by the\nstate treasurer as the\nprevailing discount\nrate of interest on 26-\nedweek United States\nTreasury bills at the\nlast auction thereof\n ofpreceding the last day\nof September in each\nyear, plus 2 percentage\npoints, rounded to\nthe nearest tenth of a\npercentage point.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 66
+  },
+  "extracted_date": "2025-11-05T02:38:29.792471",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.377886",
+  "summary": "EThe annual simple rate of interest on te ofjudgments, including prejudgment interest, shall be a rate me ofdetermined by the state treasurer as the prevailing discount rate of interest on 26- edweek United States Treasury bills at the last auction thereof ofpreceding the last day of September in each year, plus 2 percentage points, rounded to the nearest tenth of a percentage point.",
+  "summary_method": "sumy",
+  "summary_char_count": 386,
+  "original_char_count": 402,
+  "compression_ratio": 0.96
+}

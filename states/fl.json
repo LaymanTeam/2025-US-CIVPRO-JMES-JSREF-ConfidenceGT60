@@ -1,0 +1,40 @@
+{
+  "state": "FL",
+  "state_code": "FL",
+  "domain_count": 10,
+  "subdomain_count": 22,
+  "total_snippets": 29,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/fl/adr.json"
+    },
+    {
+      "$ref": "../domains/fl/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/fl/class_action.json"
+    },
+    {
+      "$ref": "../domains/fl/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/fl/juries.json"
+    },
+    {
+      "$ref": "../domains/fl/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/fl/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/fl/notice.json"
+    },
+    {
+      "$ref": "../domains/fl/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/fl/venue.json"
+    }
+  ]
+}

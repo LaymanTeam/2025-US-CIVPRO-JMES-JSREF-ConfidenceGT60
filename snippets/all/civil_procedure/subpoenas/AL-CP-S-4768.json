@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-4768",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 12-2211\ne of any person\nt adequate\n to obey a\nena served upon\nrson may be\nd a contempt of\nperior court of\nunty from which\nbpoena issued.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:34.042463",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:51.774452",
+  "summary": "\u00a7 12-2211 e of any person t adequate to obey a ena served upon rson may be d a contempt of perior court of unty from which bpoena issued.",
+  "summary_method": "sumy",
+  "summary_char_count": 137,
+  "original_char_count": 138,
+  "compression_ratio": 0.99
+}

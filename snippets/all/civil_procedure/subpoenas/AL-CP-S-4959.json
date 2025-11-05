@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-4959",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "rtainIA ST \u00a7 622.63\nbited \nThe court, for good\ncause shown, upon\nters--deposit with the\ntionclerk of the court of\nsufficient money to pay\nes inthe fee and mileage of\na witness, may order\nthe clerk to issue a\nsubpoena requiring\nthe attendance of\ntythe witness from\na greater distance\nilurewithin the state.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:34.077668",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 11,
+      "offset_end": 12,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.758853",
+  "summary": "rtainIA ST \u00a7 622.63 bited The court, for good cause shown, upon ters--deposit with the tionclerk of the court of sufficient money to pay es inthe fee and mileage of a witness, may order the clerk to issue a subpoena requiring the attendance of tythe witness from a greater distance ilurewithin the state.",
+  "summary_method": "sumy",
+  "summary_char_count": 304,
+  "original_char_count": 305,
+  "compression_ratio": 1.0
+}

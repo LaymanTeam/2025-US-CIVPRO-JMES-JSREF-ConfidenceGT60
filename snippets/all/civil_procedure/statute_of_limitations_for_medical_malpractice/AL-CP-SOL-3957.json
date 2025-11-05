@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-3957",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "nference\n injury\n caused\ne shall\nvidence\nhat the\nry or death\nny 1 or\nollowing\ns: (1) A\n\nf injury.run from la\nr 6 yearsapplicable \ncommenceperiod cont\nn the laterstatute.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:32.982724",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.220046",
+  "summary": "nference injury caused e shall vidence hat the ry or death ny 1 or ollowing s: (1) A",
+  "summary_method": "sumy",
+  "summary_char_count": 84,
+  "original_char_count": 169,
+  "compression_ratio": 0.5
+}

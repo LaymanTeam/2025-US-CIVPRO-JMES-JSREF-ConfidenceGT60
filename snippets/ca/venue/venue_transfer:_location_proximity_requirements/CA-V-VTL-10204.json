@@ -1,0 +1,42 @@
+{
+  "snippet_id": "CA-V-VTL-10204",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "If the parties do not agree, the court must transfer the action to the nearest or most accessible court where an objection does not exist (Cal Code Civ Proc \u00a7 398)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:40.242324",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 157,
+      "offset_end": 158,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:21.799918",
+  "summary": "If the parties do not agree, the court must transfer the action to the nearest or most accessible court where an objection does not exist (Cal Code Civ Proc \u00a7 398)",
+  "summary_method": "sumy",
+  "summary_char_count": 163,
+  "original_char_count": 163,
+  "compression_ratio": 1.0
+}

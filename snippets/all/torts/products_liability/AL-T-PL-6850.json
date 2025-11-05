@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-T-PL-6850",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "\u00a7 773\nLiability of food d\n \nEnd of Document\n\nNone\n \nNone\n \nSNone\n \nrgin\ntion\nonors\n\nNone\n \nThe good faith donor\nof food shall not be\nsubject to civil or\ncriminal liability\nthat may arise from\nthe condition of\nfood with a healthy\nappearance or from\na non-edible product\nwith an adequate\nappearance, if the\ndonation was made to a\nnonprofit organization\nfor it to distribute to\nneedy person, unless\nintentional or improper\nconduct or gross\nnegligence is proven\n \n8 L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:36.401037",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:30.586643",
+  "summary": "The good faith donor of food shall not be subject to civil or criminal liability that may arise from the condition of food with a healthy appearance or from a non-edible product with an adequate appearance, if the donation was made to a nonprofit organization for it to distribute to needy person, unless intentional or improper conduct or gross negligence is proven",
+  "summary_method": "sumy",
+  "summary_char_count": 366,
+  "original_char_count": 470,
+  "compression_ratio": 0.78
+}

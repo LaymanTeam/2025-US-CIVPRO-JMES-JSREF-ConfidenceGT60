@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4141",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "If act\nperiencedfrom discov\n\ncertified m\n \nNM ST \u00a7 4\n \nedicalNone\nmust be \nin two\nx months\nission,\nissue or\natment\nent was\nor same\ny, or\nom which\nn, or failure\nion arises\nery of\n\nail.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:33.021961",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 49,
+      "offset_end": 50,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:39.381390",
+  "summary": "edicalNone must be in two x months ission, issue or atment ent was or same y, or om which n, or failure ion arises ery of",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 183,
+  "compression_ratio": 0.66
+}

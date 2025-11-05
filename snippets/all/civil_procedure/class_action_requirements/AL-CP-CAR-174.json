@@ -1,0 +1,66 @@
+{
+  "snippet_id": "AL-CP-CAR-174",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "INDIANA\n \nIN ST 6-1.1-15-15\nClass action suit\nagainst assessing\nofficial, county au\nor department of lo\ngovernment financ\n \nIN ST 6-6-1.1-910\nClass action for re\nof tax; prerequisite\n \nIN ST 6-6-2.5-69 \nactions for refund \ntax; prerequisites\n \nIN ST 6-6-4.1-7.1\nClass action for re\nof tax; prerequisite\n \nIN ST 6-8.1-9-7 C\nactions; requisites;\nlimits\n \nIN ST 34-13-5-2\nPlaintiff; class acti\nrights of interventi\n \nIN ST TRIAL P\nRule 19 Joinder of\nPerson Needed for\nAdjudication\n \nIN ST TRIAL P R\n23 Class Actions\n \nIOWA\n \nIA R 1.233 Permis\njoinder of defenda\n \nIA R 1.261\nCommencement o\nclass action\n \nIA R 1.262\nCertification of cla\naction\n \nIA R 1.263 Criteri\nconsidered\n\nThe prerequisites for\na member or members\nto sue or be sued on\nbehalf of the class\nare: the class is so\nditor,numerous that joinder\ncalof all members is\neimpracticable; there\nare questions of law\nor fact common to\nfundthe class; the claims\nsor defenses of the\nrepresentative parties\nClassare typical of the claims\nofor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\nfundinterests of the class\ns \nIN ST TRIAL P Rule\nlass23\n time \nons;\non\n Just\nule\nOne or more members\nof a class may sue or be\nsivesued as representative\nntsparties on behalf\nof all in a class\naction if both of the\nf afollowing occur; the\nclass is so numerous\nor so constituted\nthat joinder of all\nssmembers, whether\nor not otherwise\nrequired or permitted,\nais impracticable; or\nthere is a question of\n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nIN ST TRIAL P Rule\n23\n \nAs soon as\npracticable after the\ncommencement of a\nclass action the court\nshall hold a hearing\nand determine whether\nor not the action is\nto be maintained as\na class action and by\norder certify or refuse\nto certify it as a class\naction\n \nIA R 1.262\n \n\nUpon a determinationAny a\nthat an action may beas a cl\nmaintained as a classnot be\naction, or at any timeor dism\nduring the conduct ofwith t\nthe action, the courtthe co\nin its discretion mayexcuse\norder such notice thatshown\nit deems necessary tothe co\nprotect the interests of \nthe class and the partiesIN ST\n 23\nIN ST TRIAL P Rule \n23\n \nFollowing certificationUnles\nthe court, by order afterhas be\nhearing, shall direct theclass a\ngiving of notice to thethe ap\nclasscourt \n may n\nIA R 1.266volunt\n involu\nan adj\nmerits\n \nIA R 1\n \n\nction brought\nass action shall\n compromised\nissed except\nhe approval of\nurt and, unless\nd for good cause\n, upon notice as\nurt may direct\n TRIAL P Rule\ns certification\nen refused, a\nction, without\nproval of the\nafter hearing,\not be dismissed\narily, dismissed\nntarily without\nudication on the\n, or compromised\n.271",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 505
+  },
+  "extracted_date": "2025-11-05T02:38:29.196146",
+  "citations": [
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 428,
+      "offset_end": 435,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 1811,
+      "offset_end": 1818,
+      "method": "regex"
+    },
+    {
+      "text": "Rule \n23",
+      "type": "court_rule",
+      "offset_start": 2401,
+      "offset_end": 2409,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:37.514549",
+  "summary": "Following certificationUnles the court, by order afterhas be hearing, shall direct theclass a giving of notice to thethe ap classcourt may n IA R 1.266volunt involu an adj merits",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 2918,
+  "compression_ratio": 0.06
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "PA-LOA-EOD-9565",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "PA",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "A person shall have the same time for commencing an action after attaining majority as is allowed to others \n42 Pa.C.S.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:39.606759",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:12.485091",
+  "summary": "A person shall have the same time for commencing an action after attaining majority as is allowed to others 42 Pa.C.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 118,
+  "original_char_count": 119,
+  "compression_ratio": 0.99
+}

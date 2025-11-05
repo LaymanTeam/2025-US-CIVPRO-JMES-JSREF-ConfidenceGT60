@@ -1,0 +1,33 @@
+{
+  "snippet_id": "VT-CA-CAI-8062",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "VT",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Interlocutory Appeals of Class Certification",
+  "text": "The Supreme Court may, in its discretion, permit an appeal from an order of the Superior Court granting or denying class action certification if application is made within 14 days after entry of the order (V.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:37.583293",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:40.166328",
+  "summary": "The Supreme Court may, in its discretion, permit an appeal from an order of the Superior Court granting or denying class action certification if application is made within 14 days after entry of the order (V.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 214,
+  "original_char_count": 214,
+  "compression_ratio": 1.0
+}

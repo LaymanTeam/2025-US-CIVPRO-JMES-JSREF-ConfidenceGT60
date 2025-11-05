@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-IOJ-1357",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 101,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "OR ST \u00a7 24.300\n \nExcept as otherwise\nprovided by another\n01statute, a judgment\nntsfor a specific sum\nof money shall bear\n\ngoverning a failure to\nmake or accept an offer\nof settlement or offer of\njudgment, or conduct\nby a party or its\nattorney causing undue\ndelay or expense.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:29.824802",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:42.822811",
+  "summary": "Except as otherwise provided by another 01statute, a judgment ntsfor a specific sum of money shall bear",
+  "summary_method": "sumy",
+  "summary_char_count": 103,
+  "original_char_count": 274,
+  "compression_ratio": 0.38
+}

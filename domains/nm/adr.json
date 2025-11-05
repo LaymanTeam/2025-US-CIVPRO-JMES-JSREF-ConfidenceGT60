@@ -1,0 +1,18 @@
+{
+  "state": "NM",
+  "domain": "ADR",
+  "subdomain_count": 3,
+  "total_snippets": 4,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nm/adr/alternative_dispute_resolution.json"
+    },
+    {
+      "$ref": "../../subdomains/nm/adr/intervention.json"
+    },
+    {
+      "$ref": "../../subdomains/nm/adr/party_submission_of_exceptions_objections.json"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "state": "IN",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/in/jury_instructions/written_instructions_in_the_jury_room/IN-JI-WII-9135.json"
+    },
+    {
+      "$ref": "../../snippets/in/jury_instructions/written_instructions_in_the_jury_room/IN-JI-WII-9136.json"
+    }
+  ]
+}

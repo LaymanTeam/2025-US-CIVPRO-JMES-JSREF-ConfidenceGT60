@@ -1,0 +1,35 @@
+{
+  "snippet_id": "ND-J-COV-8791",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The court may examine prospective jurors itself and must permit the parties or their attorneys to make their own examination (N.D.R.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:38.185604",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:44.928718",
+  "summary": "The court may examine prospective jurors itself and must permit the parties or their attorneys to make their own examination (N.D.R.",
+  "summary_method": "sumy",
+  "summary_char_count": 132,
+  "original_char_count": 132,
+  "compression_ratio": 1.0
+}

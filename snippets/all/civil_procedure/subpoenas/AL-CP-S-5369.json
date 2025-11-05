@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5369",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 71,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If more than\ntwo witnesses are\nsubpoenaed, bound\nover, or recognized, to\nprove a single material\nfact, the expense of the\nadditional witnesses\nshall be borne by\nthe party issuing\nor requesting the\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:34.135996",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.083434",
+  "summary": "If more than two witnesses are subpoenaed, bound over, or recognized, to prove a single material fact, the expense of the additional witnesses shall be borne by the party issuing or requesting the subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 206,
+  "original_char_count": 206,
+  "compression_ratio": 1.0
+}

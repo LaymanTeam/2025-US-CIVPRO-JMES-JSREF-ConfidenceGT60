@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1136",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 66,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "NY PUB AUTH \u00a7\nainst1045-v\n \nThe rate of interest to\nbe paid by the authority\nainstor the water board\nupon any judgment\nfor which it is liable,\nother than a judgment\nsagainst the authority on\ntybonds, shall not exceed\nthe rate of interest\non judgments and\nainstaccrued claims against\nmunicipal corporations\nas provided in the\ngeneral municipal law\nfrom time to time.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 62
+  },
+  "extracted_date": "2025-11-05T02:38:29.796325",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:35.897099",
+  "summary": "The rate of interest to be paid by the authority ainstor the water board upon any judgment for which it is liable, other than a judgment sagainst the authority on tybonds, shall not exceed the rate of interest on judgments and ainstaccrued claims against municipal corporations as provided in the general municipal law from time to time.",
+  "summary_method": "sumy",
+  "summary_char_count": 337,
+  "original_char_count": 365,
+  "compression_ratio": 0.92
+}

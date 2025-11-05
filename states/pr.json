@@ -1,0 +1,28 @@
+{
+  "state": "PR",
+  "state_code": "PR",
+  "domain_count": 6,
+  "subdomain_count": 9,
+  "total_snippets": 10,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/pr/adr.json"
+    },
+    {
+      "$ref": "../domains/pr/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/pr/class_action.json"
+    },
+    {
+      "$ref": "../domains/pr/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/pr/notice.json"
+    },
+    {
+      "$ref": "../domains/pr/venue.json"
+    }
+  ]
+}

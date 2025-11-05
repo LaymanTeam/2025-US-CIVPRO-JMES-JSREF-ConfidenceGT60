@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-S-4791",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AR ST \u00a7 16-43-204\n \nExcept as hereinafter\nprovided, when a\nsubpoena duces tecum\nis served upon a\ncustodian of records\nof any hospital duly\nlicensed under the laws\nof this state in an action\nor proceeding in which\nthe hospital is neither\na party nor the place\nwhere any cause of\naction is alleged to\nhave arisen and such a\nsubpoena requires the\nproduction of all or any\npart of the records of\nthe hospital related to\nthe care or treatment\nof a patient in the\nhospital, then it shall be\nsufficient compliance\ntherewith if the\ncustodian delivers, by\nhand or by registered\nmail to the court clerk\nor the officer, court\nreporter, body, or\ntribunal issuing the\nsubpoena or conducting\nthe hearing, a true and\ncorrect copy of all\nrecords described in the\nsubpoena together with\nthe affidavit described\nin \u00a7 16-46-305.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 143
+  },
+  "extracted_date": "2025-11-05T02:38:34.046336",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 797,
+      "offset_end": 798,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:52.146758",
+  "summary": "Except as hereinafter provided, when a subpoena duces tecum is served upon a custodian of records of any hospital duly licensed under the laws of this state in an action or proceeding in which the hospital is neither a party nor the place where any cause of action is alleged to have arisen and such a subpoena requires the production of all or any part of the records of the hospital related to the care or treatment of a patient in the hospital, then it shall be sufficient compliance therewith if the custodian delivers, by hand or by registered mail to the court clerk or the officer, court reporter, body, or tribunal issuing the subpoena or conducting the hearing, a true and correct copy of all records described in the subpoena together with the affidavit described in \u00a7 16-46-305.",
+  "summary_method": "sumy",
+  "summary_char_count": 789,
+  "original_char_count": 809,
+  "compression_ratio": 0.98
+}

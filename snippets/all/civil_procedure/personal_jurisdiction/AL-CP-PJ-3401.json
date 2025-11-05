@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-PJ-3401",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 130,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 5308\n \nEvery foreign\ncorporation, every\nctsindividual not a\nrs,resident of this state\nor his or her executor\nin theor administrator, and\norityevery partnership or\nassociation, composed\nof any person or\npersons not such\nnsresidents, that shall\nnthave the necessary\nminimum contacts\nwith the state of Rhode\nIsland, shall be subject\nto the jurisdiction of\nActsthe state of Rhode\nrs,Island, and the courts\nof this state shall\nin thehold such foreign\noritycorporations and such\nnonresident individuals\nor their executors or\nmitedadministrators, and\nsuch partnerships or\nassociations amenable\n3to suit in Rhode\nyIsland in every case\nnot contrary to the\nprovisions of the\n01constitution or laws of\nionthe United States.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 109
+  },
+  "extracted_date": "2025-11-05T02:38:31.450922",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:25.831898",
+  "summary": "Every foreign corporation, every ctsindividual not a rs,resident of this state or his or her executor in theor administrator, and orityevery partnership or association, composed of any person or persons not such nsresidents, that shall nthave the necessary minimum contacts with the state of Rhode Island, shall be subject to the jurisdiction of Actsthe state of Rhode rs,Island, and the courts of this state shall in thehold such foreign oritycorporations and such nonresident individuals or their executors or mitedadministrators, and such partnerships or associations amenable 3to suit in Rhode yIsland in every case not contrary to the provisions of the 01constitution or laws of ionthe United States.",
+  "summary_method": "sumy",
+  "summary_char_count": 705,
+  "original_char_count": 714,
+  "compression_ratio": 0.99
+}

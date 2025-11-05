@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-S-5370",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 71,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NC ST \u00a7 7A-314\n \nIf the civil action or\nspecial proceeding\nshall, in the vacation,\nbe compromised and\nsettled between the\nparties, and the party\nat whose instance\nsuch witness was\nsummoned should omit\nto discharge him from\nfurther attendance,\nand for want of such\ndischarge he shall\nattend the next session,\nin that case the witness,\nupon oath made of\nthe facts, shall be\nentitled to a ticket\nfrom the clerk in the\nsame manner as other\nwitnesses, and shall\nrecover from the party\nat whose instance he\nwas summoned the\nallowance which is\ngiven to witnesses for\ntheir attendance, with\ncosts.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "should",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 103
+  },
+  "extracted_date": "2025-11-05T02:38:34.136234",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:03.097898",
+  "summary": "If the civil action or special proceeding shall, in the vacation, be compromised and settled between the parties, and the party at whose instance such witness was summoned should omit to discharge him from further attendance, and for want of such discharge he shall attend the next session, in that case the witness, upon oath made of the facts, shall be entitled to a ticket from the clerk in the same manner as other witnesses, and shall recover from the party at whose instance he was summoned the allowance which is given to witnesses for their attendance, with costs.",
+  "summary_method": "sumy",
+  "summary_char_count": 572,
+  "original_char_count": 589,
+  "compression_ratio": 0.97
+}

@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-PJ-3140",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 103,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The court may exercise\nO \u00a7personal jurisdiction\ntionover any non-resident\nedof the city of New\nYork, or his executor\nor administrator, as\nto a cause of action\narising from any of the\nacts enumerated in this\nsection, in the same\nmanner as if he were a\ndomiciliary of the state\nand a resident of the\ncity of New York if, in\nperson or through an\nagent, he: 1. transacts\nany business within\nthe city of New York\nor contracts anywhere\nto supply goods or\nservices in the city\n\nthe party seeking\nsupport is a resident\nof or domiciled in\nthis state at the time\nsuch demand is made,\nprovided that this state\nwas the matrimonial\ndomicile of the parties\nbefore their separation,\nor the defendant\nabandoned the plaintiff\nin this state, or the\nclaim for support,\nalimony, maintenance,\ndistributive awards\nor special relief in\nmatrimonial actions\naccrued under the laws\nof this state or under an\nagreement executed in\nthis state.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 161
+  },
+  "extracted_date": "2025-11-05T02:38:31.407073",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7personal', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 25,
+      "offset_end": 34,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:20.108260",
+  "summary": "The court may exercise O \u00a7personal jurisdiction tionover any non-resident edof the city of New York, or his executor or administrator, as to a cause of action arising from any of the acts enumerated in this section, in the same manner as if he were a domiciliary of the state and a resident of the city of New York if, in person or through an agent, he: 1. transacts any business within the city of New York or contracts anywhere to supply goods or services in the city",
+  "summary_method": "sumy",
+  "summary_char_count": 469,
+  "original_char_count": 915,
+  "compression_ratio": 0.51
+}

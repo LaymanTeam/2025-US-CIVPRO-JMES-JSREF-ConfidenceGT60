@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-SOL-4159",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "nction \n fails toND ST 28-0\nalternative \nution\nand may\nable costs\nrney\u2019s\nmpliant\n-03\neritAction base\ndedmedical clai\nnt forcommenced\n\nen claimant\nction within\nm date of\n object,\nn may be\ne than 10\nast act of\nn which\ned\n5\namagesExtension o\nlpracticeperiod due \nmencedof plaintiff \nears afteralleging pro\nief hasmalpractice\nept thattwelve year\nriod \nician orND ST 28-\npital shall \nded more\nrs after\nractice\ne to failure\nnjury\nulent\nhysician\nrevented\n1-18\nd onIf claimant\nm must bewritten not\n within onedefendant t\n\nf limitation\nto infancy\nin action\nfessional\n is limited to\ns.\n01-25\n provides\nice to\nhat claim",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "must"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 102
+  },
+  "extracted_date": "2025-11-05T02:38:33.025419",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:39.782146",
+  "summary": "en claimant ction within m date of object, n may be e than 10 ast act of n which ed 5 amagesExtension o lpracticeperiod due mencedof plaintiff ears afteralleging pro ief hasmalpractice ept thattwelve year riod ician orND ST 28- pital shall ded more rs after ractice e to failure njury ulent hysician revented 1-18 d onIf claimant m must bewritten not within onedefendant t",
+  "summary_method": "sumy",
+  "summary_char_count": 372,
+  "original_char_count": 608,
+  "compression_ratio": 0.61
+}

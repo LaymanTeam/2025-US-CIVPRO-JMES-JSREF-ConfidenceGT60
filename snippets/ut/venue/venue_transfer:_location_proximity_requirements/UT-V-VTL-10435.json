@@ -1,0 +1,35 @@
+{
+  "snippet_id": "UT-V-VTL-10435",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "UT",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "An action or proceeding which is transferred by order of the court shall be transferred to a court agreed upon by the parties; if the parties do not agree, the action shall be transferred to the nearest court where the objection or reason for transfer does not exist (Utah Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:40.265324",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:14.612714",
+  "summary": "An action or proceeding which is transferred by order of the court shall be transferred to a court agreed upon by the parties; if the parties do not agree, the action shall be transferred to the nearest court where the objection or reason for transfer does not exist (Utah Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 282,
+  "original_char_count": 282,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-EOJ-515",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "22\nExecution only in \ncourt; appellate co\njudgment\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 10
+  },
+  "extracted_date": "2025-11-05T02:38:29.520065",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:20.816804",
+  "summary": "22 Execution only in court; appellate co judgment",
+  "summary_method": "sumy",
+  "summary_char_count": 49,
+  "original_char_count": 62,
+  "compression_ratio": 0.79
+}

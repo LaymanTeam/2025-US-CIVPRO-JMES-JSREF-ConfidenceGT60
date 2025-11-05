@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-3593",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 158,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "WISCONSIN\n \nWI ST 54.856 Sco\nand jurisdiction\n \nWI ST 54.956 For\nand effect of recei\nand acceptance by\ncustodial trustee,\njurisdiction\n \nWI ST 645.04\nJurisdiction and ve\n \nWI ST 769.201 Ba\nfor jurisdiction ov\nnonresident\n \nWI ST 769.202\nDuration of person\njurisdiction\n \nWI ST 769.314\nLimited immunity\npetitioner\n \nWI ST 801.04\nJurisdictional\nrequirements for\njudgments against\npersons, status and\nthings\n \nWI ST 801.05 Per\njurisdiction, groun\nfor generally\n \nWI ST 801.06 Per\njurisdiction, groun\nfor without service\nsummons\n \nWI ST 801.08\nObjection to perso\njurisdiction\n \nWI ST 801.11 Per\njurisdiction, mann\nserving summons \n\nA court of this state\nhaving jurisdiction\npeof the subject matter\nmay render a judgment\nagainst a party\nmpersonally only if there\nptexists one or more\nof the jurisdictional\ngrounds set forth in\ns. 801.05 or 801.06\nand in addition either:\n(a) A summons is\nnueserved upon the\nperson pursuant to s.\nses801.11; or (b) Service\nerof a summons is\ndispensed with under\nthe conditions in s.\n801.06.\nal \nWI ST 801.04\n \nA court of this state\n ofhaving jurisdiction\nof the subject matter\nhas jurisdiction over\na person served in\nan action pursuant\nto s. 801.11 under\nany of the following\ncircumstances: (1)\nLocal presence or\nstatus.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 200
+  },
+  "extracted_date": "2025-11-05T02:38:31.499292",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:29.108998",
+  "summary": "A court of this state having jurisdiction peof the subject matter may render a judgment against a party mpersonally only if there ptexists one or more of the jurisdictional grounds set forth in s. 801.05 or 801.06 and in addition either: (a) A summons is nueserved upon the person pursuant to s. ses801.11; or (b) Service erof a summons is dispensed with under the conditions in s. 801.06. al",
+  "summary_method": "sumy",
+  "summary_char_count": 392,
+  "original_char_count": 1248,
+  "compression_ratio": 0.31
+}

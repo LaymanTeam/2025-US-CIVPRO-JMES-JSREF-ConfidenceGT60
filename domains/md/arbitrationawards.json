@@ -1,0 +1,15 @@
+{
+  "state": "MD",
+  "domain": "ArbitrationAwards",
+  "subdomain_count": 2,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/md/arbitrationawards/arbitration_awards.json"
+    },
+    {
+      "$ref": "../../subdomains/md/arbitrationawards/timing_for_notice_of_arbitration_hearing.json"
+    }
+  ]
+}

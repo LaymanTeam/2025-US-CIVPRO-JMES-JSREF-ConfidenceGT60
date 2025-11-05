@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-2114",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "As indifficu\nother cases the courtbe enc\nmay enter judgmentthe ma\nnotwithstanding thethe ac\nverdict in favor of oraction\nagainst any of suchprosec\ndefendants.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:30.588868",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.632925",
+  "summary": "As indifficu other cases the courtbe enc may enter judgmentthe ma notwithstanding thethe ac verdict in favor of oraction against any of suchprosec defendants.",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 158,
+  "compression_ratio": 1.0
+}

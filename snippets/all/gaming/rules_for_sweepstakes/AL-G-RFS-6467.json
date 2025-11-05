@@ -1,0 +1,176 @@
+{
+  "snippet_id": "AL-G-RFS-6467",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "Sweepstakes\n \nTX BUS &\nCOM \u00a7 622.051\nChapter Limited\nto Sweepstakes\nConducted\nThrough Mail;\nException\n \nTX BUS & COM\n\u00a7 622.052 Prize\nValue Less Than\n$50,000\n \nTX BUS &\nCOM \u00a7 622.053\nAdvertisement\nor Insert in\nMagazine,\nNewspaper, or\nCatalog\n \nTX BUS &\nCOM \u00a7 622.054\nCharitable Raffle\n \nTX BUS\n& COM \u00a7\n622.0545 Savings\nPromotion Raffle\n \nTX BUS &\nCOM \u00a7 622.055\nSweepstakes\nRegulated\nby Alcoholic\nBeverage Code\n \nTX BUS &\nCOM \u00a7 622.056\nCompany\nRegulated Under\nPublic Utility\nRegulatory Act\n \nTX BUS & COM\n\u00a7 622.057 Air\nCarrier; Airman\nAssociation\n \nTX BUS & COM\n\u00a7 622.058 Certain\n\nUsing multiple\nsweepstakes\nentry addresses or\nmultiple purposes\nfor address\nprohibited\n \nTX BUS & COM\n\u00a7 622.102\n \nAllowing choice\nof prize or\nindication of\npreferred prize\ncharacteristics\nprohibited\n \nTX BUS & COM\n\u00a7 622.103\n \nUsing game\npiece to convey\ninformation or\noffer to enter\n \nTX BUS & COM\n\u00a7 622.105\n \nAwarding\nmultiple prizes\n \nTX BUS & COM\n\u00a7 622.108\n \nProviding names\nor addresses used\nin prohibited\nsweepstakes\n \nTX BUS & COM\n\u00a7 622.110\n \nRestrictions\non connecting\nsweepstakes entry\nor operation to\norder or purchase\n \nTX BUS & COM\n\u00a7 622.101\n \nSending\nSweepstakes\nmaterial that\n\n\u00a7 622.204p\n f\nNo private rightr\nof actionp\n i\nTX BUS & COMa\n\u00a7 622.205t\n p\nRecovery ofw\nexpenses byb\nattorney generalm\n a\nTX BUS & COMs\n\u00a7 622.206p\n  \nT\n1\n \nS\na\nd\na\ns\nn\ne\no\ni\nt\ns\nn\nb\nB\nC\na\nC\nA\nL\nR\n2\n \nT\nG\n \nS\na\nd\na\ns\nn\ne\no\ni\nt\ns\n\nurchase or entry\nee may not be\nequired of any\nerson to enter\nn a sweepstakes\nuthorized under\nhis section; a\nerson affiliated\nith the alcoholic\neverage industry\nay not receive\n prize from a\nweepstakes\nromotion\nX AL BEV \u00a7\n08.061\nubdivisions\nnd property\nevelopment:\npplicable\nubchapter does\not prohibit the\nxhibition, play,\nr necessary\nncidental action\nhereto of a\nweepstakes\not prohibited\ny Chapter 43,\nusiness &\nommerce Code,\ns added by\nhapter 1119,\ncts of the 77th\negislature,\negular Session,\n001\nX LOCAL\nOVT \u00a7 212.158\nubdivisions\nnd property\nevelopment:\npplicable\nubchapter does\not prohibit the\nxhibition, play,\nr necessary\nncidental action\nhereto of a\nweepstakes not",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 367
+  },
+  "extracted_date": "2025-11-05T02:38:35.975690",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 27,
+      "offset_end": 28,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 117,
+      "offset_end": 118,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 172,
+      "offset_end": 173,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 256,
+      "offset_end": 257,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 299,
+      "offset_end": 300,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 350,
+      "offset_end": 351,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 424,
+      "offset_end": 425,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 503,
+      "offset_end": 504,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 560,
+      "offset_end": 561,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 681,
+      "offset_end": 682,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 793,
+      "offset_end": 794,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 877,
+      "offset_end": 878,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 929,
+      "offset_end": 930,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1016,
+      "offset_end": 1017,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1122,
+      "offset_end": 1123,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1169,
+      "offset_end": 1170,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1229,
+      "offset_end": 1230,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1304,
+      "offset_end": 1305,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1615,
+      "offset_end": 1616,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1906,
+      "offset_end": 1907,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 20,
+  "last_updated": "2025-11-05T02:41:22.961536",
+  "summary": "ubdivisions nd property evelopment: pplicable ubchapter does ot prohibit the xhibition, play, r necessary ncidental action hereto of a weepstakes not",
+  "summary_method": "sumy",
+  "summary_char_count": 149,
+  "original_char_count": 2065,
+  "compression_ratio": 0.07
+}

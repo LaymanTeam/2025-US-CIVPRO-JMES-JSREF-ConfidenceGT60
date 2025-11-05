@@ -1,0 +1,13 @@
+{
+  "state": "CO",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/co/arbitrationawards/timing_for_notice_of_arbitration_hearing/CO-A-TFN-7342.json"
+    }
+  ]
+}

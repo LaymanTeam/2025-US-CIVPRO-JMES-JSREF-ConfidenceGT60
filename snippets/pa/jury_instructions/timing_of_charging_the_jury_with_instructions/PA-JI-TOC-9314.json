@@ -1,0 +1,48 @@
+{
+  "snippet_id": "PA-JI-TOC-9314",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "PA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "220.1)\nBefore the taking of evidence, the trial judge shall instruct the jurors\n(231 Pa. Code Part I, Ch 200, Rule 223.1; 231 Pa. Code Part I, Ch 200, Rule 220.1)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:39.188416",
+  "citations": [
+    {
+      "text": "Rule 223",
+      "type": "court_rule",
+      "offset_start": 110,
+      "offset_end": 118,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 220",
+      "type": "court_rule",
+      "offset_start": 151,
+      "offset_end": 159,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:43.090287",
+  "summary": "220.1) Before the taking of evidence, the trial judge shall instruct the jurors (231 Pa. Code Part I, Ch 200, Rule 223.1; 231 Pa. Code Part I, Ch 200, Rule 220.1)",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 162,
+  "compression_ratio": 1.0
+}

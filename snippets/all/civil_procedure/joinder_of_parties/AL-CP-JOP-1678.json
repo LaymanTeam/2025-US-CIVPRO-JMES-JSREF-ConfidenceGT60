@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-1678",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "tion may be\nined as a\nction if the\nuisites of\nision (a) are\ned, and in\nn: (1) the\nution of separate\ns by or against\ndual members\n class would\n a risk of (A)\nistent or varying\ncations with\nt to individual\ners of the class\n would establish\npatible standards\nduct for the party\ning the class, or\njudications with\nt to individual\ners of the class",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:30.519510",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:49.708222",
+  "summary": "tion may be ined as a ction if the uisites of ision (a) are ed, and in n: (1) the ution of separate s by or against dual members class would a risk of (A) istent or varying cations with t to individual ers of the class would establish patible standards duct for the party ing the class, or judications with t to individual ers of the class",
+  "summary_method": "sumy",
+  "summary_char_count": 339,
+  "original_char_count": 342,
+  "compression_ratio": 0.99
+}

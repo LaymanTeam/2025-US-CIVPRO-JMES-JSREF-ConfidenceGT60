@@ -1,0 +1,122 @@
+{
+  "snippet_id": "AL-CP-S-5491",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 85,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Attachment to com\nattendance\n \nRI ST \u00a7 9-17-9\nCommitment of\nattached witness--\nRecognizance\n \nRI ST \u00a7 9-17-10\nDischarge from\ncustody on giving \nrecognizance\n \nRI ST \u00a7 9-17-11 C\nliability for failure\nattend\n \nRI ST \u00a7 9-17-18\nCertificate of days\nmileage as prerequ\nto payment of fees\n \nRI ST \u00a7 9-22-15\nWitness fees allow\nwhere certificate f\nafter judgment\n \nRI ST \u00a7 9-22-17\nTaxation by clerk-\nApproval or revisi\njustice\n \nRI ST \u00a7 9-22-18\nDisallowance of\nunjustified costs--\nfor written evidenc\n \nRI ST \u00a7 9-22-19\nExpense of printin\nrecord\n \nRI ST \u00a7 9-22-21 C\non depositions\n \nRI ST \u00a7 9-29-7 W\nfees\n \nRI ST \u00a7 9-29-8\nCertification as to\nwitness fees\n \nRI R RCP Rule 45\nSubpoena\n\npel\nof\nivil\n to\n and\nisite\ned\niled\n-\non by\nCosts\ne\ng\nosts\nitness\n\nof higher education\norganized under state\nor federal laws, it\nshall be deemed a\nsufficient response\nto the subpoena if\nthe employee of the\nentity charged with\nthe responsibility of\nbeing custodian of\nthe original records\npromptly provides the\nattorney for the party\ncausing service of the\nsubpoena copies of all\ndocuments requested\nby the subpoena.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 188
+  },
+  "extracted_date": "2025-11-05T02:38:34.154087",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 37,
+      "offset_end": 38,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 100,
+      "offset_end": 101,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 165,
+      "offset_end": 166,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 214,
+      "offset_end": 215,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 290,
+      "offset_end": 291,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 362,
+      "offset_end": 363,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 426,
+      "offset_end": 427,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 500,
+      "offset_end": 501,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 544,
+      "offset_end": 545,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 579,
+      "offset_end": 580,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 603,
+      "offset_end": 604,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 656,
+      "offset_end": 663,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:41:05.032618",
+  "summary": "pel of ivil to and isite ed iled - on by Costs e g osts itness",
+  "summary_method": "sumy",
+  "summary_char_count": 62,
+  "original_char_count": 1088,
+  "compression_ratio": 0.06
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-ED-344",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Litigation; Statem\nof Parties; Privileg\nLog\n \nCT R SUPER CT \n\u00a7 13-9 Requests fo\nProduction, Inspec\nand Examination; \nGeneral\n \nCT R USDCT\nL.Civ.R.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:29.383948",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 61,
+      "offset_end": 62,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:17.020766",
+  "summary": "\u00a7 13-9 Requests fo Production, Inspec and Examination; General",
+  "summary_method": "sumy",
+  "summary_char_count": 62,
+  "original_char_count": 146,
+  "compression_ratio": 0.42
+}

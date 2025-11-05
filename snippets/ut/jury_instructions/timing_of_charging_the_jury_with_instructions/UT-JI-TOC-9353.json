@@ -1,0 +1,46 @@
+{
+  "snippet_id": "UT-JI-TOC-9353",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "UT",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "After the jury is sworn and before opening statements, the court may instruct the jury concerning the jurors' duties and conduct, law and procedure; during the course of the trial, the court may instruct the jury on the law (a party may request an interim instruction); the court shall instruct the jury at the conclusion of the evidence \n(URCP Rule 51)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:39.192745",
+  "citations": [
+    {
+      "text": "Rule 51",
+      "type": "court_rule",
+      "offset_start": 345,
+      "offset_end": 352,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:13.739990",
+  "summary": "After the jury is sworn and before opening statements, the court may instruct the jury concerning the jurors' duties and conduct, law and procedure; during the course of the trial, the court may instruct the jury on the law (a party may request an interim instruction); the court shall instruct the jury at the conclusion of the evidence (URCP Rule 51)",
+  "summary_method": "sumy",
+  "summary_char_count": 352,
+  "original_char_count": 353,
+  "compression_ratio": 1.0
+}

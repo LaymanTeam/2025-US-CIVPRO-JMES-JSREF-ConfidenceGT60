@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NJ-V-S&R-10346",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "Venue",
+  "subdomain": "Statutes & Regulations",
+  "text": "N.J. Court Rules, R. 4:3-1 through 4:3-4\nN.J. Court Rules, R. 6:1-3",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:40.256213",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:20.176127",
+  "summary": "N.J. Court Rules, R. 4:3-1 through 4:3-4 N.J. Court Rules, R. 6:1-3",
+  "summary_method": "sumy",
+  "summary_char_count": 67,
+  "original_char_count": 67,
+  "compression_ratio": 1.0
+}

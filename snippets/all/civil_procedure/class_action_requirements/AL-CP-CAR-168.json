@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-CAR-168",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "adequately protect the\ninterests of the class\n \nID R RCP Rule 77\n \n\n(B) adjudications with\nrespect to individual\nclass members that,\nas a practical matter,\nwould be dispositive\nof the interests of\nthe other members\nnot parties to the\nadjudications or\nwould substantially\nimpair or impede\ntheir ability to protect\ntheir interests; or (2)\nthe party opposing\nthe class has acted\nor refused to act on\ngrounds generally\napplicable to the class,\nso that final injunctive\nrelief or corresponding\ndeclaratory relief is\nappropriate respecting\nthe class as a whole;\nor (3) the court finds\nthat the questions of\nlaw or fact common\nto class members\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods\nfor the fairly and\nefficiently adjudicating\nthe controversy.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 132
+  },
+  "extracted_date": "2025-11-05T02:38:29.193050",
+  "citations": [
+    {
+      "text": "Rule 77",
+      "type": "court_rule",
+      "offset_start": 57,
+      "offset_end": 64,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:37.369714",
+  "summary": "(B) adjudications with respect to individual class members that, as a practical matter, would be dispositive of the interests of the other members not parties to the adjudications or would substantially impair or impede their ability to protect their interests; or (2) the party opposing the class has acted or refused to act on grounds generally applicable to the class, so that final injunctive relief or corresponding declaratory relief is appropriate respecting the class as a whole; or (3) the court finds that the questions of law or fact common to class members predominate over any questions affecting only individual members, and that a class action is superior to other available methods for the fairly and efficiently adjudicating the controversy.",
+  "summary_method": "sumy",
+  "summary_char_count": 758,
+  "original_char_count": 826,
+  "compression_ratio": 0.92
+}

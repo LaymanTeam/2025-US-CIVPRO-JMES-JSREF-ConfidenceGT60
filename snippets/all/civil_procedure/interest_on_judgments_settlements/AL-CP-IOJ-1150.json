@@ -1,0 +1,67 @@
+{
+  "snippet_id": "AL-CP-IOJ-1150",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "3567 Actions agai\nthe corporation\n \nNY PUB AUTH \u00a7\n3641 Actions agai\ncorporation\n \nNY PUB AUTH \u00a7\n3662 Actions agai\nthe authority\n \nNY PUB AUTH \u00a7\n3870 Actions agai\nthe authority\n \nNY PUB AUTH \u00a7\n3970 Actions agai\nthe authority\n \nNY PUB HOUS \u00a7\nClaims and action\nagainst authorities\n \nNY UNCON LAW\n7401 Actions by a\nagainst the corpora\n \nNY UNCON LAW\n8632 Enforcement\nprocedures\n \n\nnstbonds in default shall\naccrue at the rate borne\nby such bonds from\nthe due date thereof\nnstuntil paid or otherwise\nsatisfied.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 87
+  },
+  "extracted_date": "2025-11-05T02:38:29.798272",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 48,
+      "offset_end": 49,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 94,
+      "offset_end": 95,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 142,
+      "offset_end": 143,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 190,
+      "offset_end": 191,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 238,
+      "offset_end": 239,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:36.207623",
+  "summary": "nstbonds in default shall accrue at the rate borne by such bonds from the due date thereof nstuntil paid or otherwise satisfied.",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 505,
+  "compression_ratio": 0.25
+}

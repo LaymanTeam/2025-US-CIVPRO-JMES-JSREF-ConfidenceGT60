@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-T-TR-6860",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Collateral SourceNonec\nDama\nand L\nIn all product liabilityNone\nactions where damages \nfor any medical or\nhospital expenses\nare claimed and are\nlegally recoverable\nfor personal injury or\ndeath, evidence that\nthe plaintiff's medical\nor hospital expenses\nhave been or will be\npaid or reimbursed (1)\nby medical or hospital\ninsurance, or (2)\npursuant to the medical\nand hospital payment\nprovisions of law\ngoverning workmen's\ncompensation, shall\nbe admissible as\ncompetent evidence\nin mitigation of such\nmedical or hospital\nexpense damages\n \nAL ST \u00a7 6-5-522\n \n\nuted in the civil\neform, including\nandated periodic\ncollateral source\ned exclusively to\nonomic\nges Definitions\nimits",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "will",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 102
+  },
+  "extracted_date": "2025-11-05T02:38:36.609484",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 542,
+      "offset_end": 543,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:30.762244",
+  "summary": "uted in the civil eform, including andated periodic collateral source ed exclusively to onomic ges Definitions imits",
+  "summary_method": "sumy",
+  "summary_char_count": 116,
+  "original_char_count": 671,
+  "compression_ratio": 0.17
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AZ-JI-WII-9033",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AZ",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "The final jury instructions shall be recorded or reduced to writing and made available to the jurors during deliberations (Ariz. R Civ.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:39.159941",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:45.542892",
+  "summary": "The final jury instructions shall be recorded or reduced to writing and made available to the jurors during deliberations (Ariz. R Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 135,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-1728",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Action\nAn ac\nmainta\nclass a\nprereq\nsubdiv\nsatisfi\nadditio\nprosec\naction\nindivi\nof the\ncreate\nincons\nadjudi\nrespec\nmemb\nwhich\nincom\nof con\noppos\n(B) ad\nrespec\nmemb\nwhich\npractic\ndispos\ninteres\nmemb\nto the \nsubsta\nimped\nprotec\nor (2) \noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\nas a w\ncourt \nquesti\nfact co\nmemb\npredom\n\n will fairly and\nately protect\nerests of the\n(b) Class\ns Maintainable.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:30.528572",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:50.684886",
+  "summary": "Action An ac mainta class a prereq subdiv satisfi additio prosec action indivi of the create incons adjudi respec memb which incom of con oppos (B) ad respec memb which practic dispos interes memb to the substa imped protec or (2) oppos has ac to act genera to the makin final i or cor declar respec as a w court questi fact co memb predom",
+  "summary_method": "sumy",
+  "summary_char_count": 339,
+  "original_char_count": 416,
+  "compression_ratio": 0.81
+}

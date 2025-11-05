@@ -1,0 +1,46 @@
+{
+  "snippet_id": "CA-CA-CMC-7793",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "When civil actions sharing a common question of fact or law are pending in different courts, a petition for coordination may be submitted to the Chairperson of the Judicial Council, by the presiding judge of any such court, or by any party to one of the actions after obtaining permission from the presiding judge, or by all of the parties, plaintiff or defendant, in any such action (Cal Code Civ Proc \u00a7 404)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:37.551076",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 403,
+      "offset_end": 404,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:06.301972",
+  "summary": "When civil actions sharing a common question of fact or law are pending in different courts, a petition for coordination may be submitted to the Chairperson of the Judicial Council, by the presiding judge of any such court, or by any party to one of the actions after obtaining permission from the presiding judge, or by all of the parties, plaintiff or defendant, in any such action (Cal Code Civ Proc \u00a7 404)",
+  "summary_method": "sumy",
+  "summary_char_count": 409,
+  "original_char_count": 409,
+  "compression_ratio": 1.0
+}

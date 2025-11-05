@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4174",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "ve (12) years\nder must\n such action\n(1) year\n majority,\nent less\n) years after\n of injury.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:33.027938",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:40.104017",
+  "summary": "ve (12) years der must such action (1) year majority, ent less ) years after of injury.",
+  "summary_method": "sumy",
+  "summary_char_count": 87,
+  "original_char_count": 90,
+  "compression_ratio": 0.97
+}

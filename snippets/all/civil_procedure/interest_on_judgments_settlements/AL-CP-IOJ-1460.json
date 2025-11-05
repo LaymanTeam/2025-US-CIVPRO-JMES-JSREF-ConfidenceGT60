@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-IOJ-1460",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 116,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "WY ST \u00a7 1-16-102\n \nIf a judgment in\nsatisfaction of which\nlands or tenements\nare sold is thereafter\nreversed, the reversal\nshall not affect the title\nof the purchaser, but\nthe judgment creditor\nshall make restitution\nof the money received\nfrom the sale with\nlawful interest from the\nday of sale.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:29.839480",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:45.288135",
+  "summary": "If a judgment in satisfaction of which lands or tenements are sold is thereafter reversed, the reversal shall not affect the title of the purchaser, but the judgment creditor shall make restitution of the money received from the sale with lawful interest from the day of sale.",
+  "summary_method": "sumy",
+  "summary_char_count": 276,
+  "original_char_count": 295,
+  "compression_ratio": 0.94
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-796",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Judgments recovered\nin any court shall\nndraw interest at the\nrate of 9% per annum\nfrom the date of the\njudgment until satisfied\nnor 6% per annum\nwhen the judgment\ndebtor is a unit of\nlocal government, as\ndefined in Section 1\n\n(a) With respect to\na foreign-money\nclaim, recovery of\npre-judgment or pre-\naward interest and\nthe rate of interest\nto be applied in the\naction or distribution\nproceeding, except as\nprovided in subsection\n(b), are matters of\nthe substantive law\n\npursuant to subsection\n(a) of this section,\nwhich an adverse party\nfailed to accept.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:29.756389",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:27.686918",
+  "summary": "(a) With respect to a foreign-money claim, recovery of pre-judgment or pre- award interest and the rate of interest to be applied in the action or distribution proceeding, except as provided in subsection (b), are matters of the substantive law",
+  "summary_method": "sumy",
+  "summary_char_count": 244,
+  "original_char_count": 556,
+  "compression_ratio": 0.44
+}

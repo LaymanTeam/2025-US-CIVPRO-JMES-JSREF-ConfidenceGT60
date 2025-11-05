@@ -1,0 +1,16 @@
+{
+  "state": "WA",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wa/venue/venue_transfer:_location_proximity_requirements/WA-V-VTL-10456.json"
+    },
+    {
+      "$ref": "../../snippets/wa/venue/venue_transfer:_location_proximity_requirements/WA-V-VTL-10457.json"
+    }
+  ]
+}

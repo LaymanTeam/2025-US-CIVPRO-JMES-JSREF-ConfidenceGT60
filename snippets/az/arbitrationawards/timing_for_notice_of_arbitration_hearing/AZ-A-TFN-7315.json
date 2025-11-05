@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AZ-A-TFN-7315",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "AZ",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "If an arbitrator orders a hearing, the arbitrator shall give the parties 5 days\u2019 notice of the hearing (A.R.S.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:37.074912",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:37.620919",
+  "summary": "If an arbitrator orders a hearing, the arbitrator shall give the parties 5 days\u2019 notice of the hearing (A.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 110,
+  "original_char_count": 110,
+  "compression_ratio": 1.0
+}

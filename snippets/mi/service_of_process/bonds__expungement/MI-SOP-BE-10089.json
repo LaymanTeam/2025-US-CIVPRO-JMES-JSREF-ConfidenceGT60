@@ -1,0 +1,41 @@
+{
+  "snippet_id": "MI-SOP-BE-10089",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MI",
+  "domain": "Service of Process",
+  "subdomain": "Bonds/ Expungement",
+  "text": "At the courts discretion, interested parties may post bond in order to have the lis pendens cancelled during the pendency of the underlying claim\nMCLS \u00a7 600.2731",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:40.114918",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 151,
+      "offset_end": 152,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:02.990883",
+  "summary": "At the courts discretion, interested parties may post bond in order to have the lis pendens cancelled during the pendency of the underlying claim",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 161,
+  "compression_ratio": 0.9
+}

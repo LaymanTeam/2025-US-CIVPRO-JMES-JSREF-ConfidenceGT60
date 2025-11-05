@@ -1,0 +1,74 @@
+{
+  "snippet_id": "AL-CP-SOL-4130",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "NJ ST 2A:53A\nAffidavit requ\ncertain action\nlicensed perso\n \nNJ ST 2A:53A\nSworn statem\nplace of affida\npermitted\n \nNJ ST 2A:53A\nFailure to pro\naffidavit or sta\n \nNEW MEXIC\n \nNM ST \u00a7 41-5\ndamnum clau\n \nNM ST \u00a7 41-5\nLimitations\n \nNM ST \u00a7 41-5\nMedical revie\ncommission;\nindependent p\n \nNM ST \u00a7 41-5\nCommission d\nrequired; appl\n \nNM ST \u00a7 41-5\nTolling of stat\nlimitation\n \n\n-27occupational\nired inor treatment \ns against \nnsNJ ST 2A:53\n \n-28In lieu of affi\nent inplaintiff may\nvita sworn state\nsetting forth \nplaintiff has \n-29mailed to def\nvidea written req\ntementmedical reco\nother records\nto action incl\nsigned autho\nfor release of\nrequested; th\ndefendant rec\nrequest for re\ndays or more\nof sworn stat\nthat defendan\nto provide re\nand other inf\nrequested wh\nsubstantially\npreparation o\n \nNJ ST 2A:53\n \nOComplaint in\nmalpractice a\n-4 Adfor bodily inj\nsedeath may no\ndollar amoun\n-13in the deman\nshall request \ndamages.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 154
+  },
+  "extracted_date": "2025-11-05T02:38:33.020369",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 179,
+      "offset_end": 180,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 206,
+      "offset_end": 207,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 233,
+      "offset_end": 234,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 288,
+      "offset_end": 289,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 331,
+      "offset_end": 332,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:39.152587",
+  "summary": "OComplaint in malpractice a -4 Adfor bodily inj sedeath may no dollar amoun -13in the deman shall request damages.",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 913,
+  "compression_ratio": 0.12
+}

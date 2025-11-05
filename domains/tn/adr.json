@@ -1,0 +1,21 @@
+{
+  "state": "TN",
+  "domain": "ADR",
+  "subdomain_count": 4,
+  "total_snippets": 4,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/tn/adr/alternative_dispute_resolution.json"
+    },
+    {
+      "$ref": "../../subdomains/tn/adr/independent_central_hearing_panel.json"
+    },
+    {
+      "$ref": "../../subdomains/tn/adr/intervention.json"
+    },
+    {
+      "$ref": "../../subdomains/tn/adr/party_submission_of_exceptions_objections.json"
+    }
+  ]
+}

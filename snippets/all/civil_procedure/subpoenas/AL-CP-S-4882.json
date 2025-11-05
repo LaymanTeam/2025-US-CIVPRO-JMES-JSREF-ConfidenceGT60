@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-4882",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "DC R\n \n\nODE \u00a7 11-944\ne by any person\nt adequate\n to obey a\nena served upon\nrson may be\nd a contempt\n Court.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:34.064664",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:53.519353",
+  "summary": "e by any person t adequate to obey a ena served upon rson may be d a contempt Court.",
+  "summary_method": "sumy",
+  "summary_char_count": 84,
+  "original_char_count": 107,
+  "compression_ratio": 0.79
+}

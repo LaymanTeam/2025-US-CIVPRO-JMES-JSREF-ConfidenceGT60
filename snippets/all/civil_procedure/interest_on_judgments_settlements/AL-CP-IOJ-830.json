@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-830",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Interest shall\nbe calculated as of the\ndate of judgment at a\nrate equal to the one-\nyear treasury constant\nmaturity published\nby the federal reserve\nin the H15 report\nsettled immediately\nprior to the date of\nthe judgment plus\ntwo percent.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:29.760876",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.464760",
+  "summary": "Interest shall be calculated as of the date of judgment at a rate equal to the one- year treasury constant maturity published by the federal reserve in the H15 report settled immediately prior to the date of the judgment plus two percent.",
+  "summary_method": "sumy",
+  "summary_char_count": 238,
+  "original_char_count": 238,
+  "compression_ratio": 1.0
+}

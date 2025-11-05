@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4014",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Tolling of tim\nnonresident\n \nIN ST 34-11-5\nConcealing ca\naction\n \nIN ST 34-11-6\nAccrual of act\n \nIN ST 34-18-7\nLimitations pe\n \nIN ST 34-18-7\nTolling; filing\nproposed com\n \nIN ST 34-18-8\nPrerequisites;\npresentation o\ncomplaint to m\nreview panel;\n \nIN ST 34-18-8\nAgreement no\npresent claim \n \nIN ST 34-18-8\nClaims not gr\nthan $15,000;\ncommenceme\ndismissal with\nprejudice\n \nIN ST 34-18-8\nCommenceme\nclaim being co\nby panel\n \n\ne whileopinion\n \nIN ST 34-18\n-1 \nuse ofIf claimant a\nnamed defen\nin writing sig\n-1each party or\nionagent then cl\nbe filed with\n-1without prese\nriodmedical revie\nand copy of w\n-3agreement m\n ofattached to c\nplaint \nIN ST 34-18\n-4 \nPatient seeki\nfless than $15\nedicalin damages m\n opinioncommence ac\nagainst health\n-5care provider\nt tomalpractice w\nto panelpresenting pr\ncomplaint to \n-6review panel\neateras pleadings \ndeclaration th\nnt;damages sou\noutthan fifteen t\ndollars ($15,\n \n-7IN ST 34-18\nnt while \nnsideredAction for m\nmay be filed \ntime medical\npanel is cons\nproposed com\nonly if (1) de\nis not identif\nclaimant proh\nfrom pursuin\nand (3) court\nfrom taking a\nthan setting t\nuntil medical\npanel issues \n \nIN ST 34-18\n \n\nfailed to be \nmay not be \n-8-4unless filed \n(2) years fro\nnd allof act, omis\ndants agreeneglect at is\nned by \n authorizedIN ST 34-11\naim may \n courtClaim, whet\nntation tocontract or t\nw panelhealth care p\nrittenprofessional\nust berendered or \nomplaint.have been re\nmay not be \n-8-5unless filed \n(2) years aft\nngalleged act, \n,000or neglect.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 244
+  },
+  "extracted_date": "2025-11-05T02:38:32.998874",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:36.428053",
+  "summary": "-1 use ofIf claimant a named defen in writing sig -1each party or ionagent then cl be filed with -1without prese riodmedical revie and copy of w -3agreement m ofattached to c plaint",
+  "summary_method": "sumy",
+  "summary_char_count": 181,
+  "original_char_count": 1489,
+  "compression_ratio": 0.12
+}

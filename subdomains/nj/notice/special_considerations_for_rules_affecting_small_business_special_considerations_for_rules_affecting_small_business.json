@@ -1,0 +1,16 @@
+{
+  "state": "NJ",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nj/notice/special_considerations_for_rules_affecting_small_business_special_considerations_for_rules_affecting_small_business/NJ-N-SCF-9851.json"
+    },
+    {
+      "$ref": "../../snippets/nj/notice/special_considerations_for_rules_affecting_small_business_special_considerations_for_rules_affecting_small_business/NJ-N-SCF-9852.json"
+    }
+  ]
+}

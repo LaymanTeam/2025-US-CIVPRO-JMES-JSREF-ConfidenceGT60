@@ -1,0 +1,135 @@
+{
+  "snippet_id": "AL-CP-DAI-263",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "CALIFORNIA\n \nCA CIV PRO \u00a7\n2025.010 Persons \nentities within the \nsubject to depositi\n \nCA CIV PRO \u00a7\n2025.210 Service \nnotice; time allow\n \nCA CIV PRO \u00a7\n2025.220 Contents\ndeposition notice; \nof deposition subp\nas notice of depos\n \nCA CIV PRO \u00a7\n2025.230 Contents\nof deposition notic\ndeponent not a nat\nperson\n \nCA CIV PRO \u00a7\n2025.240 Notice t\nparties to the actio\nsubpoenaing party\nduties; consumer o\nemployee records\n \nCA CIV PRO \u00a7\n2025.250 Location\ndeposition; mileag\nrestrictions\n \nCA CIV PRO \u00a7\n2025.260 Location\nof deposition;\nexemption from\nmileage restriction\norder of court\n \nCA CIV PRO \u00a7\n2025.270 Date of\ndeposition\n \nCA CIV PRO \u00a7\n2025.280 Service\nof notice upon par\ndeponents; produc\nof documents and\nelectronically store\n\nA deposition shall\nbe scheduled for a\ndate at least 10 days\nandafter service of the\nstatedeposition notice; if\nonthe party giving notice\nof the deposition is\na subpoenaing party,\nofand the deponent is a\nedwitness commanded by\na deposition subpoena\nto produce personal\n ofrecords of a consumer,\ncopythe deposition shall\noenabe scheduled for\nitiona date at least 20\ndays after issuance\nof that subpoena;\nin an unlawful\ne;detainer action an\nuraloral deposition shall\nbe scheduled for a\ndate at least 5 days\nafter service of the\nodeposition notice, but\nn;not later than 5 days\nbefore trial\nr \nCA CIV PRO \u00a7\n2025.270\n \n of\ne\ns;\nty\ntion\nd\n\n \nWithin 30 days\nafter the deposition\nnotice and questions\nare served, a party\nshall serve any cross\nquestions on all\nother parties entitled\nto notice of the\ndeposition; within 15\ndays after being served\nwith cross questions,\na party shall serve\nany redirect questions\non all other parties\nentitled to notice of the\ndeposition; within 15\ndays after being served\nwith redirect questions,\na party shall serve any\nrecross questions on all\nother parties entitled to\nnotice of the deposition\n \nCA CIV PRO \u00a7\n2028.030\n \n\nIf no stenographicNo mo\nrecord of the deposition \ntestimony hasCA C\npreviously been2030.0\nmade, the party \noffering an audio or\nvideo recording of\nthat testimony shall\naccompany that offer\nwith a stenographic\ntranscript prepared\nfrom that recording\n \nCA CIV PRO \u00a7\n2025.340\n \n\nre than 35\nIV PRO \u00a7\n30",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 361
+  },
+  "extracted_date": "2025-11-05T02:38:29.297244",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 24,
+      "offset_end": 25,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 98,
+      "offset_end": 99,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 150,
+      "offset_end": 151,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 241,
+      "offset_end": 242,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 320,
+      "offset_end": 321,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 428,
+      "offset_end": 429,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 493,
+      "offset_end": 494,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 591,
+      "offset_end": 592,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 634,
+      "offset_end": 635,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1329,
+      "offset_end": 1330,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1862,
+      "offset_end": 1863,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2138,
+      "offset_end": 2139,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2170,
+      "offset_end": 2171,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:15.069722",
+  "summary": "2025.280 Service of notice upon par deponents; produc of documents and electronically store",
+  "summary_method": "sumy",
+  "summary_char_count": 91,
+  "original_char_count": 2174,
+  "compression_ratio": 0.04
+}

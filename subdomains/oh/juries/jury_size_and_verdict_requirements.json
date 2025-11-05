@@ -1,0 +1,16 @@
+{
+  "state": "OH",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/oh/juries/jury_size_and_verdict_requirements/OH-J-JS&-8805.json"
+    },
+    {
+      "$ref": "../../snippets/oh/juries/jury_size_and_verdict_requirements/OH-J-JS&-8806.json"
+    }
+  ]
+}

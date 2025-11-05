@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3302",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 121,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "All courts having\njurisdiction under\nparagraph 1 or 2 of\nthis subsection have\ndeclined to exercise\njurisdiction on the\nground that a court of\nthis state is the more\nappropriate forum to\ndetermine the custody\nof the child under\nSection 19 or 20 of this\nact; or 4.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:31.436175",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:23.911354",
+  "summary": "All courts having jurisdiction under paragraph 1 or 2 of this subsection have declined to exercise jurisdiction on the ground that a court of this state is the more appropriate forum to determine the custody of the child under Section 19 or 20 of this act; or 4.",
+  "summary_method": "sumy",
+  "summary_char_count": 262,
+  "original_char_count": 262,
+  "compression_ratio": 1.0
+}

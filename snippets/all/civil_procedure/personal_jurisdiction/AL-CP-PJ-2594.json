@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-PJ-2594",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "021(c) Only causes of\n 32)action arising from acts\nenumerated herein may\nbe asserted against a\ndefendant in an action\nin which jurisdiction\nover the defendant\nis based upon this\n\nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal of\nthis State may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian\nor conservator if:\n(1) The individual is\npersonally served with\nsummons or notice\nwithin this State; (2)\nThe individual submits\nto the jurisdiction of\nthis State by consent,\nby entering a general\nappearance, or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\npersonal jurisdiction;\n(3) The individual\nresided with the child\nin this State; (4) The\nindividual resided in\nthis State and provided\nprenatal expenses or\nsupport for the child;\n(5) The child resides\nin this State as a result\nof the acts or directives\nof the individual; (6)\nThe individual engaged\nin sexual intercourse\nin this State and the\nchild may have been\nconceived by that act\nof intercourse; (7) The\nindividual asserted\nparentage in the\noffice of health status\nmonitoring maintained\nin this State by the\ndepartment of health;\nor (8) There is any\nother basis consistent\nwith the constitutions\nof this State and the\nUnited States for the\n\nS Corporations.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "defendant",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 219
+  },
+  "extracted_date": "2025-11-05T02:38:31.302772",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:10.160900",
+  "summary": "In a proceeding to establish, enforce, or modify a support order or to determine parentage, a tribunal of this State may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if: (1) The individual is personally served with summons or notice within this State; (2) The individual submits to the jurisdiction of this State by consent, by entering a general appearance, or by filing a responsive document having the effect of waiving any contest to personal jurisdiction; (3) The individual resided with the child in this State; (4) The individual resided in this State and provided prenatal expenses or support for the child; (5) The child resides in this State as a result of the acts or directives of the individual; (6) The individual engaged in sexual intercourse in this State and the child may have been conceived by that act of intercourse; (7) The individual asserted parentage in the office of health status monitoring maintained in this State by the department of health; or (8) There is any other basis consistent with the constitutions of this State and the United States for the",
+  "summary_method": "sumy",
+  "summary_char_count": 1141,
+  "original_char_count": 1337,
+  "compression_ratio": 0.85
+}

@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-S-5620",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 103,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "WV ST \u00a7 57-5-3\n \nWhen it appears by\naffidavit or otherwise\nthat a writing or\ndocument in the\npossession of any\nperson not a party\nto the matter in\ncontroversy is material\nand proper to be\nproduced before the\ncourt, or any person\nappointed by it or\nacting under its process\nor authority, or any\nsuch person as is\nnamed in section one of\nthis article, such court,\nfamily law master,\njudge or president\nthereof may order the\nclerk of the said court\nto issue a subpoena\nduces tecum to compel\n\nneed not appear in\nperson at the place\nof production or\ninspection unless\ncommanded to\nappear for deposition,\nhearing, or trial.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 112
+  },
+  "extracted_date": "2025-11-05T02:38:34.175742",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:07.528018",
+  "summary": "When it appears by affidavit or otherwise that a writing or document in the possession of any person not a party to the matter in controversy is material and proper to be produced before the court, or any person appointed by it or acting under its process or authority, or any such person as is named in section one of this article, such court, family law master, judge or president thereof may order the clerk of the said court to issue a subpoena duces tecum to compel",
+  "summary_method": "sumy",
+  "summary_char_count": 470,
+  "original_char_count": 617,
+  "compression_ratio": 0.76
+}

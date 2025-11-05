@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-QOE-3766",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "Testimony by\nexperts; when\n \nNEVADA\n \nNV ST 50.045\nInterpreters\n \nNV ST 50.275\nTestimony by expe\n \nNV ST 50.320\nAdmissibility of\naffidavit or declara\nof chemist or othe\nexpert witness\nregarding presence\nbreath, blood or ur\nof alcohol, control\nsubstance, chemic\npoison, organic so\nor another prohibi\nsubstance or regar\nidentity or quantity\n\nrts\nNo; a witness\nqualified as expert\nuleby knowledge, skill,\nexperience, training, or\neducation may testify\nulethereto in form of\nopinion or otherwise\n \nNE ST \u00a7 27-702\n \nNone\n \nrts\ntion\nr\n in\nine\nled\nal,\nlvent\nted\nding\n of\n\nNone\n \nNone\n \n\nand cultural standards\nand child-rearing\npractices within the\nIndian child's tribe;\nor (c) a professional\nperson who has\nsubstantial education\nand experience in\nproviding services to\nchildren and families\nand who possesses\nsignificant knowledge\nof and experience with\nIndian culture, family\nstructure, and child-\nrearing practices in\ngeneral\u201d\n \nMT ST 41-3-102\n \nNoneNone\n  \nProceedings toNone\nterminate the parental \nrights of a parent of\nan Indian child or to\nplace an Indian child in\nfoster care must include\nthe testimony of at\nleast one \u201cqualified\nexpert witness\" which\nincludes, without\nlimitation, (a) An\nIndian person who has\npersonal knowledge\nabout the Indian\nchild's tribe and its\ncustoms related to\nraising a child and\nthe organization of\nthe family; and (b) A\nperson who has: (1)\nSubstantial experience\nand training regarding",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 221
+  },
+  "extracted_date": "2025-11-05T02:38:32.706535",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 500,
+      "offset_end": 501,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:31.803284",
+  "summary": "rts No; a witness qualified as expert uleby knowledge, skill, experience, training, or education may testify ulethereto in form of opinion or otherwise",
+  "summary_method": "sumy",
+  "summary_char_count": 151,
+  "original_char_count": 1417,
+  "compression_ratio": 0.11
+}

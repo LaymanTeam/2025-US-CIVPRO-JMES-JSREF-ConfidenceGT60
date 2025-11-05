@@ -1,0 +1,43 @@
+{
+  "snippet_id": "IA-LOA-EOD-9484",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Action must be commenced 1 year from and after the termination of the disability\nIowa Code \u00a7 614.8",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:39.600811",
+  "citations": [
+    {
+      "text": "FullLawCitation('Iowa Code \u00a7 614.8', groups={'reporter': 'Iowa Code', 'section': '614.8'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 81,
+      "offset_end": 98,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "Iowa Code",
+        "section": "614.8"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:01.457364",
+  "summary": "Action must be commenced 1 year from and after the termination of the disability Iowa Code \u00a7 614.8",
+  "summary_method": "sumy",
+  "summary_char_count": 98,
+  "original_char_count": 98,
+  "compression_ratio": 1.0
+}

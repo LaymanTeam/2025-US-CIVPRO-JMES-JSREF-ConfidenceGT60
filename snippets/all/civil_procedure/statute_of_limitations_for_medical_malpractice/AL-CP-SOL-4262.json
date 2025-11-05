@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4262",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "riod must \nf actionWI ST 893.\n mail to \nate courts.Person unde\nediationof eighteen,\nen andnot under an\nant\u2019sdisability, m\ndress,action for in\nnt, namearising from\nf healthomissions o\n allegedcare provide\n negligentthe later of t\ntient,limitation pe\ndiseases.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:33.043996",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:41.967289",
+  "summary": "riod must f actionWI ST 893. mail to ate courts.Person unde ediationof eighteen, en andnot under an ant\u2019sdisability, m dress,action for in nt, namearising from f healthomissions o allegedcare provide negligentthe later of t tient,limitation pe diseases.",
+  "summary_method": "sumy",
+  "summary_char_count": 253,
+  "original_char_count": 258,
+  "compression_ratio": 0.98
+}

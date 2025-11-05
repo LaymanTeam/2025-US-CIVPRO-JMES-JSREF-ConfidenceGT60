@@ -1,0 +1,33 @@
+{
+  "snippet_id": "LA-J-JS&-8609",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "LA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "1761)\nUnless the parties otherwise stipulate, 5 out of 6 jurors or 9 out of 12 jurors concurring may render a verdict (La.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:38.169284",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:35.023554",
+  "summary": "1761) Unless the parties otherwise stipulate, 5 out of 6 jurors or 9 out of 12 jurors concurring may render a verdict (La.",
+  "summary_method": "sumy",
+  "summary_char_count": 122,
+  "original_char_count": 122,
+  "compression_ratio": 1.0
+}

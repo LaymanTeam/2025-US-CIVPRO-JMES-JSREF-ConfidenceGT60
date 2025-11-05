@@ -1,0 +1,65 @@
+{
+  "snippet_id": "AL-CP-JOP-1640",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "CONNECTICUT\n \nCT ST \u00a7 12-192 Jo\nforeclosure by two\nmore municipalitie\nCosts and fees to b\nshared\n \nCT ST \u00a7 46b-115o\nNotice and opport\nto be heard; joinde\n \nCT ST \u00a7 52-78\nJoinder of executo\n\nUpon motion made by\nany party or nonparty\nintto a civil action, the\n orperson named in the\ns.party's motion or the\nenonparty so moving,\nas the case may be,\n(1) may be made a\nparty by the court if\nunitythat person has or\nrclaims an interest in the\ncontroversy, or any part\nthereof, adverse to the\nrplaintiff, or (2) shall\n\nAll persons having an\ninterest in the subject\nof a civil action, and in\nobtaining the judgment\ndemanded, may be\njoined as plaintiffs,\nexcept as otherwise\nexpressly provided;\nand, if one who ought\nto be joined as plaintiff\ndeclines to join, he may\nbe made a defendant,\nthe reason therefor\n\nquesti\nfact co\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\nmatter\nthe fin\n(A) Th\nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nThe d\nundes\nconce\nlitigat\nin the \nforum\ndifficu\nbe enc\nmanag\naction\n \nCO ST\n \nAn action shallOne o\nnot be defeatedof a cl\nby the nonjoindersued a\nor misjoinder ofparties\nparties.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 213
+  },
+  "extracted_date": "2025-11-05T02:38:30.513549",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 20,
+      "offset_end": 21,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 105,
+      "offset_end": 106,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 162,
+      "offset_end": 163,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:49.009387",
+  "summary": "questi fact co memb predom questi indivi and th is sup availa the fai adjudi contro matter the fin (A) Th memb indivi the pr defens action and na litigat the co comm agains of the The d undes conce litigat in the forum difficu be enc manag action",
+  "summary_method": "sumy",
+  "summary_char_count": 246,
+  "original_char_count": 1159,
+  "compression_ratio": 0.21
+}

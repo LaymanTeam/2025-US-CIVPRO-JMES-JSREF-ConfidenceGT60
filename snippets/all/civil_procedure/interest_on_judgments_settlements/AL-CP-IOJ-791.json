@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-IOJ-791",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "ID ST \u00a7 10-1509\n \n\nupon a claim for relief\narising in tort, from\nproperty damage,\npersonal injury or\nwrongful death, any\nclaimant may at any\ntime, no later than ten\n(10) days before the\ntrial, serve upon an\nadverse party, a written\noffer of settlement,\noffering to settle his\nclaim in such action\nand to stipulate to a\njudgment for a sum\ncertain, including any\nattorney fees allowable\nby law and costs of\nlitigation then accrued.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:29.755659",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:27.590692",
+  "summary": "upon a claim for relief arising in tort, from property damage, personal injury or wrongful death, any claimant may at any time, no later than ten (10) days before the trial, serve upon an adverse party, a written offer of settlement, offering to settle his claim in such action and to stipulate to a judgment for a sum certain, including any attorney fees allowable by law and costs of litigation then accrued.",
+  "summary_method": "sumy",
+  "summary_char_count": 410,
+  "original_char_count": 429,
+  "compression_ratio": 0.96
+}

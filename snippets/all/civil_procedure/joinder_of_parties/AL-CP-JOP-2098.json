@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2098",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "06(b) If a person who\nDmust be joined as a\nplaintiff refuses to\njoin, he or she shall,\n25in a proper case, be\ny tomade a defendant or\nan involuntary plaintiff\nwhen the substantive\n702law permits such\nlassinvoluntary joinder.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:30.586691",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.194933",
+  "summary": "06(b) If a person who Dmust be joined as a plaintiff refuses to join, he or she shall, 25in a proper case, be y tomade a defendant or an involuntary plaintiff when the substantive 702law permits such lassinvoluntary joinder.",
+  "summary_method": "sumy",
+  "summary_char_count": 224,
+  "original_char_count": 224,
+  "compression_ratio": 1.0
+}

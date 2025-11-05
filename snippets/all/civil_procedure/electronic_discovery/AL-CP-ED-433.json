@@ -1,0 +1,93 @@
+{
+  "snippet_id": "AL-CP-ED-433",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Scope of Discover\n \nTX R RCP Rule 1\nElectronic or Mag\nData\n \nUTAH\n \nUT R RCP Rule 1\nPretrial Conferenc\n \nUT R RCP Rule 2\nGeneral Provision\nGoverning Disclos\nand Discovery\n \nUT R RCP Rule 3\nInterrogatories To\nParties\n \nUT R RCP Rule\n34 Production Of\nDocuments And T\nAnd Entry Upon L\nFor Inspection An\nOther Purposes\n \nUT R RCP Rule 3\nStatement of Disco\nIssues; Sanctions;\nFailure to Admit, t\nAttend Deposition\nPreserve Evidence\n \nVERMONT\n \nVT R RCP Rule 1\nScheduling Orders\n \nVT R RCP Rule 2\nGeneral Provision\nGoverning Discov\n \n\ny\n96.4\nnetic\nNone\n \n6\nes\n6\ns\nure\n3\nhings\nand\nd\n7\nvery\no\n or to\nElectronically stored\ninformation includes\n6.2writings, drawings,\ngraphs, charts,\nphotographs, sound\n6recordings, images,\nsand other data that\nerycan be translated into\nreasonably usable form\n \n\nOrder 62\n \nIn patent cases\nin U.S. District\nCourt for Southern\nDistrict, parties must\naddress electronic\ndiscovery plan in Initial\nCase Management\nConference\n \nTX R USDCTSD P.R.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 161
+  },
+  "extracted_date": "2025-11-05T02:38:29.406447",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 29,
+      "offset_end": 35,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 77,
+      "offset_end": 83,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 114,
+      "offset_end": 120,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 182,
+      "offset_end": 188,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n34",
+      "type": "court_rule",
+      "offset_start": 227,
+      "offset_end": 234,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 326,
+      "offset_end": 332,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 448,
+      "offset_end": 454,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 484,
+      "offset_end": 490,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:23.139591",
+  "summary": "6 es 6 s ure 3 hings and d 7 very o or to Electronically stored information includes 6.2writings, drawings, graphs, charts, photographs, sound 6recordings, images, sand other data that erycan be translated into reasonably usable form",
+  "summary_method": "sumy",
+  "summary_char_count": 233,
+  "original_char_count": 964,
+  "compression_ratio": 0.24
+}

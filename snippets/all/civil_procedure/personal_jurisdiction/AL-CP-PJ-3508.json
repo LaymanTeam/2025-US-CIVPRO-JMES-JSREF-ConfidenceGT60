@@ -1,0 +1,70 @@
+{
+  "snippet_id": "AL-CP-PJ-3508",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 148,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "VIRGINIA\n \nVA ST \u00a7 8.01-328\nWhen personal\njurisdiction over p\nmay be exercised\n \nVA ST \u00a7 8.01-330\nJurisdiction on any\nother basis authori\n \nVA ST \u00a7 13.1-105\nTransactions not\nconstituting doing\nbusiness\n \nVA ST \u00a7 13.1-124\nTransactions not\nconstituting doing\nbusiness\n \nVA ST \u00a7 18.2-152\nCivil relief; damag\n \n\nThe provisions of\nsubsection (b) are in\naddition to all existing\nmanner of service,\nrights and remedies,\nand the availability of\na personal judgment by\nreason of subsection\n(b) shall make the\nprovisions of sections\n855, 856, 891 and\n892 of this title and\nsection 1630 of Title\n11 alternative and not\ninoperative.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 101
+  },
+  "extracted_date": "2025-11-05T02:38:31.484806",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 87,
+      "offset_end": 88,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 146,
+      "offset_end": 147,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 210,
+      "offset_end": 211,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 274,
+      "offset_end": 275,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:27.380069",
+  "summary": "The provisions of subsection (b) are in addition to all existing manner of service, rights and remedies, and the availability of a personal judgment by reason of subsection (b) shall make the provisions of sections 855, 856, 891 and 892 of this title and section 1630 of Title 11 alternative and not inoperative.",
+  "summary_method": "sumy",
+  "summary_char_count": 312,
+  "original_char_count": 620,
+  "compression_ratio": 0.5
+}

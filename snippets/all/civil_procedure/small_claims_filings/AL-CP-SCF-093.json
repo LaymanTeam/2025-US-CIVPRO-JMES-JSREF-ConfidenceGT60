@@ -1,0 +1,64 @@
+{
+  "snippet_id": "AL-CP-SCF-093",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "Upon\nfiling a reply to the\ncounterclaim, the\nplaintiff shall pay to\nthe clerk of the court\nan amount equal to the\ndifference between the\nfee paid by the plaintiff\nas required by ORS\n46.570 and the fee\nrequired of a plaintiff\nunder ORS 21.160\n \nOR ST \u00a7 46.461\n \n$57, when the amount\nclaimed is $2,500 or\nless; and $102, when\nthe amount is more\nthan $2,500\n \nOR ST \u00a7 46.570\n \nNone\n \n05\n71\n\nAn action in the small\nclaims department shall\nbe commenced by the\nplaintiff's filing with\nthe clerk of the court\na verified claim in the\nform prescribed by the\ncourt, and by paying\nthe fee prescribed by\nORS 46.570 (1)(a)\nfor each action filed;\nclaim shall contain the\nname and address of\nthe plaintiff and of the\ndefendant, followed\nby a plain and simple\nstatement of the claim,\nincluding the amount\nand the date the claim\nallegedly accrued;\nclaim shall include an\naffidavit signed by the\nplaintiff and stating\nthat the plaintiff made\na bona fide effort to\ncollect the claim from\nthe defendant before\nfiling the claim with the\nclerk\n \nOR ST \u00a7 46.425\n \nSmall claim may be\nreferred to board of\nthree members\n \n42 Pa.C.S.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 201
+  },
+  "extracted_date": "2025-11-05T02:38:29.053500",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 250,
+      "offset_end": 251,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 363,
+      "offset_end": 364,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1030,
+      "offset_end": 1031,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:12.165789",
+  "summary": "Upon filing a reply to the counterclaim, the plaintiff shall pay to the clerk of the court an amount equal to the difference between the fee paid by the plaintiff as required by ORS 46.570 and the fee required of a plaintiff under ORS 21.160",
+  "summary_method": "sumy",
+  "summary_char_count": 241,
+  "original_char_count": 1109,
+  "compression_ratio": 0.22
+}

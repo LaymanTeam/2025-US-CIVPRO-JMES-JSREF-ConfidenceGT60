@@ -1,0 +1,108 @@
+{
+  "snippet_id": "AL-CP-ED-434",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "2-1\n \nScheduling order may\ninclude provisions\nfor preservation,\ndisclosure or discovery\nof electronically stored\ninformation\n \nUT R RCP Rule 16\n \nBusiness records,\nincluding electronically\nstored information,\nmay be produced\nin response to\ninterrogatory\n \nUT R RCP Rule 33\n \nParty may request\ndiscovery of\nelectronically stored\ninformation\n \nUT R RCP Rule 34\n \nScheduling order may\nprovide for discovery\nof electronically stored\ninformation\n \nVT R RCP Rule 16.2\n \nParty may request\nproduction of\n\nand th\nto the \nas if th\nsubjec\nreques\nof doc\noppos\nthe ap\ncivil p\n \nTX CI\nREM \n \nParty need notNone\nprovide discovery of \nelectronically stored\ninformation from\nsources party identifies\nas not reasonably\naccessible due to undue\nburden or cost\n \nUT R RCP Rule 26\n \nAbsent exceptional\ncircumstances, court\nmay not impose\nsanctions for failing to\nproduce electronically\nstored information lost\nas result of routine,\ngood-faith operations\n \nUT R RCP Rule 37\n \nParty need not produceCourt \nelectronically storedaddres\ninformation because ofof disc\nundue burden or cost;inform\nother party may move \nto compelVT R \n  \nVT R RCP Rule 26Court \n for fai\nelectro\n\nat are relevant\nallegations,\ney were the\nt of a continuing\nt for production\numents from an\ning party under\nplicable rules of\nrocedure\nV PRAC &\n\u00a7 138.004\nmay make order\nsing preservation\noverable\nation\nRCP Rule 26\nmay not sanction\nling to produce\nnically stored",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 221
+  },
+  "extracted_date": "2025-11-05T02:38:29.407313",
+  "citations": [
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 136,
+      "offset_end": 143,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 265,
+      "offset_end": 272,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 351,
+      "offset_end": 358,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 452,
+      "offset_end": 459,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 751,
+      "offset_end": 758,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 943,
+      "offset_end": 950,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26C",
+      "type": "court_rule",
+      "offset_start": 1117,
+      "offset_end": 1125,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1292,
+      "offset_end": 1293,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 1354,
+      "offset_end": 1361,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:18.923734",
+  "summary": "Absent exceptional circumstances, court may not impose sanctions for failing to produce electronically stored information lost as result of routine, good-faith operations",
+  "summary_method": "sumy",
+  "summary_char_count": 170,
+  "original_char_count": 1409,
+  "compression_ratio": 0.12
+}

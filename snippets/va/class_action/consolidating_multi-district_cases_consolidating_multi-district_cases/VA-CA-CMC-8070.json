@@ -1,0 +1,37 @@
+{
+  "snippet_id": "VA-CA-CMC-8070",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "VA",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "Whenever there are pending, in different circuit courts, civil actions brought by six or more plaintiffs that involve common issues of law or fact and arise out of the same transaction, occurrence, or the same series of transactions or occurrences, any party may apply to a panel of circuit court judges for an order of transfer; upon such application and upon making the requisite findings, the panel may order some or all of the actions transferred to a circuit court in which one or more of the actions are pending for purposes of coordinated or consolidated pretrial proceedings (Va. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 101
+  },
+  "extracted_date": "2025-11-05T02:38:37.584121",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:39.964868",
+  "summary": "Whenever there are pending, in different circuit courts, civil actions brought by six or more plaintiffs that involve common issues of law or fact and arise out of the same transaction, occurrence, or the same series of transactions or occurrences, any party may apply to a panel of circuit court judges for an order of transfer; upon such application and upon making the requisite findings, the panel may order some or all of the actions transferred to a circuit court in which one or more of the actions are pending for purposes of coordinated or consolidated pretrial proceedings (Va. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 597,
+  "original_char_count": 597,
+  "compression_ratio": 1.0
+}

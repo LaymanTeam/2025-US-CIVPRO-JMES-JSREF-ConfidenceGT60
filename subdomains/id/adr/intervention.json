@@ -1,0 +1,13 @@
+{
+  "state": "ID",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/id/adr/intervention/ID-A-I-7030.json"
+    }
+  ]
+}

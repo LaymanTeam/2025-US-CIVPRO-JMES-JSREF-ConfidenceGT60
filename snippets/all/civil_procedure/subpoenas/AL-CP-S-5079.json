@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5079",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "1352\n \nIf the party requesting\nthe subpoena does\nnot specify that the\nnamed person shall be\nordered to appear, the\nperson may designate\nanother person having\nknowledge of the\ncontents of the books,\npapers, documents,\nelectronically stored\ninformation, or other\nthings to appear as his\nrepresentative.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:34.092975",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:57.600449",
+  "summary": "If the party requesting the subpoena does not specify that the named person shall be ordered to appear, the person may designate another person having knowledge of the contents of the books, papers, documents, electronically stored information, or other things to appear as his representative.",
+  "summary_method": "sumy",
+  "summary_char_count": 293,
+  "original_char_count": 300,
+  "compression_ratio": 0.98
+}

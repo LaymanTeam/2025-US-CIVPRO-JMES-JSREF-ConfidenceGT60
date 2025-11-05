@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-PJ-3441",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 135,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "SD ST \u00a7 25-9C-201\n \n(a) Except as\notherwise provided\nin \u00a7 26-5B-204, a\ncourt of this state has\njurisdiction to make an\ninitial child-custody\ndetermination only\nif: (1) This state is\nthe home state of the\nchild on the date of\nthe commencement\nof the proceeding, or\nwas the home state\nof the child within\nsix months before the\ncommencement of the\nproceeding and the\nchild is absent from\nthis state but a parent\nor person acting as a\nparent continues to live\n\na court of this state\nhaving jurisdiction\nof the subject matter\nhas jurisdiction over a\nperson served pursuant\nto chapter 15-6 or other\napplicable provisions\nof law in an action\nbrought by the receiver\nof a domestic insurer\nor an alien insurer\ndomiciled in this state:\n(1) If the person served\nis obligated to the\ninsurer in any way\nas an incident to any\nagency or brokerage or\nother arrangement that\nmay exist or has existed\nbetween the insurer and\nthe insurance producer\nor representative of\nthe insurer, in any\naction on or incident\nto the obligation;\n(2) If the person\nserved is a reinsurer\nwho has at any time\nwritten a policy of\nreinsurance for an\ninsurer against which\na rehabilitation or\nliquidation order is in\neffect when the action\nis commenced, or is\nan insurance producer\nor representative of or\nfor the reinsurer, in any\naction on or incident\nto the reinsurance\ncontract; (3) If the\nperson served is or\nhas been an officer,\nmanager, trustee,\norganizer, promoter, or\nperson in a position of\ncomparable authority\nor influence in an\ninsurer against which\na rehabilitation or\nliquidation order is in\neffect when the action\nis commenced, in any\naction resulting from",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 286
+  },
+  "extracted_date": "2025-11-05T02:38:31.461689",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 56,
+      "offset_end": 57,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:26.443290",
+  "summary": "a court of this state having jurisdiction of the subject matter has jurisdiction over a person served pursuant to chapter 15-6 or other applicable provisions of law in an action brought by the receiver of a domestic insurer or an alien insurer domiciled in this state: (1) If the person served is obligated to the insurer in any way as an incident to any agency or brokerage or other arrangement that may exist or has existed between the insurer and the insurance producer or representative of the insurer, in any action on or incident to the obligation; (2) If the person served is a reinsurer who has at any time written a policy of reinsurance for an insurer against which a rehabilitation or liquidation order is in effect when the action is commenced, or is an insurance producer or representative of or for the reinsurer, in any action on or incident to the reinsurance contract; (3) If the person served is or has been an officer, manager, trustee, organizer, promoter, or person in a position of comparable authority or influence in an insurer against which a rehabilitation or liquidation order is in effect when the action is commenced, in any action resulting from",
+  "summary_method": "sumy",
+  "summary_char_count": 1175,
+  "original_char_count": 1632,
+  "compression_ratio": 0.72
+}

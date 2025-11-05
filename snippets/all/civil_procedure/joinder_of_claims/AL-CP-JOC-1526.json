@@ -1,0 +1,94 @@
+{
+  "snippet_id": "AL-CP-JOC-1526",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "of lease or contrac\nfor waste or malic\ndestruction; separa\ndisposition of claim\npossession; limitat\non claim for mone\njudgment; award o\ndamages for physi\ninjury to premises\ncompensation for \nexpended in repair\npremises\n \nMI ST 600.6421 T\nby jury; declarator\nor equitable relief\nor demand for\nextraordinary writ\njoinder; jurisdictio\n \nMI R RCP MCR 2\nJoinder of Claims,\nCounterclaims, an\nCross-Claims\n \nMI R RCP MCR 2\nChange of Venue;\nVenue Proper\n \nMINNESOTA\n \nMN ST \u00a7 484.013\nHousing calendar\nconsolidation prog\n \nMN ST RCP Rule\n18.01 Joinder of\nClaims\n \nMN ST RCP Rule\n18.02 Joinder of\nRemedies; Fraudu\nConveyances\n \nMISSISSIPPI\n \nMS R RCP Rule 1\nJoinder of Claims \nRemedies\n \n\nt, or\nious\nte\n for\nion\ny\nf\ncal\n,\nlabor\ning\nrial\ny\n;\nn\n.203\nd\n.222\nA party asserting a\nclaim may join as many\nclaims as the party has\nagainst the opposing\nramparty\n \nMN ST RCP Rule\n18.01\n \nlent\nA party asserting a\nclaim may join as many\n8claims as the party has\nandagainst the opposing\nparty\n \n\nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nMN ST RCP Rule\n18.02\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\n\ntheory seeking damagesseries \nfor personal injury, \nproperty damage, orMI ST\nwrongful death, the \ncourt must determine\nvenue under the rules\napplicable to tort\nactions\n \nMI ST 600.1641\n \nNoneReside\n claims\ndistric\n \nMN S\n \nWhere a party hasNone\nproperly joined several \nclaims in one action,\nthe action may be\nbrought in any county\nin which any one of the\n\nof transactions\n 600.6421\nntial housing\n in certain\nt courts\nT \u00a7 484.013",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 311
+  },
+  "extracted_date": "2025-11-05T02:38:30.454617",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 466,
+      "offset_end": 467,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n18",
+      "type": "court_rule",
+      "offset_start": 524,
+      "offset_end": 531,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n18",
+      "type": "court_rule",
+      "offset_start": 565,
+      "offset_end": 572,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 641,
+      "offset_end": 647,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n18",
+      "type": "court_rule",
+      "offset_start": 854,
+      "offset_end": 861,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n18",
+      "type": "court_rule",
+      "offset_start": 1253,
+      "offset_end": 1260,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1806,
+      "offset_end": 1807,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:35.289464",
+  "summary": "theory seeking damagesseries for personal injury, property damage, orMI ST wrongful death, the court must determine venue under the rules applicable to tort actions",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 1815,
+  "compression_ratio": 0.09
+}

@@ -1,0 +1,42 @@
+{
+  "snippet_id": "HI-A-ADR-7026",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "HI",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "An agency may encourage parties to a contested case hearing under administrative procedure to participate in mediation prior to the hearing \n(HRS \u00a7 91-8.5)",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:36.744261",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 146,
+      "offset_end": 147,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:38.089403",
+  "summary": "An agency may encourage parties to a contested case hearing under administrative procedure to participate in mediation prior to the hearing",
+  "summary_method": "sumy",
+  "summary_char_count": 139,
+  "original_char_count": 155,
+  "compression_ratio": 0.9
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-1662",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "One or more\ners of a class\nue or be sued as\nentative parties\nalf of all only\nhe class is so\nous that joinder\nmembers is\ncticable, (2)\nre questions of\n fact common\nclass, (3) the\n or defenses\n representative\n are typical of\nims or defenses\n class, and (4)\nresentative\n will fairly and\nately protect\nerests of the\n(b) Class\ns Maintainable.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 62
+  },
+  "extracted_date": "2025-11-05T02:38:30.516931",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:49.393212",
+  "summary": "One or more ers of a class ue or be sued as entative parties alf of all only he class is so ous that joinder members is cticable, (2) re questions of fact common class, (3) the or defenses representative are typical of ims or defenses class, and (4) resentative will fairly and ately protect erests of the (b) Class s Maintainable.",
+  "summary_method": "sumy",
+  "summary_char_count": 331,
+  "original_char_count": 337,
+  "compression_ratio": 0.98
+}

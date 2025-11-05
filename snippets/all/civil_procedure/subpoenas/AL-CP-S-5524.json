@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5524",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "romWhen an attorney\nsissues a subpoena,\ntythe attorney must\ncontemporaneously\ntransmit a copy thereof\nto the clerk of the court,\nor to the secretary or\nother filing officer of\nl tothe board or tribunal\ntin which the matter\nis pending, for filing.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "attorney",
+      "clerk",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:34.159430",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:05.512122",
+  "summary": "romWhen an attorney sissues a subpoena, tythe attorney must contemporaneously transmit a copy thereof to the clerk of the court, or to the secretary or other filing officer of l tothe board or tribunal tin which the matter is pending, for filing.",
+  "summary_method": "sumy",
+  "summary_char_count": 246,
+  "original_char_count": 246,
+  "compression_ratio": 1.0
+}

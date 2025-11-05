@@ -1,0 +1,13 @@
+{
+  "state": "TX",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tx/arbitrationawards/timing_for_notice_of_arbitration_hearing/TX-A-TFN-7692.json"
+    }
+  ]
+}

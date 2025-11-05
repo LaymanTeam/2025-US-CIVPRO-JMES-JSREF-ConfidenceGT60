@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-PJ-2630",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "In addition,\nustee who, within\n(30) days after\nt of a written\nd by a settlor\neficiary of the\nails to register\n as required by\napter is subject\noval and denial\npensation or\nharge as the\nmay direct unless\nd not to register\nbeneficiaries\nrovided in\nn 15-1-108 a\n with a general\n of appointment\nenting all the\nciaries and acting\nm. A provision\nterms of the\nurporting to\n the trustee from\nty to register,\ncting that the\nr trustee shall\n subject to the\nction of the\n is ineffective.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 88
+  },
+  "extracted_date": "2025-11-05T02:38:31.308921",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:10.186299",
+  "summary": "In addition, ustee who, within (30) days after t of a written d by a settlor eficiary of the ails to register as required by apter is subject oval and denial pensation or harge as the may direct unless d not to register beneficiaries rovided in n 15-1-108 a with a general of appointment enting all the ciaries and acting m. A provision terms of the urporting to the trustee from ty to register, cting that the r trustee shall subject to the ction of the is ineffective.",
+  "summary_method": "sumy",
+  "summary_char_count": 470,
+  "original_char_count": 476,
+  "compression_ratio": 0.99
+}

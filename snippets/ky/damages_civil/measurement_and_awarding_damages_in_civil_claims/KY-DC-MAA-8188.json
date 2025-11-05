@@ -1,0 +1,39 @@
+{
+  "snippet_id": "KY-DC-MAA-8188",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KY",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "When items of special damage are claimed, they shall be specifically stated (Ky. CR Rule 9.06)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:37.868779",
+  "citations": [
+    {
+      "text": "Rule 9",
+      "type": "court_rule",
+      "offset_start": 84,
+      "offset_end": 90,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:56.220821",
+  "summary": "When items of special damage are claimed, they shall be specifically stated (Ky. CR Rule 9.06)",
+  "summary_method": "sumy",
+  "summary_char_count": 94,
+  "original_char_count": 94,
+  "compression_ratio": 1.0
+}

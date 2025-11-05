@@ -1,0 +1,32 @@
+{
+  "snippet_id": "CT-A-IOM-7357",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "CT",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "An arbitrator or an arbitration organization acting in the capacity of an arbitrator is immune from civil liability to the same extent as a state court judge \nConn. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:37.080532",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.668660",
+  "summary": "An arbitrator or an arbitration organization acting in the capacity of an arbitrator is immune from civil liability to the same extent as a state court judge Conn. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 175,
+  "compression_ratio": 0.99
+}

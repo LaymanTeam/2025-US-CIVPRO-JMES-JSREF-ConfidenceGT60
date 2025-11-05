@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-913",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "If\nthe prevailing party at\nany time requests and\nobtains a continuance\nfor a period in excess\nof 30 days, interest\nis suspended for\nthe duration of\nthe continuance.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:29.769817",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:30.524173",
+  "summary": "If the prevailing party at any time requests and obtains a continuance for a period in excess of 30 days, interest is suspended for the duration of the continuance.",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 164,
+  "compression_ratio": 1.0
+}

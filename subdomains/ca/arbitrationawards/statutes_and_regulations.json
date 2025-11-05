@@ -1,0 +1,13 @@
+{
+  "state": "CA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Statutes & Regulations",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ca/arbitrationawards/statutes_and_regulations/CA-A-S&R-7334.json"
+    }
+  ]
+}

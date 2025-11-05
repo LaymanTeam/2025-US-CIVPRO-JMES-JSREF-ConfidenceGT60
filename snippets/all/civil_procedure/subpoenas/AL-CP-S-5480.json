@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5480",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 83,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nwitness necessarily\npresent for more than\none matter at the\nsame place during\nany day shall receive\nonly one payment for\ncompensation and\nexpenses under this\nsection.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:34.151917",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.870616",
+  "summary": "witness necessarily present for more than one matter at the same place during any day shall receive only one payment for compensation and expenses under this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 166,
+  "original_char_count": 168,
+  "compression_ratio": 0.99
+}

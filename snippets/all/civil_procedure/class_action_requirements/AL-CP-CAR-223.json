@@ -1,0 +1,76 @@
+{
+  "snippet_id": "AL-CP-CAR-223",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "The prerequisites for\na member or members\nto sue or be sued on\nbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\nimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nrparties will fairly and\nadequately protect the\ninterests of the class\n \nRI R RCP Rule 23\n \nNAOne or more members\nof a class may sue or be\nsued as representative\nparties on behalf of\nall only if the court\nfinds the class is so\nnumerous that joinder\nof all members is\nimpracticable, there\n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nRI R RCP Rule 23\n \nAs soon as\npracticable, after the\ncommencement of an\naction brought as a\nclass action, the court\nshall determine by\norder whether it is to be\nso maintained\n \n\nThe court shall directA clas\nto the members of thenot be\nclass the best noticecompr\npracticable underthe ap\nthe circumstances,court;\nincluding individualpropo\nnotice to all memberscompr\nwho can be identifiedgiven \nthrough reasonableof the\neffortmanne\n directs\nRI R RCP Rule 23 \n RI R R\n \nThe court may orderA clas\nthat notice be givennot be\nin such a mannercompr\nas it may direct ofthe ap\nthe pendency of thecourt,\naction by the partypropo\nseeking to maintaincompr\nthe action on behalf ofgiven \nthe class; it may orderof the\n\ns action shall\n dismissed or\nomised without\nproval of the\n notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such\nr as the court\nCP Rule 23\ns action shall\n dismissed or\nomised without\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members\n class in such",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "shall",
+      "shall",
+      "can",
+      "may",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 342
+  },
+  "extracted_date": "2025-11-05T02:38:29.216488",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 425,
+      "offset_end": 432,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 950,
+      "offset_end": 957,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1388,
+      "offset_end": 1395,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1798,
+      "offset_end": 1805,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:14.083725",
+  "summary": "The court shall directA clas to the members of thenot be class the best noticecompr practicable underthe ap the circumstances,court; including individualpropo notice to all memberscompr who can be identifiedgiven through reasonableof the effortmanne directs RI R RCP Rule 23",
+  "summary_method": "sumy",
+  "summary_char_count": 274,
+  "original_char_count": 1944,
+  "compression_ratio": 0.14
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-PJ-2375",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Ma\ntatutes and other statutes and\nFamily Law-Related\nJurisdiction\nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a court of\nthis state may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator if: (1) the\nindividual is personally\nserved with summons\nand complaint within\nthis state; (2) the\nindividual submits\nto the jurisdiction of\nthis state by consent,\nby entering a general\nappearance, or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\npersonal jurisdiction;\n(3) the individual\nresided with the child\nin this state; (4) the\nindividual resided in\nthis state and provided\n\ns: Civil Procedure\nich the court is situated.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 117
+  },
+  "extracted_date": "2025-11-05T02:38:31.256819",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:03.917151",
+  "summary": "Ma tatutes and other statutes and Family Law-Related Jurisdiction In a proceeding to establish, enforce, or modify a support order or to determine parentage, a court of this state may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if: (1) the individual is personally served with summons and complaint within this state; (2) the individual submits to the jurisdiction of this state by consent, by entering a general appearance, or by filing a responsive document having the effect of waiving any contest to personal jurisdiction; (3) the individual resided with the child in this state; (4) the individual resided in this state and provided",
+  "summary_method": "sumy",
+  "summary_char_count": 698,
+  "original_char_count": 745,
+  "compression_ratio": 0.94
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-856",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "26-507\nis paid on or after July\n1, 1982, the judgment\nshall bear interest, on\nand after the date of the\npayment to the clerk\nand until the date the\njudgment is paid, at\nthe rate provided by\nK.S.A.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.6,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:29.764251",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.064503",
+  "summary": "26-507 is paid on or after July 1, 1982, the judgment shall bear interest, on and after the date of the payment to the clerk and until the date the judgment is paid, at the rate provided by",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 196,
+  "compression_ratio": 0.96
+}

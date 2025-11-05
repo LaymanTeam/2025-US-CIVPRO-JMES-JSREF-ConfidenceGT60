@@ -1,0 +1,39 @@
+{
+  "snippet_id": "MD-A-AA-7470",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "MD",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "\u00a7 3-219)\nThe arbitration award may only include attorneys\u2019 fees if the arbitration agreement explicitly provides for such award (Md.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:37.093087",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:18.301410",
+  "summary": "\u00a7 3-219) The arbitration award may only include attorneys\u2019 fees if the arbitration agreement explicitly provides for such award (Md.",
+  "summary_method": "sumy",
+  "summary_char_count": 132,
+  "original_char_count": 132,
+  "compression_ratio": 1.0
+}

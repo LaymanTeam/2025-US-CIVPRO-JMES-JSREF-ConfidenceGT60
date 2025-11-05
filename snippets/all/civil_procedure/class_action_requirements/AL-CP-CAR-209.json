@@ -1,0 +1,80 @@
+{
+  "snippet_id": "AL-CP-CAR-209",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "NH R SUPER CT\nRule 16 Class Act\n \nNH ST \u00a7 358-A:1\nClass Actions\n \nNEW JERSEY\n \nNJ R SUPER TAX\nSURR CTS CIV R\n4:28-1 Joinder of\nPersons Needed fo\nJust Adjudication\n \nNJ R SUPER TAX\nSURR CTS CIV R\n4:32-1 Requireme\nfor Maintaining C\nAction\n \nNJ R SUPER TAX\nSURR CTS CIV R\n4:32-2 Determinin\nby Order Whether\nCertify a Class Ac\n\na member or members\n CIVto sue or be sued on\nionsbehalf of the class\nare: the class is so\n0-anumerous that joinder\nof all members is\nimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the\nclass; the representative\nparties will fairly and\nadequately protect\nthe interests of the\nclass; a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy; and\nthe attorney or non-\nattorney representative\nfor the representative\nparties will adequately\nrepresent the interests\nof the class\n \nNH R SUPER CT CIV\nRule 16\n \nThe prerequisites for\na member or members\nto sue or be sued on\n.behalf of the class\nare: the class is so\nrnumerous that joinder\nof all members is\nimpracticable; there\nare questions of law\n.or fact common to\nntsthe class; the claims\nlassor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\n.and the representative\ngparties will fairly and\n toadequately protect the\ntion;interests of the class\n\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nNJ R SUPER TAX\nSURR CTS CIV R.\n4:32-1\n\nto the members of thenot be\nclass the best noticediscon\npracticable underwithou\nthe circumstances,of the\nincluding individualthe pr\nnotice to all membersdiscon\nwho can be identifiedsettlem\nthrough reasonablegiven \neffortof the\n manne\nNH R SUPER CT CIVdirects\nRule 16 \n NH R\nRule 1\n \nThe court shall directThe co\nto the members of theapprov\nclass the best noticevolunt\npracticable underor com\nthe circumstances,would\nconsistent with the duememb\nprocess of lawhearin\n that th\nNJ R SUPER TAXvolunt\nSURR CTS CIV R.or com\n4:32-2fair, re\n adequ\n \nNJ R S\nSURR\n4:32-2\n \n\n dismissed,\ntinued or settled\nt the approval\n court; notice of\noposed dismissal,\ntinuance or\nent shall be\nto all members\n class in such\nr as the court\n SUPER CT CIV\n6\nurt may\ne a settlement,\nary dismissal,\npromise that\n bind class\ners only after a\ng and on finding\ne settlement,\nary dismissal,\npromise is\nasonable, and\nate\nUPER TAX\n CTS CIV R.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "will",
+      "will",
+      "can",
+      "shall",
+      "would",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 460
+  },
+  "extracted_date": "2025-11-05T02:38:29.209113",
+  "citations": [
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 14,
+      "offset_end": 21,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 40,
+      "offset_end": 41,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 990,
+      "offset_end": 997,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 2043,
+      "offset_end": 2050,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 2058,
+      "offset_end": 2064,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:13.779323",
+  "summary": "to the members of thenot be class the best noticediscon practicable underwithou the circumstances,of the including individualthe pr notice to all membersdiscon who can be identifiedsettlem through reasonablegiven effortof the manne NH R SUPER CT CIVdirects Rule 16",
+  "summary_method": "sumy",
+  "summary_char_count": 264,
+  "original_char_count": 2690,
+  "compression_ratio": 0.1
+}

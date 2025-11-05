@@ -1,0 +1,13 @@
+{
+  "state": "MS",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ms/arbitrationawards/arbitration_awards/MS-A-AA-7507.json"
+    }
+  ]
+}

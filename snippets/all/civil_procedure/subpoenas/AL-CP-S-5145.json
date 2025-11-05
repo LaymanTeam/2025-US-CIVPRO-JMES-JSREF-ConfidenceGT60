@@ -1,0 +1,74 @@
+{
+  "snippet_id": "AL-CP-S-5145",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 50,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MISSISSIPPI\n \nMS ST \u00a7 9-5-85\nSubpoena of witne\n \nMS ST \u00a7 9-5-87\nPunishment for\nviolations\n \nMS ST \u00a7 11-9-115\nWitness subpoena\n \nMS ST \u00a7 11-25-13\nWitness subpoena\n \nMS ST \u00a7 11-43-39\nSubpoena of witne\n \n\nwho is not a party or\nan officer of a party\nto incur substantial\nexpense to travel\noutside the county\nwhere that person\nresides, is employed\nor regularly transacts\nbusiness in person to\nattend trial, the court\nmay, to protect a person\nsubject to or affected\nby the subpoena,\nquash or modify the\nsubpoena or, if the\nparty in whose behalf\nthe subpoena is issued\nshows a substantial\nneed for the testimony\nor material that cannot\nbe otherwise met\nwithout undue hardship\nand assures that the\nperson to whom the\nsubpoena is addressed\nwill be reasonably\ncompensated, the court\nmay order appearance\nor production only\nupon specified\nconditions.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 142
+  },
+  "extracted_date": "2025-11-05T02:38:34.102653",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 20,
+      "offset_end": 21,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 55,
+      "offset_end": 56,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 98,
+      "offset_end": 99,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 134,
+      "offset_end": 135,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 170,
+      "offset_end": 171,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:58.967684",
+  "summary": "who is not a party or an officer of a party to incur substantial expense to travel outside the county where that person resides, is employed or regularly transacts business in person to attend trial, the court may, to protect a person subject to or affected by the subpoena, quash or modify the subpoena or, if the party in whose behalf the subpoena is issued shows a substantial need for the testimony or material that cannot be otherwise met without undue hardship and assures that the person to whom the subpoena is addressed will be reasonably compensated, the court may order appearance or production only upon specified conditions.",
+  "summary_method": "sumy",
+  "summary_char_count": 637,
+  "original_char_count": 839,
+  "compression_ratio": 0.76
+}

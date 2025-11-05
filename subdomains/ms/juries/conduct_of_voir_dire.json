@@ -1,0 +1,16 @@
+{
+  "state": "MS",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ms/juries/conduct_of_voir_dire/MS-J-COV-8676.json"
+    },
+    {
+      "$ref": "../../snippets/ms/juries/conduct_of_voir_dire/MS-J-COV-8677.json"
+    }
+  ]
+}

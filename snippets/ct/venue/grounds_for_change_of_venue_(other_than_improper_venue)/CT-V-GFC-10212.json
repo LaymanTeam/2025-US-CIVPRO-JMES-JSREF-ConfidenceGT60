@@ -1,0 +1,34 @@
+{
+  "snippet_id": "CT-V-GFC-10212",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CT",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The superior court in any judicial district may, if in the opinion of such judge the cause of justice requires it, upon motion, order any civil action to be transferred to the court in another judicial district (Conn. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:40.243197",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:34.534880",
+  "summary": "The superior court in any judicial district may, if in the opinion of such judge the cause of justice requires it, upon motion, order any civil action to be transferred to the court in another judicial district (Conn. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 228,
+  "original_char_count": 228,
+  "compression_ratio": 1.0
+}

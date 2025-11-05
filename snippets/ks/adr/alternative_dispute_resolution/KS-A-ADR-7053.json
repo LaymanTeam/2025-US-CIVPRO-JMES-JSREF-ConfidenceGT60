@@ -1,0 +1,33 @@
+{
+  "snippet_id": "KS-A-ADR-7053",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "Matter at any time can be referred to alternative dispute resolution where all parties consent\n(K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "can"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:36.746801",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.598700",
+  "summary": "Matter at any time can be referred to alternative dispute resolution where all parties consent",
+  "summary_method": "sumy",
+  "summary_char_count": 94,
+  "original_char_count": 102,
+  "compression_ratio": 0.92
+}

@@ -1,0 +1,63 @@
+{
+  "snippet_id": "AL-T-TR-6897",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Judgment may not\n;be entered until the\narent,claimant has notified\northe court that the\nclaimant does not\nwish to enter into a\nstructured settlement\n \nMN ST \u00a7 549.25\n \n\nPunitive damages\nshall be allowed in\ncivil actions only upon\nclear and convincing\nevidence that the acts\nof the defendant show\ndeliberate disregard for\nthe rights or safety of\nothers\n \nMN ST \u00a7 549.20\n \n\nIn any civil action,None\nwhether based on \ncontract or tort, when\nliability is admitted\nor determined by the\nfact finder and when\ndamages include an\naward to compensate\nthe plaintiff for losses\navailable by collateral\nsources, a party may\nfile motion requesting\ndetermination of\ncollateral sources; the\ncourt shall reduce the\namount accordingly\n \nMN ST \u00a7 548.251",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 119
+  },
+  "extracted_date": "2025-11-05T02:38:36.624594",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 157,
+      "offset_end": 158,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 360,
+      "offset_end": 361,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 725,
+      "offset_end": 726,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:31.484993",
+  "summary": "Punitive damages shall be allowed in civil actions only upon clear and convincing evidence that the acts of the defendant show deliberate disregard for the rights or safety of others",
+  "summary_method": "sumy",
+  "summary_char_count": 182,
+  "original_char_count": 734,
+  "compression_ratio": 0.25
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5261",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If the\naction is pending out\nof the state, a subpoena\nmay be issued by the\nclerk of any district\ncourt, and the court in\nthe district in which\nthe deposition is being\ntaken or in which\nthe production or\ninspection is to take\nplace shall, for the\npurposes of these rules,\nbe considered the court\nin which the action\nis pending.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 62
+  },
+  "extracted_date": "2025-11-05T02:38:34.120887",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.867936",
+  "summary": "If the action is pending out of the state, a subpoena may be issued by the clerk of any district court, and the court in the district in which the deposition is being taken or in which the production or inspection is to take place shall, for the purposes of these rules, be considered the court in which the action is pending.",
+  "summary_method": "sumy",
+  "summary_char_count": 326,
+  "original_char_count": 326,
+  "compression_ratio": 1.0
+}

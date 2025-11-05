@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5617",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "SUPER CT CIV\nurt shall require\neriff to enforce\nubpoena or\nena duces tecum\nay punish the\nl disregard\nf by finding such\n in contempt in\nance with the\nions of section\n of this article.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:34.175108",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.493845",
+  "summary": "urt shall require eriff to enforce ubpoena or ena duces tecum ay punish the l disregard f by finding such in contempt in ance with the ions of section of this article.",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 182,
+  "compression_ratio": 0.92
+}

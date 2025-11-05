@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2516",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "care, protection,\ntraining and personal\nrelationships; (5)\nAll courts having\njurisdiction under\nsubdivisions (1) to\n(4), inclusive, of\nthis subsection have\ndeclined jurisdiction\non the ground that a\ncourt of this state is the\nmore appropriate forum\nto determine custody\nunder a provision\nsubstantially similar\nto section 46b-115q\nor section 46b-115r;\nor (6) No court of\nany other state would\nhave jurisdiction\nunder subdivisions\n(1) to (5), inclusive,\nof this subsection.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 71
+  },
+  "extracted_date": "2025-11-05T02:38:31.288302",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:06.822445",
+  "summary": "care, protection, training and personal relationships; (5) All courts having jurisdiction under subdivisions (1) to (4), inclusive, of this subsection have declined jurisdiction on the ground that a court of this state is the more appropriate forum to determine custody under a provision substantially similar to section 46b-115q or section 46b-115r; or (6) No court of any other state would have jurisdiction under subdivisions (1) to (5), inclusive, of this subsection.",
+  "summary_method": "sumy",
+  "summary_char_count": 471,
+  "original_char_count": 471,
+  "compression_ratio": 1.0
+}

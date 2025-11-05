@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1084",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "NE ST \u00a7 45-103\n \nInterest as provided in\nsection 45-103 shall\naccrue on decrees\nand judgments for the\npayment of money\nfrom the date of\nentry of judgment\nuntil satisfaction of\njudgment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:29.789960",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:32.620013",
+  "summary": "Interest as provided in section 45-103 shall accrue on decrees and judgments for the payment of money from the date of entry of judgment until satisfaction of judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 168,
+  "original_char_count": 185,
+  "compression_ratio": 0.91
+}

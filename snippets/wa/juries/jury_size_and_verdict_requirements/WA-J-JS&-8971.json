@@ -1,0 +1,34 @@
+{
+  "snippet_id": "WA-J-JS&-8971",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "A jury shall consist of 6 persons, unless the parties demand a jury of 12 or consent to a lesser number that is not less than 3 (Rev.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:38.200330",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:40.596974",
+  "summary": "A jury shall consist of 6 persons, unless the parties demand a jury of 12 or consent to a lesser number that is not less than 3 (Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 133,
+  "compression_ratio": 1.0
+}

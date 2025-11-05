@@ -1,0 +1,41 @@
+{
+  "snippet_id": "NY-SOP-BE-10115",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Service of Process",
+  "subdomain": "Bonds/ Expungement",
+  "text": "At the discretion of the court, defendants may post bond in exchange for cancellation of the lis pendens notice during the pendency of the underlying claim\nNY CLS CPLR \u00a7 6515",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:40.118055",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 168,
+      "offset_end": 169,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:23.698474",
+  "summary": "At the discretion of the court, defendants may post bond in exchange for cancellation of the lis pendens notice during the pendency of the underlying claim",
+  "summary_method": "sumy",
+  "summary_char_count": 155,
+  "original_char_count": 174,
+  "compression_ratio": 0.89
+}

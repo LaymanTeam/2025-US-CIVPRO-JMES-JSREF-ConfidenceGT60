@@ -1,0 +1,43 @@
+{
+  "snippet_id": "IA-DC-MAA-8180",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "The total amount recoverable in any civil action for noneconomic damages for personal injury or death, whether in tort, contract, or otherwise, against a health care provider shall be limited to $250,000 for any occurrence resulting in injury or death of a patient (Iowa Code \u00a7 147.136A)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:37.868100",
+  "citations": [
+    {
+      "text": "FullLawCitation('Iowa Code \u00a7 147', groups={'reporter': 'Iowa Code', 'section': '147'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 266,
+      "offset_end": 281,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "Iowa Code",
+        "section": "147"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:46.311351",
+  "summary": "The total amount recoverable in any civil action for noneconomic damages for personal injury or death, whether in tort, contract, or otherwise, against a health care provider shall be limited to $250,000 for any occurrence resulting in injury or death of a patient (Iowa Code \u00a7 147.136A)",
+  "summary_method": "sumy",
+  "summary_char_count": 287,
+  "original_char_count": 287,
+  "compression_ratio": 1.0
+}

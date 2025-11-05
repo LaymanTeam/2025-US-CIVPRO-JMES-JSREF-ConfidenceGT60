@@ -1,0 +1,41 @@
+{
+  "snippet_id": "MT-J-JS&-8699",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MT",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "Code Anno., \u00a7 3-15-106)\nAt least 2/3 of a jury may render a verdict (Title 25, Ch.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:38.178190",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:44.529665",
+  "summary": "Code Anno., \u00a7 3-15-106) At least 2/3 of a jury may render a verdict (Title 25, Ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 82,
+  "original_char_count": 82,
+  "compression_ratio": 1.0
+}

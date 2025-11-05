@@ -1,0 +1,31 @@
+{
+  "snippet_id": "CT-SOP-SOO-10050",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CT",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "text": "A copy of the notice of lis pendens must be served on the owner of record of the property affected within 30 days after recording\nConn. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:40.110726",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:06.616365",
+  "summary": "A copy of the notice of lis pendens must be served on the owner of record of the property affected within 30 days after recording Conn. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 146,
+  "original_char_count": 146,
+  "compression_ratio": 1.0
+}

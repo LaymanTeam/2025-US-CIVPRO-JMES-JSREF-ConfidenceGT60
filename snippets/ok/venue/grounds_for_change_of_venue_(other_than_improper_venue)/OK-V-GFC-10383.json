@@ -1,0 +1,45 @@
+{
+  "snippet_id": "OK-V-GFC-10383",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OK",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "St. \u00a7 140)\nIf the court, upon motion by a party or on the court's own motion, finds that, in the interest of justice and for the convenience of the parties, an action would be more properly heard in another forum either in this state or outside this state, the court shall decline to exercise jurisdiction under the doctrine of forum non conveniens and shall stay, transfer or dismiss the action (12 Okl.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:40.260037",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 4,
+      "offset_end": 5,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:12.063466",
+  "summary": "St. \u00a7 140) If the court, upon motion by a party or on the court's own motion, finds that, in the interest of justice and for the convenience of the parties, an action would be more properly heard in another forum either in this state or outside this state, the court shall decline to exercise jurisdiction under the doctrine of forum non conveniens and shall stay, transfer or dismiss the action (12 Okl.",
+  "summary_method": "sumy",
+  "summary_char_count": 404,
+  "original_char_count": 404,
+  "compression_ratio": 1.0
+}

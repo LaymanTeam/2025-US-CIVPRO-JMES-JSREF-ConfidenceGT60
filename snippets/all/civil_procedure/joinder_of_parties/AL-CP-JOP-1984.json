@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-1984",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "When a\n ofperson who should join\nas a plaintiff refuses to\ndo so he may be made\na defendant.",
+  "confidence_scores": {
+    "actionable": 0.91,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "should",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:30.571529",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:55.951508",
+  "summary": "When a ofperson who should join as a plaintiff refuses to do so he may be made a defendant.",
+  "summary_method": "sumy",
+  "summary_char_count": 91,
+  "original_char_count": 92,
+  "compression_ratio": 0.99
+}

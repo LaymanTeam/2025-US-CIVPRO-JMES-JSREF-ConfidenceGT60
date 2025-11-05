@@ -1,0 +1,33 @@
+{
+  "snippet_id": "IN-JI-QOW-9138",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IN",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "Jury R. 23)\nEach juror may take notes during the trial\n(Ind.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:39.171087",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:56.065362",
+  "summary": "Jury R. 23) Each juror may take notes during the trial (Ind.",
+  "summary_method": "sumy",
+  "summary_char_count": 60,
+  "original_char_count": 60,
+  "compression_ratio": 1.0
+}

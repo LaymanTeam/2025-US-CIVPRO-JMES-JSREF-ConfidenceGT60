@@ -1,0 +1,94 @@
+{
+  "snippet_id": "AL-CP-SCF-050",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "Rule 6 General De\nCounterclaim\n \nIDAHO\n \nID ST \u00a7 1-2302\nCommencement o\nactions\n \nID ST \u00a7 1-2303 Fi\nof claim--Default\n \nID ST \u00a7 1-2305\nContents of claim\n \nID ST \u00a7 1-2309 O\nformal pleadings n\nnecessary--Speedy\ntrial--Restriction o\nexecutory writs\n \nID ST \u00a7 1-2312 Fo\nfor appeal--Filing \ndisposition\n \nID R SM CL Rule\nAppeals\n \n\nnial;\nThe court shall collect\nin advance upon each\nclaim the sum of $33\nf \nID ST \u00a7 1-2303\n \nling\nther\not\nn\nrm\nand\n 15\n\nof these papers shall\nnot be available\nto a corporation,\npartnership, or\nassociation, or\nto any individual\nproprietorship\n \nHI ST \u00a7 633-28\n \nAn action is\ncommenced by filing a\nstatement of claim with\nthe clerk of the court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 118
+  },
+  "extracted_date": "2025-11-05T02:38:29.023923",
+  "citations": [
+    {
+      "text": "Rule 6",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 6,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 47,
+      "offset_end": 48,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 87,
+      "offset_end": 88,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 125,
+      "offset_end": 126,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 160,
+      "offset_end": 161,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 253,
+      "offset_end": 254,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 407,
+      "offset_end": 408,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 575,
+      "offset_end": 576,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:10.282641",
+  "summary": "formal pleadings n necessary--Speedy trial--Restriction o executory writs",
+  "summary_method": "sumy",
+  "summary_char_count": 73,
+  "original_char_count": 668,
+  "compression_ratio": 0.11
+}

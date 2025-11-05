@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-EOJ-477",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "(7) Money\non the premises where\na trade, business, or\nprofession is conducted\nby the defendant and,\nexcept for the first\n$1,000, money located\nelsewhere than on\nsuch premises and\ndeposit accounts, but,\nif the defendant has\nmore than one deposit\naccount or has at least\none deposit account\nand money located\nelsewhere than on the\npremises where a trade,\nbusiness, or profession\nis conducted by the\ndefendant, the court,\nupon application of the\nplaintiff, may order that\nthe writ of attachment\nbe levied so that an\naggregate amount of\none thousand dollars\n($1,000) in the form\nof such money and in\nsuch accounts remains\nfree of levy.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 108
+  },
+  "extracted_date": "2025-11-05T02:38:29.503888",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:19.899596",
+  "summary": "(7) Money on the premises where a trade, business, or profession is conducted by the defendant and, except for the first $1,000, money located elsewhere than on such premises and deposit accounts, but, if the defendant has more than one deposit account or has at least one deposit account and money located elsewhere than on the premises where a trade, business, or profession is conducted by the defendant, the court, upon application of the plaintiff, may order that the writ of attachment be levied so that an aggregate amount of one thousand dollars ($1,000) in the form of such money and in such accounts remains free of levy.",
+  "summary_method": "sumy",
+  "summary_char_count": 631,
+  "original_char_count": 631,
+  "compression_ratio": 1.0
+}

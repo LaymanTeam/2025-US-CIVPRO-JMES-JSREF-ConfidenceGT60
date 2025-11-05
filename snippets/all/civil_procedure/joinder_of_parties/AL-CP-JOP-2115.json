@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-2115",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(e) In anyaction\naction to enforce a jointindivi\nliability, the entry ofof the\na judgment againstcreate\none or more of theincons\ndefendants shall notadjudi\nbar recovery in therespec\nsame action againstmemb\nthe other defendantswhich\nor bar recovery in athe pa\nseparate action againstclass w\nthe defendants namedstanda\nin the first action but(ii) ad\nnot served.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:30.589011",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.653708",
+  "summary": "(e) In anyaction action to enforce a jointindivi liability, the entry ofof the a judgment againstcreate one or more of theincons defendants shall notadjudi bar recovery in therespec same action againstmemb the other defendantswhich or bar recovery in athe pa separate action againstclass w the defendants namedstanda in the first action but(ii) ad not served.",
+  "summary_method": "sumy",
+  "summary_char_count": 359,
+  "original_char_count": 359,
+  "compression_ratio": 1.0
+}

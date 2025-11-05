@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4036",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "fendant \n\nstNone\nurgeon, \nospital\nce or\nmust\nithin\n after\nuse of\ne of action\nme injury\nvered or\nhould\niscovered,\ntion must\ned within\ns from\nrrence of\nigent act or\n3.140\namagesNo tolling \nician orperiod for i\nr healthpersons, pe\nrs baseddisability o\n contract,or includin\nrwise,interdicts.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:33.002400",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:36.746472",
+  "summary": "stNone urgeon, ospital ce or must ithin after use of e of action me injury vered or hould iscovered, tion must ed within s from rrence of igent act or 3.140 amagesNo tolling ician orperiod for i r healthpersons, pe rs baseddisability o contract,or includin rwise,interdicts.",
+  "summary_method": "sumy",
+  "summary_char_count": 274,
+  "original_char_count": 288,
+  "compression_ratio": 0.95
+}

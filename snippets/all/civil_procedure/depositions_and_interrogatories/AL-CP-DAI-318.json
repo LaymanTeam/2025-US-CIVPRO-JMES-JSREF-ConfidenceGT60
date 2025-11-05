@@ -1,0 +1,102 @@
+{
+  "snippet_id": "AL-CP-DAI-318",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "on discovery by\nprisoners\n \nWI ST 804.05\nDepositions upon \nexamination\n \nWI ST 804.06\nDepositions upon\nwritten questions\n \nWI ST 804.07 Use\ndepositions in cou\nproceedings\n \nWI ST 804.08\nInterrogatories to\nparties\n \nWYOMING\n \nWY R RCP Rule 3\nDepositions by Or\nExamination\n \nWY R RCP Rule 3\nDepositions by Wr\nQuestions\n \nWY R RCP Rule 3\nUsing Depositions\nCourt Proceedings\n \nWY R RCP Rule 3\nInterrogatories to\nParties\n \nUNITED STATES\n \n28 U.S.C.A., FRC\nRule 30 Depositio\nOral Examination\n \n28 U.S.C.A., FRC\nRule 31 Depositio\nWritten Questions\n \n28 U.S.C.A., FRC\nRule 32 Using\nDepositions in Co\nProceedings\n\nupon oral examination\n \nWI ST 804.05\n \noral\n of\nrt\nLeave of court must\nbe obtained if the\n0plaintiff seeks to take\nala deposition prior\nto the expiration of\n30 days after service\n1of the summons and\nittencomplaint\n \nWY R RCP Rule 30\n2 \n in\n3\nWith some exceptions,\na party may not seek\nPdiscovery before the\nns byparties have conferred\nas required by Rule\n26(f)\nP \nns by28 U.S.C.A., F.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 165
+  },
+  "extracted_date": "2025-11-05T02:38:29.319170",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 234,
+      "offset_end": 240,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 282,
+      "offset_end": 288,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 328,
+      "offset_end": 334,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 382,
+      "offset_end": 388,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 451,
+      "offset_end": 458,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 505,
+      "offset_end": 512,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 560,
+      "offset_end": 567,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 830,
+      "offset_end": 837,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n26(f)",
+      "type": "court_rule",
+      "offset_start": 955,
+      "offset_end": 965,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:16.427123",
+  "summary": "oral of rt Leave of court must be obtained if the 0plaintiff seeks to take ala deposition prior to the expiration of 30 days after service 1of the summons and ittencomplaint",
+  "summary_method": "sumy",
+  "summary_char_count": 173,
+  "original_char_count": 995,
+  "compression_ratio": 0.17
+}

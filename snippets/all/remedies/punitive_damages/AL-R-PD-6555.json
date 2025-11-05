@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-R-PD-6555",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "fraudulent,No judgme\n outrageouspunitive da\nexceed the \nof two hun\n604thousand d\n($250,000)\namount wh\ntimes the c\ndamages co\nin such jud\nif a case is \njury, the jur\nbe informe\nlimitation; \non nonecon\ndamages co\n\nnt for\nmages shall\ngreater\ndred fifty\nollars\n or an\nich is three\nompensatory\nntained\ngment;\ntried to a\ny shall not\nd of this\nlimitations\nomic\nntained in",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:36.084555",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:24.560308",
+  "summary": "fraudulent,No judgme outrageouspunitive da exceed the of two hun 604thousand d ($250,000) amount wh times the c damages co in such jud if a case is jury, the jur be informe limitation; on nonecon damages co",
+  "summary_method": "sumy",
+  "summary_char_count": 206,
+  "original_char_count": 364,
+  "compression_ratio": 0.57
+}

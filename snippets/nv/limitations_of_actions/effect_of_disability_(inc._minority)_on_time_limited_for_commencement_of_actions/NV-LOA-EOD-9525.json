@@ -1,0 +1,32 @@
+{
+  "snippet_id": "NV-LOA-EOD-9525",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NV",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Actions for the recovery of real property must commence within the period of 2 years after such disability shall cease\nNev. Rev.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:39.604009",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:49.708794",
+  "summary": "Actions for the recovery of real property must commence within the period of 2 years after such disability shall cease Nev. Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 128,
+  "compression_ratio": 1.0
+}

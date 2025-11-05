@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1033",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 49,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "After\nthat time, interest\non the judgment\nor award shall be\ncalculated by the judge\nor arbitrator in the\nfollowing manner.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:29.782994",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.211485",
+  "summary": "After that time, interest on the judgment or award shall be calculated by the judge or arbitrator in the following manner.",
+  "summary_method": "sumy",
+  "summary_char_count": 122,
+  "original_char_count": 122,
+  "compression_ratio": 1.0
+}

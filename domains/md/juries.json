@@ -1,0 +1,12 @@
+{
+  "state": "MD",
+  "domain": "Juries",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/md/juries/jury_size_and_verdict_requirements.json"
+    }
+  ]
+}

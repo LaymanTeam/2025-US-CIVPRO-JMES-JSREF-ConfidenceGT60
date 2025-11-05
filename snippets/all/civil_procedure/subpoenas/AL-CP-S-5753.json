@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-S-5753",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 116,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Clerk must issue\nsubpoena, signed but\n 45otherwise blank, to\nparty who requests it;\nparty must complete\nbefore service;\nattorney also may issue\nsubpoena; details for\nservice.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:34.193043",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:09.813761",
+  "summary": "Clerk must issue subpoena, signed but 45otherwise blank, to party who requests it; party must complete before service; attorney also may issue subpoena; details for service.",
+  "summary_method": "sumy",
+  "summary_char_count": 173,
+  "original_char_count": 174,
+  "compression_ratio": 0.99
+}

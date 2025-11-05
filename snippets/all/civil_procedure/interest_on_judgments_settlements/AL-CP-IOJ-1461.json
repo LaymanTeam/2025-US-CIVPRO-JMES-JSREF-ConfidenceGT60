@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-IOJ-1461",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 116,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "WY ST \u00a7 1-17-331\n \n(a) Interest shall be\nallowed on any money\n1judgment in a civil case\nrecovered in a district\ncourt.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:29.839569",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:45.330371",
+  "summary": "(a) Interest shall be allowed on any money 1judgment in a civil case recovered in a district court.",
+  "summary_method": "sumy",
+  "summary_char_count": 99,
+  "original_char_count": 118,
+  "compression_ratio": 0.84
+}

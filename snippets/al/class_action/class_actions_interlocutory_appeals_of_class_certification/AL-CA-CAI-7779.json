@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CA-CAI-7779",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "AL",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Interlocutory Appeals of Class Certification",
+  "text": "An order certifying or refusing to certify a class is appealable in the same manner as a final order to the appellate court, which must be filed within 42 days of the order (Code of Ala. \u00a7 6-5-642)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:37.548628",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 187,
+      "offset_end": 188,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:05.648329",
+  "summary": "An order certifying or refusing to certify a class is appealable in the same manner as a final order to the appellate court, which must be filed within 42 days of the order (Code of Ala. \u00a7 6-5-642)",
+  "summary_method": "sumy",
+  "summary_char_count": 197,
+  "original_char_count": 197,
+  "compression_ratio": 1.0
+}

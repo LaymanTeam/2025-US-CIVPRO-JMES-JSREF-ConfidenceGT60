@@ -1,0 +1,39 @@
+{
+  "snippet_id": "NY-JI-TFS-9254",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "At the close of the evidence or earlier by direction of the court (NY CLS CPLR \u00a7 4110-b)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:39.182449",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 79,
+      "offset_end": 80,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:58.675211",
+  "summary": "At the close of the evidence or earlier by direction of the court (NY CLS CPLR \u00a7 4110-b)",
+  "summary_method": "sumy",
+  "summary_char_count": 88,
+  "original_char_count": 88,
+  "compression_ratio": 1.0
+}

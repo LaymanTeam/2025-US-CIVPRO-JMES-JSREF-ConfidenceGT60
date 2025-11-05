@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-SOL-3973",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "FL ST \u00a7 766\n \nAffidavit of e\nqualified to t\n70be filed with\nedicalin action for \nefinedalleging prof\nmalpractice a\n71medical doct\ntionsAffidavit mu\nat least one n\n72act or omissi\nts left into exist and f\nbasis for each\n\n.106\n initial\nction\ninjury or\nth based\negligence\n a\n counsel\ng that\nlaintiff\nasonable\n into facts\nances of\n attorney\nh belief\nexist for\n each\nood faith\n shown\ninion of\nere is\nedical\nf court\nd faith\nt exist\niable\ne brought\n care\n costs and\nassessed\ntiff\u2019s\natter will\n state bar\nry review\n.104\nxpertAction for m\nestify mustmalpractice \n complaintcommenced\ndamagestwo years af\nessionaldate injury o\ngainstcaused by n\nor.or wrongful\nst containomission oc\negligentIn no event \non claimedmedical mal\nactualaction be co\n claimedmore than fi\n\nedicalIf injured p\nmust beattorney fo\n withinperson requ\nterrecords con\nr deathinjured per\negligenthealth or m\n act ortreatment, i\ncurred.person is en\nmay ato receive r\npracticeproper auth\nmmencedfor release \nve yearsrecords is p\n\nerson or\nr injured\nests medical\ncerning\nson\u2019s\nedical\nnjured\ntitled\necords,\norization\nof medical\nrovided,",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 175
+  },
+  "extracted_date": "2025-11-05T02:38:32.987303",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:35.712784",
+  "summary": ".106 initial ction injury or th based egligence a counsel g that laintiff asonable into facts ances of attorney h belief exist for each ood faith shown inion of ere is edical f court d faith t exist iable e brought care costs and assessed tiff\u2019s atter will state bar ry review .104 xpertAction for m estify mustmalpractice complaintcommenced damagestwo years af essionaldate injury o gainstcaused by n or.or wrongful st containomission oc egligentIn no event on claimedmedical mal actualaction be co claimedmore than fi",
+  "summary_method": "sumy",
+  "summary_char_count": 519,
+  "original_char_count": 1090,
+  "compression_ratio": 0.48
+}

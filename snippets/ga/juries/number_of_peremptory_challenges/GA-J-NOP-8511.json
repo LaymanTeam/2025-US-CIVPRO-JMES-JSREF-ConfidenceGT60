@@ -1,0 +1,34 @@
+{
+  "snippet_id": "GA-J-NOP-8511",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "GA",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "text": "The parties may strike additional competent and impartial jurors until the jury is impaneled (O.C.G.A.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:38.160642",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:55.659808",
+  "summary": "The parties may strike additional competent and impartial jurors until the jury is impaneled (O.C.G.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 102,
+  "original_char_count": 102,
+  "compression_ratio": 1.0
+}

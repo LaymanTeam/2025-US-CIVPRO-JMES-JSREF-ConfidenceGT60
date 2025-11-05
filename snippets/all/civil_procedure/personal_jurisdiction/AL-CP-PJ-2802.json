@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-PJ-2802",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Service\ncess sufficient\nuire personal\nction may\nde within a\narty to this\nct, by a person\nstitutes an\nleader proceeding\nrpleader part\noceeding in\nr state, party to\nmpact, provided\nch service shall\nthe requirements\nvice of process\n state in which\nrvice is made\novided further\nch service shall\nhe minimum\nrds for service\n jurisdiction\n the proceeding is\ng.\nT T. 14 \u00a7 6353\nes and\niciaries.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:31.337623",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 362,
+      "offset_end": 363,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:13.472227",
+  "summary": "Service cess sufficient uire personal ction may de within a arty to this ct, by a person stitutes an leader proceeding rpleader part oceeding in r state, party to mpact, provided ch service shall the requirements vice of process state in which rvice is made ovided further ch service shall he minimum rds for service jurisdiction the proceeding is g.",
+  "summary_method": "sumy",
+  "summary_char_count": 350,
+  "original_char_count": 385,
+  "compression_ratio": 0.91
+}

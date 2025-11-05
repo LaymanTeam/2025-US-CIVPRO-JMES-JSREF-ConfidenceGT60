@@ -1,0 +1,13 @@
+{
+  "state": "NH",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nh/arbitrationawards/arbitration_awards/NH-A-AA-7547.json"
+    }
+  ]
+}

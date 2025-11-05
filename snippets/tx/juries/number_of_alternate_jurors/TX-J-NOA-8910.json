@@ -1,0 +1,31 @@
+{
+  "snippet_id": "TX-J-NOA-8910",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TX",
+  "domain": "Juries",
+  "subdomain": "Number of Alternate Jurors",
+  "text": "Not more than 4 in district court and not more than 2 in county court (Tex.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:38.195476",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:53.166048",
+  "summary": "Not more than 4 in district court and not more than 2 in county court (Tex.",
+  "summary_method": "sumy",
+  "summary_char_count": 75,
+  "original_char_count": 75,
+  "compression_ratio": 1.0
+}

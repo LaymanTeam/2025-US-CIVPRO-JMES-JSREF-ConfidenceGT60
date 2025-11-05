@@ -1,0 +1,37 @@
+{
+  "state": "NC",
+  "state_code": "NC",
+  "domain_count": 9,
+  "subdomain_count": 21,
+  "total_snippets": 24,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/nc/adr.json"
+    },
+    {
+      "$ref": "../domains/nc/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/nc/class_action.json"
+    },
+    {
+      "$ref": "../domains/nc/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/nc/juries.json"
+    },
+    {
+      "$ref": "../domains/nc/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/nc/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/nc/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/nc/venue.json"
+    }
+  ]
+}

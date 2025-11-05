@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-PJ-2727",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "KY ST \u00a7 403.822\n \nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal of\nthis state may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\n\nreinsurance contract;office\n(c) If the persondirecto\nserved is or has beeneffecti\nan officer, manager,The p\ntrustee, organizer,may b\npromoter or person in adirecto\nposition of comparableaction\nauthority or influenceinstitu\nin an insurer againstsends \nwhich a rehabilitationservic\nor liquidation orderof the\nis in effect when thecertifi\naction is commenced,receip\nin any action resultingby reg\nfrom the relationshipto the \nwith the insurer; (d)respon\nIf the person servedaddres\nis or was at the timethe ex\nof the institutionand (b\nof the delinquencyaffida\nproceedings holdingwith t\nassets in which thefiled i\nreceiver claims anbefore\ninterest on behalf ofthe pr\nthe insurer; (e) If thewithin\nperson served hascourt \nfiled a claim against \nthe insurer under theKY ST\nprovisions of KRS \n304.33-360; (f) IfCusto\nthe person served isdesign\notherwise amenableunder \nto the exercise of385.22\npersonal jurisdictionperson\nby the courts ofthis st\nthis state under theto any\nprovisions of the duethe cu\nprocess clause of the \nFourteenth AmendmentKY ST\nto the United States \nConstitution; or (g) IfGuard\nthe person served isNotwi\nobligated to the insurerthe pr\nin any way in anythe Ke\naction on or incident toof Civ\nthe obligation.appoin\n guardi\nKY ST \u00a7 304.33-040a child\n termin\nPrincipals.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 225
+  },
+  "extracted_date": "2025-11-05T02:38:31.325782",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1448,
+      "offset_end": 1449,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:11.802084",
+  "summary": "In a proceeding to establish, enforce, or modify a support order or to determine parentage, a tribunal of this state may exercise personal jurisdiction over a nonresident individual or the",
+  "summary_method": "sumy",
+  "summary_char_count": 188,
+  "original_char_count": 1487,
+  "compression_ratio": 0.13
+}

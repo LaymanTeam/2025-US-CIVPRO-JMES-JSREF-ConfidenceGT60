@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-PJ-3460",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 138,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "TN ST \u00a7 36-5-2201\n \n(a) Except as otherwise\nprovided in \u00a7 26-6-219,\na court of this state has\njurisdiction to make\nan initial child custody\ndetermination only\nif: (1) This state is\nthe home state of the\nchild on the date of\nthe commencement\nof the proceeding, or\nwas the home state of\nthe child within six\n(6) months before the\ncommencement of the\nproceeding and the\nchild is absent from\nthis state but a parent\nor person acting as a\nparent continues to live\nin this state; (2) A court\nof another state does\nnot have jurisdiction\nunder subdivision\n(a)(1), or a court of\nthe home state of the\nchild has declined to\nexercise jurisdiction\non the ground that\nthis state is the more\nappropriate forum\nunder \u00a7\u00a7 36-6-221 or\n36-6-222, and: (A) The\nchild and the child's\nparents, or the child\nand at least one (1)\nparent or a person\nacting as a parent, have\na significant connection\nwith this state other\nthan mere physical\npresence; and (B)\nSubstantial evidence\nis available in this\nstate concerning the\nchild's care, protection,\ntraining, and personal\nrelationships; (3)\n\nother \nproper\n \nTN ST\n \n\nperson receiving\nty from the trust.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 197
+  },
+  "extracted_date": "2025-11-05T02:38:31.468707",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 56,
+      "offset_end": 57,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 702,
+      "offset_end": 704,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:26.738623",
+  "summary": "(a) Except as otherwise provided in \u00a7 26-6-219, a court of this state has jurisdiction to make an initial child custody determination only if: (1) This state is the home state of the child on the date of the commencement of the proceeding, or was the home state of the child within six (6) months before the commencement of the proceeding and the child is absent from this state but a parent or person acting as a parent continues to live in this state; (2) A court of another state does not have jurisdiction under subdivision (a)(1), or a court of the home state of the child has declined to exercise jurisdiction on the ground that this state is the more appropriate forum under \u00a7\u00a7 36-6-221 or 36-6-222, and: (A) The child and the child's parents, or the child and at least one (1) parent or a person acting as a parent, have a significant connection with this state other than mere physical presence; and (B) Substantial evidence is available in this state concerning the child's care, protection, training, and personal relationships; (3)",
+  "summary_method": "sumy",
+  "summary_char_count": 1043,
+  "original_char_count": 1125,
+  "compression_ratio": 0.93
+}

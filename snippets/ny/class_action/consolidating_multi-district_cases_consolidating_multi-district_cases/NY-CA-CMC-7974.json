@@ -1,0 +1,48 @@
+{
+  "snippet_id": "NY-CA-CMC-7974",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "Where an action is pending in the supreme court (or county court) the court may, upon motion, remove to itself an action pending in another court (or in a city, municipal, district or justice court in the county) and consolidate it or have it tried together with that in the supreme court (or county court) (NY CLS CPLR \u00a7 602) Coordination of related actions pending in more than one judicial district (22 NYCRR \u00a7 202.69)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:37.573866",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 320,
+      "offset_end": 321,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 412,
+      "offset_end": 413,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:58.507119",
+  "summary": "Where an action is pending in the supreme court (or county court) the court may, upon motion, remove to itself an action pending in another court (or in a city, municipal, district or justice court in the county) and consolidate it or have it tried together with that in the supreme court (or county court) (NY CLS CPLR \u00a7 602) Coordination of related actions pending in more than one judicial district (22 NYCRR \u00a7 202.69)",
+  "summary_method": "sumy",
+  "summary_char_count": 421,
+  "original_char_count": 421,
+  "compression_ratio": 1.0
+}

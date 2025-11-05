@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4416",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Entries will only appea\nUniform CommercialCollec\nCodeand J\nLetters of Credit:Action\nmust be commencedrecove\nwithin 2 years afterupon a\nthe expiration date ofstated\nthe relevant letter ofaccou\ncredit or 1 year afterof ren\nthe cause of actiondemis\naccrues, whichever \noccurs later.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "will",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:33.581101",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:44.424368",
+  "summary": "Entries will only appea Uniform CommercialCollec Codeand J Letters of Credit:Action must be commencedrecove within 2 years afterupon a the expiration date ofstated the relevant letter ofaccou credit or 1 year afterof ren the cause of actiondemis accrues, whichever occurs later.",
+  "summary_method": "sumy",
+  "summary_char_count": 278,
+  "original_char_count": 279,
+  "compression_ratio": 1.0
+}

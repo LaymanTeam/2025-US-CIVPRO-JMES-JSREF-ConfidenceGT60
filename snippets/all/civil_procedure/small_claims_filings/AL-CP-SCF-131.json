@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-SCF-131",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "GU ST SUPER CT MR\n5.1.16\n \n\nNoneNone\n  \nThe defendant in anyNone\nsuch action may file \na verified answer\nstating any new matter\nwhich shall constitute\na counterclaim; a copy\nof such answer shall\nbe delivered to the\nplaintiff in person\nnot later than forty-\neight (48) hours prior\nthe hour set for the\nappearance of the\ndefendant in such\naction.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:29.067979",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:35.505780",
+  "summary": "The defendant in anyNone such action may file a verified answer stating any new matter which shall constitute a counterclaim; a copy of such answer shall be delivered to the plaintiff in person not later than forty- eight (48) hours prior the hour set for the appearance of the defendant in such action.",
+  "summary_method": "sumy",
+  "summary_char_count": 303,
+  "original_char_count": 344,
+  "compression_ratio": 0.88
+}

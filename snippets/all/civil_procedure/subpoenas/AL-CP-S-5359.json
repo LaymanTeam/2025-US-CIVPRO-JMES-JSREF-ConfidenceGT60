@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5359",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 71,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When a subpoena\nrequires disclosure\nof a trade secret or\nother confidential\nresearch, development,\nor commercial\ninformation, a court\nmay, to protect a person\nsubject to or affected\nby the subpoena,\nquash or modify the\nsubpoena, or when\nthe party on whose\nbehalf the subpoena\nis issued shows a\nsubstantial need for the\ntestimony or material\nthat cannot otherwise\nbe met without undue\nhardship, the court\nmay order a person to\nmake an appearance or\nproduce the materials\nonly on specified\nconditions stated in\nthe order.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 86
+  },
+  "extracted_date": "2025-11-05T02:38:34.135098",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.917553",
+  "summary": "When a subpoena requires disclosure of a trade secret or other confidential research, development, or commercial information, a court may, to protect a person subject to or affected by the subpoena, quash or modify the subpoena, or when the party on whose behalf the subpoena is issued shows a substantial need for the testimony or material that cannot otherwise be met without undue hardship, the court may order a person to make an appearance or produce the materials only on specified conditions stated in the order.",
+  "summary_method": "sumy",
+  "summary_char_count": 519,
+  "original_char_count": 519,
+  "compression_ratio": 1.0
+}

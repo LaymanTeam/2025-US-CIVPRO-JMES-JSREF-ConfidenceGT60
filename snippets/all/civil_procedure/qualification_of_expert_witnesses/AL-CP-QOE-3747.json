@@ -1,0 +1,135 @@
+{
+  "snippet_id": "AL-CP-QOE-3747",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "GEORGIA\n \nGA ST \u00a7 24-6-650\nPolicy of state\n \nGA ST \u00a7 24-6-651\nDefinitions\n \nGA ST \u00a7 24-6-652\nWhen interpreter s\nbe provided by ag\n \nGA ST \u00a7 24-6-654\nProcedures for\nproviding interpre\ncourt\n \nGA ST \u00a7 24-6-655\nWaiver of right to \nof interpreter\n \nGA ST \u00a7 24-6-656\nDetermination tha\ninterpreter is able \ncommunicate with\nhearing impaired\nperson\n \nGA ST \u00a7 24-6-657\nOath; privilege\n \nGA ST \u00a7 24-6-658\nCompensation\n \nGA ST \u00a7 24-7-702\nExpert testimony;\nqualifications as e\n \nHAWAII\n \nHI ST \u00a7 346-240\nAdjudicatory hear\n \nHI ST \u00a7 584-11\nGenetic tests\n \n\nNone\n \nhall\nency\nter by\nuse\nt\nto\nxpert\nNone\n \ning\n\nin a qualified research\nproject\n \nFL ST \u00a7 766.102\n \nYes, for three of the last\nfive years\n \nGA ST \u00a7 24-7-702\n \nNone\n \n\nNoneNone\n  \nNoneGenet\n determ\nmust b\nan exp\nan exa\nmarke\nmay b\n \nHI ST\n\nic tests to\nine paternity\ne performed by\nert qualified as\nminer of genetic\nrs; such an expert\ne called to testify\n \u00a7 584-11",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 161
+  },
+  "extracted_date": "2025-11-05T02:38:32.699784",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 51,
+      "offset_end": 52,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 82,
+      "offset_end": 83,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 138,
+      "offset_end": 139,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 197,
+      "offset_end": 198,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 251,
+      "offset_end": 252,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 350,
+      "offset_end": 351,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 385,
+      "offset_end": 386,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 417,
+      "offset_end": 418,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 483,
+      "offset_end": 484,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 519,
+      "offset_end": 520,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 636,
+      "offset_end": 637,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 694,
+      "offset_end": 695,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 902,
+      "offset_end": 903,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:40:31.383767",
+  "summary": "ic tests to ine paternity e performed by ert qualified as miner of genetic rs; such an expert e called to testify \u00a7 584-11",
+  "summary_method": "sumy",
+  "summary_char_count": 122,
+  "original_char_count": 910,
+  "compression_ratio": 0.13
+}

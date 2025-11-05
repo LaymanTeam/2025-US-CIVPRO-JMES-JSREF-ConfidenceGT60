@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-855",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(c) If the money paid\nto the clerk of the court\nunder K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:29.764159",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.038691",
+  "summary": "(c) If the money paid to the clerk of the court under K.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 60,
+  "original_char_count": 60,
+  "compression_ratio": 1.0
+}

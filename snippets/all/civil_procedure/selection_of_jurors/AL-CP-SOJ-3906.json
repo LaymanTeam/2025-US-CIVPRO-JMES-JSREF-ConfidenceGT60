@@ -1,0 +1,172 @@
+{
+  "snippet_id": "AL-CP-SOJ-3906",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "DIST CTS Rule 1\nCourtroom Decoru\n \nNORTH DAKOTA\n \nND R RCP Rule 4\nJurors\n \nOHIO\n \nOH ST RCP Rule \nJurors\n \nOKLAHOMA\n \nOK ST T. 12 \u00a7 573\nOrder of challenge\n \nOK ST T. 12 \u00a7 575\nSelection of jury in\ndiscretion of court\nManner\n \nOK ST T. 38 \u00a7 22 \nof panel--Deficien\njurors\n \nOK ST DIST CTS\n6 Voir dire examin\n \nOREGON\n \nOR R RCP ORCP\nJurors\n \n\n2\nm\nThe examination is\nconducted by the judge\n7or by the parties\n \nND R RCP Rule 47\n \nThe court may permit\nthe parties or their\n47attorneys to conduct\nthe examination or\nmay itself conduct the\nexamination\n \nOH ST RCP Rule 47\n \nThe judge shall initiate\nthe voir dire; the parties\nor their attorneys\nsshall be allowed to\nsupplement such\n.1examination\n \n--OK ST DIST CTS Rule\n6\n \nUse\ncy of\n Rule\nation\nJurors are examined\nfirst by the court, then\n 57by the plaintiff, and\nthen by the defendant\n \nOR R RCP ORCP 57\n \n\n \n4 peremptory\nchallenges per side; if\nparties on a side have\nadverse interests the\ntrial judge may grant\nthe parties on that side\nadditional peremptory\nchallenges\n \nND R RCP Rule 47\n \n3 peremptory\nchallenges per party; if\nthe interests of multiple\nlitigants are essentially\nthe same, \"each party\"\nshall mean \"each side\"\n \nOH ST RCP Rule 47\n \n3 peremptory\nchallenges per party\n \nOK ST T. 12 \u00a7 573\n \n3 peremptory\nchallenges per party\nif the jury consists of\nmore than six jurors,\nand 2 peremptory\nchallenges if the\njury consists of six\njurors; where there are\nmultiple parties, the\ncourt may allow any of\nthe parties additional\n\nPeremptoryOne o\nchallenges arejurors\nexercised alternately,impan\ncommencing with the \nplaintiffND R\n  \nND R RCP Rule 47\n \nPeremptory challengesUp to \nshall be exercisedmay b\nalternately, with \nthe first challengeOH ST\nexercised by the \nplaintiff\n \nOH ST RCP Rule 47\n \nThe plaintiff first,Additi\nand afterwardbe imp\nthe defendant, \nshall complete theOK ST\nperemptory challenges \nout of the hearing of\nthe jury by alternately\nstriking three names\nfrom the list\n \nOK ST T. 12 \u00a7 573\n \nPeremptory challengesUp to \nshall be conducted bymay b\nwritten ballot or outside \nthe presence of the juryOR R\nas follows: the plaintiff \nmay challenge one\nand then the defendant\nalternating\n \nOR R RCP ORCP 57\n \n\nr two alternate\n may be\neled\n RCP Rule 47\n4 alternate jurors\ne impaneled\n RCP Rule 47\nonal jurors may\naneled\n T. 12 \u00a7 575.1\n6 alternate jurors\ne impaneled\n RCP ORCP 57",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 408
+  },
+  "extracted_date": "2025-11-05T02:38:32.897019",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 15,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 59,
+      "offset_end": 65,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 130,
+      "offset_end": 131,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 169,
+      "offset_end": 170,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 237,
+      "offset_end": 238,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 416,
+      "offset_end": 423,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 557,
+      "offset_end": 564,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n6",
+      "type": "court_rule",
+      "offset_start": 708,
+      "offset_end": 714,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1028,
+      "offset_end": 1035,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1186,
+      "offset_end": 1193,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1244,
+      "offset_end": 1245,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1593,
+      "offset_end": 1600,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1739,
+      "offset_end": 1746,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1954,
+      "offset_end": 1955,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 2209,
+      "offset_end": 2216,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 2253,
+      "offset_end": 2260,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2291,
+      "offset_end": 2292,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 17,
+  "last_updated": "2025-11-05T02:40:34.422022",
+  "summary": "The plaintiff first,Additi and afterwardbe imp the defendant, shall complete theOK ST peremptory challenges out of the hearing of the jury by alternately striking three names from the list",
+  "summary_method": "sumy",
+  "summary_char_count": 188,
+  "original_char_count": 2342,
+  "compression_ratio": 0.08
+}

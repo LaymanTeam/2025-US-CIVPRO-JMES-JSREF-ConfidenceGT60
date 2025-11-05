@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-G-RFS-6398",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "This table covers\nand deceptive tra\nor state statutes r\nsweepstakes invo\ntaxation of sweep\nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST \u00a7 8-19D-1\nDefinitions\n \nAL ST \u00a7 8-19D-2\nDeceptive\nsolicitations;\naction for\ndamages\n \nAL ST \u00a7\n34-27-60 Acts\nconstituting\nviolation\nof article --\nMisrepresentation\nwaiver of rights\nof purchasers;\nsale, etc., without\n\n50 STATE STA\nT\na common marketing tool in w\nrs to enter into free drawings of\n statutes generally regulate the\nd the manner in which prizes m\ns incorporated into statutory \n federal and state statutes gov\nde or advertising practices wh\negulating gifts and prize prom\nlving horse and dog racing, stat\nstakes earnings, or criminal pe\nOperation of aTel\nSweepstakesor \nSol\nSw\nIt shall beNo\nunlawful for \nany person to\nsolicit or sell a\nproduct or service\nthrough the mail\nby implying\nor expressly\nrepresenting in\nthe solicitation\nthat the person\nbeing solicited\nhas won or has\nbeen selected to\nreceive a prize\nor purported\n;prize unless\nthe qualifying\nlanguage appears\nin print that is\n\n0020 SURVEYS 20\nTUTORY SURVEYS: Civil L\nRules for Sweepstakes\nhomson Reuters August 2023\nhich businesses aim to gener\n chance.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 190
+  },
+  "extracted_date": "2025-11-05T02:38:35.952644",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 137,
+      "offset_end": 138,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 167,
+      "offset_end": 168,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 229,
+      "offset_end": 230,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:21.648210",
+  "summary": "This table covers and deceptive tra or state statutes r sweepstakes invo taxation of sweep Jurisdiction and Relevant Law",
+  "summary_method": "sumy",
+  "summary_char_count": 120,
+  "original_char_count": 1162,
+  "compression_ratio": 0.1
+}

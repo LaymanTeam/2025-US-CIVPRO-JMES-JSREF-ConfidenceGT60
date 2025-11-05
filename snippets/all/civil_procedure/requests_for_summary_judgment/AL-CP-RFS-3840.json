@@ -1,0 +1,96 @@
+{
+  "snippet_id": "AL-CP-RFS-3840",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "WI ST 802.08\n \nAt any time after\nthe expiration of\n20 days from the\ncommencement of\nthe action or after\nservice of a motion for\nsummary judgment by\ntions;the adverse party\n; \nWY R RCP Rule 56\n \n6\nnt\n6.1\nnt--\nt of\n\nAt any time\n \nWV R RCP Rule 56\n \nWithin 8 months of the\nfiling of a summons\nand complaint or\nwithin the time set\nin a scheduling order\nunder WI ST 802.10,\nmove for summary\njudgment on any claim,\ncounterclaim, cross-\nclaim, or 3rd-party\nclaim which is asserted\nby or against the party\n \nWI ST 802.08\n \nAt any time\n \nWY R RCP Rule 56\n \n\nThe motion shall beNo req\nserved at least 10 daysdocum\nbefore the time fixedadditio\nfor the hearing; adverse \nparty prior to the dayWV R\nof hearing may serve \nopposing affidavits\n \nWV R RCP Rule 56\n \nUnless earlier timesNone\nare specified in the \nscheduling order, the\nmotion shall be served\nat least 20 days before\nthe time fixed for the\nhearing and the adverse\nparty shall serve\nopposing affidavits,\nif any, at least 5 days\nbefore the time fixed\nfor the hearing\n \nWI ST 802.08\n \nUnless the courtNo req\notherwise orders,docum\nthe motion and anyadditio\nresponse and other \npapers relating theretoWY R\nshall be served \npursuant to Rule 6(c)\n \nWY R RCP Rule 56\n \n\nuirement of\nentation in\nn to affidavits\n RCP Rule 56\nuirement of\nentation in\nn to affidavits\n RCP Rule 56",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 240
+  },
+  "extracted_date": "2025-11-05T02:38:32.796004",
+  "citations": [
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 184,
+      "offset_end": 191,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 237,
+      "offset_end": 244,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 538,
+      "offset_end": 545,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 739,
+      "offset_end": 746,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 6(c)",
+      "type": "court_rule",
+      "offset_start": 1179,
+      "offset_end": 1188,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1200,
+      "offset_end": 1207,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1256,
+      "offset_end": 1263,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1309,
+      "offset_end": 1316,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:33.291676",
+  "summary": "At any time after the expiration of 20 days from the commencement of the action or after service of a motion for summary judgment by tions;the adverse party ; WY R RCP Rule 56",
+  "summary_method": "sumy",
+  "summary_char_count": 175,
+  "original_char_count": 1316,
+  "compression_ratio": 0.13
+}

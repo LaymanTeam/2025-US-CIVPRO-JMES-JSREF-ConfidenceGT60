@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-S-5373",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 72,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NC ST RCP \u00a7 1A-1,\nRule 45\n \nEvery witness, being\nsummoned to appear\nin any of the said\ncourts, in manner\nbefore directed, shall\nappear accordingly,\nand, subject to the\nprovisions of G.S.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:34.136556",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 18,
+      "offset_end": 25,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:03.136758",
+  "summary": "Every witness, being summoned to appear in any of the said courts, in manner before directed, shall appear accordingly, and, subject to the provisions of G.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 186,
+  "compression_ratio": 0.85
+}

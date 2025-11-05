@@ -1,0 +1,130 @@
+{
+  "snippet_id": "AL-T-TR-6867",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "CO ST \u00a7 13-64-20\nForm of funding\n \nCO ST \u00a7 13-64-30\nLimitation of liabi\ninterest on damage\n \nCO ST \u00a7 13-64-40\nCollateral source\nevidence\n \nCO ST \u00a7 24-10-11\nLimitation on atto\nfees in class action\nlitigation\n \nCONNECTICUT\n \nCT ST \u00a7 52-225a\nReduction in econ\ndamages in person\ninjury and wrongf\ndeath actions for\ncollateral source\npayments\n \nCT ST \u00a7 52-225d\nPayment of damag\nlump sum and per\ninstallments in per\ninjury, wrongful d\nand property dama\nactions\n \nCT ST \u00a7 52-225i\nTransfer of structu\nsettlement paymen\nrights: Approval\n \nCT ST \u00a7 52-228c\nRemittitur when\nnoneconomic dam\nin negligence actio\nagainst health care\nprovider determine\nbe excessive\n \nCT ST \u00a7 52-240b\nPunitive damages \nproduct liability ac\n \nCT ST \u00a7 52-251c\nLimitation on atto\n\n7\n2\nlity--\ns\n2\n4.5\nrney\nIn any civil action\nwherein the claimant\nseeks to recover\nomicdamages resulting\nalfrom personal injury,\nulwrongful death or\ndamage to property\nand wherein liability is\nadmitted or determined\nby the finder of fact,\nthe court shall enter\nes injudgment in a lump\niodicsum for all recoverable\nsonaleconomic damages\neathand recoverable\ngenoneconomic damages\nup to $200,000\nand may order any\nremaining damages\nredbe paid in periodic\ntpayments\n \nCT ST \u00a7 52-225d\n \nages\nn\nd to\nin\ntions\nrney\n\nPunitive damages\nmay be awarded in\nproducts liability case\nif claimant proves\nthat the harm suffered\nwas the result of\nthe product seller\u2019s\nreckless disregard for\nthe safety of product\nusers, consumers\nor others who were\ninjured by the product\n \nCT ST \u00a7 52-240b\n \n\nIn any civil actionNone\nresulting from personal \ninjury or wrongful\ndeath where in liability\nis determined by the\nfact finder and damages\nare awarded, the court\nshall reduce the amount\nof such award which\nrepresents economic\ndamages by an amount\nequal to the total\namount determined to\nhave been paid\n \nCT ST \u00a7 52-225a",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 304
+  },
+  "extracted_date": "2025-11-05T02:38:36.614433",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 41,
+      "offset_end": 42,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 99,
+      "offset_end": 100,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 145,
+      "offset_end": 146,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 229,
+      "offset_end": 230,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 346,
+      "offset_end": 347,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 463,
+      "offset_end": 464,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 536,
+      "offset_end": 537,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 658,
+      "offset_end": 659,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 715,
+      "offset_end": 716,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1214,
+      "offset_end": 1215,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1505,
+      "offset_end": 1506,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1827,
+      "offset_end": 1828,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:41:30.908653",
+  "summary": "CT ST \u00a7 52-225a Reduction in econ damages in person injury and wrongf death actions for collateral source payments",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 1836,
+  "compression_ratio": 0.06
+}

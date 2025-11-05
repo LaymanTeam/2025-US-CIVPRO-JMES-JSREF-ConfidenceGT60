@@ -1,0 +1,31 @@
+{
+  "snippet_id": "OH-A-IOM-7612",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "OH",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "No person who serves as an arbitrator, conciliator shall be liable in an action for damages resulting from any act or omission in the performance of his duties as an arbitrator, conciliator \nORC Ann.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:37.106904",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:23.826540",
+  "summary": "No person who serves as an arbitrator, conciliator shall be liable in an action for damages resulting from any act or omission in the performance of his duties as an arbitrator, conciliator ORC Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 198,
+  "original_char_count": 199,
+  "compression_ratio": 0.99
+}

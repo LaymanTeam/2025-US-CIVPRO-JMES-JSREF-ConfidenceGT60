@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-T-PL-6832",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 54,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "nongovernmental,\nlegislative or\nadministrative\nregulatory standar\n \nWA ST 7.72.060\nLength of time pro\nsellers are subject \nliability\n \nWA ST 7.72.070\nFood and beverage\nconsumption\n \nWA ST 60.08.080\nFrivolous or clearl\nexcessive claims o\nlien--Motion to co\nProcedures\n \nWA ST 68.64.170\nLiability\n \nWA ST 70.54.120\nImmunity from im\nwarranties and civ\nliability relating to\nblood, blood produ\ntissues, organs, or\nbones--Scope--\nEffective date\n \nWA ST 70.200.02\nImmunity from lia\n \nWEST VIRGINIA\n \nWV ST \u00a7 16-19-1\nImmunity\n \nWV ST \u00a7 16-23-1\nProcuring, etc., hu\nblood, etc., organs\nother human tissue\ndeclared not a sale\nwarranties inapplic\n \nWV ST \u00a7 17C-15-\nChild passenger sa\ndevices required; c\nsafety seats and bo\nseats\n \n\nds\nduct\nto\ny\nf\nurt--\nplied\nil\ncts,\n0\nbility\nThe authority to bring\nsuit and the right to\n7recover against any\nfirearms or ammunition\nmanufacturer, seller,\ntrade association or\nmandealer of firearms by or\n oron behalf of any county\nor municipality in this\n;state for damages,\nableabatement or injunctive\nrelief resulting from\n46or relating to the\nfetydesign, manufacture,\nhildmarketing, or sale of\nosterfirearms or ammunition\nto the public is reserved\nexclusively to the state\n\nNone\n \n\ntransp\nthe hu\nhave n\n \nWA S\n \nNoneA pers\n medic\nacts in\nthis ar\napplic\ngift la\nstate, \ngood f\nis not \nact in \ncrimin\nor adm\nprocee\n \nWV S\n \n\nlanting them into\nman body shall\no civil liability\nT 70.54.120\non, including a\nal examiner, who\n accordance with\nticle or with the\nable anatomical\nw of another\nor attempts in\naith to do so,\nliable for the\na civil action,\nal prosecution\ninistrative\nding\nT \u00a7 16-19-17",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 264
+  },
+  "extracted_date": "2025-11-05T02:38:36.397814",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 500,
+      "offset_end": 501,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 527,
+      "offset_end": 528,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 644,
+      "offset_end": 645,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1603,
+      "offset_end": 1604,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:30.183606",
+  "summary": "ds duct to y f urt-- plied il cts, 0 bility The authority to bring suit and the right to 7recover against any firearms or ammunition manufacturer, seller, trade association or mandealer of firearms by or oron behalf of any county or municipality in this ;state for damages, ableabatement or injunctive relief resulting from 46or relating to the fetydesign, manufacture, hildmarketing, or sale of osterfirearms or ammunition to the public is reserved exclusively to the state",
+  "summary_method": "sumy",
+  "summary_char_count": 474,
+  "original_char_count": 1613,
+  "compression_ratio": 0.29
+}

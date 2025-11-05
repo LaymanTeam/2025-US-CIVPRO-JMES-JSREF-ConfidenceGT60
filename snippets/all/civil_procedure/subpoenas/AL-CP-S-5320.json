@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5320",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NY CPLR \u00a7 2305\n \nWhere a subpoena\nduces tecum is served\nupon a hospital, or\nupon a department or\nbureau of a municipal\ncorporation or of the\nstate, or an officer\nthereof, requiring\nthe production of\nrecords relating to the\ncondition or treatment\nof a patient, a transcript\nor a full-sized legible\nreproduction, certified\nas correct by the\nsuperintendent or\nhead of the hospital,\ndepartment or bureau\nor his assistant, or\nthe officer, may be\nproduced unless\notherwise ordered by a\ncourt.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 82
+  },
+  "extracted_date": "2025-11-05T02:38:34.129904",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 8,
+      "offset_end": 9,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:02.204420",
+  "summary": "Where a subpoena duces tecum is served upon a hospital, or upon a department or bureau of a municipal corporation or of the state, or an officer thereof, requiring the production of records relating to the condition or treatment of a patient, a transcript or a full-sized legible reproduction, certified as correct by the superintendent or head of the hospital, department or bureau or his assistant, or the officer, may be produced unless otherwise ordered by a court.",
+  "summary_method": "sumy",
+  "summary_char_count": 469,
+  "original_char_count": 486,
+  "compression_ratio": 0.97
+}

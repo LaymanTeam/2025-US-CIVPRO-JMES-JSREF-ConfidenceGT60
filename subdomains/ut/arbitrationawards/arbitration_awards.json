@@ -1,0 +1,16 @@
+{
+  "state": "UT",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ut/arbitrationawards/arbitration_awards/UT-A-AA-7711.json"
+    },
+    {
+      "$ref": "../../snippets/ut/arbitrationawards/arbitration_awards/UT-A-AA-7712.json"
+    }
+  ]
+}

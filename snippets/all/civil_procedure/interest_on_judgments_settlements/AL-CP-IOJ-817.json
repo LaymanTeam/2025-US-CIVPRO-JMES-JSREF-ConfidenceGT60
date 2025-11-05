@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-817",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "IN ST 34-13-3-19\n \nInterest at the rate of\neight percent (8%)\nper annum shall be\nallowed: (a) From the\ndate of settlement on\nmoney due on any\ninstrument in writing\nwhich does not specify\na rate of interest and\n\nrrent monthly\nupport obligation\ne determined\nhe document\ntablished the\nrt obligation.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:29.759156",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.166665",
+  "summary": "Interest at the rate of eight percent (8%) per annum shall be allowed: (a) From the date of settlement on money due on any instrument in writing which does not specify a rate of interest and",
+  "summary_method": "sumy",
+  "summary_char_count": 190,
+  "original_char_count": 296,
+  "compression_ratio": 0.64
+}

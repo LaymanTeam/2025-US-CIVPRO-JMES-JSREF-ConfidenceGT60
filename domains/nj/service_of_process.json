@@ -1,0 +1,18 @@
+{
+  "state": "NJ",
+  "domain": "Service of Process",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nj/service_of_process/automatic_expiration_renewal.json"
+    },
+    {
+      "$ref": "../../subdomains/nj/service_of_process/bonds__expungement.json"
+    },
+    {
+      "$ref": "../../subdomains/nj/service_of_process/service_on_owners.json"
+    }
+  ]
+}

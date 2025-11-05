@@ -1,0 +1,13 @@
+{
+  "state": "TX",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tx/service_of_process/service_on_owners/TX-SOP-SOO-10154.json"
+    }
+  ]
+}

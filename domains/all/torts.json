@@ -1,0 +1,15 @@
+{
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain_count": 2,
+  "total_snippets": 91,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/all/torts/products_liability.json"
+    },
+    {
+      "$ref": "../../subdomains/all/torts/tort_reform.json"
+    }
+  ]
+}

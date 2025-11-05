@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5202",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "An attorney\ning,as officer of the court\ngmay also issue and sign\na subpoena on behalf\nof a court in which the\nsaction is pending.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:34.111934",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.806538",
+  "summary": "An attorney ing,as officer of the court gmay also issue and sign a subpoena on behalf of a court in which the saction is pending.",
+  "summary_method": "sumy",
+  "summary_char_count": 129,
+  "original_char_count": 129,
+  "compression_ratio": 1.0
+}

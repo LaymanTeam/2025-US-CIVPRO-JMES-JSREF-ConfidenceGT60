@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1340",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 99,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "For purposes\nof computing either\npostjudgment interest\nor prejudgment interest\nas authorized by this\nsection, interest shall\nbe determined using\na rate equal to the\naverage United States\nTreasury Bill rate of\nthe preceding calendar\nyear as certified to\nthe Administrative\nDirector of the Courts\nby the State Treasurer\non the first regular\nbusiness day in January\nof each year, plus\nfour percentage\npoints.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 64
+  },
+  "extracted_date": "2025-11-05T02:38:29.822786",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:42.392226",
+  "summary": "For purposes of computing either postjudgment interest or prejudgment interest as authorized by this section, interest shall be determined using a rate equal to the average United States Treasury Bill rate of the preceding calendar year as certified to the Administrative Director of the Courts by the State Treasurer on the first regular business day in January of each year, plus four percentage points.",
+  "summary_method": "sumy",
+  "summary_char_count": 405,
+  "original_char_count": 405,
+  "compression_ratio": 1.0
+}

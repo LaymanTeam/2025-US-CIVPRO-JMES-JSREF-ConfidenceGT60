@@ -1,0 +1,47 @@
+{
+  "snippet_id": "GU-A-IOM-7401",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "GU",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "(1) An arbitrator, and those acting pursuant to the order or rules of the arbitrator as his or her employees or agents, shall not be held liable for any action performed or omission made in the course of their official duties undertaken; (2) the institution which administers the arbitration shall not be liable for any action performed or omission made in connection with any arbitration; and (3) no person who has served as an arbitrator may act as a representative or counsel of a party in any judicial proceedings in respect of a dispute that is the subject of the arbitration proceedings; no person who has served as an arbitrator may be a witness in any such proceedings\n7 GCA \u00a7 42A307",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 122
+  },
+  "extracted_date": "2025-11-05T02:38:37.085786",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 683,
+      "offset_end": 684,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:22.305154",
+  "summary": "(1) An arbitrator, and those acting pursuant to the order or rules of the arbitrator as his or her employees or agents, shall not be held liable for any action performed or omission made in the course of their official duties undertaken; (2) the institution which administers the arbitration shall not be liable for any action performed or omission made in connection with any arbitration; and (3) no person who has served as an arbitrator may act as a representative or counsel of a party in any judicial proceedings in respect of a dispute that is the subject of the arbitration proceedings; no person who has served as an arbitrator may be a witness in any such proceedings",
+  "summary_method": "sumy",
+  "summary_char_count": 676,
+  "original_char_count": 691,
+  "compression_ratio": 0.98
+}

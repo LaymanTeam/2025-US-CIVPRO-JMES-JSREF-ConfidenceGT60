@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-IOJ-1064",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "In order to qualify\nas a demand or offer\npursuant to this section,\nsuch demand must: (1)\nBe in writing and sent\nby certified mail return\nreceipt requested; and\n(2) Be accompanied\nan affidavit of the\nclaimant describing the\nnature of the claim, the\nnature of any injuries\nclaimed and a general\ncomputation of any\ncategory of damages\nsought by the claimant\nwith supporting\ndocumentation, if\nany is reasonably\navailable; and (3)\nFor wrongful death,\npersonal injury, and\nbodily injury claims,\nbe accompanied by a\nlist of the names and\naddresses of medical\nproviders who have\nprovided treatment\nto the claimant or\ndecedent for such\ninjuries, copies of all\nreasonably available\nmedical bills, a list\nof employers if the\nclaimant is seeking\ndamages for loss of\nwages or earning, and\nwritten authorizations\nsufficient to allow\nthe party, its\nrepresentatives, and\nliability insurer if\nknown to the claimant\nto obtain records from\nall employers and\nmedical care providers;\nand (4) Reference this\nsection and be left\nopen for ninety days.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 169
+  },
+  "extracted_date": "2025-11-05T02:38:29.787224",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.810403",
+  "summary": "In order to qualify as a demand or offer pursuant to this section, such demand must: (1) Be in writing and sent by certified mail return receipt requested; and (2) Be accompanied an affidavit of the claimant describing the nature of the claim, the nature of any injuries claimed and a general computation of any category of damages sought by the claimant with supporting documentation, if any is reasonably available; and (3) For wrongful death, personal injury, and bodily injury claims, be accompanied by a list of the names and addresses of medical providers who have provided treatment to the claimant or decedent for such injuries, copies of all reasonably available medical bills, a list of employers if the claimant is seeking damages for loss of wages or earning, and written authorizations sufficient to allow the party, its representatives, and liability insurer if known to the claimant to obtain records from all employers and medical care providers; and (4) Reference this section and be left open for ninety days.",
+  "summary_method": "sumy",
+  "summary_char_count": 1027,
+  "original_char_count": 1027,
+  "compression_ratio": 1.0
+}

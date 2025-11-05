@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-DAC-PSI-6266",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Debtor and Creditor Relations/18 - Perfecting Security Interests.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Debtor and Creditor Relations",
+  "subdomain": "Perfecting Security Interests",
+  "text": "UT ST \u00a7 70A-9a-309\n\nAgricultural liensPerfec\nrequire filing of aposses\nfinancing statementfor de\nunless otherwiseletter-\nexempted by law.or mo\n  \nUT ST \u00a7 70A-9a-310UT ST\n 70A-9\nA security interest \nin chattel paper,Perfec\nnegotiable documents,by pos\ninstruments, ortangib\ninvestment propertydocum\nmay be perfected byinstrum\nfiling.or tan\n paper,\nUT ST \u00a7securi\n70A-9a-312(b) \n UT ST\n \nPerfec\ncontro\nproper\naccou\ncredit \nchatte\nelectro\n \nUT ST\n \n\ntion must be by\nsion or control\nposit accounts,\nof-credit rights,\nney.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:35.265625",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 152,
+      "offset_end": 153,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7securi', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 352,
+      "offset_end": 359,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:19.589950",
+  "summary": "Agricultural liensPerfec require filing of aposses financing statementfor de unless otherwiseletter- exempted by law.or mo",
+  "summary_method": "sumy",
+  "summary_char_count": 122,
+  "original_char_count": 515,
+  "compression_ratio": 0.24
+}

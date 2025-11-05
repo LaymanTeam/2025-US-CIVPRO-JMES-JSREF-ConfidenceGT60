@@ -1,0 +1,33 @@
+{
+  "snippet_id": "TX-JI-TFS-9348",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TX",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "Submitted to the court and opposing counsel within a reasonable time after the charge is given to the parties or their attorneys for examination (Tex.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:39.191885",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:04.322405",
+  "summary": "Submitted to the court and opposing counsel within a reasonable time after the charge is given to the parties or their attorneys for examination (Tex.",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 150,
+  "compression_ratio": 1.0
+}

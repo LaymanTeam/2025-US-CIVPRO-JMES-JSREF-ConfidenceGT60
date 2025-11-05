@@ -1,0 +1,34 @@
+{
+  "snippet_id": "ID-V-GFC-10245",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ID",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "A judge must, on motion, change the venue of a trial when it appears that: (1) there is reason to believe that an impartial trial cannot be had therein; or (2) the convenience of witnesses and the ends of justice would be promoted by the change (I.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "would"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:40.246411",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.021379",
+  "summary": "A judge must, on motion, change the venue of a trial when it appears that: (1) there is reason to believe that an impartial trial cannot be had therein; or (2) the convenience of witnesses and the ends of justice would be promoted by the change (I.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 254,
+  "original_char_count": 254,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1311",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "For purposes\nof computing either\npostjudgment interest\nor prejudgment interest\nas authorized by this\nsection, interest shall\nbe the prime rate, as\nlisted in the first edition\nof the Wall Street\nJournal published for\neach calendar year\nand as certified to\nthe Administrative\nDirector of the Courts\nby the State Treasurer\non the first regular\nbusiness day following\npublication in January\nof each year, plus two\npercent (2%).",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:29.819038",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.920533",
+  "summary": "For purposes of computing either postjudgment interest or prejudgment interest as authorized by this section, interest shall be the prime rate, as listed in the first edition of the Wall Street Journal published for each calendar year and as certified to the Administrative Director of the Courts by the State Treasurer on the first regular business day following publication in January of each year, plus two percent (2%).",
+  "summary_method": "sumy",
+  "summary_char_count": 423,
+  "original_char_count": 423,
+  "compression_ratio": 1.0
+}

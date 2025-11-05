@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-PJ-3399",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 129,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(b) Exercise of full\nconstitutional power\nover nonresidents.--\nIn addition to\nthe provisions of\nsubsection (a) the\njurisdiction of the\ntribunals of this\nCommonwealth shall\nextend to all persons\nwho are not within the\nscope of section 5301\n(relating to persons)\nto the fullest extent\nallowed under the\nConstitution of the\nUnited States and may\nbe based on the most\nminimum contact with\nthis Commonwealth\nallowed under the\nConstitution of the\nUnited States.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:31.449954",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:25.807553",
+  "summary": "(b) Exercise of full constitutional power over nonresidents.-- In addition to the provisions of subsection (a) the jurisdiction of the tribunals of this Commonwealth shall extend to all persons who are not within the scope of section 5301 (relating to persons) to the fullest extent allowed under the Constitution of the United States and may be based on the most minimum contact with this Commonwealth allowed under the Constitution of the United States.",
+  "summary_method": "sumy",
+  "summary_char_count": 455,
+  "original_char_count": 455,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "IA-V-LOT-10270",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Venue",
+  "subdomain": "Limitations on the Number of Venue Changes and Contractual Choices of Venue",
+  "text": "Change of venue shall not be allowed after one change, for any cause then existing, and known or ascertainable with reasonable diligence and in no event shall more than two changes be allowed to any party (Iowa R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:40.248929",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.713028",
+  "summary": "Change of venue shall not be allowed after one change, for any cause then existing, and known or ascertainable with reasonable diligence and in no event shall more than two changes be allowed to any party (Iowa R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 218,
+  "original_char_count": 218,
+  "compression_ratio": 1.0
+}

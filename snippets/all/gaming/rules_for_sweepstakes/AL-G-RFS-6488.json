@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-G-RFS-6488",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "\u00a715 \n3001610\n  \nPri\nma\n \n15 \n610\n\ne FederalThe Federal\ndeTrade\nmmissionCommission\nll prescribeshall prescribe\nes prohibitingrules prohibiting\neptivedeceptive\nmarketingtelemarketing\ns or practicesacts or practices\n other abusiveand other abusiv\nmarketingtelemarketing\ns or practices;acts or practices\niolation ofa violation of\n rule shallany rule shall\ntreated as abe treated as a\nlation of a ruleviolation of a ru\ner sectionunder section\n of this title57a of this title\narding unfairregarding unfair\neceptive actsor deceptive act\nracticesor practices\n \nU.S.C.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:35.981358",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a715', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 3,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:23.629403",
+  "summary": "e FederalThe Federal deTrade mmissionCommission ll prescribeshall prescribe es prohibitingrules prohibiting eptivedeceptive marketingtelemarketing s or practicesacts or practices other abusiveand other abusiv marketingtelemarketing s or practices;acts or practices iolation ofa violation of rule shallany rule shall treated as abe treated as a lation of a ruleviolation of a ru er sectionunder section of this title57a of this title arding unfairregarding unfair eceptive actsor deceptive act racticesor practices",
+  "summary_method": "sumy",
+  "summary_char_count": 513,
+  "original_char_count": 561,
+  "compression_ratio": 0.91
+}

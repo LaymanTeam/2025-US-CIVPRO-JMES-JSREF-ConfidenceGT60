@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-SOL-4495",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "MS STackno\n\u00a7 75-2-725writin\n  \nAll ac\non any\ndecree\ncourt \nstate, \nwithin\nnext a\nof suc\ndecree\nof jud\nwhich\n \nAll ac\nany ju\nrender\nof rec\nstate s\nwithin\nthe ren\njudgm\nand no\nif the \nwhom\nor dec\nbe ren\nshall b\nof the\nthe ac\nof this\naction\njudgm\nshall b\nwithin\nnext a\nthereo\n \nAll ac\nno oth\nlimita\nshall b\nwithin\n \nNegotiableAn ac\nInstruments:emplo\n payme\n1)Note payable at aminim\ndefinite time: 10 yearsunpaid\nafter due date;compe\n\nccount or\nnt stated not\nwledged in\ng: 3 years\ntions founded\n judgment or\n rendered by any\nof record in this\nshall be brought\n seven (7) years\nfter the rendition\nh judgment or\n, or last renewal\ngment or decree,\never is later\ntions founded on\ndgment or decree\ned by any court\nord without this\nhall be brought\n seven years after\ndition of such\nent or decree,\nt after.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 151
+  },
+  "extracted_date": "2025-11-05T02:38:33.617787",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 11,
+      "offset_end": 12,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:45.947259",
+  "summary": "NegotiableAn ac Instruments:emplo payme 1)Note payable at aminim definite time: 10 yearsunpaid after due date;compe",
+  "summary_method": "sumy",
+  "summary_char_count": 115,
+  "original_char_count": 795,
+  "compression_ratio": 0.14
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-SCF-028",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "24-3\n \nThe signature by\nthe plaintiff, or\nrepresentative, on the\nsmall claims writ and\nnotice of suit, and the\nfiling of the writ with\nthe clerk, together with\nthe payment of all\nrequired fees, shall be\ndeemed the beginning\nof the action\n \nCT R SUPER CT CIV\nSec.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:29.018528",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:09.564894",
+  "summary": "The signature by the plaintiff, or representative, on the small claims writ and notice of suit, and the filing of the writ with the clerk, together with the payment of all required fees, shall be deemed the beginning of the action",
+  "summary_method": "sumy",
+  "summary_char_count": 230,
+  "original_char_count": 262,
+  "compression_ratio": 0.88
+}

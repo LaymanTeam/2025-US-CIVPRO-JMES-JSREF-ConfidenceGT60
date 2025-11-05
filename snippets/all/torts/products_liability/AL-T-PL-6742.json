@@ -1,0 +1,147 @@
+{
+  "snippet_id": "AL-T-PL-6742",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "AR ST \u00a7 16-116-2\nThree-year\ncommencement\nrequirement\n \nAR ST \u00a7 16-116-2\nCertain knowledge\nconsidered eviden\n \nAR ST \u00a7 16-116-2\nCompliance\nwith statute or\nadministrative\nregulation--Eviden\nthat product not\nin unreasonably\ndangerous conditio\n \nAR ST \u00a7 16-116-2\nUnreasonably\ndangerous by alter\n \nAR ST \u00a7 16-116-2\nSupplier's action f\nindemnity\n \nAR ST \u00a7 16-116-3\nProximate cause\n \nAR ST \u00a7 16-116-3\nLimitations on act\nAward of fees\n \nAR ST \u00a7 16-116-3\nApplicability\n \nAR ST \u00a7 17-92-11\nDonations of unus\nprescription drugs\n \nAR ST \u00a7 20-9-802\nLiability of partici\n \nAR ST \u00a7 20-17-12\nImmunity\n \nCALIFORNIA\n \nCA CIV \u00a7 1714.45\nProducts liability;\nconsumer product\nknown by consum\nbe inherently unsa\n\n03to the public\n \nAR ST \u00a7 14-54-1411\n \n04\nce\n05\nce\nn\n06\nation\n07\nor\n01\n02\nions--\n03\n04\ned\npants\n18\nNone\n \ns\ners to\nfe\n\nNone\n \n\nAR ST \u00a7 16-116-202from o\n human\nor dea\nhuman\nbe liab\nof the\nthat ea\nor ent\nliable \nwillfu\n \nAR ST\n \nA pers\naccord\nanatom\nthis st\nstate, \ngood f\nis not \nact in \ncrimin\nor adm\nprocee\n \nAR ST\n \nProduct liability actionA pers\nmeans any action forin acc\ninjury or death causedapplic\nby a product, exceptgift la\nthat term does notor of a\ninclude an action basedattemp\non manufacturingto do s\n\nne (1) or more\n beings, living\nd, to another\n being, shall\nle as the result\n activity, except\nch such person\nity shall remain\nfor negligence or\nl misconduct only\n \u00a7 20-9-802\non who acts in\nance with the\nical gift law of\nate, or another\nor attempts in\naith to do so,\nliable for the\na civil action,\nal prosecution,\ninistrative\nding\n \u00a7 20-17-1218\non who acts\nordance with\nable anatomical\nw of this state,\nnother state, or\nt sin good faith\no, is not liable",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 293
+  },
+  "extracted_date": "2025-11-05T02:38:36.360314",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 61,
+      "offset_end": 62,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 116,
+      "offset_end": 117,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 248,
+      "offset_end": 249,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 299,
+      "offset_end": 300,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 348,
+      "offset_end": 349,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 383,
+      "offset_end": 384,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 435,
+      "offset_end": 436,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 468,
+      "offset_end": 469,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 524,
+      "offset_end": 525,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 564,
+      "offset_end": 565,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 606,
+      "offset_end": 607,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 713,
+      "offset_end": 714,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 822,
+      "offset_end": 823,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1366,
+      "offset_end": 1367,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1534,
+      "offset_end": 1535,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:41:28.094357",
+  "summary": "ne (1) or more beings, living d, to another being, shall le as the result activity, except ch such person ity shall remain for negligence or l misconduct only \u00a7 20-9-802 on who acts in ance with the ical gift law of ate, or another or attempts in aith to do so, liable for the a civil action, al prosecution, inistrative ding \u00a7 20-17-1218 on who acts ordance with able anatomical w of this state, nother state, or t sin good faith o, is not liable",
+  "summary_method": "sumy",
+  "summary_char_count": 447,
+  "original_char_count": 1655,
+  "compression_ratio": 0.27
+}

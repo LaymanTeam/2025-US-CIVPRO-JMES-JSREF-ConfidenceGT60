@@ -1,0 +1,69 @@
+{
+  "snippet_id": "AL-CP-EOJ-463",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "ARKANSAS\n \nAR ST \u00a7 16-65-11\nJudgment liens on\nestate\n \nAR ST \u00a7 16-65-50\nScire facias\n \nAR ST \u00a7 16-65-50\nDeath of parties\n \nAR ST \u00a7 16-65-50\nSuccessive execut\nadministrator\n \nAR ST \u00a7\n16-65-504 Persona\nrepresentatives, he\nand devisees\n \n\nbut if the execution\nis issued to a county\nor from the court of\nna county other than\nthe one in which the\njudgment was given,\ngon the day when the\nerjudgment was docketed\nin the office of the\nclerk of the superior\ncourt of such county.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:29.501098",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 61,
+      "offset_end": 62,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 93,
+      "offset_end": 94,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 129,
+      "offset_end": 130,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 180,
+      "offset_end": 181,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:19.602956",
+  "summary": "but if the execution is issued to a county or from the court of na county other than the one in which the judgment was given, gon the day when the erjudgment was docketed in the office of the clerk of the superior court of such county.",
+  "summary_method": "sumy",
+  "summary_char_count": 235,
+  "original_char_count": 471,
+  "compression_ratio": 0.5
+}

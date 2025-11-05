@@ -1,0 +1,85 @@
+{
+  "snippet_id": "AL-CP-CAR-217",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "Assignme\na Judge\n \nPA ST RCP Rule 1\nForm of the Comp\n \nPA ST RCP Rule 1\nPreliminary Objec\n \nPA ST RCP Rule 1\nForm of the Answ\n \nPA ST RCP Rule\n1706.1 Joinder of\nAdditional Defend\nCross-Claims\n\nimpracticable; there\nuntare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the\nclass; the representative\n forparties will fairly and\nal inadequately protect\nthe interests of the\nclass; and in an action\nfor damages, the\nn ofrepresentative parties\nlhave complied with\nthe prelitigation notice\nprovisions\n 32 \nOR R RCP ORCP 32\n \nG\ns\nOne or more members\nof a class may sue or be\nsued as representative\nparties on behalf of\nall members in a class\naction only if: the class\n702is so numerous that\nlassjoinder of all members\nis impracticable; there\nare questions of law\n703or fact common to\nfthe class; the claims\nnt toor defenses of the\nrepresentative parties\nare typical of the claims\n704or defenses of the\nlaintclass; the representative\nparties will fairly and\n705adequately assert and\ntionsprotect the interests\nof the class under the\n706criteria set forth in\nerRule 1709; and a class\naction provides a fair\nand efficient method\nfor adjudication of the\nants.controversy under the\n\nfinds that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nOR R RCP ORCP 32\n \nNone\n \n\ndetermine whether,or com\nwhen, how, and underwithou\nwhat conditionsthe co\nputative members may \nelect to be excludedOR R\nfrom the class \n \nOR R RCP ORCP 32\n \nIn determining theNo cla\ntype and content ofbe com\nnotice to be used andsettled\nthe members to bewithou\nnotified, the court shallof the\nconsider the extenthearin\nand nature of the class,has be\nthe relief requested,as a cl\nthe cost of notifyingnotice\nthe members and thecompr\npossible prejudice to beor disc\nsuffered by membersbe giv\nof the class or by otherof the\nparties if notice is notmanne\nreceivedmay d\n  \nPA ST RCP Rule 1712PA ST\n  \n\npromised\nt the approval of\nurt\n RCP ORCP 32\nss action shall\npromised,\n or discontinued\nt the approval\n court after\ng; if an action\nen certified\nass action,\n of the proposed\nomise, settlement\nontinuance shall\nen to all members\n class in such\nr as the court\nirect\n RCP Rule 1714",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "will",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 391
+  },
+  "extracted_date": "2025-11-05T02:38:29.214839",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 29,
+      "offset_end": 35,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 65,
+      "offset_end": 71,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 102,
+      "offset_end": 108,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n1706",
+      "type": "court_rule",
+      "offset_start": 138,
+      "offset_end": 147,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1712P",
+      "type": "court_rule",
+      "offset_start": 1996,
+      "offset_end": 2006,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1714",
+      "type": "court_rule",
+      "offset_start": 2282,
+      "offset_end": 2291,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:13.958138",
+  "summary": "In determining theNo cla type and content ofbe com notice to be used andsettled the members to bewithou notified, the court shallof the consider the extenthearin and nature of the class,has be the relief requested,as a cl the cost of notifyingnotice the members and thecompr possible prejudice to beor disc suffered by membersbe giv of the class or by otherof the parties if notice is notmanne receivedmay d",
+  "summary_method": "sumy",
+  "summary_char_count": 407,
+  "original_char_count": 2291,
+  "compression_ratio": 0.18
+}

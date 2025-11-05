@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5603",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 100,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If\nobjection is made, the\nparty on whose behalf\nthe subpoena was\nissued and served shall\nnot be entitled to the\nrequested production,\ninspection or testing,\nexcept pursuant to an\norder of the court, but\nmay, upon notice to the\nperson to whom the\nsubpoena was directed,\nmove for an order to\ncompel production,\ninspection or testing.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:34.172277",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.286785",
+  "summary": "If objection is made, the party on whose behalf the subpoena was issued and served shall not be entitled to the requested production, inspection or testing, except pursuant to an order of the court, but may, upon notice to the person to whom the subpoena was directed, move for an order to compel production, inspection or testing.",
+  "summary_method": "sumy",
+  "summary_char_count": 331,
+  "original_char_count": 331,
+  "compression_ratio": 1.0
+}

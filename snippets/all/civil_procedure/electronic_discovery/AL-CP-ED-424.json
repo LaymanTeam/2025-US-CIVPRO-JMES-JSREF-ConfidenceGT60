@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-ED-424",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "LCvR 16.1A\n \nIn U.S. District Court\nfor Middle District,\ncounsel shall attempt\nto agree on scope of e-\nmail discovery and e-\nmail search protocol\n \nPA R USDCTMD LR\n26.1\n \n\nit intends to use\n \nOK ST T. 12 \u00a7 3234\n \nNoneThe co\n requir\nparties\nabout \nElectr\nInform\n \nOR R\n \nNo discovery,None\nincluding discovery \nof electronically\nstored information,\nshall be permitted\nwhich (a) is sought in\nbad faith; (b) would\ncause unreasonable\nannoyance,\nembarrassment,\noppression, burden\nor expense to the\ndeponent or any person\nor party; (c) is beyond\nthe scope of discovery\nas set forth in Rules\n4003.1 through 4003.6;\n(d) is prohibited\nby any law barring\ndisclosure of mediation\ncommunications and\nmediation documents;\nor (e) would require\nthe making of\nan unreasonable\ninvestigation by the\ndeponent or any party\nor witness\n \nPA ST RCP Rule 4011\n \n\nurt may\ned that the\n meet to confer\npreservation of\nonically Stored\nation\n RCP ORCP 43",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "would",
+      "would",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 153
+  },
+  "extracted_date": "2025-11-05T02:38:29.402412",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 204,
+      "offset_end": 205,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4011",
+      "type": "court_rule",
+      "offset_start": 825,
+      "offset_end": 834,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:18.676562",
+  "summary": "No discovery,None including discovery of electronically stored information, shall be permitted which (a) is sought in bad faith; (b) would cause unreasonable annoyance, embarrassment, oppression, burden or expense to the deponent or any person or party; (c) is beyond the scope of discovery as set forth in Rules 4003.1 through 4003.6; (d) is prohibited by any law barring disclosure of mediation communications and mediation documents; or (e) would require the making of an unreasonable investigation by the deponent or any party or witness",
+  "summary_method": "sumy",
+  "summary_char_count": 541,
+  "original_char_count": 924,
+  "compression_ratio": 0.59
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4672",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "3-530\nght under\n-530(5)\nmmenced\n years\nson knew\nercise of\niligence\n known\n cause of\n3-535\n\n could not\n have been\n at time of\n of incident\n action is\naction shall\nced within\nars of date\nf legal\n should\n have been\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "could",
+      "shall",
+      "should"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:33.867085",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:50.326069",
+  "summary": "3-530 ght under -530(5) mmenced years son knew ercise of iligence known cause of 3-535",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 213,
+  "compression_ratio": 0.4
+}

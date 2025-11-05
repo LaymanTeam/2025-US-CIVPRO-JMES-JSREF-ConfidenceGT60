@@ -1,0 +1,147 @@
+{
+  "snippet_id": "AL-CP-EOJ-543",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "MISSISSIPPI\n \nMS ST \u00a7 11-7-191\nJudgment as lien\n \nMS ST \u00a7 11-7-201\nRevival of judgme\nnot necessary\n \nMS ST \u00a7 11-9-127\nHearing, judgmen\nexecution\n \nMS ST \u00a7 11-9-129\nJudgments as liens\n \nMS ST \u00a7 11-9-131\nday wait for execu\n \nMS ST \u00a7 11-9-133\nProper form of\nexecution\n \nMS ST \u00a7 11-9-135\nEnforcement\nproceedings gener\n \nMS ST \u00a7 11-9-137\nPreclusive effect\n \nMS ST \u00a7 11-9-139\nof execution\n\nsued;\nry;\nath\nion\nuted\nevy\nIf the finding be for\nthe plaintiff, the justice\ncourt judge shall render\njudgment in favor of\nthe plaintiff that he\nrecover possession of\nntthe land, with costs,\nand shall award a\nwrit of habere facias\npossessionem; and\nt andthe justice court\njudge may issue alias\nwrits and enforce\nthe judgment and\npunish for contempt\nof process thereon;\n Tenbut a writ of habere\ntionfacias possessionem\nor execution shall not\nissue within five (5)\ndays from the date of\nthe judgment\n \nMS ST \u00a7 11-25-23\n \nally\n Stay\n\nA judgment so enrolled\nshall be a lien upon and\nbind all the property\nof the defendant\nwithin the county\nwhere so enrolled,\nfrom the rendition\nthereof, and shall have\npriority according\nto the order of such\nenrollment, in favor of\nthe judgment creditor,\nhis representatives or\nassigns, against the\njudgment debtor and\nall persons claiming\nthe property under him\nafter the rendition of\nthe judgment; judgment\nshall not be a lien\non any property of\nthe defendant thereto\nunless the same be\nenrolled\n \nMS ST \u00a7 11-7-191\n \n\nA judgment or decreeIt shal\nrendered in any courtto rev\nheld in this stateby sci\nshall not be a lien onno exe\nthe property of thehave b\ndefendant therein forsuch j\na longer period thanyear a\nseven years from therendit\nrendition thereof,may b\nunless an action besuch r\nbrought thereon before \nthe expiration of suchMS ST\ntime \n Action\nMS ST \u00a7 15-1-47before\n of sev\nrender\nor dec\n \nMS ST\n \n\nl not be necessary\nive a judgment\nre facias because\ncution shall\neen issued on\nudgment within a\nnd a day after its\nion, but execution\ne issued without\nevival\n \u00a7 11-7-201\n may be brought\n expiration\nen years from\ning of judgment\nree\n \u00a7 15-1-47",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 360
+  },
+  "extracted_date": "2025-11-05T02:38:29.529999",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 20,
+      "offset_end": 21,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 56,
+      "offset_end": 57,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 107,
+      "offset_end": 108,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 153,
+      "offset_end": 154,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 191,
+      "offset_end": 192,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 229,
+      "offset_end": 230,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 273,
+      "offset_end": 274,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 322,
+      "offset_end": 323,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 359,
+      "offset_end": 360,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 889,
+      "offset_end": 890,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1419,
+      "offset_end": 1420,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1773,
+      "offset_end": 1774,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1981,
+      "offset_end": 1982,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2055,
+      "offset_end": 2056,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:39:21.508531",
+  "summary": "A judgment or decreeIt shal rendered in any courtto rev held in this stateby sci shall not be a lien onno exe the property of thehave b defendant therein forsuch j a longer period thanyear a seven years from therendit rendition thereof,may b unless an action besuch r brought thereon before the expiration of suchMS ST time Action MS ST \u00a7 15-1-47before of sev render or dec",
+  "summary_method": "sumy",
+  "summary_char_count": 373,
+  "original_char_count": 2064,
+  "compression_ratio": 0.18
+}

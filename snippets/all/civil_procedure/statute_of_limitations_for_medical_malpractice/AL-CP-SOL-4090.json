@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-SOL-4090",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "If p\nhas requested\nof plaintiff\u2019s \nby defendant\nrecords have\nproduced, the\nhas ninety (9\nafter receipt \nto file certific\nexpert consu\nInstead of ce\nof expert con\nplaintiff may\ndefendant(s) \nexpert inform\npursuant to f\nrequired und\nMississippi R\nCivil Procedu\n \nMS ST \u00a7 11-\n \nPleadings in \nagainst certai\ncare provider\ndamages aris\nprofessional \nmust not spe\n\n or action\nssed.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:33.013001",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 267,
+      "offset_end": 268,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:38.122321",
+  "summary": "Pleadings in against certai care provider damages aris professional must not spe",
+  "summary_method": "sumy",
+  "summary_char_count": 80,
+  "original_char_count": 375,
+  "compression_ratio": 0.21
+}

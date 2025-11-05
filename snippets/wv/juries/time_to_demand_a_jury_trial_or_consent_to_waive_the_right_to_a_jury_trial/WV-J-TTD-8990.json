@@ -1,0 +1,34 @@
+{
+  "snippet_id": "WV-J-TTD-8990",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WV",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded not later than 10 days after service of the last pleading; failure of a party to serve and file a demand constitutes a waiver by the party of trial by jury (W. Va.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:38.203007",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:59.671757",
+  "summary": "A jury trial must be demanded not later than 10 days after service of the last pleading; failure of a party to serve and file a demand constitutes a waiver by the party of trial by jury (W. Va.",
+  "summary_method": "sumy",
+  "summary_char_count": 193,
+  "original_char_count": 193,
+  "compression_ratio": 1.0
+}

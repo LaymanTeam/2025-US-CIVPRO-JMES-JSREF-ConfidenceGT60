@@ -1,0 +1,16 @@
+{
+  "state": "WA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wa/jury_instructions/timing_for_submission_of_jury_instructions_by_the_parties/WA-JI-TFS-9383.json"
+    },
+    {
+      "$ref": "../../snippets/wa/jury_instructions/timing_for_submission_of_jury_instructions_by_the_parties/WA-JI-TFS-9384.json"
+    }
+  ]
+}

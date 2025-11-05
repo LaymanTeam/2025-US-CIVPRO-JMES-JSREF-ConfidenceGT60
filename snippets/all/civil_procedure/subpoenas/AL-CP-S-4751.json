@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4751",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The clerk\nshall issue a subpoena\n\nshall be supported\nby a description\nof the nature of\nthe documents,\ncommunications, or\nthings not produced\nthat is sufficient to\nenable the demanding\nparty to contest the\nclaim.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:34.039584",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:51.421319",
+  "summary": "shall be supported by a description of the nature of the documents, communications, or things not produced that is sufficient to enable the demanding party to contest the claim.",
+  "summary_method": "sumy",
+  "summary_char_count": 177,
+  "original_char_count": 211,
+  "compression_ratio": 0.84
+}

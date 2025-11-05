@@ -1,0 +1,52 @@
+{
+  "snippet_id": "AL-CP-S-5096",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MD R RCP CIR CT\nRule 2-514\n \nMD R RCP DIST CT\nRule 3-514\n \nTSEvery subpoena shall\nbe issued by the clerk\nof court, by a notary\nentpublic, or by a justice\nof the peace, shall\nstate the name of the\ncourt and the title\nessof the action, and\n;shall command each\nndperson to whom it\nis directed to attend\nand give testimony\n\nA justice, magistrate\nor probation officer\nshall not be required\nto respond to a\nsubpoena served on\nher or him unless it\nis accompanied by\na copy of the court\norder approving the\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 97
+  },
+  "extracted_date": "2025-11-05T02:38:34.095635",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 16,
+      "offset_end": 22,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 46,
+      "offset_end": 52,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:58.037578",
+  "summary": "TSEvery subpoena shall be issued by the clerk of court, by a notary entpublic, or by a justice of the peace, shall state the name of the court and the title essof the action, and ;shall command each ndperson to whom it is directed to attend and give testimony",
+  "summary_method": "sumy",
+  "summary_char_count": 259,
+  "original_char_count": 508,
+  "compression_ratio": 0.51
+}

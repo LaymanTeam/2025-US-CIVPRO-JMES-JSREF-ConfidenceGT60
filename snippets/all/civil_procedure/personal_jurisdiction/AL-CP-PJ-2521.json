@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-PJ-2521",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "CT ST \u00a7 46b-311\n \nPerson designated\nas custodian under\nTransfers to Minors Act\nis subject to personal\njurisdiction in state\nwith regard to any\nmatter relating to\ncustodianship\n \nCT ST \u00a7 45a-557b\n \n(a) In a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage,\na tribunal of this State\nmay exercise personal\njurisdiction over a\nnonresident individual\n\nNoneCusto\n design\nunder \nsubjec\njurisdi\nwith r\nmatter\ncustod\n\ndians.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 70
+  },
+  "extracted_date": "2025-11-05T02:38:31.289179",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 184,
+      "offset_end": 185,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:06.909310",
+  "summary": "(a) In a proceeding to establish or enforce a support order or to determine parentage, a tribunal of this State may exercise personal jurisdiction over a nonresident individual",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 443,
+  "compression_ratio": 0.4
+}

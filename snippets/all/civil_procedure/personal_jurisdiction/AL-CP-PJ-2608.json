@@ -1,0 +1,121 @@
+{
+  "snippet_id": "AL-CP-PJ-2608",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "IDAHO\n \nID ST \u00a7 5-514 Ac\nsubjecting persons\njurisdiction of cou\nstate\n \nID ST \u00a7 7-1005 B\nfor jurisdiction ov\nnonresident\n \nID ST \u00a7 7-1006\nDuration of person\njurisdiction\n \nID ST \u00a7 7-1029\nLimited immunity\npetitioner\n \nID ST \u00a7 15-3-602\nAcceptance of\nappointment--Con\nto jurisdiction\n \nID ST \u00a7 15-5-208\nConsent to service\nby acceptance of\nappointment--Noti\n \nID ST \u00a7 15-5-305\nAcceptance of\nappointment--Con\nto jurisdiction\n \nID ST \u00a7 15-7-103\nEffect of registrati\n \nID ST \u00a7 15-7-104\nEffect of failure to\nregister\n \nID ST \u00a7 32-11-109\nAppearance and li\nimmunity\n \nID ST \u00a7 32-11-201\nInitial child custod\njurisdiction\n \n\nAny person, firm,\ncompany, association\ntsor corporation, whether\n toor not a citizen or\nrts ofresident of this state,\nwho in person or\nthrough an agent\nasesdoes any of the acts\nerhereinafter enumerated,\nthereby submits\nsaid person, firm,\ncompany, association\nalor corporation, and\nif an individual, his\npersonal representative,\nto the jurisdiction of the\n ofcourts of this state as\nto any cause of action\narising from the doing\nof any of said acts:\n(a) The transaction of\nsentany business within\nthis state which is\nhereby defined as the\ndoing of any act for the\npurpose of realizing\npecuniary benefit\nceor accomplishing\nor attempting to\naccomplish, transact or\nenhance the business\nsentpurpose or objective\nor any part thereof\nof such person, firm,\ncompany, association\nonor corporation; (b)\nThe commission of\na tortious act within\nthis state; (c) The\nownership, use or\npossession of any\nreal property situate\nmitedwithin this state; (d)\nContracting to insure\nany person, property\nor risk located within\nythis state at the time\nof contracting; (e) The\nmaintenance within this\nstate of matrimonial\ndomicile at the time\n\nHI ST \u00a7 584-8\n \n(1) In a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage,\na tribunal of this state\nmay exercise personal\njurisdiction over a\nnonresident individual\nor the individual's\nguardian or conservator\nif: (a) The individual\nis personally served\nwith notice within\nthis state; (b) The\nindividual submits to\nthe jurisdiction of this\nstate by consent in a\nrecord, by entering a\ngeneral appearance, or\nby filing a responsive\ndocument having the\neffect of waiving any\ncontest to personal\njurisdiction; (c) The\nindividual resided with\nthe child in this state;\n(d) The individual\nresided in this state\nand provided prenatal\nexpenses or support\nfor the child; (e) The\nchild resides in this\nstate as a result of the\nacts or directives of\nthe individual; (f) The\nindividual engaged\nin sexual intercourse\nin this state and the\nchild may have been\nconceived by that\nact of intercourse;\n(g) The individual\nasserted parentage in\nthe registry maintained\nin this state by the\nvital statistics unit\nof the department of\nhealth and welfare\nprovided in section\n16-1513, Idaho Code;\nor (h) There is any\n\nTobacco Products.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 464
+  },
+  "extracted_date": "2025-11-05T02:38:31.305697",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 14,
+      "offset_end": 15,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 78,
+      "offset_end": 79,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 129,
+      "offset_end": 130,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 178,
+      "offset_end": 179,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 223,
+      "offset_end": 224,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 289,
+      "offset_end": 290,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 362,
+      "offset_end": 363,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 428,
+      "offset_end": 429,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 468,
+      "offset_end": 469,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 517,
+      "offset_end": 518,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 564,
+      "offset_end": 565,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1739,
+      "offset_end": 1740,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:40:08.420247",
+  "summary": "Any person, firm, company, association tsor corporation, whether toor not a citizen or rts ofresident of this state, who in person or through an agent asesdoes any of the acts erhereinafter enumerated, thereby submits said person, firm, company, association alor corporation, and if an individual, his personal representative, to the jurisdiction of the ofcourts of this state as to any cause of action arising from the doing of any of said acts: (a) The transaction of sentany business within this state which is hereby defined as the doing of any act for the purpose of realizing pecuniary benefit ceor accomplishing or attempting to accomplish, transact or enhance the business sentpurpose or objective or any part thereof of such person, firm, company, association onor corporation; (b) The commission of a tortious act within this state; (c) The ownership, use or possession of any real property situate mitedwithin this state; (d) Contracting to insure any person, property or risk located within ythis state at the time of contracting; (e) The maintenance within this state of matrimonial domicile at the time",
+  "summary_method": "sumy",
+  "summary_char_count": 1116,
+  "original_char_count": 2870,
+  "compression_ratio": 0.39
+}

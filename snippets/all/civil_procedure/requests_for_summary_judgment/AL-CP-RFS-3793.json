@@ -1,0 +1,61 @@
+{
+  "snippet_id": "AL-CP-RFS-3793",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Form 85 Motion f\nSummary Judgme\nDefendant\n \n\n50 STATE STATU\nR\nT\nthe Federal Rules of Civil Proc\nute as to any material fact and \nher specifies the time for filing \nave rules or statutes based on R\nclosed\u2014but early enough not \notion under Rule 12(b)(6) or \n must be treated as one for sum\nfederal and state statutes and r\ner motions treated as motions \nTime for Claimant to\nMove for Summary\nJudgment\nAny time after\nthe expiration of\n30 days from the\ncommencement of\n andthe action or after\nyservice of a motion for\n --summary judgment by\nntthe adverse party\n \nAL R RCP Rule 56\n56 \nt\nI\nor\nnt by\nI\nor\nnt by\n\n0020 SURVEYS 12\nTORY SURVEYS: Civil Law\nequests For Summary Judgmen\nhomson Reuters August 2023\nedure, \"The court shall grant su\nthe movant is entitled to judgm\nsummary judgment motions, an\nule 12 of the Federal Rules of C\nto delay trial\u2014a party may mo\n12(c), matters outside the plea\nmary judgment under Rule 56.\nules of civil procedure for the m\nfor summary judgment.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 180
+  },
+  "extracted_date": "2025-11-05T02:38:32.767618",
+  "citations": [
+    {
+      "text": "Rule 12(b)",
+      "type": "court_rule",
+      "offset_start": 238,
+      "offset_end": 248,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 568,
+      "offset_end": 575,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 909,
+      "offset_end": 916,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:32.206766",
+  "summary": "the Federal Rules of Civil Proc ute as to any material fact and her specifies the time for filing ave rules or statutes based on R closed\u2014but early enough not otion under Rule 12(b)(6) or must be treated as one for sum federal and state statutes and r er motions treated as motions Time for Claimant to Move for Summary Judgment Any time after the expiration of 30 days from the commencement of andthe action or after yservice of a motion for --summary judgment by ntthe adverse party",
+  "summary_method": "sumy",
+  "summary_char_count": 484,
+  "original_char_count": 973,
+  "compression_ratio": 0.5
+}

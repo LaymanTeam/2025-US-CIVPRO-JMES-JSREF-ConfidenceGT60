@@ -1,0 +1,33 @@
+{
+  "snippet_id": "RI-SOP-SOO-10134",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "RI",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "text": "A copy of the notice of lis pendens must be mailed to defendant(s) within 7 days after recording\nR.I. Gen. Laws Section 9-4-9",
+  "confidence_scores": {
+    "actionable": 0.97,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:40.119413",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:13.206029",
+  "summary": "A copy of the notice of lis pendens must be mailed to defendant(s) within 7 days after recording R.I. Gen. Laws Section 9-4-9",
+  "summary_method": "sumy",
+  "summary_char_count": 125,
+  "original_char_count": 125,
+  "compression_ratio": 1.0
+}

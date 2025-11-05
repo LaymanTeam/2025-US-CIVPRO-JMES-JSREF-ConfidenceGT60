@@ -1,0 +1,40 @@
+{
+  "snippet_id": "IN-CA-CAA-7858",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "IN",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Attorney\u2019s Fees: The court will allow reasonable attorney\u2019s fees and reasonable expenses incurred from a fund recovered for the benefit of a class and the court may apportion such recovery among different attorneysResidual Funds: Any order entering a judgment or approving a proposed compromise that establishes a process for identifying and compensating members of the class must provide for the disbursement of residual funds, unless otherwise agreed; where residual funds remain, not less than 25% must be disbursed to the Indiana Bar Foundation to support pro bono activities and the court may disburse the balance of any residual funds to any entity for purposes that have a relationship to the objectives of the litigation or otherwise promote the interests of class members (Ind.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 123
+  },
+  "extracted_date": "2025-11-05T02:38:37.560884",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:43.323956",
+  "summary": "Attorney\u2019s Fees: The court will allow reasonable attorney\u2019s fees and reasonable expenses incurred from a fund recovered for the benefit of a class and the court may apportion such recovery among different attorneysResidual Funds: Any order entering a judgment or approving a proposed compromise that establishes a process for identifying and compensating members of the class must provide for the disbursement of residual funds, unless otherwise agreed; where residual funds remain, not less than 25% must be disbursed to the Indiana Bar Foundation to support pro bono activities and the court may disburse the balance of any residual funds to any entity for purposes that have a relationship to the objectives of the litigation or otherwise promote the interests of class members (Ind.",
+  "summary_method": "sumy",
+  "summary_char_count": 786,
+  "original_char_count": 786,
+  "compression_ratio": 1.0
+}

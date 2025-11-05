@@ -1,0 +1,87 @@
+{
+  "snippet_id": "AL-CP-CAR-196",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "Class Actions\n \nMARYLAND\n \nMD R RCP CIR C\nRule 2-211 Requir\nJoinder Of Parties\n \nMD R RCP CIR C\nRule 2-231 Class\nActions\n \nMASSACHUSET\n \nMA ST 231A \u00a7 8\nNecessary parties;\nactions\n \nMA ST RCP Rule\nJoinder of Persons\nNeeded for Just\nAdjudication\n\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nME R RCP Rule 23\n \nThe prerequisites for\na member or members\nTto sue or be sued on\nedbehalf of the class\nare: the class is so\nnumerous that joinder\nTof all members is\nimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nMD R RCP CIR CT\nRule 2-231\n \nTSThe prerequisites for\na member or members\nto sue or be sued on\n classbehalf of the class\nare: the class is so\nnumerous that joinder\n 19of all members is\nimpracticable; there\nare questions of law\nor fact common to\n\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nME R RCP Rule 23\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nMD R RCP CIR CT\nRule 2-231\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\n\neffort.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 325
+  },
+  "extracted_date": "2025-11-05T02:38:29.201351",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 42,
+      "offset_end": 48,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 96,
+      "offset_end": 102,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 148,
+      "offset_end": 149,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 483,
+      "offset_end": 490,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 928,
+      "offset_end": 934,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1290,
+      "offset_end": 1297,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 1625,
+      "offset_end": 1631,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:13.438219",
+  "summary": "and that a class action is superior to other available methods for the fair and efficient adjudication of the controversy",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 1855,
+  "compression_ratio": 0.07
+}

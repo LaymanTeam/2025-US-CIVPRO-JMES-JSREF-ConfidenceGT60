@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-SOJ-3897",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "1764\n \n\nIA R 1\n \nPeremptory challengesOne o\nshall be exercised injurors\na manner which willimpan\nnot communicate to the \nchallenged prospectiveKS ST\njuror the identity of the \nchallenging party or\nattorney\n \nKS ST 60-247\n \nPeremptory challenges1 or 2\nshall be exercisedmay b\nsimultaneously by \nstriking names from theKY ST\nlist and returning it to47.02\nthe trial judge \n \nKY ST RCP Rule\n47.03\n \nPeremptory challenges1 or m\nmay be madejurors\nalternatelyimpan\n  \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "judge",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:32.891760",
+  "citations": [
+    {
+      "text": "Rule\n47",
+      "type": "court_rule",
+      "offset_start": 382,
+      "offset_end": 389,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:34.236353",
+  "summary": "Peremptory challenges1 or 2 shall be exercisedmay b simultaneously by striking names from theKY ST list and returning it to47.02 the trial judge",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 470,
+  "compression_ratio": 0.31
+}

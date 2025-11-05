@@ -1,0 +1,33 @@
+{
+  "snippet_id": "GA-A-AA-7396",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "GA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "An award shall be made within the time fixed by the agreement or, if not so fixed, within 30 days following the close of the hearing or within such time as the court orders (O.C.G.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:37.084984",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.006637",
+  "summary": "An award shall be made within the time fixed by the agreement or, if not so fixed, within 30 days following the close of the hearing or within such time as the court orders (O.C.G.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 182,
+  "original_char_count": 182,
+  "compression_ratio": 1.0
+}

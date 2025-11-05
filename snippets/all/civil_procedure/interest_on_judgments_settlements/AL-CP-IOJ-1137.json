@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1137",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 66,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "tyInterest on payments\nof principal or interest\non any bonds in default\nshall accrue at the rate\ntyborne by such bonds\nfrom the due date",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:29.796396",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:35.924569",
+  "summary": "tyInterest on payments of principal or interest on any bonds in default shall accrue at the rate tyborne by such bonds from the due date",
+  "summary_method": "sumy",
+  "summary_char_count": 136,
+  "original_char_count": 136,
+  "compression_ratio": 1.0
+}

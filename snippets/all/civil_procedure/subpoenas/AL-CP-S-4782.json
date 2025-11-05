@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-CP-S-4782",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AR ST \u00a7 16-43-20\nSubpoenaed witne\nattendance\n \nAR ST \u00a7 16-43-20\nAuthorization for\n\n \nClerk shall issue signed\nbut otherwise blank\nsubpoena to party\nrequesting it, and party\nshall complete before\nservice; details in rule\non service\n \nAK R RCP Rule 45\n \nEvery clerk of the\ncircuit court, upon the\n3demand of any party or\nes,his attorney and upon\nthe payment of the\nlegal fee therefor, shall\n4issue subpoenas for\nsswitnesses to appear and\ntestify on the day for\nwhich the cause is set\n5in which the subpoenas\nare demanded.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 89
+  },
+  "extracted_date": "2025-11-05T02:38:34.044298",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 53,
+      "offset_end": 54,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 242,
+      "offset_end": 249,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:52.015456",
+  "summary": "Every clerk of the circuit court, upon the 3demand of any party or es,his attorney and upon the payment of the legal fee therefor, shall 4issue subpoenas for sswitnesses to appear and testify on the day for which the cause is set 5in which the subpoenas are demanded.",
+  "summary_method": "sumy",
+  "summary_char_count": 267,
+  "original_char_count": 519,
+  "compression_ratio": 0.51
+}

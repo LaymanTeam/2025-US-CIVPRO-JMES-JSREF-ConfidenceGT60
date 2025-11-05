@@ -1,0 +1,37 @@
+{
+  "snippet_id": "IL-CA-CMC-7845",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "IL",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "When civil actions involving one or more common questions of fact or law are pending in different judicial circuits, and the consolidation would serve the convenience of the parties and witnesses and would promote the just and efficient conduct of such actions, the supreme court may, on its own motion or on the motion of any party, transfer all such actions to one judicial circuit court for consolidated pretrial, trial, or post-trial proceedings (Ill. Sup.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would",
+      "would",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:37.558477",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.229230",
+  "summary": "When civil actions involving one or more common questions of fact or law are pending in different judicial circuits, and the consolidation would serve the convenience of the parties and witnesses and would promote the just and efficient conduct of such actions, the supreme court may, on its own motion or on the motion of any party, transfer all such actions to one judicial circuit court for consolidated pretrial, trial, or post-trial proceedings (Ill. Sup.",
+  "summary_method": "sumy",
+  "summary_char_count": 460,
+  "original_char_count": 460,
+  "compression_ratio": 1.0
+}

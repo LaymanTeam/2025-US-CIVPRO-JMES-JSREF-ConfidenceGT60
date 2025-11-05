@@ -1,0 +1,34 @@
+{
+  "snippet_id": "TX-CA-CMC-8050",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "TX",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "Notwithstanding any other law to the contrary, the judicial panel on multidistrict litigation may, for the convenience of the parties or witnesses and to promote the just and efficient conduct of the actions, transfer civil actions involving one or more common questions of fact pending in different courts to any district court for consolidated or coordinated pretrial proceedings, but not for trial on the merits ( Tex.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 67
+  },
+  "extracted_date": "2025-11-05T02:38:37.581832",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:42.272309",
+  "summary": "Notwithstanding any other law to the contrary, the judicial panel on multidistrict litigation may, for the convenience of the parties or witnesses and to promote the just and efficient conduct of the actions, transfer civil actions involving one or more common questions of fact pending in different courts to any district court for consolidated or coordinated pretrial proceedings, but not for trial on the merits ( Tex.",
+  "summary_method": "sumy",
+  "summary_char_count": 421,
+  "original_char_count": 421,
+  "compression_ratio": 1.0
+}

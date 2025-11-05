@@ -1,0 +1,128 @@
+{
+  "snippet_id": "AL-CP-EOJ-601",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "REM \u00a7 16.035 Lie\nReal Property\n \nTX CIV PRAC\n& REM \u00a7 31.002\nCollection of Judg\nThrough Court\nProceeding\n \nTX CIV PRAC &\nREM \u00a7 31.006 Re\nof Judgment\n \nTX CIV PRAC &\nREM \u00a7 34.001 No\nExecution on Dorm\nJudgment\n \nTX CIV PRAC &\nREM \u00a7 34.002 Eff\nof Plaintiff's Death\n \nTX CIV PRAC &\nREM \u00a7 34.003 Eff\nof Defendant's De\n \nTX CIV PRAC &\nREM \u00a7 34.004 Le\nProperty Conveye\nThird Party\n \nTX CIV PRAC &\nREM \u00a7 34.005 Le\nProperty of Surety\n \nTX CIV PRAC\n& REM \u00a7 34.021\nRecovery of Prope\nBefore Sale\n \nTX CIV PRAC\n& REM \u00a7 34.022\nRecovery of Prope\nValue After Sale\n \nTX CIV PRAC &\nREM \u00a7 34.041 Sal\nat Place Other Tha\nCourthouse Door;\nand Time of Sale\n \nTX CIV PRAC &\nREM \u00a7 34.042 Sal\nCity Lots\n\nn onjurisdiction through\ninjunction or other\nmeans in order to\nreach property to\nobtain satisfaction on\nmentthe judgment if the\njudgment debtor owns\nproperty, including\npresent or future rights\nto property, that: (1)\nvivalcannot readily be\nattached or levied on by\nordinary legal process;\nand (2) is not exempt\nfrom attachment,\nantexecution, or seizure\nfor the satisfaction of\nliabilities\n \nectTX CIV PRAC &\nREM \u00a7 31.002\n \nect\nath\nvy on\nd to\nvy on\nrty\nrty\ne\nn\n Date\ne of\n\nnonexempt property\nthat is in the debtor's\npossession or is\nsubject to the debtor's\ncontrol, together\nwith all documents\nor records related\nto the property, to a\ndesignated sheriff or\nconstable for execution;\n(2) otherwise apply\nthe property to the\nsatisfaction of the\njudgment; or (3)\nappoint a receiver\nwith the authority\nto take possession\nof the nonexempt\nproperty, sell it, and\npay the proceeds to the\njudgment creditor to\nthe extent required to\nsatisfy the judgment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 297
+  },
+  "extracted_date": "2025-11-05T02:38:29.550624",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 4,
+      "offset_end": 5,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 51,
+      "offset_end": 52,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 124,
+      "offset_end": 125,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 168,
+      "offset_end": 169,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 227,
+      "offset_end": 228,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 281,
+      "offset_end": 282,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 332,
+      "offset_end": 333,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 393,
+      "offset_end": 394,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 444,
+      "offset_end": 445,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 503,
+      "offset_end": 504,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 567,
+      "offset_end": 568,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 653,
+      "offset_end": 654,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1089,
+      "offset_end": 1090,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:22.873223",
+  "summary": "n onjurisdiction through injunction or other means in order to reach property to obtain satisfaction on mentthe judgment if the judgment debtor owns property, including present or future rights to property, that: (1) vivalcannot readily be attached or levied on by ordinary legal process; and (2) is not exempt from attachment, antexecution, or seizure for the satisfaction of liabilities",
+  "summary_method": "sumy",
+  "summary_char_count": 388,
+  "original_char_count": 1621,
+  "compression_ratio": 0.24
+}

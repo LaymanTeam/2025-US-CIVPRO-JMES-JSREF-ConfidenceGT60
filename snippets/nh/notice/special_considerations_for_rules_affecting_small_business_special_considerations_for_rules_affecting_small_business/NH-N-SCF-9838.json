@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NH-N-SCF-9838",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NH",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Fiscal impact statement must be issued by the legislative budget assistant which includes the general impact on independently owned businesses(RSA 541-A:5)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:39.793627",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:47.570256",
+  "summary": "Fiscal impact statement must be issued by the legislative budget assistant which includes the general impact on independently owned businesses(RSA 541-A:5)",
+  "summary_method": "sumy",
+  "summary_char_count": 155,
+  "original_char_count": 155,
+  "compression_ratio": 1.0
+}

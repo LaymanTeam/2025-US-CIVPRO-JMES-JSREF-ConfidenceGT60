@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-4851",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "scope of such litigant's\nexamination of the\nvictim shall be limited\nin accordance with the\ncourt's findings on the\noffer of proof.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "litigant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:34.058631",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:55.909272",
+  "summary": "scope of such litigant's examination of the victim shall be limited in accordance with the court's findings on the offer of proof.",
+  "summary_method": "sumy",
+  "summary_char_count": 130,
+  "original_char_count": 130,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-SOL-4106",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "n is made \nnd itsMT ST 27-2\nndered.\u201d \n701\n\n after the\nxpiration\nfrom date\negligent\nears from\nteenth\n.105\nrt orApplicable\ninst certainof limitatio\nrovidersmalpractice\n allegedtolled upon\n negligenceapplication\ningby director\n servicesMedical Le\nsent orLimitation \n errordoes not be\n must beagain until \nin 3 yearsafter the ea\nr of date oforder of dis\ne plaintiffpanel chair\n reasonablyfrom the di\n discoveredconsent of \nut no actionclaim, or th\nmencedfinal decisi\n from dateupon comp\ncomplainan\n \n-205MT ST 27-\n \nLimitation \ntolled for ti\nwhich defe\nfailed to di\nerror or om\nproviding b\naction know\ndefendant o\nshould hav\nknown to d\naction invo\nor death of\n4 years of a\nof injury, li\nperiod does\nrun until th\nminor\u2019s eig\nor death of\nLimitation \ntolled durin\n\n statute\nns for\n claim is\n receipt of\n for review\n of Montana\ngal Panel.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "should"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 134
+  },
+  "extracted_date": "2025-11-05T02:38:33.015734",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:38.552745",
+  "summary": "after the xpiration from date egligent ears from teenth .105 rt orApplicable inst certainof limitatio rovidersmalpractice allegedtolled upon negligenceapplication ingby director servicesMedical Le sent orLimitation errordoes not be must beagain until in 3 yearsafter the ea r of date oforder of dis e plaintiffpanel chair reasonablyfrom the di discoveredconsent of ut no actionclaim, or th mencedfinal decisi from dateupon comp complainan",
+  "summary_method": "sumy",
+  "summary_char_count": 438,
+  "original_char_count": 830,
+  "compression_ratio": 0.53
+}

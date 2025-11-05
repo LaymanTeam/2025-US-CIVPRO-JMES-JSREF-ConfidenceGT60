@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-CAR-194",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "including individual \nnotice to all membersME R\nwho can be identified \n\nmissed or\nomised without\nproval of the\nexercising\nction over the\nC.P.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "can"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:29.200279",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:10.781938",
+  "summary": "including individual notice to all membersME R who can be identified",
+  "summary_method": "sumy",
+  "summary_char_count": 68,
+  "original_char_count": 141,
+  "compression_ratio": 0.48
+}

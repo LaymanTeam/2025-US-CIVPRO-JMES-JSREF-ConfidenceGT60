@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-PJ-2832",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "ceMD CTS & JUD PRO\nity\u00a7 6-103\n \n\nA court may exercise\npersonal jurisdiction\nover a nonresident\ndefendant in any\ncivil proceeding\narising out of the\nmarital relationship or\ninvolving a demand for\nchild support, spousal\nsupport, or counsel fees\nif the plaintiff resides\nin this State at the time\nsuit is filed and the\nnonresident defendant\nhas been personally\nserved with process\nin accordance with\nthe Maryland Rules\nand: (1) This State\nwas the matrimonial\ndomicile of the parties\nimmediately before\ntheir separation; or (2)\nThe obligation to pay\nchild support, spousal\nsupport, or counsel fees\narose under the laws\nof this State or under\nan agreement executed\nby one of the parties in\nthis State.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 116
+  },
+  "extracted_date": "2025-11-05T02:38:31.344235",
+  "citations": [
+    {
+      "text": "UnknownCitation('ity\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 19,
+      "offset_end": 23,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:13.997028",
+  "summary": "A court may exercise personal jurisdiction over a nonresident defendant in any civil proceeding arising out of the marital relationship or involving a demand for child support, spousal support, or counsel fees if the plaintiff resides in this State at the time suit is filed and the nonresident defendant has been personally served with process in accordance with the Maryland Rules and: (1) This State was the matrimonial domicile of the parties immediately before their separation; or (2) The obligation to pay child support, spousal support, or counsel fees arose under the laws of this State or under an agreement executed by one of the parties in this State.",
+  "summary_method": "sumy",
+  "summary_char_count": 663,
+  "original_char_count": 696,
+  "compression_ratio": 0.95
+}

@@ -1,0 +1,86 @@
+{
+  "snippet_id": "AL-G-RFS-6446",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "\u00a7\n2242 Definitions\n\nor a person with\na disability who\nhad received\nsweepstakes\npromotional\nmaterial in the\nUnited States\nmail, spent more\nthan $500 in the\npreceding year on\nany sweepstakes\npromotions, or\nany combination\nof sweepstakes\npromotions from\nthe same service,\nregardless of the\nidentities of the\noriginators of\nthe sweepstakes\npromotion and\nwho represented\nto the court that\nthe person felt\nthe need for the\ncourt's assistance\nto prevent the\nperson from\nincurring further\nexpense\n \nOR ST \u00a7 124.005\n \nRestraining\norders permitted\n \nOR ST \u00a7 124.020\n \nAction permitted\nbased upon\nfinancial abuse\n \nOR ST \u00a7 124.100\n \nOR ST \u00a7 124.110\n \nNoneRe\n req\n \n73 \n \n73 \n \n\ngistrationNothing in the\nuiredTelemarketer\nRegistration\nPA ST \u00a7 2243Act shall be\nconstrued to lim\nPA ST \u00a7 2244the remedies\navailable to\n\nNothing in theN\nTelemarketer \nRegistration\nAct shall be\nitconstrued to limit\nthe remedies\navailable to\n\none",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 143
+  },
+  "extracted_date": "2025-11-05T02:38:35.970031",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 497,
+      "offset_end": 498,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 546,
+      "offset_end": 547,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 610,
+      "offset_end": 611,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 628,
+      "offset_end": 629,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 729,
+      "offset_end": 730,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 771,
+      "offset_end": 772,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:22.590550",
+  "summary": "or a person with a disability who had received sweepstakes promotional material in the United States mail, spent more than $500 in the preceding year on any sweepstakes promotions, or any combination of sweepstakes promotions from the same service, regardless of the identities of the originators of the sweepstakes promotion and who represented to the court that the person felt the need for the court's assistance to prevent the person from incurring further expense",
+  "summary_method": "sumy",
+  "summary_char_count": 468,
+  "original_char_count": 911,
+  "compression_ratio": 0.51
+}

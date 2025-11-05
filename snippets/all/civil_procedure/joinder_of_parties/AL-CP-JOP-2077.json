@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-JOP-2077",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "All persons\nmay be joined in one\naction as defendants\nif there is asserted\nagainst them jointly,\nseverally, or in the\nalternative, any right to\n\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\nmatter\nthe fin\na. the \nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nclass, \nor und\nconce\nlitigat\nin the \nforum\ndifficu\nbe enc\nmanag\naction\n \nOK ST\n \nMisjoinder of partiesA Req\nis not ground forclass a\ndismissal of an action.more \nParties may be droppedclass m\nor added by order ofsued a\nthe court on motion ofparties\nany party or of its ownonly i\ninitiative at any stageis so n\nof the action and onjoinde\nsuch terms as are just.is imp\nAny claim against aThere\nparty may be severedlaw or\nand proceeded withto the \nseparately.claims\n of the\nOR R RCP ORCP 30parties\n the cla\nof the\nThe re\nparties\nadequ\n\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 166
+  },
+  "extracted_date": "2025-11-05T02:38:30.583890",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:57.758413",
+  "summary": "and th is sup availa the fai adjudi contro matter the fin a. the memb indivi the pr defens action and na litigat the co comm agains class, or und conce litigat in the forum difficu be enc manag action",
+  "summary_method": "sumy",
+  "summary_char_count": 200,
+  "original_char_count": 896,
+  "compression_ratio": 0.22
+}

@@ -1,0 +1,40 @@
+{
+  "state": "OK",
+  "state_code": "OK",
+  "domain_count": 10,
+  "subdomain_count": 17,
+  "total_snippets": 20,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/ok/adr.json"
+    },
+    {
+      "$ref": "../domains/ok/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/ok/class_action.json"
+    },
+    {
+      "$ref": "../domains/ok/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/ok/juries.json"
+    },
+    {
+      "$ref": "../domains/ok/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/ok/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/ok/notice.json"
+    },
+    {
+      "$ref": "../domains/ok/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/ok/venue.json"
+    }
+  ]
+}

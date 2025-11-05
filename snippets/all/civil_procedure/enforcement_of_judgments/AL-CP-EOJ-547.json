@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-EOJ-547",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "MT ST 25-13-201\n on \nWhere the execution\nis against the property\nof the judgment debtor,\nneyit may be issued to\nfthe sheriff or levying\nofficer of any county\nin the state; where it\nrequires the delivery\nof real or personal\n\nWhen the judgment\nrequires the sale of\nproperty, the same may\nbe enforced by a writ\nreciting such judgment\nor the material parts\nthereof and directing\nthe proper officer to\nexecute the judgment\nby making the sale and\napplying the proceeds\nin conformity therewith\n \nMT ST 25-13-202\n \nWhen the judgment\nrequires the\nperformance of any\nother act, a certified\ncopy of the judgment\nmay be served upon\nthe party against whom\nthe same is rendered\nor upon the person\nor officer required\nthereby or by law to\nobey the same, and\nobedience thereto may\n\n10 yearsNone\n  \nMT ST 27-2-201",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 139
+  },
+  "extracted_date": "2025-11-05T02:38:29.531847",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:21.598713",
+  "summary": "on Where the execution is against the property of the judgment debtor, neyit may be issued to fthe sheriff or levying officer of any county in the state; where it requires the delivery of real or personal",
+  "summary_method": "sumy",
+  "summary_char_count": 204,
+  "original_char_count": 796,
+  "compression_ratio": 0.26
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2866",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 67,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MI ST 600.701\n \nalThe existence of\nnany of the following\nrelationships between\nmitedan individual or his\nnagent and the state shall\nconstitute a sufficient\nbasis of jurisdiction\nto enable a court of\neralrecord of this state\nnto exercise limited\npersonal jurisdiction\nover the individual\ntedand to enable the court\nnto render personal\njudgments against\nthe individual or his\nralrepresentative arising\nnout of an act which\ncreates any of the\nfollowing relationships:\ned(1) The transaction of\nnany business within\nthe state.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:31.352459",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:14.701994",
+  "summary": "alThe existence of nany of the following relationships between mitedan individual or his nagent and the state shall constitute a sufficient basis of jurisdiction to enable a court of eralrecord of this state nto exercise limited personal jurisdiction over the individual tedand to enable the court nto render personal judgments against the individual or his ralrepresentative arising nout of an act which creates any of the following relationships: ed(1) The transaction of nany business within the state.",
+  "summary_method": "sumy",
+  "summary_char_count": 505,
+  "original_char_count": 521,
+  "compression_ratio": 0.97
+}

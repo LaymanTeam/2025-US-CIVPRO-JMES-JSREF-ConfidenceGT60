@@ -1,0 +1,39 @@
+{
+  "snippet_id": "MI-A-PSO-7097",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MI",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "No final decision until an opportunity is given to each party adversely affected to file exceptions\n(MCLS \u00a7 24.281)",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:36.751084",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 106,
+      "offset_end": 107,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:09.054732",
+  "summary": "No final decision until an opportunity is given to each party adversely affected to file exceptions",
+  "summary_method": "sumy",
+  "summary_char_count": 99,
+  "original_char_count": 115,
+  "compression_ratio": 0.86
+}

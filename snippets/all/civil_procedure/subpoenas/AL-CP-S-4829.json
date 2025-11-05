@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4829",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The\namount of $150,\ntogether with the\nsubpoena, shall\nbe tendered to the\nperson accepting the\nsubpoena for each\nday that the peace\nofficer, firefighter, state\nemployee, trial court\nemployee, or specified\ncounty employee is\nrequired to remain in\nattendance pursuant\nto the subpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:34.054431",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.697459",
+  "summary": "The amount of $150, together with the subpoena, shall be tendered to the person accepting the subpoena for each day that the peace officer, firefighter, state employee, trial court employee, or specified county employee is required to remain in attendance pursuant to the subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 281,
+  "original_char_count": 281,
+  "compression_ratio": 1.0
+}

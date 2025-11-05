@@ -1,0 +1,56 @@
+{
+  "snippet_id": "AL-CP-S-5091",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MD R RCP CIR CT\nRule 2-510\n \nCustodian of records\nmay comply by\ndelivering records to\nclerk of court at or\nbefore time specified\nfor production; when\nactual presence of\n\nAppearance feesA witn\n a subp\nMD CTS & JUD PRORule i\n\u00a7 7-204attach\n for fai\nthe su\nsuffici\n \nMD R\nRule 2\n \n\ness served with\noena under this\ns liable to body\nment and fine\nlure to obey\nbpoena without\nent excuse.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:34.094479",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 16,
+      "offset_end": 22,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 223,
+      "offset_end": 224,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 268,
+      "offset_end": 274,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:01.593403",
+  "summary": "ess served with oena under this s liable to body ment and fine lure to obey bpoena without ent excuse.",
+  "summary_method": "sumy",
+  "summary_char_count": 102,
+  "original_char_count": 380,
+  "compression_ratio": 0.27
+}

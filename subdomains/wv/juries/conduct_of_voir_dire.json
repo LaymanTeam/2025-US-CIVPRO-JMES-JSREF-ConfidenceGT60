@@ -1,0 +1,13 @@
+{
+  "state": "WV",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wv/juries/conduct_of_voir_dire/WV-J-COV-8984.json"
+    }
+  ]
+}

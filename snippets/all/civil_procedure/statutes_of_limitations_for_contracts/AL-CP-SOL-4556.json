@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4556",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "No claim to original U.S. \n\nthe debtor\nishes residence\noming, an action\nreign claim,\nent or contract,\ns or implied,\ncted or incurred\ncrued before\nbtor became a\nnt of Wyoming:\ns\n on a judgment:\ns\n civil action\nenced against\nited States shall\nred unless the\naint is filed\n six years\nGovernment Works.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:33.640079",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:47.434326",
+  "summary": "the debtor ishes residence oming, an action reign claim, ent or contract, s or implied, cted or incurred crued before btor became a nt of Wyoming: s on a judgment: s civil action enced against ited States shall red unless the aint is filed six years Government Works.",
+  "summary_method": "sumy",
+  "summary_char_count": 267,
+  "original_char_count": 298,
+  "compression_ratio": 0.9
+}

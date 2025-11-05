@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1425",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(2) All\njudgments for unpaid\nchild support that\nhave accrued under a\nsuperior court order or\nan order entered under\nthe administrative\nprocedure act shall\nbear interest at the rate\nof twelve percent.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:29.834315",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.806472",
+  "summary": "(2) All judgments for unpaid child support that have accrued under a superior court order or an order entered under the administrative procedure act shall bear interest at the rate of twelve percent.",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 199,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-2039",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 67,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "A person who\nis subject to service of\nprocess shall be joined\nas a party in the action,\nexcept as provided in\ndivision (B) of this\nrule, if the person\nhas an interest in or a\nclaim arising out of the\nfollowing situations:\n(1) Personal injury or\nproperty damage to\nthe person or property\nof the decedent which\nsurvives the decedent's\ndeath and a claim for\nwrongful death to\nthe same decedent if\ncaused by the same\nwrongful act; (2)\nPersonal injury or\nproperty damage to a\nhusband or wife and a\nclaim of the spouse for\nloss of consortium or\nexpenses or property\ndamage if caused by\nthe same wrongful act;\n(3) Personal injury or\nproperty damage to a\nminor and a claim of\nthe parent or guardian\nof the minor for loss\nof consortium or\nexpenses or property\ndamage if caused by\nthe same wrongful act;\n(4) Personal injury or\nproperty damage to\nan employee or agent\nand a claim of the\nemployer or principal\nfor property damage\nif caused by the same\nwrongful act.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 177
+  },
+  "extracted_date": "2025-11-05T02:38:30.579209",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:57.074920",
+  "summary": "A person who is subject to service of process shall be joined as a party in the action, except as provided in division (B) of this rule, if the person has an interest in or a claim arising out of the following situations: (1) Personal injury or property damage to the person or property of the decedent which survives the decedent's death and a claim for wrongful death to the same decedent if caused by the same wrongful act; (2) Personal injury or property damage to a husband or wife and a claim of the spouse for loss of consortium or expenses or property damage if caused by the same wrongful act; (3) Personal injury or property damage to a minor and a claim of the parent or guardian of the minor for loss of consortium or expenses or property damage if caused by the same wrongful act; (4) Personal injury or property damage to an employee or agent and a claim of the employer or principal for property damage if caused by the same wrongful act.",
+  "summary_method": "sumy",
+  "summary_char_count": 953,
+  "original_char_count": 953,
+  "compression_ratio": 1.0
+}

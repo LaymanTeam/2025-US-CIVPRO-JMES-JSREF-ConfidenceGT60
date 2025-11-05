@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-G-RFS-6433",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "organizations\nmay sponsor,\nstandards and\nconditions\n \nMO ST 311.070\nFinancial\ninterest in retail\nbusinesses by\ncertain licensees\nprohibited,\nexceptions--\npenalties--\ndefinitions--\nactivities\npermitted\nbetween\nwholesalers\nand licensees--\ncertain contracts\nunenforceable--\ninstallation of\nnonrefrigeration\ndispensing\naccessories--\ncontributions\nto certain\norganizations\npermitted, when--\nsale of Missouri\nwines only,\nlicense issued,\nwhen\n \nMO ST 407.610\nPromotion\nprogram, notice\nto attorney\ngeneral,\nrequirements--\nunlawful\npractices--\nfailure to comply,\npenalty\n \n\ns\nw\nr\no\np\na\nb\ns\nc\nr\ng\na\np\nf\no\n \nM\n3\n \nA\nb\ns\nu\nr\np\ns\nd\ns\nl\nb\np\no\np\na\nm\nl\ni\nr\na\nn\ns\nv\nt\nf\no\no\nt\no\n(\ns\nc\nn\no\np\n\nweepstakes in\nhich a person\nisks something\nf value for a\nrize; the general\nssembly may,\ny law, provide\ntandards and\nonditions to\negulate or\nuarantee the\nwarding of\nrizes provided\nor in such raffles\nr sweepstakes\nO CONST Art.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 157
+  },
+  "extracted_date": "2025-11-05T02:38:35.964418",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:22.329651",
+  "summary": "Financial interest in retail businesses by certain licensees prohibited, exceptions-- penalties-- definitions-- activities permitted between wholesalers and licensees-- certain contracts unenforceable-- installation of nonrefrigeration dispensing accessories-- contributions to certain organizations permitted, when-- sale of Missouri wines only, license issued, when",
+  "summary_method": "sumy",
+  "summary_char_count": 367,
+  "original_char_count": 898,
+  "compression_ratio": 0.41
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1364",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "This section shall not\napply until entry of\njudgment or to any\ncontractual obligation\nwhere interest is\nalready provided.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:29.825679",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:42.974266",
+  "summary": "This section shall not apply until entry of judgment or to any contractual obligation where interest is already provided.",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 121,
+  "compression_ratio": 1.0
+}

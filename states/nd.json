@@ -1,0 +1,37 @@
+{
+  "state": "ND",
+  "state_code": "ND",
+  "domain_count": 9,
+  "subdomain_count": 20,
+  "total_snippets": 24,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/nd/adr.json"
+    },
+    {
+      "$ref": "../domains/nd/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/nd/class_action.json"
+    },
+    {
+      "$ref": "../domains/nd/juries.json"
+    },
+    {
+      "$ref": "../domains/nd/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/nd/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/nd/notice.json"
+    },
+    {
+      "$ref": "../domains/nd/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/nd/venue.json"
+    }
+  ]
+}

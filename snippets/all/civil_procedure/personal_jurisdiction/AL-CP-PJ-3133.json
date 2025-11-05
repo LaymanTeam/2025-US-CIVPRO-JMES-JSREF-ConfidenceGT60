@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-PJ-3133",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A court\nin any matrimonial\naction or family court\nproceeding involving\na demand for support,\nalimony, maintenance,\ndistributive awards\nor special relief in\nmatrimonial actions\nmay exercise personal\njurisdiction over\nthe respondent\nor defendant\nnotwithstanding the\nfact that he or she no\nlonger is a resident\nor domiciliary of\nthis state, or over\nhis or her executor\n\nInsurance HoldingCusto\nCompanies.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:31.405453",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:19.990352",
+  "summary": "A court in any matrimonial action or family court proceeding involving a demand for support, alimony, maintenance, distributive awards or special relief in matrimonial actions may exercise personal jurisdiction over the respondent or defendant notwithstanding the fact that he or she no longer is a resident or domiciliary of this state, or over his or her executor",
+  "summary_method": "sumy",
+  "summary_char_count": 365,
+  "original_char_count": 400,
+  "compression_ratio": 0.91
+}

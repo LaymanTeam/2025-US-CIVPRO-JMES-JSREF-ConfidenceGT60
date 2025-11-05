@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-2018",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(1)\ns deferred by\nurt, as soon as\nable after the\nencement of a\nction the court\nold a hearing\ntermine whether\n the action is\naintained as\n action and\ner certify or\n to certify it\nass action.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:30.575633",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:56.729646",
+  "summary": "(1) s deferred by urt, as soon as able after the encement of a ction the court old a hearing termine whether the action is aintained as action and er certify or to certify it ass action.",
+  "summary_method": "sumy",
+  "summary_char_count": 186,
+  "original_char_count": 189,
+  "compression_ratio": 0.98
+}

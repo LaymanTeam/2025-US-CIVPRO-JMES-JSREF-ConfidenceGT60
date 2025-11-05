@@ -1,0 +1,66 @@
+{
+  "snippet_id": "AL-CP-S-5492",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 85,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "RI ST \u00a7 9-17-5.1\n \nParty or attorney\nserving subpoena shall\ntake reasonable steps to\navoid imposing undue\nburden or expense\non person subject to\nsubpoena; party need\nnot appear in person\nunless commanded,\nand may object in\nwriting within 14 days\nafter service or before\ntime specified for\ncompliance\n \nRI R RCP Rule 45\n \n\nfee, plus $0.10 per mile \nfor travelFailur\n adequ\nRI ST \u00a7 9-29-7obey s\n deeme\ncourt\n \nRI R R\n \n\ne without\nate excuse to\nubpoena may be\nd contempt of\nCP Rule 45",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 86
+  },
+  "extracted_date": "2025-11-05T02:38:34.154314",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 311,
+      "offset_end": 318,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 378,
+      "offset_end": 379,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 474,
+      "offset_end": 481,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:05.057259",
+  "summary": "Party or attorney serving subpoena shall take reasonable steps to avoid imposing undue burden or expense on person subject to subpoena; party need not appear in person unless commanded, and may object in writing within 14 days after service or before time specified for compliance",
+  "summary_method": "sumy",
+  "summary_char_count": 280,
+  "original_char_count": 481,
+  "compression_ratio": 0.58
+}

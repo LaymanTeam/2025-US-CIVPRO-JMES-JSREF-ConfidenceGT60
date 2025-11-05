@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-DAI-326",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "App\n\u00a7 27.7 Form of\nexamination; recor\nof examination; oa\nobjections and con\n\nP\nories\nLeave of court must\nbe obtained only if the\nplaintiff seeks to take\na deposition prior to\n Oralthe expiration of 30\ndays after the service\nof the summons and\ncomplaint\n \nGU ST SUPER CT\nRCP Rule 30\n \nof\nurt\nLeave of court must\nbe obtained if the\n.V, \u00a7plaintiff seeks to take\ntionsa deposition prior to\nthe expiration of 20\ndays after service of the\n.V,summons\n \n,32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 83
+  },
+  "extracted_date": "2025-11-05T02:38:29.320336",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 4,
+      "offset_end": 5,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 274,
+      "offset_end": 281,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7plaintiff', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 334,
+      "offset_end": 344,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:16.630692",
+  "summary": "ories Leave of court must be obtained only if the plaintiff seeks to take a deposition prior to Oralthe expiration of 30 days after the service of the summons and complaint",
+  "summary_method": "sumy",
+  "summary_char_count": 172,
+  "original_char_count": 459,
+  "compression_ratio": 0.37
+}

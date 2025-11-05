@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MS-LOA-EOD-9514",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Disability tolls limitation period; however, the saving for unsoundness of mind shall not extend for longer than 21 years\nMiss.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:39.603003",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:09.273804",
+  "summary": "Disability tolls limitation period; however, the saving for unsoundness of mind shall not extend for longer than 21 years Miss.",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 127,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,45 @@
+{
+  "snippet_id": "WV-J-COV-8984",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WV",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "Parties or their attorneys may examine any person who is called as a juror \n(W. Va. Code \u00a7 56-6-12; W. Va.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:38.202218",
+  "citations": [
+    {
+      "text": "FullLawCitation('W. Va. Code \u00a7 56-6-12', groups={'reporter': 'W. Va. Code', 'section': '56-6-12'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 77,
+      "offset_end": 98,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "W. Va. Code",
+        "section": "56-6-12"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:42.653690",
+  "summary": "Parties or their attorneys may examine any person who is called as a juror (W. Va. Code \u00a7 56-6-12; W. Va.",
+  "summary_method": "sumy",
+  "summary_char_count": 105,
+  "original_char_count": 106,
+  "compression_ratio": 0.99
+}

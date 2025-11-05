@@ -1,0 +1,117 @@
+{
+  "snippet_id": "AL-CP-CAR-159",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "Rule 3.762 Case\nconference\n \nCA ST CIVIL RU\nRule 3.763 Confer\norder\n \nCA ST CIVIL RU\nRule 3.764 Motion\nto certify or decert\na class or amend\nor modify an orde\ncertifying a class\n \nCA ST CIVIL RU\nRule 3.765 Class a\norder\n \nCA ST CIVIL RU\nRule 3.766 Notice\nclass members\n \nCA ST CIVIL RU\nRule 3.769 Settlem\nof class actions\n \nCA ST CIVIL RU\nRule 3.770 Dismis\nof class actions\n \nCA ST CIVIL RU\nRule 3.771 Judgm\n \nCOLORADO\n \nCO ST RCP Rule \nJoinder of Persons\nNeeded for Just\nAdjudication\n \nCO ST RCP Rule \nClass Actions\n \n\nLES\nence\nLES\nify\nr\nLES\nction\nLES\n to\nLES\nent\nLES\nsal\nLES\nent\nThe prerequisites for\na member or members\n19to sue or be sued on\nbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\n23impracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nCO ST RCP Rule 23\n \n\nIn any class actionThe co\nin which monetaryapprov\nrelief is sought, thevolunt\ncourt shall direct toor com\nthe members of thethe cla\nclass the best noticedefens\npracticable underclass\nthe circumstances, \nincluding individualCO ST\nnotice to all members \nwho can be identified\nthrough reasonable\neffort\n \nCO ST RCP Rule 23\n \n\nurt must\ne any settlement,\nary dismissal,\npromise of\nims, issues, or\nes of a certified\n RCP Rule 23",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "can",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 309
+  },
+  "extracted_date": "2025-11-05T02:38:29.187732",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 6,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 44,
+      "offset_end": 50,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 85,
+      "offset_end": 91,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 195,
+      "offset_end": 201,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 237,
+      "offset_end": 243,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 286,
+      "offset_end": 292,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 339,
+      "offset_end": 345,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 391,
+      "offset_end": 397,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1320,
+      "offset_end": 1327,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1643,
+      "offset_end": 1650,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1746,
+      "offset_end": 1753,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:41:37.130051",
+  "summary": "urt must e any settlement, ary dismissal, promise of ims, issues, or es of a certified RCP Rule 23",
+  "summary_method": "sumy",
+  "summary_char_count": 98,
+  "original_char_count": 1753,
+  "compression_ratio": 0.06
+}

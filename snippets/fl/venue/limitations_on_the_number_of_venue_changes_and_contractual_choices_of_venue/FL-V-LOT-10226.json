@@ -1,0 +1,33 @@
+{
+  "snippet_id": "FL-V-LOT-10226",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "Venue",
+  "subdomain": "Limitations on the Number of Venue Changes and Contractual Choices of Venue",
+  "text": "The court may order a second change of venue if it appears that any of the grounds for change of venue exist in the county to which the action was transferred (Fla. Stat.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:40.244640",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:00.277926",
+  "summary": "The court may order a second change of venue if it appears that any of the grounds for change of venue exist in the county to which the action was transferred (Fla. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 170,
+  "original_char_count": 170,
+  "compression_ratio": 1.0
+}

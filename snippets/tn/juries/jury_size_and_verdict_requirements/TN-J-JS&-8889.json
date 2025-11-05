@@ -1,0 +1,34 @@
+{
+  "snippet_id": "TN-J-JS&-8889",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "The parties may stipulate that the jury consist of less than that provided by law, or that a verdict of majority is sufficient (Tenn. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:38.193598",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:36.791798",
+  "summary": "The parties may stipulate that the jury consist of less than that provided by law, or that a verdict of majority is sufficient (Tenn. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 141,
+  "original_char_count": 141,
+  "compression_ratio": 1.0
+}

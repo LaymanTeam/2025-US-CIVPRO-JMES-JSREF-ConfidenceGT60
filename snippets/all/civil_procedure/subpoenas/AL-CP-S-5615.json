@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-S-5615",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nperson commanded\nto produce and permit\ninspection and copying\nof designated books,\npapers, documents\nor tangible things, or\n\namounts for meals, \nlodging and travel as itEvery\nmay deem reasonablesubpo\nfor the attendance ofafores\nsuch witness.neglec\n shall a\nWA ST 5.56.010to the \n behalf\nNo attachment shallhave b\nissue against a witnessfor all\nin any civil action,which\nunless his or her feesmay h\nfor mileage and oneby rea\nday's attendance haveher no\nbeen tendered orPROV\npaid in advance, ifsuch w\npreviously demandedthe fee\nby such witness frommileag\nthe person serving theattend\nsubpoena.tender\n advan\nWA ST 12.16.030by him\n time o\nWitness fees will \nnot be allowed anyWA S\nwitness after the day \non which his testimonyFailur\nis given, except whenwithou\nthe witness has in openexcuse\ncourt been requiredsubpo\nto remain in furtherthat pe\nattendance, and whendeeme\nso required the clerkthe co\nshall note that fact.the su\n  \nWA R SUPER CT CIVWA R\nCR 45CR 45\n  \nWitness fees andThe co\nmileage shall bethe sh\ncalculated and paid assuch s\nin the circuit court.subpo\n and m\nWV ST \u00a7 50-5-4willfu\n thereo\nA person attending anyperson\ncourt or other tribunal,accord\nunder a summonsprovis\nor recognizance as aeleven\nwitness, shall receive \nnot less than $10 norWV S\nmore than $20, to be \nfixed by the court or\n\n person\nenaed as\naid, and\nting to appear,\nlso be liable\nparty in whose\n he or she may\neen subpoenaed,\n damages\n such party\nave sustained\nson of his or\nnappearance:\nIDED, That\nitness had\ns allowed for\ne and one day's\nance paid, or\ned him or her, in\nce, if demanded\n or her at the\nf the service.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "will",
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 270
+  },
+  "extracted_date": "2025-11-05T02:38:34.174944",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1078,
+      "offset_end": 1079,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:07.463735",
+  "summary": "person commanded to produce and permit inspection and copying of designated books, papers, documents or tangible things, or",
+  "summary_method": "sumy",
+  "summary_char_count": 123,
+  "original_char_count": 1598,
+  "compression_ratio": 0.08
+}

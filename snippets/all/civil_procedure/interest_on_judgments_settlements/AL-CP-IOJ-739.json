@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-739",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Any insurer\nor defendant with\nwhom the settlement\nwas reached that fails\nto tender settlement\nproceeds within the\ntime limit set forth in\nthis section shall be\nliable for interest at a\nrate of twelve per cent\na year on the amount\nof such settlement\nproceeds computed\nfrom the date such time\nlimit expired.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:29.748387",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:26.448709",
+  "summary": "Any insurer or defendant with whom the settlement was reached that fails to tender settlement proceeds within the time limit set forth in this section shall be liable for interest at a rate of twelve per cent a year on the amount of such settlement proceeds computed from the date such time limit expired.",
+  "summary_method": "sumy",
+  "summary_char_count": 305,
+  "original_char_count": 305,
+  "compression_ratio": 1.0
+}

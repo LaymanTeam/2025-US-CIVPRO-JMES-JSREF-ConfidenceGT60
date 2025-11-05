@@ -1,0 +1,31 @@
+{
+  "snippet_id": "GA-J-COV-8509",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "GA",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The parties have the right to an individual examination of the panel of prospective jurors (O.C.G.A.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:38.160413",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:38.892024",
+  "summary": "The parties have the right to an individual examination of the panel of prospective jurors (O.C.G.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 100,
+  "original_char_count": 100,
+  "compression_ratio": 1.0
+}

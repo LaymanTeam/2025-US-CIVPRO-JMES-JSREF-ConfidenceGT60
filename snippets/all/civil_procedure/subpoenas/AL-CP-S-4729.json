@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-4729",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A ci\nf, but may lawfully be issued \nto obey it.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:34.035919",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.551145",
+  "summary": "A ci f, but may lawfully be issued to obey it.",
+  "summary_method": "sumy",
+  "summary_char_count": 46,
+  "original_char_count": 47,
+  "compression_ratio": 0.98
+}

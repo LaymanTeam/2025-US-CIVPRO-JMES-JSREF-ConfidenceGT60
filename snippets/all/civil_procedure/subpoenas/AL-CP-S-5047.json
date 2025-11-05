@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5047",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "However,\nno such appearance\nfee shall be paid to\na witness or officer\nrequired to be present\nas a witness on behalf\nof a law enforcement\nofficer or fire service\nperson in any appeal\ntaken by the law\nenforcement officer\n\nwhich his attendance1357.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:34.089755",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.767089",
+  "summary": "However, no such appearance fee shall be paid to a witness or officer required to be present as a witness on behalf of a law enforcement officer or fire service person in any appeal taken by the law enforcement officer",
+  "summary_method": "sumy",
+  "summary_char_count": 218,
+  "original_char_count": 245,
+  "compression_ratio": 0.89
+}

@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-PJ-2917",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MN ST \u00a7 518C.201\n \n(a) Except as otherwise\nprovided in section\n518D.204, a court\nof this state has\njurisdiction to make\nan initial child custody\ndetermination only\nif: (1) this state is\nthe home state of the\nchild on the date of\nthe commencement\nof the proceeding, or\nwas the home state\nof the child within\nsix months before the\n\napplies if, in person orjurisdi\nthrough an agent, thecourts\nforeign corporation orin any\nnonresident individual:relatin\n(a) Commits orby (1)\nthreatens to commitor aut\nany act in the stateof the\nwhich would impair,provid\npollute or destroy the524.4-\nair, water, land, orreceiv\nother natural resourcesof mo\nlocated within the state,delive\nor (b) Commits orunder \nthreatens to commit524.4-\nany act outside the stateany ac\nwhich would impair,repres\npollute or destroy thestate w\nair, water, land, orhave g\nother natural resourcesjurisdi\nlocated within the state,person\nor (c) Engages in anyas an i\nother of the activitiesJurisd\nspecified in sectionis limi\n543.19.or val\n proper\nMN ST \u00a7 116B.11 \n MN S\nPrincipals.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 166
+  },
+  "extracted_date": "2025-11-05T02:38:31.360727",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1010,
+      "offset_end": 1011,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:15.605358",
+  "summary": "applies if, in person orjurisdi through an agent, thecourts foreign corporation orin any nonresident individual:relatin (a) Commits orby (1) threatens to commitor aut any act in the stateof the which would impair,provid pollute or destroy the524.4- air, water, land, orreceiv other natural resourcesof mo located within the state,delive or (b) Commits orunder threatens to commit524.4- any act outside the stateany ac which would impair,repres pollute or destroy thestate w air, water, land, orhave g other natural resourcesjurisdi located within the state,person or (c) Engages in anyas an i other of the activitiesJurisd specified in sectionis limi 543.19.or val proper",
+  "summary_method": "sumy",
+  "summary_char_count": 671,
+  "original_char_count": 1038,
+  "compression_ratio": 0.65
+}

@@ -1,0 +1,13 @@
+{
+  "state": "TX",
+  "domain": "Service of Process",
+  "subdomain": "Bonds/ Expungement",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tx/service_of_process/bonds__expungement/TX-SOP-BE-10152.json"
+    }
+  ]
+}

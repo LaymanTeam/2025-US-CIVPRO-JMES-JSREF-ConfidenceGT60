@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-IOJ-1385",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 105,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "3TN ST \u00a7 45-5-405\nst \nInterest on judgments,\nincluding decrees\nand municipal court\njudgments, shall\nbe computed at the\neffective rate of ten\npercent (10%) per\nannum, except as may\nbe otherwise provided\nor permitted by statute;\nprovided, that where\na judgment is based\non a note, contract, or\nother writing fixing a\nrate of interest within\nthe limits provided in\n\u00a7 47-14-103 for that\nparticular category\nof transaction, the\njudgment shall bear\ninterest at the rate so\nfixed.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern"
+    ],
+    "word_count": 79
+  },
+  "extracted_date": "2025-11-05T02:38:29.828591",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 362,
+      "offset_end": 363,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:43.343874",
+  "summary": "st Interest on judgments, including decrees and municipal court judgments, shall be computed at the effective rate of ten percent (10%) per annum, except as may be otherwise provided or permitted by statute; provided, that where a judgment is based on a note, contract, or other writing fixing a rate of interest within the limits provided in \u00a7 47-14-103 for that particular category of transaction, the judgment shall bear interest at the rate so fixed.",
+  "summary_method": "sumy",
+  "summary_char_count": 454,
+  "original_char_count": 473,
+  "compression_ratio": 0.96
+}

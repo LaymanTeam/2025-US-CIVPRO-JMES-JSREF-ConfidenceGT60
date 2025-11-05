@@ -1,0 +1,24 @@
+{
+  "state": "UT",
+  "domain": "Juries",
+  "subdomain_count": 5,
+  "total_snippets": 6,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ut/juries/conduct_of_voir_dire.json"
+    },
+    {
+      "$ref": "../../subdomains/ut/juries/jury_size_and_verdict_requirements.json"
+    },
+    {
+      "$ref": "../../subdomains/ut/juries/number_of_alternate_jurors.json"
+    },
+    {
+      "$ref": "../../subdomains/ut/juries/number_of_peremptory_challenges.json"
+    },
+    {
+      "$ref": "../../subdomains/ut/juries/time_to_demand_a_jury_trial_or_consent_to_waive_the_right_to_a_jury_trial.json"
+    }
+  ]
+}

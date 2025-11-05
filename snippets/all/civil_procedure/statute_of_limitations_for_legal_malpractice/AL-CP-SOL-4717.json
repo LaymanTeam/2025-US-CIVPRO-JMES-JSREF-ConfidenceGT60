@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4717",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "Action base\ncontract or l\nexpress or im\nexcept those\nmust be com\nwithin six y\ncause of act\nAction base\nto person or\nanother not \non contract \notherwise sp\nmust be com\nwithin two y\ncause of act\n \n5 V.I.C.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:33.873133",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:51.051244",
+  "summary": "Action base contract or l express or im except those must be com within six y cause of act Action base to person or another not on contract otherwise sp must be com within two y cause of act",
+  "summary_method": "sumy",
+  "summary_char_count": 190,
+  "original_char_count": 203,
+  "compression_ratio": 0.94
+}

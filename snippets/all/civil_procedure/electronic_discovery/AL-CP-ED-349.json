@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-ED-349",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "26\n \nIn federal court, if party\nseeking electronically\nstored information\nbelieves in good faith\nthere is significant\nrisk information\nwill be destroyed,\nconsideration of\ndiscovery motion may\nbe expedited\n \nCT R USDCT L.Civ.R.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:29.384548",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:17.086114",
+  "summary": "In federal court, if party seeking electronically stored information believes in good faith there is significant risk information will be destroyed, consideration of discovery motion may be expedited",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 226,
+  "compression_ratio": 0.88
+}

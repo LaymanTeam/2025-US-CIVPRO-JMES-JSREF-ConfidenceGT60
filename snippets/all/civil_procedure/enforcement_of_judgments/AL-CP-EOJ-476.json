@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-EOJ-476",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "(6) Final money\njudgments arising\nout of the conduct\nby the defendant of\na trade, business, or\nprofession.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:29.503651",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:19.872577",
+  "summary": "(6) Final money judgments arising out of the conduct by the defendant of a trade, business, or profession.",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 106,
+  "compression_ratio": 1.0
+}

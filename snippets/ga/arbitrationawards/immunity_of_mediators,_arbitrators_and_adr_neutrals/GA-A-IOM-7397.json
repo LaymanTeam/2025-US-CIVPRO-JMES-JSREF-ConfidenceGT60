@@ -1,0 +1,34 @@
+{
+  "snippet_id": "GA-A-IOM-7397",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "GA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "No neutral in a court-annexed or court-referred program shall be held liable for civil damages for any statement, action, omission or decision made in the course of any ADR process unless it is 1) grossly negligent and made with malice or 2) is in willful disregard of the safety or property of any party to the ADR process (Ga. Alternate Disp.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:37.085257",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.133694",
+  "summary": "No neutral in a court-annexed or court-referred program shall be held liable for civil damages for any statement, action, omission or decision made in the course of any ADR process unless it is 1) grossly negligent and made with malice or 2) is in willful disregard of the safety or property of any party to the ADR process (Ga. Alternate Disp.",
+  "summary_method": "sumy",
+  "summary_char_count": 344,
+  "original_char_count": 344,
+  "compression_ratio": 1.0
+}

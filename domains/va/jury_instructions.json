@@ -1,0 +1,12 @@
+{
+  "state": "VA",
+  "domain": "Jury Instructions",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/va/jury_instructions/questioning_of_witnesses_by_the_jury,_juror_note_taking,_and_juror_notebooks.json"
+    }
+  ]
+}

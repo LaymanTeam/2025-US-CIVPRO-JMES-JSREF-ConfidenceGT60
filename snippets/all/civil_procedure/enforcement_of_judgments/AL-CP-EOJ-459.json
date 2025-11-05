@@ -1,0 +1,116 @@
+{
+  "snippet_id": "AL-CP-EOJ-459",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "Property liable\n \nAK ST \u00a7 09.35.10\nExecution against\nproperty\n \nAK ST \u00a7 09.35.11\nExecution procedu\n \nAK ST \u00a7 09.35.13\nThird party claims\n \nAK ST \u00a7 09.35.14\nNotice of sale on\nexecution\n \nAK ST \u00a7 09.35.14\nAction to establish\nnewspaper or Inter\nwebsite status, Et \n \nARIZONA\n \nAZ ST \u00a7 12-1522\nAffidavit for issua\nof writ of attachme\n \nAZ ST \u00a7 12-1526\nIssuance of writ;\ncontents\n \nAZ ST \u00a7 12-1551\nIssuance of writ of\nexecution; limitati\nrenewal; death of\njudgment debtor;\napplicability\n \nAZ ST \u00a7 12-1552\nTypes of execution\nform\n \nAZ ST \u00a7 12-1553\nGeneral execution\n \n\nit shall require the\nofficer or person to\n0satisfy the judgment,\nwith interest, out of the\npersonal property of the\ndebtor, and, if sufficient\n0personal property\nrecannot be found, then\nout of the real property\n0belonging to the debtor\non the day when the\njudgment became a\n0lien or at any time\nafter that day; if the\nwrit is against real or\npersonal property in the\n2hands of the judgment\ndebtor's personal\nnetrepresentatives, heirs,\nseq.devisees, legatees,\ntenants, or trustees, it\nshall require the officer\nor person to satisfy the\njudgment, with interest,\nout of that property\n \nAK ST \u00a7 09.35.030\n \nA general execution\nshall state the amount\nof the judgment and\nncecosts and the amount\nntdue, and shall require\nthe officer: 1.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 216
+  },
+  "extracted_date": "2025-11-05T02:38:29.500032",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 24,
+      "offset_end": 25,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 70,
+      "offset_end": 71,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 107,
+      "offset_end": 108,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 145,
+      "offset_end": 146,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 192,
+      "offset_end": 193,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 280,
+      "offset_end": 281,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 338,
+      "offset_end": 339,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 383,
+      "offset_end": 384,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 490,
+      "offset_end": 491,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 532,
+      "offset_end": 533,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1152,
+      "offset_end": 1153,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:19.505559",
+  "summary": "Issuance of writ of execution; limitati renewal; death of judgment debtor; applicability",
+  "summary_method": "sumy",
+  "summary_char_count": 88,
+  "original_char_count": 1293,
+  "compression_ratio": 0.07
+}

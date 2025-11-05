@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-EOJ-568",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "NORTH DAKOTA\n \nND ST 28-20-08\nJudgment may ord\ndelivery of posses\nEnforcement\n \nND ST 28-20-11 H\njudgment entered-\nNotice when enter\n \nND ST 28-20-21\nRenewal of judgm\nby affidavit\n \nND ST 28-21-01\nExecution at any t\nwithin ten years\n \nND ST 28-21-03 T\nkinds of execution\n \nND ST 28-21-03.1\nGeneral execution\n \nND ST 28-21-04\nSpecial executions\n \nND ST 28-21-04.1\nSelf-execution\njudgments\n \nND ST 28-21-04.2\nSummary executio\non moneys retaine\npursuant to\ngarnishment\n \nND ST 28-21-05\nExecution issued t\nsheriff of counties\nwhere judgment\ndocketed\n \nND ST 28-21-05.1\nLevy with certified\ncopy of judgment\n \n\nEvery judgment that\ncontains a direction\nfor the sale of specific\nerreal property also may\nsion--direct the delivery\nof the possession of\nthe property to the\nowpurchaser, and the\n-officer receiving the\nedexecution or order of\nsale may enforce the\njudgment by putting the\nentspurchaser in possession\nof the premises as\nif special execution\nhad been directed to\nimethe purchaser for that\npurpose; judgment\ncreditor must show\nwothat the debtor has\nan interest in the real\nproperty that is the\nsubject of the judgment\n \nND ST 28-20-08\n \nn\nd\no\n\nin possession\n \nNC ST \u00a7 1-209\n \nThe judgment must\nspecify clearly the\nrelief granted or other\ndetermination of the\naction; entry of the\njudgment must be\nmade by the clerk in\nthe register of civil\nactions; entry of any\njudgment affecting the\ntitle or possession of\nreal property, except\njudgments required\nto be docketed is not\nnotice of its contents\nor constructive notice\nof such judgment to\na subsequent bona\nfide purchaser or\nencumbrancer, nor to\na privy of any party\nto such judgment\nwho is otherwise a\nsubsequent purchaser\nor encumbrancer in\ngood faith, and for a\nvaluable consideration,\nuntil a certified copy\nof such judgment is\nrecorded in the office\nof the recorder in the\ncounty in which such\nproperty is located\n \nND ST 28-20-11\n \n\n10 yearsAny ju\n in who\nND ST 28-20-21directs\n of mo\nmay b\noffice\nany di\nstate m\nby the\nthe jud\nor of h\nrepres\nattorn\nany tim\ndays p\nexpira\nfrom t\nof suc\n \nND ST\n \n\ndgment which\nle or in part\n the payment\nney and which\ne docketed in the\n of the clerk of\nstrict court in this\nay be renewed\n affidavit of\ngment creditor\nis personal\nentative, agent,\ney, or assignee at\ne within ninety\nreceding the\ntion of ten years\nhe first docketing\nh judgment\n 28-20-21",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "must",
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 400
+  },
+  "extracted_date": "2025-11-05T02:38:29.540221",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1167,
+      "offset_end": 1168,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:22.086337",
+  "summary": "10 yearsAny ju in who ND ST 28-20-21directs of mo may b office any di state m by the the jud or of h repres attorn any tim days p expira from t of suc",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 2339,
+  "compression_ratio": 0.06
+}

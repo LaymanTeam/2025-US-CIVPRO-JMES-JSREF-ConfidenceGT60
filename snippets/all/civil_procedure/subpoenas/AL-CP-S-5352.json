@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5352",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If\nobjection is made under\nsubdivision (3) of this\nsubsection, the party\nserving the subpoena\nshall not be entitled to\ncompel the subpoenaed\nperson's appearance\nat a deposition or\nto inspect and copy\nmaterials to which an\nobjection has been\nmade except pursuant\nto an order of the court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:34.134100",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.747537",
+  "summary": "If objection is made under subdivision (3) of this subsection, the party serving the subpoena shall not be entitled to compel the subpoenaed person's appearance at a deposition or to inspect and copy materials to which an objection has been made except pursuant to an order of the court.",
+  "summary_method": "sumy",
+  "summary_char_count": 287,
+  "original_char_count": 287,
+  "compression_ratio": 1.0
+}

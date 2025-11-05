@@ -1,0 +1,58 @@
+{
+  "snippet_id": "AL-G-RFS-6413",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "Exceptions\n \n\ncheck is used it \nmust clearly and\nconspicuously\nbear the phrase\n\"THIS IS NOT\nA CHECK\"\ndiagonally printed\non the face of the\ncheck\n \nCT ST \u00a7 42-299\n \nRestrictions\non advertising:\nno person may\nadvertise a\nsweepstakes\nif there is any\ncondition or\nrestriction\nattached to the\nreceipt of any\nprize unless\nno purchase\nrequired, unless\nthe condition to\nclaim the prize is\ndoes not require\nany consideration,\nsuch as those\nenumerated in\nsection\n \nCT ST \u00a7 42-296\n \nRequired\ndisclosures:\na person\nadvertising a\nsweepstakes\nshall disclose\nin immediate\nproximity to and\nin at least the\nsame size and\nface type as the\ndescription of\neach prize in the\nadvertisements,\nincluding but\nnot limited to\nthe value of the\nprize, the odds\n\nsections 42-295\n42-299, inclusiv\nshall be deemed\nan unfair or\ndeceptive trade\npractice under\nsubsection (a) o\nsection 42-110b\n \nCT ST \u00a7 42-300\n \n\n to  \ne,\nf",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 149
+  },
+  "extracted_date": "2025-11-05T02:38:35.956655",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 153,
+      "offset_end": 154,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 461,
+      "offset_end": 462,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 867,
+      "offset_end": 868,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:21.974651",
+  "summary": "Restrictions on advertising: no person may advertise a sweepstakes if there is any condition or restriction attached to the receipt of any prize unless no purchase required, unless the condition to claim the prize is does not require any consideration, such as those enumerated in section",
+  "summary_method": "sumy",
+  "summary_char_count": 288,
+  "original_char_count": 889,
+  "compression_ratio": 0.32
+}

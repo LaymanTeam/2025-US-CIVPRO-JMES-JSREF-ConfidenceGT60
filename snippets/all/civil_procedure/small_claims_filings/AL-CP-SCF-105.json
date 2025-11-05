@@ -1,0 +1,115 @@
+{
+  "snippet_id": "AL-CP-SCF-105",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "TN ST \u00a7 16-15-50\nJurisdiction\n \nTN ST \u00a7 16-15-71\nCommencement;\nlimitation of action\n \nTN ST \u00a7 16-15-71\nAppeal and review\npresumption\n \nTN ST \u00a7 16-15-72\nHigher courts; me\ncase; trial de novo\n \nTEXAS\n \nTX GOVT \u00a7 27.06\nSmall Claims\n \nTX R RCP Rule 5\nApplication of Ru\nJustice Court Case\n \nTX R RCP Rule 5\nPetition\n \nTX R RCP Rule 5\nFees; Inability to\nAfford Fees\n \nTX R RCP Rule 5\nAnswer\n \nTX R RCP Rule 5\nCounterclaim; Cro\nClaim; Third Party\nClaim\n \nTX R RCP Rule 5\nAppeal\n \n\n \n1\n0\ns\n9\n;\n9\nrits of\nOn filing the petition,\nthe plaintiff must pay\n0the appropriate filing\nfee and service fees, if\nany, with the court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 117
+  },
+  "extracted_date": "2025-11-05T02:38:29.058087",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 38,
+      "offset_end": 39,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 92,
+      "offset_end": 93,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 141,
+      "offset_end": 142,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 208,
+      "offset_end": 209,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 240,
+      "offset_end": 246,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 295,
+      "offset_end": 301,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 322,
+      "offset_end": 328,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 371,
+      "offset_end": 377,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 396,
+      "offset_end": 402,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 457,
+      "offset_end": 463,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:12.505838",
+  "summary": "TX R RCP Rule 5 Application of Ru Justice Court Case",
+  "summary_method": "sumy",
+  "summary_char_count": 52,
+  "original_char_count": 612,
+  "compression_ratio": 0.08
+}

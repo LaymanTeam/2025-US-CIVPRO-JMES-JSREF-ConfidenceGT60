@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-SCF-104",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "efendant must\neposit the sum\n0 to secure\nintiff for costs\n damages\n the court may\nine the plaintiff\nonably entitled to\ne\n \u00a7 15-39-57",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:29.057707",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 122,
+      "offset_end": 123,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:12.481487",
+  "summary": "efendant must eposit the sum 0 to secure intiff for costs damages the court may ine the plaintiff onably entitled to e \u00a7 15-39-57",
+  "summary_method": "sumy",
+  "summary_char_count": 129,
+  "original_char_count": 132,
+  "compression_ratio": 0.98
+}

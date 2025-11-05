@@ -1,0 +1,31 @@
+{
+  "snippet_id": "UT-A-ICH-7252",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "UT",
+  "domain": "ADR",
+  "subdomain": "Independent Central Hearing Panel",
+  "text": "Administrative law judge\n(Utah Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 6
+  },
+  "extracted_date": "2025-11-05T02:38:36.767426",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:42.419902",
+  "summary": "Administrative law judge (Utah Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 40,
+  "original_char_count": 40,
+  "compression_ratio": 1.0
+}

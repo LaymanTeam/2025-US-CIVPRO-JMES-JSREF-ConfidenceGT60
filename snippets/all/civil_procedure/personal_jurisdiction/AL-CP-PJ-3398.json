@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3398",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 129,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(10)\nCommitting any\nviolation within the\njurisdiction of this\nCommonwealth of\nany statute, home rule\ncharter, local ordinance\nor resolution, or rule or\nregulation promulgated\nthereunder by any\ngovernment unit or of\nany order of court or\nother government unit.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:31.449717",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:25.793333",
+  "summary": "(10) Committing any violation within the jurisdiction of this Commonwealth of any statute, home rule charter, local ordinance or resolution, or rule or regulation promulgated thereunder by any government unit or of any order of court or other government unit.",
+  "summary_method": "sumy",
+  "summary_char_count": 259,
+  "original_char_count": 259,
+  "compression_ratio": 1.0
+}

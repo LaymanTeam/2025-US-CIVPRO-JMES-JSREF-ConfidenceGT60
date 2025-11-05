@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-748",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The\ninterest rate established\nby the Chief Financial\nOfficer shall take effect\non the first day of each\nfollowing calendar\nquarter.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:29.749738",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:26.661923",
+  "summary": "The interest rate established by the Chief Financial Officer shall take effect on the first day of each following calendar quarter.",
+  "summary_method": "sumy",
+  "summary_char_count": 131,
+  "original_char_count": 131,
+  "compression_ratio": 1.0
+}

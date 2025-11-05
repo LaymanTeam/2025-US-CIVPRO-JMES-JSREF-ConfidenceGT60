@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-5668",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 109,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "T \u00a7 1-12-108\n person\nenaed as a\ns fails to attend,\nuilty of contempt\nall be fined\n costs for his\nension unless\nws reasonable\nfor his failure to\n, in which case\nrty requiring the\nrance shall pay\nsts.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:34.183145",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2,
+      "offset_end": 3,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:08.421304",
+  "summary": "person enaed as a s fails to attend, uilty of contempt all be fined costs for his ension unless ws reasonable for his failure to , in which case rty requiring the rance shall pay sts.",
+  "summary_method": "sumy",
+  "summary_char_count": 183,
+  "original_char_count": 198,
+  "compression_ratio": 0.92
+}

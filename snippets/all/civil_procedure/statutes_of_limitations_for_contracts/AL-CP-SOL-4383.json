@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4383",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Contracts, whethe\nare not met, a cau\nthe permitted time\nmay have special\nthe scope of this \nperiods relating to\nThis survey will \njudgements.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:33.575782",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:43.904919",
+  "summary": "Contracts, whethe are not met, a cau the permitted time may have special the scope of this periods relating to This survey will judgements.",
+  "summary_method": "sumy",
+  "summary_char_count": 139,
+  "original_char_count": 141,
+  "compression_ratio": 0.99
+}

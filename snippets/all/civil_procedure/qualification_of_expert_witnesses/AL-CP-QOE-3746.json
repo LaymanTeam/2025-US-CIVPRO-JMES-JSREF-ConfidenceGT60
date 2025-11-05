@@ -1,0 +1,114 @@
+{
+  "snippet_id": "AL-CP-QOE-3746",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "DE ST TI 18 \u00a7 68\nAffidavit of Merit\nexpert medical\ntestimony\n \nDE ST TI 18 \u00a7 68\nExpert witness\n \nDE R REV Rule 6\nInterpreter\n \nDE R REV Rule 7\nTestimony By Exp\nWitnesses\n \nDISTRICT OF\nCOLUMBIA\n \nDC R RCP Rule 2\nDuty to Disclose;\nGeneral Provision\nGoverning Discov\n \nDC R JUV Rule 2\nExpert Witnesses a\nInterpreters\n \nFLORIDA\n \nFL ST \u00a7 90.702\nTestimony by expe\n \nFL ST \u00a7 393.11\nInvoluntary admis\nto residential servi\n \nFL ST \u00a7 766.102\nMedical negligenc\nstandards of recov\nexpert witness\n \nFL ST FAM LAW\n12.363 Evaluation\nMinor Child\n \n\n \n53\n,\n54\n04\n02\nert\nNone\n \n6\ns\nery\n8\nnd\nYes\n \nFL ST \u00a7 766.102\nrts \nsion\nces\ne;\nery;\n Rule\n of\n\nimmediately preceding\nthe alleged occurrence\n \nDE ST TI 18 \u00a7 6853\n \nNone\n \nYes: if the defendant is\na specialist, during the\nthree years immediately\npreceding the alleged\noccurrence the expert\nmust have been\nengaged in active\nclinical practice (or\nconsulting relating\nthereto) in the same or\nsimilar specialty as the\ndefendant, in teaching,\nor in a qualified\nresearch project; if\nthe defendant is a\ngeneral practitioner, the\nexpert must have been\nengaged during the\nfive years immediately\npreceding the alleged\noccurrence in active\nclinical practice as a\ngeneral practitioner\n(or consulting relating\n\n  \nNoneNone\n  \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 213
+  },
+  "extracted_date": "2025-11-05T02:38:32.699213",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 75,
+      "offset_end": 76,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 6",
+      "type": "court_rule",
+      "offset_start": 106,
+      "offset_end": 112,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 136,
+      "offset_end": 142,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 204,
+      "offset_end": 210,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 275,
+      "offset_end": 281,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 332,
+      "offset_end": 333,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 367,
+      "offset_end": 368,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 423,
+      "offset_end": 424,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 586,
+      "offset_end": 587,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 688,
+      "offset_end": 689,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:40:31.353880",
+  "summary": "Yes: if the defendant is a specialist, during the three years immediately preceding the alleged occurrence the expert must have been engaged in active clinical practice (or consulting relating thereto) in the same or similar specialty as the defendant, in teaching, or in a qualified research project; if the defendant is a general practitioner, the expert must have been engaged during the five years immediately preceding the alleged occurrence in active clinical practice as a general practitioner (or consulting relating",
+  "summary_method": "sumy",
+  "summary_char_count": 524,
+  "original_char_count": 1253,
+  "compression_ratio": 0.42
+}

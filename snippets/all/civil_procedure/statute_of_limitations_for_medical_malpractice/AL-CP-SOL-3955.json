@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-3955",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Aff\nmerit and cur\nvitae shall be\nin envelope f\nand shall rem\nand confiden\nnot be a publ\nnor discovera\nmedical negl\naction.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:32.982268",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.194735",
+  "summary": "Aff merit and cur vitae shall be in envelope f and shall rem and confiden not be a publ nor discovera medical negl action.",
+  "summary_method": "sumy",
+  "summary_char_count": 122,
+  "original_char_count": 122,
+  "compression_ratio": 1.0
+}

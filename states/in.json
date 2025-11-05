@@ -1,0 +1,34 @@
+{
+  "state": "IN",
+  "state_code": "IN",
+  "domain_count": 8,
+  "subdomain_count": 24,
+  "total_snippets": 33,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/in/adr.json"
+    },
+    {
+      "$ref": "../domains/in/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/in/class_action.json"
+    },
+    {
+      "$ref": "../domains/in/juries.json"
+    },
+    {
+      "$ref": "../domains/in/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/in/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/in/notice.json"
+    },
+    {
+      "$ref": "../domains/in/venue.json"
+    }
+  ]
+}

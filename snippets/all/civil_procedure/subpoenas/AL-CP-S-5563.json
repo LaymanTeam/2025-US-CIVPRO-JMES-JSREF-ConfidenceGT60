@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5563",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "UT ST \u00a7 78B-1-130\n \nEvery person who\nhas been in good\nfaith served with a\nsubpoena to attend as a\nwitness before a court,\njudge, commissioner,\nreferee or other\nperson, in a case where\nthe disobedience\nof the witness may\nbe punished as a\ncontempt, is exempt\nfrom arrest in a civil\naction while going to\nthe place of attendance,\nnecessarily remaining\nthere and returning\ntherefrom.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 66
+  },
+  "extracted_date": "2025-11-05T02:38:34.166054",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:06.183043",
+  "summary": "Every person who has been in good faith served with a subpoena to attend as a witness before a court, judge, commissioner, referee or other person, in a case where the disobedience of the witness may be punished as a contempt, is exempt from arrest in a civil action while going to the place of attendance, necessarily remaining there and returning therefrom.",
+  "summary_method": "sumy",
+  "summary_char_count": 359,
+  "original_char_count": 379,
+  "compression_ratio": 0.95
+}

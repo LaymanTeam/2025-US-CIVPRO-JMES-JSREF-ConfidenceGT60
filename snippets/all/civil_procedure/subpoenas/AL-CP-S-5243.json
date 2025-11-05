@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5243",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "I\nof travel fees allowable,court \nthe fee for each day'sfine th\nattendance pursuantsum n\nto the subpoena, andnor le\nthat he will be paid atmay im\nsuch rates following histhe co\nattendance.to rem\n submi\nNE ST \u00a7 25-1228or to t\n impos\nshall b\n\n and place to be\nin the attachment,\ne his or her\nony and answer\n contempt.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:34.117925",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 208,
+      "offset_end": 209,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:00.458816",
+  "summary": "of travel fees allowable,court the fee for each day'sfine th attendance pursuantsum n to the subpoena, andnor le that he will be paid atmay im such rates following histhe co attendance.to rem submi NE ST \u00a7 25-1228or to t impos shall b",
+  "summary_method": "sumy",
+  "summary_char_count": 234,
+  "original_char_count": 315,
+  "compression_ratio": 0.74
+}

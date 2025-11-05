@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-SOL-4196",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "W\ncaused by m\nmalpractice\nreasonably\ndiscovered\noccurrence\nupon which\nbased then \nbe commen\nthree (3) ye\nact or acts o\nmalpractice\nreasonably\ndiscovered\n \nRI ST \u00a7 9-1\n \n\ner disability\n mental\nce or\nnd for\nn has not\nht within\nar period\nrence\nshall\n the action\ne (3) years\nal of\nhere injury\nedical\n could not\n have been\n at time of\n of incident\n action is\naction shall\nced within\nars of date\nf medical\n should\n have been\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "could",
+      "shall",
+      "should"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 78
+  },
+  "extracted_date": "2025-11-05T02:38:33.030606",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:40.613985",
+  "summary": "er disability mental ce or nd for n has not ht within ar period rence shall the action e (3) years al of here injury edical could not have been at time of of incident action is action shall ced within ars of date f medical should have been .",
+  "summary_method": "sumy",
+  "summary_char_count": 241,
+  "original_char_count": 420,
+  "compression_ratio": 0.57
+}

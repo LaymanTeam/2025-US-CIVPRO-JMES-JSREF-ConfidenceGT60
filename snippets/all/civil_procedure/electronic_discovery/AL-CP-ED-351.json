@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-ED-351",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "A party need\noduce the same\nnically stored\nation in more\nne form\nSUPER CT CIV",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:29.384728",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:17.121646",
+  "summary": "A party need oduce the same nically stored ation in more ne form",
+  "summary_method": "sumy",
+  "summary_char_count": 64,
+  "original_char_count": 77,
+  "compression_ratio": 0.83
+}

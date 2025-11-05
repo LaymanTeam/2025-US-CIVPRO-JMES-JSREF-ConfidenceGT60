@@ -1,0 +1,182 @@
+{
+  "snippet_id": "AL-R-PD-6539",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "Civil remedy \ninterference w\n \nDE ST TI 18 \nPunitive dama\n \nDE ST TI 19 \nJudicial remed\npenalties\n \nDE ST TI 21 \nPrivacy act go\nthe release of \nvehicle drivin\nand license re\n \nDE ST TI 24 \nCivil damages\n \nDE ST TI 25 \nLiability for d\ncourt's author\ndetermine wh\ntrespass inten\nexemplary an\ndamages\n \nDE ST TI 25 \nRemedies to b\nliberally admi\n \nDE ST TI 26 \nInjunction; m\n \nDE ST TI 29 \nJudicial review\nenforcement\n \nDISTRICT O\nCOLUMBIA\n \nDC CODE \u00a7 2\nEmployer inte\nwith employe\ndisclosures; li\nemployer; rem\nemployee\n \nDC CODE \u00a7 2\nDamages\n \n\nfor\nith voting\n\u00a7 6855\nges\n\u00a7 715\nies; civil\n\u00a7 305\nverning\nmotor\ng history\ncords\n\u00a7 1789B\n available\n\u00a7 1401\namages;\nity to\nether\ntional;\nd actual\n\u00a7 81-114\ne\nnistered\n\u00a7 809\nandamus\n\u00a7 7310\n and\nFNone\n \n-308.16\nrference\ne\nability of\nedies of\n-423\n\nemploymen\n \nDE ST TI 1\n \nWillful or re\ndisregard of\nrelease of m\ndriving histo\nlicense reco\n \nDE ST TI 2\n \nFailure to gi\nnotice of ab\n \nDE ST TI 2\n \nTimber tresp\n \nDE ST TI 2\n \nViolations o\nUniform Co\nInterest Ow\n \nDE ST TI 2\n \nUnsafe exca\ndemolition\n \nDE ST TI 2\n \nHandicap ac\n \nDE ST TI 2\n \nEmployer in\nwith employ\ndisclosures \ngovernment\nlaw enforce\n \nDC CODE \u00a7\n \nLong-Term \nOmbudsman\n \nDC CODE \u00a7\n \nAdult Protec\nServices\n\nt\n9 \u00a7 715\nckless\n law in\notor vehicle\nry and\nrds\n1 \u00a7 305\nve parental\nortion\n4 \u00a7 1789B\nass\n5 \u00a7 1401\nf Delaware\nmmon\nnership Act\n5 \u00a7 81-114\nvation or\n6 \u00a7 809\ncessibility\n9 \u00a7 7310\nterferenceUnjust imp\nee \ntoDC CODE\n agency or \nmentLife and H\nInsurance G\n 2-308.16Association\nbenefits dis\nCare \n ProgramDC CODE\n \n 7-705.02\ntive\n\nrisonment\n \u00a7 2-423\nealth\nuaranty\n-covered\nputes\n \u00a7 31-5402",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 295
+  },
+  "extracted_date": "2025-11-05T02:38:36.079841",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 446,
+      "offset_end": 447,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 526,
+      "offset_end": 527,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 556,
+      "offset_end": 557,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 567,
+      "offset_end": 568,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 584,
+      "offset_end": 585,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 620,
+      "offset_end": 621,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 639,
+      "offset_end": 640,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 684,
+      "offset_end": 685,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 704,
+      "offset_end": 705,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 718,
+      "offset_end": 719,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1146,
+      "offset_end": 1147,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1181,
+      "offset_end": 1182,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1212,
+      "offset_end": 1213,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1259,
+      "offset_end": 1260,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1286,
+      "offset_end": 1287,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1300,
+      "offset_end": 1301,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1337,
+      "offset_end": 1338,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1358,
+      "offset_end": 1359,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1378,
+      "offset_end": 1379,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1544,
+      "offset_end": 1545,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1582,
+      "offset_end": 1583,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 21,
+  "last_updated": "2025-11-05T02:41:54.735846",
+  "summary": "for ith voting \u00a7 6855 ges \u00a7 715 ies; civil \u00a7 305 verning motor g history cords",
+  "summary_method": "sumy",
+  "summary_char_count": 78,
+  "original_char_count": 1591,
+  "compression_ratio": 0.05
+}

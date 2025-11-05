@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-4967",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 622.76\nition to the above\nies, if a party to\nion in the party's\night, on being\nubpoenaed, fails\near and give\nony, the other\nmay, at the other\n election, have\ninuance of the\nat the cost of the\nuent.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:34.078854",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.882801",
+  "summary": "\u00a7 622.76 ition to the above ies, if a party to ion in the party's ight, on being ubpoenaed, fails ear and give ony, the other may, at the other election, have inuance of the at the cost of the uent.",
+  "summary_method": "sumy",
+  "summary_char_count": 198,
+  "original_char_count": 199,
+  "compression_ratio": 0.99
+}

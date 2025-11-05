@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5175",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 11-43-49\n person\nenaed as a\ns shall fail to\nr and attend as\ned, an attachment\ne issued by order\n court or other\nity before which\ns subpoenaed\near, returnable\nh time as the\nor authority\nppoint.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:34.107244",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:59.419208",
+  "summary": "\u00a7 11-43-49 person enaed as a s shall fail to r and attend as ed, an attachment e issued by order court or other ity before which s subpoenaed ear, returnable h time as the or authority ppoint.",
+  "summary_method": "sumy",
+  "summary_char_count": 192,
+  "original_char_count": 194,
+  "compression_ratio": 0.99
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-JOP-1817",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "action may be\nined as a class\n only if all of\nerequisites of\naph A of this\ne are satisfied,\n addition: (1) The\nution of separate\ns by or against\ndual members\n class would\n a risk of: (a)\nistent or varying\ncations with\nt to individual\ners of the class\n would establish\npatible standards\nduct for the party\ning the class, or\njudications with\nt to individual\ners of the class\n would as a\nal matter be\nitive of the\nts of the other\ners not parties\nadjudications or\nntially impair or\ne their ability to\nt their interests;\nThe party\ning the class\nted or refused\non grounds\nlly applicable\nclass, thereby",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "would",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 113
+  },
+  "extracted_date": "2025-11-05T02:38:30.542095",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:52.057413",
+  "summary": "action may be ined as a class only if all of erequisites of aph A of this e are satisfied, addition: (1) The ution of separate s by or against dual members class would a risk of: (a) istent or varying cations with t to individual ers of the class would establish patible standards duct for the party ing the class, or judications with t to individual ers of the class would as a al matter be itive of the ts of the other ers not parties adjudications or ntially impair or e their ability to t their interests; The party ing the class ted or refused on grounds lly applicable class, thereby",
+  "summary_method": "sumy",
+  "summary_char_count": 589,
+  "original_char_count": 595,
+  "compression_ratio": 0.99
+}

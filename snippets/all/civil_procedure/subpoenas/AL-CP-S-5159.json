@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-5159",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When theother \nsubpoena is issuedproces\non behalf of the Statefine o\nof Mississippi or anor bot\nofficer or agency \nthereof, fees andMS ST\nmileage need not be \ntendered in advance.If any\n subpo\nMS R RCP Rule 45to app\n of the\nWitnesses in theshall f\ncounty, circuit,$10 fo\nchancery and justiceparty \ncourts shall receivehe wa\nthe same pay per dayfor wh\nas is set by the boardcourt \nof supervisors underjudgm\nSection 25\u20137\u201361 forshall b\nservice as a juror pluscase th\nmileage as authorizedbeing \nunder Section 25\u20133\u2013to app\n41 for each mile goingcause,\nto and returning fromappea\nthe courthouse to theirfor su\nhomes by the nearestjustice\nroute, and such tollsan atta\nand ferriages as theywitnes\nmay actually be obligedcourt \nto pay; but a chargecase.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 122
+  },
+  "extracted_date": "2025-11-05T02:38:34.105043",
+  "citations": [
+    {
+      "text": "Rule 45t",
+      "type": "court_rule",
+      "offset_start": 202,
+      "offset_end": 210,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:01.655202",
+  "summary": "When theother subpoena is issuedproces on behalf of the Statefine o of Mississippi or anor bot officer or agency thereof, fees andMS ST mileage need not be tendered in advance.If any subpo MS R RCP Rule 45to app of the Witnesses in theshall f county, circuit,$10 fo chancery and justiceparty courts shall receivehe wa the same pay per dayfor wh as is set by the boardcourt of supervisors underjudgm Section 25\u20137\u201361 forshall b service as a juror pluscase th mileage as authorizedbeing under Section 25\u20133\u2013to app 41 for each mile goingcause, to and returning fromappea the courthouse to theirfor su homes by the nearestjustice route, and such tollsan atta and ferriages as theywitnes may actually be obligedcourt to pay; but a chargecase.",
+  "summary_method": "sumy",
+  "summary_char_count": 735,
+  "original_char_count": 744,
+  "compression_ratio": 0.99
+}

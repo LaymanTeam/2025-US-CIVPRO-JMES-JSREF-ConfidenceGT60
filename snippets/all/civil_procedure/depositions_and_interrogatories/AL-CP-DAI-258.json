@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-DAI-258",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "T\nin other jurisdicti\nupon land or othe\nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST RCP Rule \nDepositions upon \nexamination\n \nAL ST RCP Rule \nDepositions upon\nwritten questions\n \nAL ST RCP Rule \nUse of depositions\ncourt proceedings\n \nAL ST RCP Rule\n33 Interrogatories \nparties\n \nALASKA\n \nAK R RCP Rule 3\nDepositions Upon\nExamination\n\n50 STATE STATU\nD\nT\nctions may obtain discovery \nong other methods.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:29.294837",
+  "citations": [
+    {
+      "text": "Rule\n33",
+      "type": "court_rule",
+      "offset_start": 246,
+      "offset_end": 253,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 299,
+      "offset_end": 305,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:14.948802",
+  "summary": "AL ST RCP Rule Depositions upon written questions",
+  "summary_method": "sumy",
+  "summary_char_count": 49,
+  "original_char_count": 402,
+  "compression_ratio": 0.12
+}

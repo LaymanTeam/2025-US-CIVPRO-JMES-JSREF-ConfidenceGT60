@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-JOP-2205",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 86,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "One or\nmembers of a\nay sue or be\nn an action in\nrior court as\nentative parties\nalf of all only\nhe class is so\nous that joinder\nmembers is\ncticable, (2)\nre questions of\n fact common\nclass, (3) the\n or defenses\n representative",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:30.604718",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:00.623103",
+  "summary": "One or members of a ay sue or be n an action in rior court as entative parties alf of all only he class is so ous that joinder members is cticable, (2) re questions of fact common class, (3) the or defenses representative",
+  "summary_method": "sumy",
+  "summary_char_count": 221,
+  "original_char_count": 224,
+  "compression_ratio": 0.99
+}

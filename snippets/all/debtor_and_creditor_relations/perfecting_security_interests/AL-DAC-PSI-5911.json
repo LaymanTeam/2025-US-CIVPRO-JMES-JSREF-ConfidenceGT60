@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-DAC-PSI-5911",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Debtor and Creditor Relations/18 - Perfecting Security Interests.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Debtor and Creditor Relations",
+  "subdomain": "Perfecting Security Interests",
+  "text": "CH 810 \u00a7\n3\ntion may be\ntrol under\n statutes for\nment property,\nit accounts,\nof-credit rights,\nnic chattel paper,\nnic documents,\neficial interests\nois land trusts.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:35.201575",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:12.982978",
+  "summary": "3 tion may be trol under statutes for ment property, it accounts, of-credit rights, nic chattel paper, nic documents, eficial interests ois land trusts.",
+  "summary_method": "sumy",
+  "summary_char_count": 152,
+  "original_char_count": 162,
+  "compression_ratio": 0.94
+}

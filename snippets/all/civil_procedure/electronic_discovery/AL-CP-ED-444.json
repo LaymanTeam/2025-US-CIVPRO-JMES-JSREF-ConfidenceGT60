@@ -1,0 +1,158 @@
+{
+  "snippet_id": "AL-CP-ED-444",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Subpoena\n \nWY R USDCT Ci\nRule 26.1 Discove\n \nUNITED STATES\n \n28 U.S.C.A., FRC\nRule 16 Pretrial\nConferences;\nScheduling;\nManagement\n \n28 U.S.C.A., FRC\nRule 26 Duty to\nDisclose; General\nProvisions Govern\nDiscovery\n \n28 U.S.C.A., FRC\nRule 33 Interrogat\nto Parties\n \n28 U.S.C.A.,\nFRCP Rule 34\nProducing Docum\nElectronically Stor\nInformation, and\nTangible Things, o\nEntering onto Lan\nInspection and Oth\nPurposes\n \n28 U.S.C.A., FRC\nRule 37 Failure to\nMake Disclosures\nor to Cooperate in\nDiscovery; Sanctio\n \n28 U.S.C.A., FRC\nRule 45 Subpoena\n \n28 U.S.C.A., FCL\nCT Rule 16 Pretria\nConferences;\nScheduling;\nManagement\n \n28 U.S.C.A., FCL\nCT Rule 26 Duty t\nDisclose; General\nProvisions Govern\nDiscovery\n\nv.\nry\nNone\n \nP\nP\ning\nP\nories\nents,\ned\nr\nd, for\ner\nP\nns\nP\nl\no\ning\n\nA party may serve a\nrequest designated\ndocuments or\nelectronically stored\ninformation stored\nin any medium from\nwhich information can\nbe obtained directly\nor translated into\nreasonably usable form\n \n28 U.S.C.A., FRCP\nRule 34\n \nScheduling order may\nprovide for disclosure\nof electronically stored\ninformation\n \n28 U.S.C.A., FRCP\nRule 16\n \nGenerally, party must,\nwithout awaiting\ndiscovery request,\nproduce electronically\nstored information\nparty may use to\nsupport claims or\ndefenses\n \n28 U.S.C.A., FRCP\nRule 26\n \nParty may answer\ninterrogatory by\nproducing business\nrecords, including\nelectronically stored\ninformation\n \n28 U.S.C.A., FRCP\nRule 33\n \nCourt of Federal\nClaims\n \n\nCourt may not imposeNone\nsanctions on party's \nfailure to produce\nelectronically stored\ninformation lost as\nresult of routine, good-\nfaith operation\n \n28 U.S.C.A., FRCP\nRule 37\n \nParty may refuse to\nproduce electronically\nstored information due\nto undue burden or cost\n \n28 U.S.C.A., FRCP\nRule 26\n \nParty may request\nsubpoena for\nelectronically stored\ninformation\n \n28 U.S.C.A., FRCP\nRule 45",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "can",
+      "may",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 276
+  },
+  "extracted_date": "2025-11-05T02:38:29.411626",
+  "citations": [
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 25,
+      "offset_end": 32,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 78,
+      "offset_end": 85,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 150,
+      "offset_end": 157,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 231,
+      "offset_end": 238,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 281,
+      "offset_end": 288,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 426,
+      "offset_end": 433,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 519,
+      "offset_end": 526,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 558,
+      "offset_end": 565,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 632,
+      "offset_end": 639,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 977,
+      "offset_end": 984,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 1088,
+      "offset_end": 1095,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 1263,
+      "offset_end": 1270,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 1399,
+      "offset_end": 1406,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 1605,
+      "offset_end": 1612,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 1725,
+      "offset_end": 1732,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 1820,
+      "offset_end": 1827,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:39:19.158513",
+  "summary": "Court may not imposeNone sanctions on party's failure to produce electronically stored information lost as result of routine, good- faith operation",
+  "summary_method": "sumy",
+  "summary_char_count": 147,
+  "original_char_count": 1827,
+  "compression_ratio": 0.08
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2662",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The\nriate district\nof this state may\nse jurisdiction\n landlord or\n with respect\nduct in this\noverned by this\nr or with respect\n claim arising\n transaction\nt to this chapter.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:31.314895",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:09.675358",
+  "summary": "The riate district of this state may se jurisdiction landlord or with respect duct in this overned by this r or with respect claim arising transaction t to this chapter.",
+  "summary_method": "sumy",
+  "summary_char_count": 169,
+  "original_char_count": 173,
+  "compression_ratio": 0.98
+}

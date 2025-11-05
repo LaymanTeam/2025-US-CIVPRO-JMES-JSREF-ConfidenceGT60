@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4745",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nional judgment\non motion of\narty, be entered\nt such witness\nnotice issued to\nat such judgment\ne made absolute\n he appears\n 30 days from\nte of the service\nh notice and\ns a good excuse\n default; and, if\ns to appear and\n a satisfactory\n for his default,\nudgment may\nde absolute or\nd, as the court\nirect.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:34.038620",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:51.304615",
+  "summary": "ional judgment on motion of arty, be entered t such witness notice issued to at such judgment e made absolute he appears 30 days from te of the service h notice and s a good excuse default; and, if s to appear and a satisfactory for his default, udgment may de absolute or d, as the court irect.",
+  "summary_method": "sumy",
+  "summary_char_count": 295,
+  "original_char_count": 302,
+  "compression_ratio": 0.98
+}

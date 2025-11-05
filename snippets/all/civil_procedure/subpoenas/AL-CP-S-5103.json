@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5103",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MA ST RCP Rule 45\n \nA subpoena to compel\na justice, magistrate or\nprobation officer of the\nTrial Court to testify\nconcerning actions\ntaken in her or his\nofficial capacity shall\nnot be served without\nthe prior approval of\nthe court in which the\nunderlying matter is\npending.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:34.096505",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:58.234397",
+  "summary": "A subpoena to compel a justice, magistrate or probation officer of the Trial Court to testify concerning actions taken in her or his official capacity shall not be served without the prior approval of the court in which the underlying matter is pending.",
+  "summary_method": "sumy",
+  "summary_char_count": 253,
+  "original_char_count": 273,
+  "compression_ratio": 0.93
+}

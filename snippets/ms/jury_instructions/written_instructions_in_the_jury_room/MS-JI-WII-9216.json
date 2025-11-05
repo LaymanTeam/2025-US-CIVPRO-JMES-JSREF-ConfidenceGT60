@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MS-JI-WII-9216",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "Instructions shall be carried by the jury into the jury room when it retires to consider its verdict (M.R.C.P.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:39.178886",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:09.250192",
+  "summary": "Instructions shall be carried by the jury into the jury room when it retires to consider its verdict (M.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 110,
+  "original_char_count": 110,
+  "compression_ratio": 1.0
+}

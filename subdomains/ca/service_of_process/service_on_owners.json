@@ -1,0 +1,13 @@
+{
+  "state": "CA",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ca/service_of_process/service_on_owners/CA-SOP-SOO-10043.json"
+    }
+  ]
+}

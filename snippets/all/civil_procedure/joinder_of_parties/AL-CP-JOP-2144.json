@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-JOP-2144",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 78,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "sSC R RCP Rule 19\n \nr Of\non-\nA person who is\nsubject to service of\nprocess shall be joined\ninas a party in the action\nif: (1) In his absence\nationcomplete relief cannot\nbe accorded among\nthose already parties;\nor (2) He claims an\nh)interest relating to the\nalsubject of the action\nand is so situated\nthat the disposition\na)of the action in his\nestabsence may (i) as a\npractical matter impair\n\nagainst them jointly,\nseverally, or in the\nalternative, any right to\nrelief in respect of or\narising out of the same\ntransaction, occurrence,\nor series of transactions\nor occurrences and if\nany question of law\nor fact common to all\ndefendants will arise in\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 119
+  },
+  "extracted_date": "2025-11-05T02:38:30.594129",
+  "citations": [
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:59.562073",
+  "summary": "against them jointly, severally, or in the alternative, any right to relief in respect of or arising out of the same transaction, occurrence, or series of transactions or occurrences and if any question of law or fact common to all defendants will arise in the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 268,
+  "original_char_count": 661,
+  "compression_ratio": 0.41
+}

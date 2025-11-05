@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MO-A-I-7109",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MO",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "The commission may permit any person with an interest to intervene\n(1 CSR 15-3.390)",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:36.752385",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:18.958139",
+  "summary": "The commission may permit any person with an interest to intervene",
+  "summary_method": "sumy",
+  "summary_char_count": 66,
+  "original_char_count": 83,
+  "compression_ratio": 0.8
+}

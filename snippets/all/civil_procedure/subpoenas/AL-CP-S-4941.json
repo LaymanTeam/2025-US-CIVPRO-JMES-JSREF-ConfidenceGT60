@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-4941",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Every\nclerk who shall refuse\nso to do shall be guilty\nof a petty offense and\nfined any sum not\n\ndocuments shall\nproduce them as they\nare kept in the usual\ncourse of business or\nshall organize and label\nthem to correspond\nwith the categories in\nthe demand.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.6,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:34.074819",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:54.520478",
+  "summary": "documents shall produce them as they are kept in the usual course of business or shall organize and label them to correspond with the categories in the demand.",
+  "summary_method": "sumy",
+  "summary_char_count": 159,
+  "original_char_count": 255,
+  "compression_ratio": 0.62
+}

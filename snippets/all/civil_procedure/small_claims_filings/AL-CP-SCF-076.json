@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-SCF-076",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "aggrie\nMS R UNIF JUSTICEcourt \nCT Rule 16render\n unlaw\ndetain\nfinal j\nto the \nthe co\nsectio\nMissis\n \nMS R\nCT Ru\n \n\nppeals from\n court shall be\ned by Rules\n.04, 5.07,\nnd 5.09 of the\nrm Rules of\nt and County\n Either party\nved by a justice\njudgment\ned in a case of\nful entry and\ner may, after\nudgment, appeal\ncircuit court of\nunty pursuant to\nn 11-51-83 of the\nsippi Code\n UNIF JUSTICE\nle 27",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 78
+  },
+  "extracted_date": "2025-11-05T02:38:29.040881",
+  "citations": [
+    {
+      "text": "Rule 16r",
+      "type": "court_rule",
+      "offset_start": 34,
+      "offset_end": 42,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:11.654948",
+  "summary": "aggrie MS R UNIF JUSTICEcourt CT Rule 16render unlaw detain final j to the the co sectio Missis",
+  "summary_method": "sumy",
+  "summary_char_count": 95,
+  "original_char_count": 388,
+  "compression_ratio": 0.24
+}

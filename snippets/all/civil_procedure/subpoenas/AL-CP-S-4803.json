@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-4803",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AR R RCP Rule 45\n \nAny subpoena which\nrequires the attendance\nof a witness at any civil\ntrial shall contain the\nfollowing notice in a\ntype face designed to\ncall attention to the\nnotice: Contact the\nattorney requesting this\nsubpoena, listed above,\nbefore the date on\nwhich you are required\nto be in court, if you\nhave any question\nabout the time or date\nfor you to appear, or if\nyou want to be certain\nthat your presence in\ncourt is required.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 82
+  },
+  "extracted_date": "2025-11-05T02:38:34.048845",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:52.297270",
+  "summary": "Any subpoena which requires the attendance of a witness at any civil trial shall contain the following notice in a type face designed to call attention to the notice: Contact the attorney requesting this subpoena, listed above, before the date on which you are required to be in court, if you have any question about the time or date for you to appear, or if you want to be certain that your presence in court is required.",
+  "summary_method": "sumy",
+  "summary_char_count": 422,
+  "original_char_count": 441,
+  "compression_ratio": 0.96
+}

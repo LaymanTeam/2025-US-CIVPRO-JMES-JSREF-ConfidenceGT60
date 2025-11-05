@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-SOL-4100",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "s, andissue involv\ns of healthfailure to inf\n renderingof results of\n caretests then ac\nerentbe commenc\nt be filedtwo years fr\nndantearlier of da\nion.discovery of\n affidavitnegligent fa\nill resultinform or da\nf actiondiscovery re\ndice uponshould have\ny party.No action fo\nfor malpract\n\nst certainIf person co\nrovidersthe action i\nees forunder the a\nsingeighteen, th\nctice,shall have u\nerror orher twentie\nted toto commen\nust be \n within twoMO ST 516\nccurrence \nlect at\n that\n issue\nroducing\ntly leaving\nject\nody\nust be\n within\nom the\nte of\n alleged\nr date\nscovery\nhould have\nIf neglect at\nes negligent\norm patient\n medical\ntion must\ned within\nom the\nte of\n alleged\nilure to\nte on which\nasonably\n been made.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 120
+  },
+  "extracted_date": "2025-11-05T02:38:33.014463",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:38.361197",
+  "summary": "st certainIf person co rovidersthe action i ees forunder the a singeighteen, th ctice,shall have u error orher twentie ted toto commen ust be within twoMO ST 516 ccurrence lect at that issue roducing tly leaving ject ody ust be within om the te of alleged r date scovery hould have If neglect at es negligent orm patient medical tion must ed within om the te of alleged ilure to te on which asonably been made.",
+  "summary_method": "sumy",
+  "summary_char_count": 410,
+  "original_char_count": 706,
+  "compression_ratio": 0.58
+}

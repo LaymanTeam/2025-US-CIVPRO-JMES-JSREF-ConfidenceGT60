@@ -1,0 +1,119 @@
+{
+  "snippet_id": "AL-CP-DAI-272",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Method of Taking\nDepositions on Or\nExamination\n \nIL R S CT Rule 20\nSigning and Filing\nDepositions\n \nIL R S CT Rule 20\nFees and Charges;\nCopies\n \nIL R S CT Rule 20\nFailure to Attend\nor Serve Subpoena\nExpenses\n \nIL R S CT Rule 21\nDepositions on Wr\nQuestions\n \nIL R S CT Rule\n211 Effect of Erro\nand Irregularities\nin Depositions;\nObjections\n \nIL R S CT Rule 21\nUse of Deposition\n \nIL R S CT Rule 21\nWritten Interrogat\nto Parties\n \nINDIANA\n \nIN ST TRIAL P R\n30 Depositions Up\nOral Examination\n \nIN ST TRIAL P R\n31 Deposition of\nWitnesses upon W\nQuestions\n \nIN ST TRIAL P R\n32 Use of Deposit\nin Court Proceedin\n \nIN ST TRIAL P R\n33 Interrogatories \nParties\n \n\nal\n7\n8\n9\n;\n0\nitten\nrs\n2\ns\n3\nories\nLeave of court must\nbe obtained only if\nulethe plaintiff seeks to\nontake a deposition prior\nto the expiration of\ntwenty 20 days after\nuleservice of summons\nand complaint\nritten \nIN ST TRIAL P Rule\n30\nule \nions\ngs\nule\nto\n\nserve re-cross-\nquestions\n \nIL R S CT Rule 210\n \nWithin 20 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nIN ST TRIAL P Rule\n31\n\nForm of presentationNo lim\nof nonstenographicprescr\ntestimony in court \nproceedings is notIN ST\nspecified33\n  \nIN ST TRIAL P Rule\n32\n \n\nit on number is\nibed\n TRIAL P Rule",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 281
+  },
+  "extracted_date": "2025-11-05T02:38:29.301405",
+  "citations": [
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 59,
+      "offset_end": 66,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 110,
+      "offset_end": 117,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 155,
+      "offset_end": 162,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 21",
+      "type": "court_rule",
+      "offset_start": 220,
+      "offset_end": 227,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n211",
+      "type": "court_rule",
+      "offset_start": 268,
+      "offset_end": 276,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 21",
+      "type": "court_rule",
+      "offset_start": 350,
+      "offset_end": 357,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 21",
+      "type": "court_rule",
+      "offset_start": 388,
+      "offset_end": 395,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n30",
+      "type": "court_rule",
+      "offset_start": 881,
+      "offset_end": 888,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 210",
+      "type": "court_rule",
+      "offset_start": 948,
+      "offset_end": 956,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n31",
+      "type": "court_rule",
+      "offset_start": 1334,
+      "offset_end": 1341,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n32",
+      "type": "court_rule",
+      "offset_start": 1468,
+      "offset_end": 1475,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:15.346537",
+  "summary": "al 7 8 9 ; 0 itten rs 2 s 3 ories Leave of court must be obtained only if ulethe plaintiff seeks to ontake a deposition prior to the expiration of twenty 20 days after uleservice of summons and complaint ritten IN ST TRIAL P Rule 30 ule ions gs ule to",
+  "summary_method": "sumy",
+  "summary_char_count": 251,
+  "original_char_count": 1513,
+  "compression_ratio": 0.17
+}

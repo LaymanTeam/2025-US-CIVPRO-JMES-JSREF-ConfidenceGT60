@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-1867",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(d) the\nA claim against aparties\nparty may be severedadequ\nand proceeded withprotec\nseparately.of the\n\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:30.550685",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:53.210983",
+  "summary": "(d) the A claim against aparties party may be severedadequ and proceeded withprotec separately.of the",
+  "summary_method": "sumy",
+  "summary_char_count": 101,
+  "original_char_count": 139,
+  "compression_ratio": 0.73
+}

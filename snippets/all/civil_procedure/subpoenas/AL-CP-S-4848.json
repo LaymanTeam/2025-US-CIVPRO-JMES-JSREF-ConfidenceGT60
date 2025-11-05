@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4848",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Upon\nreceipt of such notice,\nthe clerk of the court\nshall schedule a hearing\nand provide notice to\nthe pro se litigant of\nthe date, time and place\nof such hearing.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "litigant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:34.058245",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.015103",
+  "summary": "Upon receipt of such notice, the clerk of the court shall schedule a hearing and provide notice to the pro se litigant of the date, time and place of such hearing.",
+  "summary_method": "sumy",
+  "summary_char_count": 163,
+  "original_char_count": 163,
+  "compression_ratio": 1.0
+}

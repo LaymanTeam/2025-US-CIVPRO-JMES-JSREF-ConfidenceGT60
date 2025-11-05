@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-SOL-4504",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Statute of Limitati\n(Letters of Credit)\n \nNEBRASKA\n \nNE ST \u00a7 25-205\nActions on written\ncontracts, on forei\njudgments, or to\nrecover collateral\n \nNE ST \u00a7 25\u2013206\nActions on Oral\nContracts or Statu\nLiabilities\n \nNE ST \u00a7 25-211\nActions on contrac\nby reason of failur\nwant of considerat\n \nNEVADA\n \nNV ST 11.190 Per\nof limitation\n \nNV ST 11.2095 A\nto recover paymen\nmoney owed to ho\n \nNV ST 104.2725\nStatute of Limitati\nin Contracts for Sa\n \nNV ST 104.3118\nStatute of Limitati\n(Negotiable\nInstruments)\n \nNV ST 104.4111\nStatute of Limitati\n(Bank Deposits an\nCollections)\n \nNV ST 104.5115\nStatute of Limitati\n(Letters of Credit)\n \nNV ST 104a.2506\nStatute of Limitati\n(Leases)\n \n\nons\n4 years\n \ngn\ntory\nts\ne or\nion\n4 years\n \niods\nction\nt for\nspital\nons\nle\nons\nons\nd\nons\nons\n\n5 years\n \nActions brought for\ndamages growing out\nof the failure or want\nof consideration of\ncontracts, express or\nimplied, or for the\nrecovery of money\npaid upon contracts,\nexpress or implied, the\nconsideration of which\nhas wholly or in part\nfailed, shall be brought\nwithin four years.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 180
+  },
+  "extracted_date": "2025-11-05T02:38:33.621023",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 59,
+      "offset_end": 60,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 151,
+      "offset_end": 152,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 215,
+      "offset_end": 216,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:46.158890",
+  "summary": "Actions brought for damages growing out of the failure or want of consideration of contracts, express or implied, or for the recovery of money paid upon contracts, express or implied, the consideration of which has wholly or in part failed, shall be brought within four years.",
+  "summary_method": "sumy",
+  "summary_char_count": 276,
+  "original_char_count": 1051,
+  "compression_ratio": 0.26
+}

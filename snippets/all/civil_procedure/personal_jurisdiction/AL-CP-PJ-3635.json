@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3635",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 161,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "846; or (c)\nFollowing resale of\ntangible property in this\nstate by the plaintiff\nunder ch.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:31.503990",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:29.739933",
+  "summary": "846; or (c) Following resale of tangible property in this state by the plaintiff under ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 90,
+  "original_char_count": 90,
+  "compression_ratio": 1.0
+}

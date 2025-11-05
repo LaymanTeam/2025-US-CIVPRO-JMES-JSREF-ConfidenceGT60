@@ -1,0 +1,35 @@
+{
+  "snippet_id": "VA-J-COV-8943",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VA",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The court and counsel for either party shall have the right to examine any person who is called as a juror (Va. Code Ann.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:38.198051",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:53.470152",
+  "summary": "The court and counsel for either party shall have the right to examine any person who is called as a juror (Va. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 121,
+  "compression_ratio": 1.0
+}

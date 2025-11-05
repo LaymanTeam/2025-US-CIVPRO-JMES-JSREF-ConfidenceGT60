@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5382",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A person\ncommanded to produce\nunder divisions (A)(1)\n(b)(ii), (iii), (iv), or (v)\n\nthe district court orobey m\nbefore any other boardif subp\nor tribunal, exceptto req\nmunicipal court.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:34.137866",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.382681",
+  "summary": "A person commanded to produce under divisions (A)(1) (b)(ii), (iii), (iv), or (v)",
+  "summary_method": "sumy",
+  "summary_char_count": 81,
+  "original_char_count": 183,
+  "compression_ratio": 0.44
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1128",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 65,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "C.\nNothing contained in\nthis section shall affect\nthe award of interest\nor the time from which\ninterest is computed as\notherwise permitted by\nstatute or common law.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:29.795253",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.884953",
+  "summary": "Nothing contained in this section shall affect the award of interest or the time from which interest is computed as otherwise permitted by statute or common law.",
+  "summary_method": "sumy",
+  "summary_char_count": 161,
+  "original_char_count": 164,
+  "compression_ratio": 0.98
+}

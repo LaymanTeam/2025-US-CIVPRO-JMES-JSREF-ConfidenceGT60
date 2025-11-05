@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-EOJ-695",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 65,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "No claim to original U.S. \n\ntion may be\n after expiration\n years by filing\nn and following\nures\n.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:29.565031",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:25.373117",
+  "summary": "tion may be after expiration years by filing n and following ures .",
+  "summary_method": "sumy",
+  "summary_char_count": 67,
+  "original_char_count": 97,
+  "compression_ratio": 0.69
+}

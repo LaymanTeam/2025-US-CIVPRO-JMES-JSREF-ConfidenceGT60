@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1472",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 117,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Interest shall be\nallowed in such cases\nat the underpayment\nrate or overpayment\nrate (whichever is\nappropriate) established\nunder section 6621 of\nthe Internal Revenue\nCode of 1986.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:29.840881",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:45.729542",
+  "summary": "Interest shall be allowed in such cases at the underpayment rate or overpayment rate (whichever is appropriate) established under section 6621 of the Internal Revenue Code of 1986.",
+  "summary_method": "sumy",
+  "summary_char_count": 180,
+  "original_char_count": 180,
+  "compression_ratio": 1.0
+}

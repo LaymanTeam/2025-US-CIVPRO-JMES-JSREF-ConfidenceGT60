@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-1962",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "may be reserved oris so n\nsevered and proceededjoinde\nwith separately byis imp\ncourt order.there a\n law or\nNJ R SUPER TAXto the \nSURR CTS CIV R.claims\n4:30of the\n parties\nthe cla\nof the\nthe rep\nparties\nadequ\nthe int\nclass.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:30.567137",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:55.340161",
+  "summary": "may be reserved oris so n severed and proceededjoinde with separately byis imp court order.there a law or NJ R SUPER TAXto the SURR CTS CIV R.claims 4:30of the parties the cla of the the rep parties adequ the int class.",
+  "summary_method": "sumy",
+  "summary_char_count": 219,
+  "original_char_count": 222,
+  "compression_ratio": 0.99
+}

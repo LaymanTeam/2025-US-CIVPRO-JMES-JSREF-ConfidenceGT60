@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5210",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MT ST 26-2-509\n \nAn employee of the\nstate must receive\nall regular pay and\nbenefits for time spent\nanswering a subpoena\nwhen called to testify\nin connection with the\nemployee's official\nduties in a civil action\nin which the state or\none of its agencies is\nnot a party.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:34.113164",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.733676",
+  "summary": "An employee of the state must receive all regular pay and benefits for time spent answering a subpoena when called to testify in connection with the employee's official duties in a civil action in which the state or one of its agencies is not a party.",
+  "summary_method": "sumy",
+  "summary_char_count": 251,
+  "original_char_count": 268,
+  "compression_ratio": 0.94
+}

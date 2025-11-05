@@ -1,0 +1,33 @@
+{
+  "snippet_id": "GA-A-TFN-7395",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "GA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "The arbitrators must provide the parties with not less than ten (10) days\u2019 notice of the arbitration hearing (O.C.G.A.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:37.084837",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:33.494721",
+  "summary": "The arbitrators must provide the parties with not less than ten (10) days\u2019 notice of the arbitration hearing (O.C.G.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 118,
+  "original_char_count": 118,
+  "compression_ratio": 1.0
+}

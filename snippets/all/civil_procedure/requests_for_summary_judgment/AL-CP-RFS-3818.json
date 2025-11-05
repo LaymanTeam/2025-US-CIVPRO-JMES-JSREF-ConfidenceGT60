@@ -1,0 +1,121 @@
+{
+  "snippet_id": "AL-CP-RFS-3818",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "12.07 Consolidatio\nDefenses in Motio\n \nMN ST RCP Rule\n12.08 Waiver or\nPreservation of Ce\nDefenses\n \nMN ST RCP Rule\n56.01 Motion for\nSummary Judgme\nor Partial Summar\nJudgment\n \nMN ST RCP Rule\n56.02 Time to File\nMotion\n \nMN ST RCP Rule\n56.03 Procedures\n \nMN ST RCP Rule\n56.04 When Facts\nUnavailable to the\nNonmovant\n \nMN ST RCP Rule\n56.05 Failing to\nProperly Support o\nAddress a Fact\n \nMN ST RCP Rule\n56.06 Judgment\nIndependent of the\nMotion\n \nMN ST RCP Rule\n56.07 Failing to G\nAll the Requested\nRelief\n \nMN ST RCP Rule\n56.08 Affidavit\nSubmitted in Bad \n \nMISSISSIPPI\n \nMS R RCP Rule\n12 Defenses and\nObjections--When\nHow Presented--B\nPleading or Motio\n\nn of\nn\nrtain\nnt\ny\n a\n Are\nr\nrant\nFaith\nAt any time after\nthe expiration of\n30 days from the\ncommencement of\n andthe action or after\nyservice of a motion for\nn--summary judgment by\nthe adverse party\n\nAt any time\n \nMS R RCP Rule 56\n \n\nMN S\n56.03\n \nThe motion shall beNo req\nserved at least 10 daysdocum\nbefore the time fixedadditio\nfor the hearing; adverse \nparty prior to the day ofMS R\nthe hearing may serve \nopposing affidavits\n \n\nT RCP Rule\nuirement of\nentation in\nn to affidavits\n RCP Rule 56",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 207
+  },
+  "extracted_date": "2025-11-05T02:38:32.782167",
+  "citations": [
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 49,
+      "offset_end": 56,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 110,
+      "offset_end": 117,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 186,
+      "offset_end": 193,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 229,
+      "offset_end": 236,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 263,
+      "offset_end": 270,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 326,
+      "offset_end": 333,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 394,
+      "offset_end": 401,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 452,
+      "offset_end": 459,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 513,
+      "offset_end": 520,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 577,
+      "offset_end": 584,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 873,
+      "offset_end": 880,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1139,
+      "offset_end": 1146,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:40:32.926520",
+  "summary": "n of n rtain nt y a Are r rant Faith At any time after the expiration of 30 days from the commencement of andthe action or after yservice of a motion for n--summary judgment by the adverse party",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 1146,
+  "compression_ratio": 0.17
+}

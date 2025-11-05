@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-4748",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AL ST \u00a7 12-21-180\n \nA subpoena\ncommanding\nattendance at a trial\nor hearing and a\nsubpoena commanding\nattendance at a\ndeposition shall issue\nfrom the court in\nwhich the action is\npending.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:34.039078",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:51.372217",
+  "summary": "A subpoena commanding attendance at a trial or hearing and a subpoena commanding attendance at a deposition shall issue from the court in which the action is pending.",
+  "summary_method": "sumy",
+  "summary_char_count": 166,
+  "original_char_count": 186,
+  "compression_ratio": 0.89
+}

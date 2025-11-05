@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-JOP-1764",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "All persons\n\nMisjoinder of parties(a) Pre\nis not ground forclass a\ndismissal of an action.more \nParties may be droppedclass m\nor added by order ofsued a\nthe court on motion ofparties\nany party or of its ownall onl\ninitiative at any stageis so n\nof the action and onjoinde\nsuch terms as are just.is imp\nAny claim against athere a\nparty may be severedlaw or\nand proceeded withto the \nseparately.claims\n of the\n\nrequisites to a\nction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:30.535039",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.239424",
+  "summary": "Misjoinder of parties(a) Pre is not ground forclass a dismissal of an action.more Parties may be droppedclass m or added by order ofsued a the court on motion ofparties any party or of its ownall onl initiative at any stageis so n of the action and onjoinde such terms as are just.is imp Any claim against athere a party may be severedlaw or and proceeded withto the separately.claims of the",
+  "summary_method": "sumy",
+  "summary_char_count": 391,
+  "original_char_count": 431,
+  "compression_ratio": 0.91
+}

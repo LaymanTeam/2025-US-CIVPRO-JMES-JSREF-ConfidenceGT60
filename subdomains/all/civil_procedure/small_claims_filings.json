@@ -1,0 +1,310 @@
+{
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "snippet_count": 100,
+  "source": "Westlaw",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-002.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-003.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-004.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-005.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-006.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-007.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-009.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-011.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-014.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-016.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-017.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-018.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-020.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-026.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-027.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-028.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-029.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-031.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-038.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-039.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-040.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-041.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-043.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-045.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-046.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-049.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-050.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-051.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-052.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-053.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-054.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-055.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-056.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-057.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-058.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-060.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-061.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-066.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-067.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-068.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-069.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-071.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-072.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-073.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-074.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-075.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-076.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-077.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-078.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-079.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-080.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-081.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-082.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-083.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-084.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-085.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-087.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-088.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-089.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-092.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-093.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-094.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-096.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-098.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-099.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-100.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-101.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-102.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-103.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-104.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-105.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-106.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-107.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-108.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-109.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-110.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-111.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-112.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-113.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-114.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-115.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-116.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-117.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-119.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-120.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-122.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-125.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-126.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-127.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-128.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-129.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-130.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-131.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-132.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-133.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-134.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-141.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-142.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-144.json"
+    },
+    {
+      "$ref": "../../snippets/all/civil_procedure/small_claims_filings/AL-CP-SCF-145.json"
+    }
+  ]
+}

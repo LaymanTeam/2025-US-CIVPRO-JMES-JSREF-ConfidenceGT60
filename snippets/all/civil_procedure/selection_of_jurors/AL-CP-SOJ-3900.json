@@ -1,0 +1,126 @@
+{
+  "snippet_id": "AL-CP-SOJ-3900",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "MICHIGAN\n \nMI ST 730.267\nDrawing of jury;\nchallenges\n \nMI R RCP MCR 2\nImpaneling the Jur\n \nMINNESOTA\n \nMN ST \u00a7 546.10\nChallenges\n \nMN ST RCP Rule\n47.01 Examination\nJurors\n \nMN ST RCP Rule\n47.03 Separation o\nJury\n \nMISSISSIPPI\n \nMS R RCP Rule 4\nJurors\n \n\nThe court may conduct\nthe examination of\nprospective jurors\nor may permit the\nattorneys to do so\n \n.511MI R RCP MCR 2.511\ny \nThe court may permit\nthe parties or their\nattorneys to conduct\nthe examination or\nmay itself conduct the\nexamination\n of \nMN ST RCP Rule\n47.01\n \nf\nThe court may permit\nthe parties or their\n7attorneys to conduct\nthe examination of the\nprospective jurors or\nmay itself conduct the\nexamination\n \nMS R RCP Rule 47\n \n\n \nIn justice courts, 2\nperemptory challenges\nper side\n \nMI ST 730.267\n \nIn other state courts,\neach party may\nperemptorily challenge\n3 jurors; when multiple\nparties having adverse\ninterests are aligned\non the same side, three\nperemptory challenges\nare allowed to each\nparty, and the court\nmay allow the opposite\nside a total number of\nperemptory challenges\nnot exceeding the total\nnumber of peremptory\nchallenges allowed to\nthe multiple parties\n \nMI R RCP MCR 2.511\n \n2 peremptory\nchallenges per side,\nexcept, if two or\nmore defendants have\nadverse interests, the\ncourt may allow the\ndefendant or defendants\non each side of the\nadverse interests\nup to 2 peremptory\nchallenges\n \nMN ST \u00a7 546.10\n \nIn actions tried\nbefore a 12-person\njury, each side may\nexercise 4 peremptory\nchallenges; in actions\ntried before a 6-person\njury, each side may\nexercise 2 peremptory\nchallenges; where\nthere are multiple\n\nPeremptory challengesUp to \nmust be exercisedmay b\nalternately with the \nplaintiff going firstMI R \n  \nMI R RCP MCR 2.511\n \nPeremptory challengesA suff\nshall be madejurors\nalternately beginningso tha\nwith the defendantafter p\n challe\nMN ST \u00a7 546.10 \n MN S\n \nNone1 or 2\n may b\n \nMS R\n \n\n7 alternate jurors\ne impaneled\nRCP MCR 2.511\nicient number of\n shall be called\nt six shall remain\neremptory\nnges\nT \u00a7 546.10\n alternate jurors\ne impaneled\n RCP Rule 47",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "must",
+      "shall",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 341
+  },
+  "extracted_date": "2025-11-05T02:38:32.893405",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 109,
+      "offset_end": 110,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n47",
+      "type": "court_rule",
+      "offset_start": 141,
+      "offset_end": 148,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n47",
+      "type": "court_rule",
+      "offset_start": 183,
+      "offset_end": 190,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 237,
+      "offset_end": 243,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n47",
+      "type": "court_rule",
+      "offset_start": 511,
+      "offset_end": 518,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 681,
+      "offset_end": 688,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1376,
+      "offset_end": 1377,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1832,
+      "offset_end": 1833,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1993,
+      "offset_end": 1994,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 2037,
+      "offset_end": 2044,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:34.297577",
+  "summary": "Peremptory challengesA suff shall be madejurors alternately beginningso tha with the defendantafter p challe",
+  "summary_method": "sumy",
+  "summary_char_count": 108,
+  "original_char_count": 2044,
+  "compression_ratio": 0.05
+}

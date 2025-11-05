@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-CP-PJ-2397",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "AK ST \u00a7 25.25.201\n \n(a) Except as otherwise\nprovided in AK\nST \u00a7 25.30.330, a\ncourt of this state has\njurisdiction to make\nan initial child custody\ndetermination only\nif (1) this state is the\nhome state of the child\non the date of the\ncommencement of the\nproceeding; (2) this\nstate was the home\nstate of the child within\nsix months before the\ncommencement of the\nproceeding and the\nchild is absent from\nthis state but a parent\nor person acting as\na parent continues\nto live in this state;\n(3) a court of another\nstate does not have\njurisdiction under\nprovisions substantially\nsimilar to (1) or (2)\nof this subsection, or\na court of the home\nstate of the child has\ndeclined to exercise\njurisdiction on the\nground that this state\nis the more appropriate\nforum under provisions\nsubstantially similar to\nAK ST \u00a7 25.30.360 or\nAK ST \u00a7 25.30.370,\nand (A) the child and\nthe child's parents, or\nthe child and at least\none parent or a person\nacting as a parent, have\na significant connection\nwith this state other\nthan mere physical\npresence; and (B)\nsubstantial evidence\nis available in this\nstate concerning the",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 198
+  },
+  "extracted_date": "2025-11-05T02:38:31.265833",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 62,
+      "offset_end": 63,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 805,
+      "offset_end": 806,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 826,
+      "offset_end": 827,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:04.344306",
+  "summary": "and (A) the child and the child's parents, or the child and at least one parent or a person acting as a parent, have a significant connection with this state other than mere physical presence; and (B) substantial evidence is available in this state concerning the",
+  "summary_method": "sumy",
+  "summary_char_count": 263,
+  "original_char_count": 1102,
+  "compression_ratio": 0.24
+}

@@ -1,0 +1,90 @@
+{
+  "snippet_id": "AL-CP-SOL-4477",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "MAINE\n \nME ST T. 14 \u00a7 75\nTwenty Years\n \nME ST T. 14 \u00a7 75\nYears\n \nME ST T. 14 \u00a7 86\nPresumption of\nPayment After 20 \n \nME ST T. 11 \u00a7 2-7\nStatute of limitatio\ncontracts for sale\n \nME ST T. 11 \u00a7 2-1\nStatute of limitatio\n(Leases)\n \nME ST T. 11 \u00a7\n3-1118 Statute of\nlimitations (Negot\nInstruments)\n \nME ST T. 11 \u00a7 4-1\nStatute of limitatio\n(Bank Deposits an\nCollections)\n \nME ST T. 11 \u00a7 5-1\nStatute of limitatio\n(Letters of Credit)\n \n\n6 years\n \n1\n2 Six\n4\nYears\n25\nns in\n506\nns\niable\n11\nns\nd\n115\nns\n\nPersonal actions on\ncontracts or liabilities\nunder seal, promissory\nnotes signed in the\npresence of an attesting\nwitness, or on the\nbills, notes or other\nevidences of debt\nissued by a bank must\nbe commenced within\n20 years after the cause\nof action accrues.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 147
+  },
+  "extracted_date": "2025-11-05T02:38:33.610397",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 20,
+      "offset_end": 21,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 52,
+      "offset_end": 53,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 77,
+      "offset_end": 78,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 129,
+      "offset_end": 130,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 189,
+      "offset_end": 190,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 305,
+      "offset_end": 306,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 377,
+      "offset_end": 378,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:45.603643",
+  "summary": "Personal actions on contracts or liabilities under seal, promissory notes signed in the presence of an attesting witness, or on the bills, notes or other evidences of debt issued by a bank must be commenced within 20 years after the cause of action accrues.",
+  "summary_method": "sumy",
+  "summary_char_count": 257,
+  "original_char_count": 748,
+  "compression_ratio": 0.34
+}

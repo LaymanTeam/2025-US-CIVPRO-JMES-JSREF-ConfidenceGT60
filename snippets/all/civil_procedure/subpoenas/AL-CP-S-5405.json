@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5405",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 75,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OH ST RCP Rule 45\n \n\na witn\ndeman\nbeen p\nfees a\nday's a\na subp\nupon h\na subp\nserved\noffice\nhis att\nrequir\nto the \nconsta\na writ\ncomm\narrest \nperson\nwrit b\nor offi\nand pl\nto giv\nand an\ncontem\nwrit d\nthe wi\nimmed\nhe ma\nsum fi\nof com\ncourt \nsubpo\nfor his\nwhich\nendors\nthe wr\nno sum\nit shal\nthe wi\nperson\ncourt,\norder \ncause \nshould\nhim.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:34.141615",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:03.617058",
+  "summary": "a witn deman been p fees a day's a a subp upon h a subp served office his att requir to the consta a writ comm arrest person writ b or offi and pl to giv and an contem writ d the wi immed he ma sum fi of com court subpo for his which endors the wr no sum it shal the wi person court, order cause should him.",
+  "summary_method": "sumy",
+  "summary_char_count": 307,
+  "original_char_count": 333,
+  "compression_ratio": 0.92
+}

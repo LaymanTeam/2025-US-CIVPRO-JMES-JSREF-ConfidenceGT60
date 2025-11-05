@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-IOJ-1108",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "NH ST \u00a7 336:1\n \nThe rate paid on\njudgments shall be\nthe rate in effect at\nthe time the verdict is\nrendered or a finding\nfor pecuniary damages\nis made, as certified by\nthe clerk of court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:29.792798",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:34.459802",
+  "summary": "The rate paid on judgments shall be the rate in effect at the time the verdict is rendered or a finding for pecuniary damages is made, as certified by the clerk of court.",
+  "summary_method": "sumy",
+  "summary_char_count": 170,
+  "original_char_count": 186,
+  "compression_ratio": 0.91
+}

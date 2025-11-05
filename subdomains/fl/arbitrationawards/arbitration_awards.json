@@ -1,0 +1,16 @@
+{
+  "state": "FL",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/fl/arbitrationawards/arbitration_awards/FL-A-AA-7387.json"
+    },
+    {
+      "$ref": "../../snippets/fl/arbitrationawards/arbitration_awards/FL-A-AA-7388.json"
+    }
+  ]
+}

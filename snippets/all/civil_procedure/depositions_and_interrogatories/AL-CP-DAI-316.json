@@ -1,0 +1,219 @@
+{
+  "snippet_id": "AL-CP-DAI-316",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Depositions Upon\nQuestions\n \nUT R RCP Rule 3\nDepositions Upon\nWritten Questions\n \nUT R RCP Rule 3\nUse Of Deposition\nCourt Proceedings\n \nUT R RCP Rule 3\nInterrogatories to\nParties\n \nVERMONT\n \nVT R RCP Rule 3\nDepositions Upon\nExamination\n \nVT R RCP Rule 3\nDepositions Upon\nWritten Questions\n \nVT R RCP Rule 3\nUse Of Deposition\nCourt Proceedings\n \nVT R RCP Rule 3\nInterrogatories to\nParties\n \nVIRGINIA\n \nVA R S CT Rule 4\nDepositions Upon\nExamination\n \nVA R S CT Rule 4\nDepositions Upon\nWritten Questions\n \nVA R S CT Rule 4\nNumber of Deposi\n \nVA R S CT Rule 4\nUse Of Deposition\nCourt Proceedings\n \n\n Oralas required by Rule\n26(d)\n \n1UT R RCP Rule 30\n \n2\ns in\n3\nLeave of a Superior\nJudge must be obtained\n0only if the plaintiff\n Oralseeks to take a\ndeposition prior to\nthe expiration of 30\n1days after service of\nthe summons and\ncomplaint\n \n2VT R RCP Rule 30\ns in \n3\nLeave of court must\nbe obtained only if the\n:5plaintiff seeks to take\n Orala deposition before\nthe expiration of the\nperiod within which a\n:6defendant may file a\nresponsive pleading\n \nVA R S CT Rule 4:5\n:6A \ntions\n:7\ns In\n\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nUT R RCP Rule 31\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nVT R RCP Rule 31\n \nWithin 21 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nVA R S CT Rule 4:6\n\na transcript of the \nportions so offered\n \nUT R RCP Rule 32\n \nIf deposition is inNo lim\nnonstenographicprescr\nform, the party shall \nprovide the court withVT R \na transcript of the \nportions so offered\n \nVT R RCP Rule 32\n \nIf deposition is inNo mo\nnonstenographicwithou\nform, the party shallfor go\nprovide the court with \na transcript of theVA R \nportions so offered \n \nVA R S CT Rule 4:7\n \nAudio-visual\ndepositions\n \nVA R S CT Rule 4:7A\n \n\nit on number\nibed\nRCP Rule 33\nre than 30\nt leave of court\nod cause shown\nS CT Rule 4:8",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 474
+  },
+  "extracted_date": "2025-11-05T02:38:29.318005",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 38,
+      "offset_end": 44,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 91,
+      "offset_end": 97,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 145,
+      "offset_end": 151,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 200,
+      "offset_end": 206,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 247,
+      "offset_end": 253,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 300,
+      "offset_end": 306,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 354,
+      "offset_end": 360,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 411,
+      "offset_end": 417,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 459,
+      "offset_end": 465,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 513,
+      "offset_end": 519,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 549,
+      "offset_end": 555,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n26(d)",
+      "type": "court_rule",
+      "offset_start": 615,
+      "offset_end": 625,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 638,
+      "offset_end": 645,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 846,
+      "offset_end": 853,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 1056,
+      "offset_end": 1062,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1363,
+      "offset_end": 1370,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1741,
+      "offset_end": 1748,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 2122,
+      "offset_end": 2128,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 2184,
+      "offset_end": 2191,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 2345,
+      "offset_end": 2352,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 2512,
+      "offset_end": 2518,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 2560,
+      "offset_end": 2566,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 2595,
+      "offset_end": 2602,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 2651,
+      "offset_end": 2657,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 24,
+  "last_updated": "2025-11-05T02:39:16.357978",
+  "summary": "If deposition is inNo mo nonstenographicwithou form, the party shallfor go provide the court with a transcript of theVA R portions so offered",
+  "summary_method": "sumy",
+  "summary_char_count": 141,
+  "original_char_count": 2659,
+  "compression_ratio": 0.05
+}

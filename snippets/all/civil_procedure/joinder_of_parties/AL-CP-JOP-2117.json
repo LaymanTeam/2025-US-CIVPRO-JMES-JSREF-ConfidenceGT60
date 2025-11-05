@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-JOP-2117",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(g)by or \nIn a separate actionof the\ninstituted under theany of\nauthority of subdivisionissues\n(e) or (f) of this rule,the pa\nthe person againstis app\nwhom a judgmentlitigat\nhas been previouslyof the\nentered shall not again(6) wh\nbe joined as a party.of the\n of the\nPA ST RCP Rule 2232the ex\n litigat\nclaims\n\ner common\nons of law or\nedominate over\nestion affecting\nndividual\ners; (2) the size\n class and the\nlties likely to\nountered in\nnagement of\ntion as a class\n; (3) whether the\nution of separate\ns by or against\ndual members\n class would\n a risk of (i)\nistent or varying\ncations with\nt to individual\ners of the class\n would confront\nrty opposing the\nith incompatible\nrds of conduct;\njudications with\nt to individual\ners of the class\n would as a\nal matter be\nitive of the\nts of other\ners not parties\nadjudications or\nntially impair or\ne their ability to\nt their interests;\n extent and\n of any litigation\ny commenced\nagainst members\n class involving\n the same\n; (5) whether\nrticular forum\nropriate for the\nion of the claims\n entire class;\nether in view\n complexities\n issues or\npenses of\nion the separate\n of individual",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "would",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 199
+  },
+  "extracted_date": "2025-11-05T02:38:30.589570",
+  "citations": [
+    {
+      "text": "Rule 2232t",
+      "type": "court_rule",
+      "offset_start": 276,
+      "offset_end": 286,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:58.697705",
+  "summary": "(g)by or In a separate actionof the instituted under theany of authority of subdivisionissues (e) or (f) of this rule,the pa the person againstis app whom a judgmentlitigat has been previouslyof the entered shall not again(6) wh be joined as a party.of the of the PA ST RCP Rule 2232the ex litigat claims",
+  "summary_method": "sumy",
+  "summary_char_count": 304,
+  "original_char_count": 1121,
+  "compression_ratio": 0.27
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "ND-J-JS&-8786",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "A jury must consist of 6 jurors unless a party demands a jury of 9 (N.D.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:38.185267",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:44.948602",
+  "summary": "A jury must consist of 6 jurors unless a party demands a jury of 9 (N.D.",
+  "summary_method": "sumy",
+  "summary_char_count": 72,
+  "original_char_count": 72,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5069",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "13:3662\n \nMembers of the\nlegislature, the clerk\nof the House of\nRepresentatives,\nthe secretary of the\nSenate, and employees\nof the House of\nRepresentatives,\nthe Senate, and the\nLegislative Bureau,\nwhen such persons are\nserving or employed\nfull time during\na session of the\nlegislature, shall not\nbe compelled to attend\nany court as witnesses\nduring any session of\nthe legislature or at any\ntime during which such\npersons are engaged in\nactivities in connection\nwith or ordered by\nthe legislature or any\nlegislative committee\nor subcommittee, or\nany other committee or\ncommission appointed\nby the governor or\nother person authorized\nby law or legislative\nresolution to make such\nappointment.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 110
+  },
+  "extracted_date": "2025-11-05T02:38:34.091526",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:57.349764",
+  "summary": "Members of the legislature, the clerk of the House of Representatives, the secretary of the Senate, and employees of the House of Representatives, the Senate, and the Legislative Bureau, when such persons are serving or employed full time during a session of the legislature, shall not be compelled to attend any court as witnesses during any session of the legislature or at any time during which such persons are engaged in activities in connection with or ordered by the legislature or any legislative committee or subcommittee, or any other committee or commission appointed by the governor or other person authorized by law or legislative resolution to make such appointment.",
+  "summary_method": "sumy",
+  "summary_char_count": 680,
+  "original_char_count": 690,
+  "compression_ratio": 0.99
+}

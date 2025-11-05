@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-IOJ-1278",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "OK ST T. 12 \u00a7 729.10\n \nE. Except as provided\nby subsection F of this\nsection, if a verdict\nfor damages by reason\nof personal injuries\nor injury to personal\nrights including, but\nnot limited to, injury\nresulting from bodily\nrestraint, personal\ninsult, defamation,\ninvasion of privacy,\ninjury to personal\nrelations, or detriment\ndue to an act or\nomission of another\nis accepted by the\ntrial court, the court\nin rendering judgment\nshall add interest on\nthe verdict at a rate\nprescribed pursuant\nto subsection I of this\nsection from the date\nthe suit resulting in\nthe judgment was\ncommenced to the\nearlier of the date the\nverdict is accepted\nby the trial court as\nexpressly stated in\nthe judgment, or the\ndate the judgment is\nfiled with the court\nclerk.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 131
+  },
+  "extracted_date": "2025-11-05T02:38:29.814381",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:41.357318",
+  "summary": "E. Except as provided by subsection F of this section, if a verdict for damages by reason of personal injuries or injury to personal rights including, but not limited to, injury resulting from bodily restraint, personal insult, defamation, invasion of privacy, injury to personal relations, or detriment due to an act or omission of another is accepted by the trial court, the court in rendering judgment shall add interest on the verdict at a rate prescribed pursuant to subsection I of this section from the date the suit resulting in the judgment was commenced to the earlier of the date the verdict is accepted by the trial court as expressly stated in the judgment, or the date the judgment is filed with the court clerk.",
+  "summary_method": "sumy",
+  "summary_char_count": 726,
+  "original_char_count": 749,
+  "compression_ratio": 0.97
+}

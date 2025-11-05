@@ -1,0 +1,13 @@
+{
+  "state": "IN",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/in/adr/intervention/IN-A-I-7039.json"
+    }
+  ]
+}

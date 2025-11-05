@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-4796",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "At the\nrequest of any party\nthe clerk of the court\nbefore which the action\nis pending shall issue a\nsubpoena for a trial or\nhearing, or a subpoena\nfor the production at\na trial or hearing of\ndocumentary evidence,\nsigned and sealed, but\notherwise in blank, to\nthe party requesting\nit, who shall fill it in\nbefore service.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:34.047880",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.201411",
+  "summary": "At the request of any party the clerk of the court before which the action is pending shall issue a subpoena for a trial or hearing, or a subpoena for the production at a trial or hearing of documentary evidence, signed and sealed, but otherwise in blank, to the party requesting it, who shall fill it in before service.",
+  "summary_method": "sumy",
+  "summary_char_count": 320,
+  "original_char_count": 320,
+  "compression_ratio": 1.0
+}

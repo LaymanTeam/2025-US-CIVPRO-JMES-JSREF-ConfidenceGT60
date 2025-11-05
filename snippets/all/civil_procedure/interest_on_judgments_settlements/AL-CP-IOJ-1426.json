@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1426",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(3)\nJudgments founded on\nthe tortious conduct\nof individuals or\nother entities, whether\nacting in their personal\nor representative\ncapacities, shall bear\n\n(1) With respect to\na foreign-money\nclaim, recovery\nof prejudgment or\npreaward interest and\nthe rate of interest to be\napplied in the action or\ndistribution proceeding,\nexcept as provided in\nsubsection (2) of this\nsection, are matters\nof the substantive law\ngoverning the right\nto recovery under the\nconflict of laws rules\nof this state.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 78
+  },
+  "extracted_date": "2025-11-05T02:38:29.834572",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.292164",
+  "summary": "(3) Judgments founded on the tortious conduct of individuals or other entities, whether acting in their personal or representative capacities, shall bear",
+  "summary_method": "sumy",
+  "summary_char_count": 153,
+  "original_char_count": 492,
+  "compression_ratio": 0.31
+}

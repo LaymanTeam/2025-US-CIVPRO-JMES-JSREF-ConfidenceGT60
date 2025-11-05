@@ -1,0 +1,61 @@
+{
+  "snippet_id": "AL-CP-SOL-4164",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 41,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "OH ST RCP \n \nMust file affi\nplaintiff has \n\u00a7and reviewed\n ofwith qualifie\nithhas obtained \nopinion, and \n\n whichcause of act\nony isbased on me\nestablishmay not be \ndavit(s)more than fo\nided byafter occurre\ns underor omission\n) andclaim is bas\nRules ofthis limitatio\n mustnot apply to\nent thatwithin age o\nviewedor of unsoun\nasonablyIf injury cou\nlaintiffreasonably h\negationsdiscovered d\n statementthree years a\n awareomission giv\nf care atto claim, bu\ninion ofdiscovers in\nfendant(s)expiration o\ndarddeadline, the\nreachclaim may b\niff\u2019swithin one y\niff maydiscovery of\no extendclaim involv\ng affidavitobject left in\nuponclaimant, th\nased onmay be com\nrs courtwithin one y\ntension notdiscovery of\nety daysobject or wi\nndantyear after fo\nrate withreasonably s\nfor otherbeen discov\n court may \neyondOH ST \u00a7 23\nDismissal \n for failure\nth affidavit\nshall not be\n and court\nasonable\nceed sixty\ndefective\nRule 10\ndavit thatAn action fo\nconsultedfor injury or\n claimagainst any \nd expert,health care p\nwrittenhospital lice\nhasthe laws of t\n\nion.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 160
+  },
+  "extracted_date": "2025-11-05T02:38:33.026485",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7and', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 43,
+      "offset_end": 47,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 803,
+      "offset_end": 804,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 10",
+      "type": "court_rule",
+      "offset_start": 899,
+      "offset_end": 906,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:39.891506",
+  "summary": "whichcause of act ony isbased on me establishmay not be davit(s)more than fo ided byafter occurre s underor omission ) andclaim is bas Rules ofthis limitatio mustnot apply to ent thatwithin age o viewedor of unsoun asonablyIf injury cou laintiffreasonably h egationsdiscovered d statementthree years a awareomission giv f care atto claim, bu inion ofdiscovers in fendant(s)expiration o darddeadline, the reachclaim may b iff\u2019swithin one y iff maydiscovery of o extendclaim involv g affidavitobject left in uponclaimant, th ased onmay be com rs courtwithin one y tension notdiscovery of ety daysobject or wi ndantyear after fo rate withreasonably s for otherbeen discov court may eyondOH ST \u00a7 23 Dismissal for failure th affidavit shall not be and court asonable ceed sixty defective Rule 10 davit thatAn action fo consultedfor injury or claimagainst any d expert,health care p writtenhospital lice hasthe laws of t",
+  "summary_method": "sumy",
+  "summary_char_count": 914,
+  "original_char_count": 1038,
+  "compression_ratio": 0.88
+}

@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-JOP-2335",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "App\n\u00a7 20.2 Class action\nmaintainable\n \n\nPersons having a joint\ninterest and who are\n.V,indispensable for\nnthe adjudication of\nthe controversy shall\nbe made parties and\n.V,joined as plaintiffs or\nledefendants, as the case\nmay be.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:30.624068",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 4,
+      "offset_end": 5,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:03.229762",
+  "summary": "Persons having a joint interest and who are .V,indispensable for nthe adjudication of the controversy shall be made parties and .V,joined as plaintiffs or ledefendants, as the case may be.",
+  "summary_method": "sumy",
+  "summary_char_count": 188,
+  "original_char_count": 228,
+  "compression_ratio": 0.82
+}

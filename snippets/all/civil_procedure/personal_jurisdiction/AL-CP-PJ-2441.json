@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2441",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Any person subject\nto liability under this\nsection shall be deemed\nas a matter of law\nto have purposely\navailed himself of\nthe privileges of\nconducting activities\nwithin Arkansas\nsufficient to subject the\nperson to the personal\njurisdiction of the\ncircuit court hearing an\naction brought pursuant\nto this subchapter.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:31.273069",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:05.571267",
+  "summary": "Any person subject to liability under this section shall be deemed as a matter of law to have purposely availed himself of the privileges of conducting activities within Arkansas sufficient to subject the person to the personal jurisdiction of the circuit court hearing an action brought pursuant to this subchapter.",
+  "summary_method": "sumy",
+  "summary_char_count": 316,
+  "original_char_count": 316,
+  "compression_ratio": 1.0
+}

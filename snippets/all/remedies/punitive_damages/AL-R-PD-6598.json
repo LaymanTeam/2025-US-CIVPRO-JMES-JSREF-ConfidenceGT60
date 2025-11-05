@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-R-PD-6598",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "an insurer\nnally and\n breached\neal fairly\nood faith\nured; and\nnds, on\nnd out\nnce of\nt there is\nyond a\ndoubt that\nnt or insurer\ntionally\nalice and\n conduct\nning to\ne jury, in a\noceeding\nafter the jury\nuch finding\nd actual\nay award\nmages in\nt the jury\nopriate,\nard to the\nset forth\n3 \u00a7 9.1\notion of a\nhe court may\namount of\nnt requiring\nt of punitive\ntered\ndefendant\ndant\n that the\nas taken\neasures that\nble under\ntances to\nccurrence\nuct that\n the claim\n damages;\n awards\n damages\nrovisions",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:36.103543",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 282,
+      "offset_end": 283,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:25.514749",
+  "summary": "an insurer nally and breached eal fairly ood faith ured; and nds, on nd out nce of t there is yond a doubt that nt or insurer tionally alice and conduct ning to e jury, in a oceeding after the jury uch finding d actual ay award mages in t the jury opriate, ard to the set forth 3 \u00a7 9.1 otion of a he court may amount of nt requiring t of punitive tered defendant dant that the as taken easures that ble under tances to ccurrence uct that the claim damages; awards damages rovisions",
+  "summary_method": "sumy",
+  "summary_char_count": 481,
+  "original_char_count": 488,
+  "compression_ratio": 0.99
+}

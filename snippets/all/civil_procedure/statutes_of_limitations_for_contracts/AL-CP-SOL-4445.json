@@ -1,0 +1,119 @@
+{
+  "snippet_id": "AL-CP-SOL-4445",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Statute of Limitati\n(Letters of Credit)\n \nFLORIDA\n \nFL ST \u00a7 95.11\nLimitations other t\nfor the recovery of\nproperty\n \nFL ST \u00a7 673.1181\nStatute of Limitati\n(Negotiable\nInstruments)\n \nFL ST \u00a7 674.111\nStatute of Limitati\n(Bank Deposits an\nCollections)\n \nFL ST \u00a7 675.115\nStatute of Limitati\n(Letters of Credit)\n \nFL ST \u00a7 680.506\nStatute of Limitati\n(Leases)\n \nGEORGIA\n \nGA ST \u00a7 9-3-20\nActions upon fore\njudgments\n \nGA ST \u00a7 9-3-23\nActions on bond o\ninstruments under\n \nGA ST \u00a7 9\u20133\u201324\nSimple Contracts i\nWriting\n \nGA ST \u00a7 9-3-25 O\naccounts; breach o\ncontract not under\n\nons\n4 years\n \nan action for the\nhansale and delivery of\n realgoods, wares, and\nmerchandise: 4 years\n \nons\nons\nd\nons\non\nBreach of any contract\nnot under the hand of\nthe party sought to be\nigncharged, or upon any\nimplied promise or\nundertaking: 4 years\n \nrAll other actions upon\n sealcontracts express or\nimplied not otherwise\nprovided for: 4 years\nn \npen\nf\n\n5 years\n \nbreach of a property\ninsurance contract: 5\nyears\n \nAction to rescind: 4\nyears\n \nAction for specific\nperformance: 1 year\n \nan action for the\nsale and delivery of\ngoods, wares, and\nmerchandise: 4 years\n \nAn action to enforce\nrights under the\nUniform Commercial\nCode--Letters of\nCredit: 1 year\n \nInstrument under seal:\n20 years\n \nAction on simple\nwritten contract: 6\nyears\n \nAll other actions upon\ncontracts express or\nimplied not otherwise\nprovided for: 4 years\n \n\nStatute of LimitationsAn ac\nin Contracts for Salejudgm\nprovision of U.C.C.a cour\nomitted.state: \n  \nLeases: LimitationsAn ac\nperiod is not definedjudgm\nin the statute butof any\nis incorporatedrecord\nfrom chapter 95 byor any\nreference: FL ST \u00a7United\n680.506state o\n the Un\nNegotiableforeig\nInstruments: \nLimitations periodStore \nis not defined in \nthe statute but isAny a\nincorporated fromspecif\nchapter 95 byfor: 4 \nreference: FL ST \u00a7 \n673.1181An ac\n wages\nBank deposits anddamag\ncollections: Limitationsconce\nperiod is not definedwages\nin the statute butyears\nis incorporated \nfrom chapter 95 by\nreference: FL ST \u00a7\n674.111\n \nNo differences to timeAction\nperiods.judgem\n suppo\n \nAction\nrecove\noverti\nand pe\nunder \nthe pa\nand ov\n \nAction\naccou\n \nAll ot\ncontra\n\ntion on a\nent or decree of\nt of record in this\n20 years\ntion on a\nent or decree\n court, not of\n, of this state\n court of the\n States, any other\nr territory in\nited States, or a\nn country: 5 years\nAccounts: 4 years\nction not\nically provided\nyears\ntion to recover\n or overtime or\nes or penalties\nrning payment of\n and overtime: 2\n on foreign\nents except\nrt: 5 years\ns for the\nry of wages,\nme, or damages\nnalties accruing\nlaws respecting\nyment of wages\nertime: 2 years\n on open\nnt: 4 years\nher actions upon\ncts express or",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 448
+  },
+  "extracted_date": "2025-11-05T02:38:33.595595",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 58,
+      "offset_end": 59,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 123,
+      "offset_end": 124,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 187,
+      "offset_end": 188,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 256,
+      "offset_end": 257,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 314,
+      "offset_end": 315,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 371,
+      "offset_end": 372,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 416,
+      "offset_end": 417,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 469,
+      "offset_end": 470,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 513,
+      "offset_end": 514,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7United', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1634,
+      "offset_end": 1641,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1826,
+      "offset_end": 1827,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2007,
+      "offset_end": 2008,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:40:45.042048",
+  "summary": "Leases: LimitationsAn ac period is not definedjudgm in the statute butof any is incorporatedrecord from chapter 95 byor any reference: FL ST \u00a7United 680.506state o the Un Negotiableforeig Instruments: Limitations periodStore is not defined in the statute but isAny a incorporated fromspecif chapter 95 byfor: 4 reference: FL ST \u00a7 673.1181An ac wages Bank deposits anddamag collections: Limitationsconce period is not definedwages in the statute butyears is incorporated from chapter 95 by reference: FL ST \u00a7 674.111",
+  "summary_method": "sumy",
+  "summary_char_count": 515,
+  "original_char_count": 2671,
+  "compression_ratio": 0.19
+}

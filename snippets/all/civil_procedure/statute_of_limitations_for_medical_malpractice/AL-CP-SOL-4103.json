@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4103",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Submi\nedicalpanel shall b\na written app\nsigned by cla\n01 Whenclaimant\u2019s at\nd toaddressed to \n under athe panel.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:33.015030",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:38.443849",
+  "summary": "Submi edicalpanel shall b a written app signed by cla 01 Whenclaimant\u2019s at d toaddressed to under athe panel.",
+  "summary_method": "sumy",
+  "summary_char_count": 109,
+  "original_char_count": 111,
+  "compression_ratio": 0.98
+}

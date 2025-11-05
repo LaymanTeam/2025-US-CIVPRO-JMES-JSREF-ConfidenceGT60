@@ -1,0 +1,15 @@
+{
+  "state": "GU",
+  "domain": "Jury Instructions",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/gu/jury_instructions/statutes_and_regulations.json"
+    },
+    {
+      "$ref": "../../subdomains/gu/jury_instructions/timing_for_submission_of_jury_instructions_by_the_parties.json"
+    }
+  ]
+}

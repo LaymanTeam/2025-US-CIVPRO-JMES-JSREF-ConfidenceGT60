@@ -1,0 +1,13 @@
+{
+  "state": "WI",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wi/service_of_process/service_on_owners/WI-SOP-SOO-10171.json"
+    }
+  ]
+}

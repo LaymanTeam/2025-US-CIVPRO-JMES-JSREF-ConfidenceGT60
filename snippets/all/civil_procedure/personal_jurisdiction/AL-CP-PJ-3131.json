@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-3131",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "As to a cause of action\nonarising from any of\nthe acts enumerated\nin this section, a court\nmay exercise personal\n5-hjurisdiction over any\nmitednon-domiciliary,\nor his executor or\nadministrator, who\n6in person or through\nyan agent: 1. transacts\nany business within\nthe state or contracts\nanywhere to supply\npegoods or services in\nthe state; or 2. commits\na tortious act within\nthe state, except as\nes;to a cause of action\non-for defamation of\ncharacter arising from\nthe act; or 3. commits\n\ncontinuously in New\nMexico for at least six\nmonths immediately\nprior to his or his\nspouse's entry into\nany military branch\nof the United States\ngovernment, who is\nstationed or whose\nspouse is stationed at\nany military base or\ninstallation outside of\nNew Mexico and who\nhas a present intention\nin good faith to return\nand to reside in this\nstate permanently or\nindefinitely, shall for\nthe purposes hereof,\nbe deemed to have a\ndomicile of the state\nand county of his\nresidence immediately\nprior to his or his\nspouse's entry into the\nmilitary branch.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 177
+  },
+  "extracted_date": "2025-11-05T02:38:31.405181",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:19.946671",
+  "summary": "continuously in New Mexico for at least six months immediately prior to his or his spouse's entry into any military branch of the United States government, who is stationed or whose spouse is stationed at any military base or installation outside of New Mexico and who has a present intention in good faith to return and to reside in this state permanently or indefinitely, shall for the purposes hereof, be deemed to have a domicile of the state and county of his residence immediately prior to his or his spouse's entry into the military branch.",
+  "summary_method": "sumy",
+  "summary_char_count": 547,
+  "original_char_count": 1036,
+  "compression_ratio": 0.53
+}

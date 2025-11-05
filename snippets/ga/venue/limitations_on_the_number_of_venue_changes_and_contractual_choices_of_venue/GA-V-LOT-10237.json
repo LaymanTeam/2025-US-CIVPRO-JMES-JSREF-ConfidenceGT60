@@ -1,0 +1,33 @@
+{
+  "snippet_id": "GA-V-LOT-10237",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "GA",
+  "domain": "Venue",
+  "subdomain": "Limitations on the Number of Venue Changes and Contractual Choices of Venue",
+  "text": "When any civil case has been once transferred, the judge may again change the venue from the county to which the transfer was first made to any other county (O.C.G.A.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:40.245423",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:07.288881",
+  "summary": "When any civil case has been once transferred, the judge may again change the venue from the county to which the transfer was first made to any other county (O.C.G.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 166,
+  "original_char_count": 166,
+  "compression_ratio": 1.0
+}

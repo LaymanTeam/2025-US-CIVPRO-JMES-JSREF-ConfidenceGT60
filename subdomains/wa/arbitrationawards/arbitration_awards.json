@@ -1,0 +1,16 @@
+{
+  "state": "WA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wa/arbitrationawards/arbitration_awards/WA-A-AA-7746.json"
+    },
+    {
+      "$ref": "../../snippets/wa/arbitrationawards/arbitration_awards/WA-A-AA-7747.json"
+    }
+  ]
+}

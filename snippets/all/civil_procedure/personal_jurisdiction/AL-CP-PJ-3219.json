@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-PJ-3219",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 112,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A court of\nn--this state may exercise\npersonal jurisdiction\nctingover a person who\nacts directly or by an\nagent as to any claim\nfor relief arising from\nionthe person's having\nsuch contact with this\nstate that the exercise\nof personal jurisdiction\nalover the person does\nnot offend against\ntraditional notions\nof justice or fair play\n ofor the due process\nof law, under one or\nmore of the following\ncircumstances: (A)\nmitedtransacting any\nbusiness in this state;\n(B) contracting to\nsupply or supplying\nyservice, goods, or other\nthings in this state;\n(C) committing a tort\nwithin or without this\ntionstate causing injury\nto another person or\nproperty within this\nstate; (D) committing\nss;a tort within this\nstate, causing injury\nto another person or\nproperty within or\nwithout this state; (E)\nowning, having any\ninterest in, using, or\npossessing property\nin this state; (F)\ncontracting to insure\nanother person,\nproperty, or other risk\n\nparentage, a tribunal of\nthis state may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator if: 1.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 173
+  },
+  "extracted_date": "2025-11-05T02:38:31.422878",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:21.550750",
+  "summary": "A court of n--this state may exercise personal jurisdiction ctingover a person who acts directly or by an agent as to any claim for relief arising from ionthe person's having such contact with this state that the exercise of personal jurisdiction alover the person does not offend against traditional notions of justice or fair play ofor the due process of law, under one or more of the following circumstances: (A) mitedtransacting any business in this state; (B) contracting to supply or supplying yservice, goods, or other things in this state; (C) committing a tort within or without this tionstate causing injury to another person or property within this state; (D) committing ss;a tort within this state, causing injury to another person or property within or without this state; (E) owning, having any interest in, using, or possessing property in this state; (F) contracting to insure another person, property, or other risk",
+  "summary_method": "sumy",
+  "summary_char_count": 932,
+  "original_char_count": 1086,
+  "compression_ratio": 0.86
+}

@@ -1,0 +1,127 @@
+{
+  "snippet_id": "AL-CP-SCF-077",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "MISSOURI\n \nMO ST 482.310\nProcedure in smal\nclaims court\n \nMO ST 482.345 C\ncost--procedure fo\nassessment of cost\naward of fees and\ndisbursement of fe\n \nMO ST 488.012\nClerk to collect--\nsupreme court to s\namount--amount p\nto adjustment\n \nMO R SM CL DIV\nRule 141.01 Actio\nWhen\n \nMO R SM CL\nDIV Rule 143.01\nCounterclaim--Sam\nTransaction--Whe\nAsserted and Hear\n \nMO R SM CL\nDIV Rule 143.03\nCounterclaim--No\nof Same Transacti\nWhen Filed\n \nMO R SM CL DIV\nRule 146.01 Filing\nand Costs of Servi\n \nMO R SM CL DIV\nRule 151.02 Notic\nto Parties--Trial D\nNovo--Time\n \nMONTANA\n \nMT ST 25-35-601\nCommencement o\naction--assistance \nclaimant\n\n$5 filing fee for cases\nunder $100, and $10\nfor all other small\nlclaims court cases\n \nMO ST 488.012\nourt \nrThe filing fee shall\ns,be paid at the time\nof filing and costs of\nesany service prior to\nissuance of summons\n \nMO R SM CL DIV\netRule 146.01\nrior \nn--\ne\nn\nd\nt Out\non--\n Fee\nce\ne\ne\nThe clerk of the\njustice's court shall\ncollect a fee of: (a) $20\nffrom the plaintiff upon\ntothe filing of the sworn\ncomplaint; and (b) $10\n\nA small claims action\nmay be commenced\nby filing with the clerk\nof the small claims\ndivision a petition\nsubstantially in the\nform approved in Rule\n152\n \nMO R SM CL DIV\nRule 141.01\n \nA small claims action is\ncommenced whenever\nany person appears\nbefore a justice of the\npeace or his clerk and\nexecutes a sworn small\n\nAt any time prior toAt the\nthe commencementthe he\nof the hearing, theany ju\ndefendant may assertrender\na counterclaim thatshall n\narises out of thepresen\nsame transactionjudgm\nor occurrence asunless\nthe plaintiff's claimfor tri\nby filing with thewithin\nclerk of the smallthat th\nclaims divisionfee mu\nsuch counterclaimthe tim\nin substantially theapplic\nform approved inthe jud\nRule 152; copy of thethe ap\ncounterclaim shall beto pro\nmailed or delivered toperson\nthe plaintifffiling \n for tri\nMO R SM CL DIVnot sta\nRule 143.01unless\n bond i\nAt any time withinout in\nten days after service482.36\nof process and before \nthe date of trial, theMO R\ndefendant may assertRule 1\na counterclaim that \ndoes not arise out of\nthe same transaction\nor occurrence as the\nplaintiff's claim by\nfiling the counterclaim\nwith the clerk of the\nsmall claims division\nin substantially the\nform approved in\nRule 152; copy of the\ncounterclaim shall be\nmailed or delivered to\nthe plaintiff\n \nMO R SM CL DIV\nRule 143.03\n \nNo form of pleadingAny a\nother than thein sma\ncomplaint, the ordermay b\nof the court/notice tojustice\ndefendant, and thedefend\ncounterclaim of thefiling \n\n conclusion of\naring wherein\ndgment is\ned, the judge\notify the parties\nt: (a) that the\nent will be final\n an application\nal de novo is filed\n ten days; (b)\ne application\nst be paid at\ne of filing the\nation, unless\nge authorizes\nplying party\nceed as a poor\n; and (c) that the\nof the application\nal de novo will\ny execution\n the trial de novo\ns filed as set\n section MO ST\n5\n SM CL DIV\n51.02\nction commenced\nll claims court\ne removed to\n's court by a\nant upon the\nof a notice of",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "will",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 534
+  },
+  "extracted_date": "2025-11-05T02:38:29.042169",
+  "citations": [
+    {
+      "text": "Rule 141",
+      "type": "court_rule",
+      "offset_start": 251,
+      "offset_end": 259,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 143",
+      "type": "court_rule",
+      "offset_start": 291,
+      "offset_end": 299,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 143",
+      "type": "court_rule",
+      "offset_start": 373,
+      "offset_end": 381,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 146",
+      "type": "court_rule",
+      "offset_start": 448,
+      "offset_end": 456,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 151",
+      "type": "court_rule",
+      "offset_start": 503,
+      "offset_end": 511,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n152",
+      "type": "court_rule",
+      "offset_start": 1193,
+      "offset_end": 1201,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 141",
+      "type": "court_rule",
+      "offset_start": 1219,
+      "offset_end": 1227,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 152",
+      "type": "court_rule",
+      "offset_start": 1744,
+      "offset_end": 1752,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 143",
+      "type": "court_rule",
+      "offset_start": 1881,
+      "offset_end": 1889,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 152",
+      "type": "court_rule",
+      "offset_start": 2250,
+      "offset_end": 2258,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 143",
+      "type": "court_rule",
+      "offset_start": 2348,
+      "offset_end": 2356,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:11.686844",
+  "summary": "At any time prior toAt the the commencementthe he of the hearing, theany ju defendant may assertrender a counterclaim thatshall n arises out of thepresen same transactionjudgm or occurrence asunless the plaintiff's claimfor tri by filing with thewithin clerk of the smallthat th claims divisionfee mu such counterclaimthe tim in substantially theapplic form approved inthe jud Rule 152; copy of thethe ap counterclaim shall beto pro mailed or delivered toperson the plaintifffiling for tri MO R SM CL DIVnot sta Rule 143.01unless bond i At any time withinout in ten days after service482.36 of process and before the date of trial, theMO R defendant may assertRule 1 a counterclaim that does not arise out of the same transaction or occurrence as the plaintiff's claim by filing the counterclaim with the clerk of the small claims division in substantially the form approved in Rule 152; copy of the counterclaim shall be mailed or delivered to the plaintiff",
+  "summary_method": "sumy",
+  "summary_char_count": 958,
+  "original_char_count": 2993,
+  "compression_ratio": 0.32
+}

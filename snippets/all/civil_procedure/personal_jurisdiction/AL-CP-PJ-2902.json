@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-PJ-2902",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MINNESOTA\n \nMN ST \u00a7 60B.01\nTitle, construction\npurpose\n \nMN ST \u00a7 80A.87\nSection 610;\njurisdiction\n \nMN ST \u00a7 80A.88\nSection 611; servic\nprocess\n \n\nAs to a cause of action\narising from any acts\nenumerated in this\n, andsubdivision, a court\nof this state with\njurisdiction of the\nsubject matter may\nexercise personal\njurisdiction over any\nforeign corporation\nor any nonresident\ne ofindividual, or the\nindividual's personal\nrepresentative, in the\nsame manner as if\n\nphysical presence.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:31.357711",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 18,
+      "offset_end": 19,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 63,
+      "offset_end": 64,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 106,
+      "offset_end": 107,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:15.295654",
+  "summary": "As to a cause of action arising from any acts enumerated in this , andsubdivision, a court of this state with jurisdiction of the subject matter may exercise personal jurisdiction over any foreign corporation or any nonresident e ofindividual, or the individual's personal representative, in the same manner as if",
+  "summary_method": "sumy",
+  "summary_char_count": 313,
+  "original_char_count": 479,
+  "compression_ratio": 0.65
+}

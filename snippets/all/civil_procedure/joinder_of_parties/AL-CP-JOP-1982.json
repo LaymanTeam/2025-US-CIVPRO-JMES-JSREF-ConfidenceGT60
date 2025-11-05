@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-1982",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "DIST CT RCP\n-023\nr more members\nass may sue or be\ns representative\n on behalf of\n1. the class is",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:30.570968",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:55.888566",
+  "summary": "-023 r more members ass may sue or be s representative on behalf of 1. the class is",
+  "summary_method": "sumy",
+  "summary_char_count": 83,
+  "original_char_count": 96,
+  "compression_ratio": 0.86
+}

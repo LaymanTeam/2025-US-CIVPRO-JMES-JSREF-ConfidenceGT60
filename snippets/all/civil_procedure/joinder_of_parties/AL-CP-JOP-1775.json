@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-CP-JOP-1775",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "KENTUCKY\n \nKY ST \u00a7 342.780\nJoinder of uninsur\nemployers' fund\n \nKY ST \u00a7 376.190\nJoinder of parties;\nlimitation on actio\nfiling of claim for \n \nKY ST \u00a7 376.390\nJoinder of lienhold\nas plaintiffs; when\nlien may be enforc\nagainst purchaser\nwithout notice\n\nA person who is\nsubject to service of\nprocess, either personal\nedor constructive, shall\nbe joined as a party in\nthe action if (a) in his\nabsence complete relief\ncannot be accorded\nn oramong those already\nlienparties, or (b) he claims\nan interest relating\nto the subject of the\nersaction and is so situated\nthat the disposition\nedof the action in his\nabsence may (i) as a\npractical matter impair\n\nAll persons may join in\none action as plaintiffs\nif they assert any\nright to relief jointly,\nseverally, or in the\nalternative in respect\nof or arising out of\nthe same transaction,\noccurrence, or series\nof transactions or\noccurrences and if any\nquestion of law or fact\ncommon to all these\npersons will arise in\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 169
+  },
+  "extracted_date": "2025-11-05T02:38:30.537076",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 70,
+      "offset_end": 71,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 149,
+      "offset_end": 150,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:51.423855",
+  "summary": "A person who is subject to service of process, either personal edor constructive, shall be joined as a party in the action if (a) in his absence complete relief cannot be accorded n oramong those already lienparties, or (b) he claims an interest relating to the subject of the ersaction and is so situated that the disposition edof the action in his absence may (i) as a practical matter impair",
+  "summary_method": "sumy",
+  "summary_char_count": 394,
+  "original_char_count": 969,
+  "compression_ratio": 0.41
+}

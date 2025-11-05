@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-SOJ-3864",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "Under Rule 47(a)\nprospective jurors\nfurther inquiry it \nthe court to \"allow\nA juror whose bia\na person may be \nsame court, an ad\nof the parties.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:32.884461",
+  "citations": [
+    {
+      "text": "Rule 47(a)",
+      "type": "court_rule",
+      "offset_start": 6,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:33.722599",
+  "summary": "Under Rule 47(a) prospective jurors further inquiry it the court to \"allow A juror whose bia a person may be same court, an ad of the parties.",
+  "summary_method": "sumy",
+  "summary_char_count": 142,
+  "original_char_count": 144,
+  "compression_ratio": 0.99
+}

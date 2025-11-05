@@ -1,0 +1,125 @@
+{
+  "snippet_id": "AL-CP-SOL-4568",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "and forcible d\ntwo year limit\n \nAZ ST \u00a7 12-5\nGeneral limita\n \nARKANSAS\n \nAR ST \u00a7 16-5\nThree-year tim\n \nAR ST \u00a7 16-5\nActions not pr\nfor\n \nAR ST \u00a7 16-5\nPersons under\ndisabilities at \naccrual of acti\n \nAR ST \u00a7 16-5\nArmed forces\n \nAR ST \u00a7 16-5\nInjunctions\n \nAR ST \u00a7 16-5\nImproper act o\n \nCALIFORNIA\n \nCA CIV PRO\nAttorneys; wr\nprofessional a\nomission; toll\nperiod\n \nCA CIV PRO\nAbsence from\neffect on limit\nperiod\n \nCA CIV PRO\nDisabilities of\nor lack of lega\nto make decis\n \nCA CIV PRO\n352.1 Disabili\nimprisonment\n \n\netainer;\nation\n50\ntion\nNone\n \n6-105\ne period\n6-115\novided\n6-116\ntime of\non\n6-118\n personnel\n6-119\n6-120\nf party\nNone\n \n \u00a7 340.6\nongful\nct or\ning of\n \u00a7 351\n state;\nation\n \u00a7 352\n minority\nl capacity\nions\n \u00a7\nty of\n\nActions bas\ncontract, ob\nliability not \nand actions \nany contract\nexpressed o\n\u201cshall be co\nwithin three\nafter the cau\naccrues.\u201d\n \nAR ST \u00a7 16\n \nAction again\nfor wrongfu\nomission, no\nactual fraud\ncommenced\none year aft\ndiscovers or\nshould have\nfacts constit\nwrongful ac\nomission or\nfrom date of\nact or omiss\nwhichever o\nThe limitati\nmay not exc\nyears excep\nperiod may \ncertain reaso\n \nCA CIV PR\n \n\ned on anyNone\nligation, or \nin writing\nbased on\n or liability,\nr implied,\nmmenced\n (3) years\nse of action\n-56-105\nst attorney\u201cThe limita\nl act orbe tolled du\nt includingtime that an\n, must befollowing e\n withinThe plainti\ner plaintiffnot sustaine\n reasonablyinjury; (2) \n discoveredcontinues t\nutingthe plaintif\nt orthe specific\n four yearsmatter in w\n wrongfulalleged wro\nion,or omission\nccurs first.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "should",
+      "may",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 264
+  },
+  "extracted_date": "2025-11-05T02:38:33.843022",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 38,
+      "offset_end": 39,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 79,
+      "offset_end": 80,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 109,
+      "offset_end": 110,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 143,
+      "offset_end": 144,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 205,
+      "offset_end": 206,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 233,
+      "offset_end": 234,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 260,
+      "offset_end": 261,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 631,
+      "offset_end": 632,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 660,
+      "offset_end": 661,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 681,
+      "offset_end": 682,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 714,
+      "offset_end": 715,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 859,
+      "offset_end": 860,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:40:47.680906",
+  "summary": "ed on anyNone ligation, or in writing based on or liability, r implied, mmenced (3) years se of action -56-105 st attorney\u201cThe limita l act orbe tolled du t includingtime that an , must befollowing e withinThe plainti er plaintiffnot sustaine reasonablyinjury; (2) discoveredcontinues t utingthe plaintif t orthe specific four yearsmatter in w wrongfulalleged wro ion,or omission ccurs first.",
+  "summary_method": "sumy",
+  "summary_char_count": 392,
+  "original_char_count": 1520,
+  "compression_ratio": 0.26
+}

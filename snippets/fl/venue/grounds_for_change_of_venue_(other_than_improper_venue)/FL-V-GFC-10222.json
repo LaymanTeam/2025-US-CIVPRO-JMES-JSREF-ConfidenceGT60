@@ -1,0 +1,41 @@
+{
+  "snippet_id": "FL-V-GFC-10222",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "\u00a7 47.101)\nA change of venue shall be granted when it appears impracticable to obtain a qualified jury (Fla. Stat.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:40.244218",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:00.238024",
+  "summary": "\u00a7 47.101) A change of venue shall be granted when it appears impracticable to obtain a qualified jury (Fla. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 113,
+  "original_char_count": 113,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1333",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 97,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Beginning on the first\nday of January of\nthe next succeeding\ncalendar year until the\nend of that calendar\nyear, or until the date\njudgment is rendered,\nwhichever first\noccurs, and for each\nsucceeding calendar\nyear thereafter, the\nprejudgment interest\nrate shall be the rate in\neffect for judgments",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:29.821714",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:42.272745",
+  "summary": "Beginning on the first day of January of the next succeeding calendar year until the end of that calendar year, or until the date judgment is rendered, whichever first occurs, and for each succeeding calendar year thereafter, the prejudgment interest rate shall be the rate in effect for judgments",
+  "summary_method": "sumy",
+  "summary_char_count": 297,
+  "original_char_count": 297,
+  "compression_ratio": 1.0
+}

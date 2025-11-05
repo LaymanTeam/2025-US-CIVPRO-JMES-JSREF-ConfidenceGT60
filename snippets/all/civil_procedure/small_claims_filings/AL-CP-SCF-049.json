@@ -1,0 +1,118 @@
+{
+  "snippet_id": "AL-CP-SCF-049",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "GEORGIA\n \nGA R UNIF MAG\nRule 32 Filing of c\nactions by mail\n \nGA R UNIF MAG\nRule 34 Answer to\nactions\n \nHAWAII\n \nHI ST \u00a7 633-28 Sm\nclaims, no appeal;\nappearance by wh\n \nHI ST \u00a7 633-29 Fe\nand costs; waiver\n \nHI R DIST CT SM\nRule 2 Commence\nof Action\n \n\nle\nle\ns and\nThan\nle\n;\ngs;\nle\ns;\nty\nfer\nle\nNone\n \n CT\nivil\n CT\n civil\nThe fee for issuing\nsummons and copies,\nalltrial, judgment, and\nsatisfaction in an action\nomin the small claims\ndivision of the district\nescourt shall be not more\nthan $35; other fees\nshall be as prescribed\n CLby statute or rule of\nmentcourt\n \nHI ST \u00a7 633-29\n\nCivil actions may be\nfiled in magistrate court\nby mail providing such\nan action is properly\nverified by a notary or\nother attesting official\n \nGA R UNIF MAG CT\nRule 32\n \nActions shall be\ncommenced and\nconducted in the small\nclaims division of\nthe district court as\nprovided by the rules\nof court; clerk of the\ncourt, at the request\nof an individual, shall\nprepare the papers\nrequired to be filed in\nan action in the court,\nbut the clerk's services\n\nOral answers andNone\ncounterclaims, if any, \nto civil actions must\nbe given in person to\na clerk or judge of the\nmagistrate court\n \nGA R UNIF MAG CT\nRule 34\n \nIf the defendant assertsThere\na counterclaim, aappea\nformal and conciseof the\nplea shall be filed;divisio\ncounterclaim may be insitting\nthe form of a statementclaims\nof claimalter o\n judgm\nHI R DIST CT SM CLby the\nRule 6 \n HI ST\n \n\n shall be no\nl from a judgment\n small claims\nn, but the court,\n as the small\n division, may\nr set aside any\nent as provided\n rules of court\n \u00a7 633-28",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "must",
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 295
+  },
+  "extracted_date": "2025-11-05T02:38:29.023531",
+  "citations": [
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 24,
+      "offset_end": 31,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 76,
+      "offset_end": 83,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 119,
+      "offset_end": 120,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 175,
+      "offset_end": 176,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 223,
+      "offset_end": 229,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 571,
+      "offset_end": 572,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 741,
+      "offset_end": 748,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 1179,
+      "offset_end": 1186,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 6",
+      "type": "court_rule",
+      "offset_start": 1403,
+      "offset_end": 1409,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1562,
+      "offset_end": 1563,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:39:10.250353",
+  "summary": "Oral answers andNone counterclaims, if any, to civil actions must be given in person to a clerk or judge of the magistrate court",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 1570,
+  "compression_ratio": 0.08
+}

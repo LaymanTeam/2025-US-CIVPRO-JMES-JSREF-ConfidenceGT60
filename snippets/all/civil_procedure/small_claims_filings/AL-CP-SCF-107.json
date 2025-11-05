@@ -1,0 +1,140 @@
+{
+  "snippet_id": "AL-CP-SCF-107",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "UTAH\n \nUT ST \u00a7 78A-2-30\nCivil fees of the co\nof record--Courts\ncomplex design\n \nUT ST \u00a7 78A-8-10\nSmall claims--\nDefined--Counsel \nnecessary--Remov\nfrom district court\nDeferring multiple\nclaims of one plain\nSupreme Court to\ngovern procedures\n \nUT ST \u00a7 78A-8-10\nAssignee may not \nclaim\n \nUT ST \u00a7 78A-8-10\nCivil filing fees\n \nUT ST \u00a7 78A-8-10\nAppeals--Who ma\ntake and jurisdictio\n \nVERMONT\n \nVT ST T. 32 \u00a7 143\nFees in Supreme a\nSuperior Courts\n \nVT R SM CL PRO\nRule 2 Jurisdiction\nPlace Of Suit; Fili\nFee\n\nThe fee for filing a\nsmall claims affidavit\n1is: (i) $90 if the\nurtsclaim for damages or\namount in interpleader\nexclusive of court\ncosts, interest, and\n2attorney fees is $2,000\nor less; (ii) $200 if the\nnotclaim for damages or\nalamount in interpleader\n--exclusive of court\ncosts, interest, and\ntiff--attorney fees is greater\nthan $2,000, but less\nthan $10,000; and (iii)\n$375 if the claim for\n3damages or amount in\nfileinterpleader exclusive\nof court costs, interest,\nand attorney fees is\n5$10,000 or more\n \nUT ST \u00a7 78A-2-301\n6 \nyExcept as provided in\nnthis section, the fees for\na small claims action\nin justice court shall be\nthe same as provided in\nSection 78A-2-301; fee\nin the justice court for\nfiling a notice of appeal\nfor trial de novo in a\ncourt of record is $10\n \nUT ST \u00a7 78A-8-105\n \n$90 filing fee if claim\nis more than $1,000\n1and $65 if claim is\nnd$1,000 or less\n \nVT ST T. 32 \u00a7 1431\nC \n;The required filing\nngfee, as specified in\na current schedule\n\nNo claim shall be filed\nor prosecuted in such\nsmall claim court by\nany assignee of such\nclaim\n \nUT ST \u00a7 78A-8-103\n \nTo bring a small claims\naction, the plaintiff\nmust file with the court\nclerk, on a complaint\nform provided by the\ncourt clerk, information\nidentifying the plaintiff\nand the defendant and\na concise statement of\nthe nature and amount\n\nCourt Costs\n \nTX R RCP Rule 502.6\n \nA counter claim may beEither\nmaintained in a smallthe jud\nclaims action if thesmall \ncounter claim arisesto the \nout of the transactionthe co\nor occurrence that isa notic\nthe subject matter ofthe or\nthe plaintiff's claim;within\ncounter claim may notof the\nbe raised for the firstjudgm\ntime in the trial de novoclaims\nof the small claimsby a ju\nactiontempo\n court,\nUT ST \u00a7 78A-8-102appea\n with t\n \nUT ST\n \nCourt clerk will sendA clai\nthe summons andcounte\ncomplaint with formsthe sm\nfor acknowledgingof a su\nreceipt of them, andnot be\na form for answeringthe civ\nthe complaint, tosuperi\nthe defendant by \nfirst class mail at theVT R \naddress providedRule 2\n\n party may appeal\ngment in a\nclaims action\ndistrict court of\nunty by filing\ne of appeal in\niginal trial court\n 28 days of entry\n judgment.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall",
+      "must",
+      "may",
+      "may",
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "attorney",
+      "counsel",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 462
+  },
+  "extracted_date": "2025-11-05T02:38:29.060013",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 86,
+      "offset_end": 87,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 249,
+      "offset_end": 250,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 292,
+      "offset_end": 293,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 329,
+      "offset_end": 330,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 401,
+      "offset_end": 402,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 458,
+      "offset_end": 464,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1017,
+      "offset_end": 1018,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1283,
+      "offset_end": 1284,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1393,
+      "offset_end": 1394,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1569,
+      "offset_end": 1570,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 502",
+      "type": "court_rule",
+      "offset_start": 1839,
+      "offset_end": 1847,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2222,
+      "offset_end": 2223,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:12.558900",
+  "summary": "Court clerk will sendA clai the summons andcounte complaint with formsthe sm for acknowledgingof a su receipt of them, andnot be a form for answeringthe civ the complaint, tosuperi the defendant by first class mail at theVT R address providedRule 2",
+  "summary_method": "sumy",
+  "summary_char_count": 248,
+  "original_char_count": 2647,
+  "compression_ratio": 0.09
+}

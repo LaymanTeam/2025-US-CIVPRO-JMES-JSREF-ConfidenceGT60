@@ -1,0 +1,35 @@
+{
+  "snippet_id": "NC-CA-CAA-7984",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NC",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Residual Funds: If residuals exist, the court must direct the defendant to pay the unpaid residue, to be divided equally, to the Indigent Person's Attorney Fund and to the North Carolina State Bar for the provision of civil legal services for indigents (N.C. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:37.574751",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:48.185710",
+  "summary": "Residual Funds: If residuals exist, the court must direct the defendant to pay the unpaid residue, to be divided equally, to the Indigent Person's Attorney Fund and to the North Carolina State Bar for the provision of civil legal services for indigents (N.C. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 269,
+  "original_char_count": 269,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2100",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(b)\nA plaintiff may join\nas defendants persons\nagainst whom the\nplaintiff asserts any\nright to relief jointly,\nseverally, separately\nor in the alternative, in\nrespect of or arising out\nof the same transaction,\noccurrence, or series\nof transactions or\noccurrences if any\ncommon question of\nlaw or fact affecting the\nliabilities of all such\npersons will arise in\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:30.586983",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.250438",
+  "summary": "(b) A plaintiff may join as defendants persons against whom the plaintiff asserts any right to relief jointly, severally, separately or in the alternative, in respect of or arising out of the same transaction, occurrence, or series of transactions or occurrences if any common question of law or fact affecting the liabilities of all such persons will arise in the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 372,
+  "original_char_count": 372,
+  "compression_ratio": 1.0
+}

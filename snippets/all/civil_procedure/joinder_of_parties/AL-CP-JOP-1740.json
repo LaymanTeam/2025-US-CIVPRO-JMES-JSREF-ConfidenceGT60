@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-1740",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Subject tothe cla\nits sound discretionof the\nand on motion of anythe rep\nparty or of its ownparties\ninitiative, the court mayadequ\norder parties droppedthe int\n\ndual members.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:30.531304",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:50.866171",
+  "summary": "Subject tothe cla its sound discretionof the and on motion of anythe rep party or of its ownparties initiative, the court mayadequ order parties droppedthe int",
+  "summary_method": "sumy",
+  "summary_char_count": 159,
+  "original_char_count": 174,
+  "compression_ratio": 0.91
+}

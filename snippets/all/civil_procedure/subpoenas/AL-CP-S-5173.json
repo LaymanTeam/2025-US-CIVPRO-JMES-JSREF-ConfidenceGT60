@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-S-5173",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "On motion\nof a party or of the\nperson upon whom\na subpoena for the\nproduction of books,\npapers, documents,\nelectronically stored\ninformation, or tangible\nthings is served and\nupon a showing that\nthe subpoena power is\nbeing exercised in bad\nfaith or in such manner\nas unreasonably to\nannoy, embarrass, or\noppress the party or\nthe person upon whom\nthe subpoena is served,\nthe court in which the\naction is pending shall\n\nin cases, are not to beoffice\nallowed witness fees.circuit\n facias\nMS ST \u00a7 25-7-47the wi\n before\nprocee\nhad as\nof a de\nin the \n \nMS ST\n \nIf any\nsubpo\nwitnes\nappea\nrequir\nshall b\nof the\nauthor\nhe wa\nto app\nat suc\ncourt \nmay a\ncourt \nshall, \nattach\nwheth\nshall e\nfor his\nand in\nand w\nor wit\nwhich\nor oth\nwhom\nexecu\nto take\nthe sta\nwitnes\nin ans\nattach\nmay d\ntheref\ncause \nrequir\ninto re\nbond f\nuntil d\ntestify\nIn cas\nshall n\npursua\n\n of the proper\n court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 167
+  },
+  "extracted_date": "2025-11-05T02:38:34.107057",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 491,
+      "offset_end": 492,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:59.385538",
+  "summary": "If any subpo witnes appea requir shall b of the author he wa to app at suc court may a court shall, attach wheth shall e for his and in and w or wit which or oth whom execu to take the sta witnes in ans attach may d theref cause requir into re bond f until d testify In cas shall n pursua",
+  "summary_method": "sumy",
+  "summary_char_count": 288,
+  "original_char_count": 871,
+  "compression_ratio": 0.33
+}

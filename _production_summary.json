@@ -1,0 +1,12 @@
+{
+  "generation_date": "2025-11-05T02:55:45.179978",
+  "confidence_threshold": 0.6,
+  "input_directory": "/shared/Projects/Backend/Pipelines/one-time/civil-procedure-read-and-categorize/outputs/06-final-json",
+  "output_directory": "/shared/Projects/Backend/Pipelines/one-time/civil-procedure-read-and-categorize/outputs/08-production-json",
+  "total_input_snippets": 10474,
+  "total_output_snippets": 4519,
+  "filter_rate": "56.9%",
+  "total_states": 55,
+  "total_domains": 451,
+  "total_subdomains": 959
+}

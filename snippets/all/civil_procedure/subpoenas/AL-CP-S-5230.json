@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5230",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Afteris requ\nthe appearance of suchan atta\nwitness in response tosheriff\nany such subpoena,county\nthe judge shall enterhim o\nan order directing theand br\npayment to the witnesstherein\n\nedience of a\nena, or a refusal\nworn, or to\nr as a witness,\nlawfully ordered,\ne punished as a\npt of the court\ncer by whom his\nance or testimony\nired.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:34.116034",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.225427",
+  "summary": "Afteris requ the appearance of suchan atta witness in response tosheriff any such subpoena,county the judge shall enterhim o an order directing theand br payment to the witnesstherein",
+  "summary_method": "sumy",
+  "summary_char_count": 183,
+  "original_char_count": 333,
+  "compression_ratio": 0.55
+}

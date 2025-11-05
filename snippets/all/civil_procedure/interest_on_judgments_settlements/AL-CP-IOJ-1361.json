@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1361",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "\u00a7 8101\n \nEvery judgment for\nmoney shall draw\nerestinterest at the rate of\noneytwelve per cent (12%)\nper annum to the time\nof its discharge.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:29.825354",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:42.906521",
+  "summary": "Every judgment for money shall draw erestinterest at the rate of oneytwelve per cent (12%) per annum to the time of its discharge.",
+  "summary_method": "sumy",
+  "summary_char_count": 130,
+  "original_char_count": 139,
+  "compression_ratio": 0.94
+}

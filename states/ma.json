@@ -1,0 +1,40 @@
+{
+  "state": "MA",
+  "state_code": "MA",
+  "domain_count": 10,
+  "subdomain_count": 18,
+  "total_snippets": 23,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/ma/adr.json"
+    },
+    {
+      "$ref": "../domains/ma/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/ma/class_action.json"
+    },
+    {
+      "$ref": "../domains/ma/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/ma/juries.json"
+    },
+    {
+      "$ref": "../domains/ma/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/ma/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/ma/notice.json"
+    },
+    {
+      "$ref": "../domains/ma/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/ma/venue.json"
+    }
+  ]
+}

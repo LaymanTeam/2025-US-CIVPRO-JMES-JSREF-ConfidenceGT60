@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-JOP-2140",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 77,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "CP Rule 23\nr more members\nass may sue or be\ns representative\n on behalf of\ny if the court\n1) the class\numerous that\nr of all members\nracticable, (2)\nre questions of\n fact common to\nss, (3) the claims\nenses of the\nentative parties\nical of the claims\nenses of the class,\n representative",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:30.593280",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 3,
+      "offset_end": 10,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:59.501053",
+  "summary": "CP Rule 23 r more members ass may sue or be s representative on behalf of y if the court 1) the class umerous that r of all members racticable, (2) re questions of fact common to ss, (3) the claims enses of the entative parties ical of the claims enses of the class, representative",
+  "summary_method": "sumy",
+  "summary_char_count": 281,
+  "original_char_count": 284,
+  "compression_ratio": 0.99
+}

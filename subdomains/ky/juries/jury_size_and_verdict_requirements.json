@@ -1,0 +1,16 @@
+{
+  "state": "KY",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ky/juries/jury_size_and_verdict_requirements/KY-J-JS&-8598.json"
+    },
+    {
+      "$ref": "../../snippets/ky/juries/jury_size_and_verdict_requirements/KY-J-JS&-8599.json"
+    }
+  ]
+}

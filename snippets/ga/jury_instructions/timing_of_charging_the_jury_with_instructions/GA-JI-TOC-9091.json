@@ -1,0 +1,35 @@
+{
+  "snippet_id": "GA-JI-TOC-9091",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "GA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "When requested by either party before argument begins, the judge shall write out the charges and read them to the jury (O.C.G.A.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:39.166607",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.321363",
+  "summary": "When requested by either party before argument begins, the judge shall write out the charges and read them to the jury (O.C.G.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 128,
+  "compression_ratio": 1.0
+}

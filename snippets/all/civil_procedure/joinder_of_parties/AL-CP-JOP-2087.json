@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-2087",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 71,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "OR R RCP ORCP 28\n \n\nclass; \naction\nthe rep\nparties\nwith t\nnotice\nof sec\nrule.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:30.585010",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:57.919942",
+  "summary": "class; action the rep parties with t notice of sec rule.",
+  "summary_method": "sumy",
+  "summary_char_count": 56,
+  "original_char_count": 77,
+  "compression_ratio": 0.73
+}

@@ -1,0 +1,156 @@
+{
+  "snippet_id": "AL-T-TR-6877",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Declaration of righ\nException--Limite\njoint and several\nliability\n \nID ST \u00a7 6-1602\nPeriodic payment\nof judgments--\nExceptions--\nDiscretions--Proce\n \nID ST \u00a7 6-1603\nLimitation on\nnoneconomic dam\n \nID ST \u00a7 6-1604\nLimitation on pun\ndamages\n \nID ST \u00a7 6-1606\nProhibiting double\nrecoveries from\ncollateral sources\n \nILLINOIS\n \nIL ST CH 215 \u00a7 1\nApproval of transf\nof structured settle\npayment rights\n \nIL ST CH 225 \u00a7\n450/30.1 Liability\n \nIL ST CH 735 \u00a7\n5/2-1115 Punitive\ndamages not\nrecoverable in\nhealing art and leg\nmalpractice cases\n \nIL ST CH 735\n\u00a7 5/2-1115.05\nLimitations on rec\nof punitive damag\ncases other than he\nart or legal malpra\ncases\n \nIL ST CH 735 \u00a7\n5/2-1115.1 Limita\non recovery of non\neconomic damage\n\nt--involving an intentional\ndtort, or wrongful\nconduct perpetrated\nwith or accompanied\nby fraud, dishonesty,\nmalice, willfulness,\ngross negligence or\nwhich represents an\nextreme deviation from\ndurereasonable standards of\nconduct\n \nID ST \u00a7 6-1602\nages \nitive\nLimit on liability of\naccountants\n53/15 \nersIL ST CH 225 \u00a7\nment450/30.1\n \nal\novery\nes in\naling\nctice\ntions\n-\ns\n\nevidence, oppressive,\nfraudulent, malicious or\noutrageous conduct by\nthe party against whom\nthe claim for punitive\ndamages is asserted\n \nID ST \u00a7 6-1604\n \nPunitive damages\nnot recoverable in\nhealing art and legal\nmalpractice cases\n \nIL ST CH 735 \u00a7\n5/2-1115\n \n\nclaimant only forclaima\ndamages which exceedmaxim\namount received by$250,0\nthe claimant from \ncollateral sources asID ST\ncompensation for \npersonal injury or\nproperty damage,\nwhether from private,\ngroup or government\nsources and whether\ncontributory or non\ncontributory\n \nID ST \u00a7 6-1606\n \nIn all cases on accountIn all \nof bodily injury orstatuto\ndeath or physicalaction\ndamage to property,damag\nbased on negligence,of bod\nor product liabilityphysic\nbased on any theory orto pro\ndoctrine, the amounton neg\nof $25,000 of theprodu\nbenefits provided foron any\nmedical charges whichdoctri\nhave been paid, ornonec\nwhich have becomeshall b\npayable by the date$500,0\nof the judgment shall \nbe deducted from anyIL ST\njudgment5/2-11\n  \nIL ST CH 735 \u00a7\n5/2-1205\n \n\nnt exceeding the\num amount of\n00\n \u00a7 6-1603\ncommon law,\nry or other\ns that seek\nes on account\nily injury, or\nal damage\nperty based\nligence, or\nct liability based\n theory or\nne, recovery of\nonomic damages\ne limited to\n00 per plaintiff\n CH 735 \u00a7\n15.1",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 374
+  },
+  "extracted_date": "2025-11-05T02:38:36.618655",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 74,
+      "offset_end": 75,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 155,
+      "offset_end": 156,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 202,
+      "offset_end": 203,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 245,
+      "offset_end": 246,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 334,
+      "offset_end": 335,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 408,
+      "offset_end": 409,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 444,
+      "offset_end": 445,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 544,
+      "offset_end": 545,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 656,
+      "offset_end": 657,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 949,
+      "offset_end": 950,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1027,
+      "offset_end": 1028,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1225,
+      "offset_end": 1226,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1327,
+      "offset_end": 1328,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1619,
+      "offset_end": 1620,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2081,
+      "offset_end": 2082,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2129,
+      "offset_end": 2130,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2336,
+      "offset_end": 2337,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 17,
+  "last_updated": "2025-11-05T02:41:34.110563",
+  "summary": "In all cases on accountIn all of bodily injury orstatuto death or physicalaction damage to property,damag based on negligence,of bod or product liabilityphysic based on any theory orto pro doctrine, the amounton neg of $25,000 of theprodu benefits provided foron any medical charges whichdoctri have been paid, ornonec which have becomeshall b payable by the date$500,0 of the judgment shall be deducted from anyIL ST judgment5/2-11",
+  "summary_method": "sumy",
+  "summary_char_count": 432,
+  "original_char_count": 2342,
+  "compression_ratio": 0.18
+}

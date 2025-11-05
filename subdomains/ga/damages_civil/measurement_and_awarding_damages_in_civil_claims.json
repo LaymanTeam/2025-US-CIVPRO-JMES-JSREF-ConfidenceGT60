@@ -1,0 +1,13 @@
+{
+  "state": "GA",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ga/damages_civil/measurement_and_awarding_damages_in_civil_claims/GA-DC-MAA-8161.json"
+    }
+  ]
+}

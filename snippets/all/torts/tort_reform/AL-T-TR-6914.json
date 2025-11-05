@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-T-TR-6914",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "\u00a7\n7102 Comparative\nnegligence\n \nRHODE ISLAND\n \nRI ST \u00a7 9-19-34.1\nCollateral source r\nin medical malpra\nactions\n \nRI ST \u00a7 19-14.8-3\nPrivate enforceme\n \nRI ST \u00a7 27-9.3-4\nApproval of transf\nof structured settle\npayment rights\n\ntive\nation\nors;\nnsfer\nG\ns\nFuture damages for\nmedical and other\nrelated expenses shall\nalbe paid as periodic\npayments after payment\nof the proportionate\nshare of counsel fees\nt ofand costs based upon\nthe present value of\nthe future damages\nawarded pursuant to\nthis subsection\noval \nPA ST 40 P.S.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 86
+  },
+  "extracted_date": "2025-11-05T02:38:36.632392",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 53,
+      "offset_end": 54,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 119,
+      "offset_end": 120,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 157,
+      "offset_end": 158,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:31.858859",
+  "summary": "s Future damages for medical and other related expenses shall albe paid as periodic payments after payment of the proportionate share of counsel fees t ofand costs based upon the present value of the future damages awarded pursuant to this subsection oval",
+  "summary_method": "sumy",
+  "summary_char_count": 255,
+  "original_char_count": 518,
+  "compression_ratio": 0.49
+}

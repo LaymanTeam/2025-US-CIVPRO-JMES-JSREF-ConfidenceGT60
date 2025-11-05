@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4453",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "s for the recovery\n debt founded\nny contract,\ntion, or liability,\n the cause of\n has arisen in any\nn jurisdiction\ning actions on\nents or decrees\ned in any court\nourt of record in\nreign jurisdiction\nt such as are\nht upon the\nent or decree of a\nof record: 4 years\ntion upon a\nent or decree of\nurt of the United\n, or of any state\nitory within the\n States: 11 years\ntion for relief not\nise provided for:\ns\ntion to recognize\nign country\nent must be\nenced within\nrlier of the\nuring which\nreign country\nent is effective in",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 103
+  },
+  "extracted_date": "2025-11-05T02:38:33.598753",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:49.760992",
+  "summary": "s for the recovery debt founded ny contract, tion, or liability, the cause of has arisen in any n jurisdiction ing actions on ents or decrees ed in any court ourt of record in reign jurisdiction t such as are ht upon the ent or decree of a of record: 4 years tion upon a ent or decree of urt of the United , or of any state itory within the States: 11 years tion for relief not ise provided for: s tion to recognize ign country ent must be enced within rlier of the uring which reign country ent is effective in",
+  "summary_method": "sumy",
+  "summary_char_count": 511,
+  "original_char_count": 515,
+  "compression_ratio": 0.99
+}

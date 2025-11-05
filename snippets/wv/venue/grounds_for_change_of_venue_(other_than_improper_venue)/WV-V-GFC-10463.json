@@ -1,0 +1,49 @@
+{
+  "snippet_id": "WV-V-GFC-10463",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WV",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court may grant a motion for a change of venue to where one or more of the defendants resides if no defendant resides in the county where the action was brought and the change of venue would better afford convenience to the parties and witnesses, and the ends of justice would be better served (W. Va. Code \u00a7 56-1-1)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:40.267941",
+  "citations": [
+    {
+      "text": "FullLawCitation('W. Va. Code \u00a7 56-1-1', groups={'reporter': 'W. Va. Code', 'section': '56-1-1'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 299,
+      "offset_end": 319,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "W. Va. Code",
+        "section": "56-1-1"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:04.848783",
+  "summary": "The court may grant a motion for a change of venue to where one or more of the defendants resides if no defendant resides in the county where the action was brought and the change of venue would better afford convenience to the parties and witnesses, and the ends of justice would be better served (W. Va. Code \u00a7 56-1-1)",
+  "summary_method": "sumy",
+  "summary_char_count": 320,
+  "original_char_count": 320,
+  "compression_ratio": 1.0
+}

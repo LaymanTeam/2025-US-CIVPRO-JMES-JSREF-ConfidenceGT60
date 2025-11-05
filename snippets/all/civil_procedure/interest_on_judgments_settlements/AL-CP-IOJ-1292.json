@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1292",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 92,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The rate\nof interest shall not\nexceed the lawful rate\nfor that obligation.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:29.816287",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.581345",
+  "summary": "The rate of interest shall not exceed the lawful rate for that obligation.",
+  "summary_method": "sumy",
+  "summary_char_count": 74,
+  "original_char_count": 74,
+  "compression_ratio": 1.0
+}

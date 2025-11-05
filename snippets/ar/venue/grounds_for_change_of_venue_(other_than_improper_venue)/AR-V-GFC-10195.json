@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AR-V-GFC-10195",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AR",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "Any party may request a change of venue if he/she verily believes that he/she cannot obtain a fair and impartial trial in the county where the action is pending (A.C.A.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:40.241762",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:21.396023",
+  "summary": "Any party may request a change of venue if he/she verily believes that he/she cannot obtain a fair and impartial trial in the county where the action is pending (A.C.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 168,
+  "original_char_count": 168,
+  "compression_ratio": 1.0
+}

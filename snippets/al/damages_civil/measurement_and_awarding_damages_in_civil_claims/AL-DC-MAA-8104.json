@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-DC-MAA-8104",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AL",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "In any action for injury whether in contract or in tort against a health care provider based on a breach of the standard of care, the injured plaintiff and spouse upon proper proof may be entitled to recover noneconomic losses to compensate for pain, suffering, inconvenience, physical impairment, disfigurement, loss of consortium, and other nonpecuniary damage (Code of Ala. \u00a7 6-5-544)",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:37.859255",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 377,
+      "offset_end": 378,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:21.588533",
+  "summary": "In any action for injury whether in contract or in tort against a health care provider based on a breach of the standard of care, the injured plaintiff and spouse upon proper proof may be entitled to recover noneconomic losses to compensate for pain, suffering, inconvenience, physical impairment, disfigurement, loss of consortium, and other nonpecuniary damage (Code of Ala. \u00a7 6-5-544)",
+  "summary_method": "sumy",
+  "summary_char_count": 387,
+  "original_char_count": 387,
+  "compression_ratio": 1.0
+}

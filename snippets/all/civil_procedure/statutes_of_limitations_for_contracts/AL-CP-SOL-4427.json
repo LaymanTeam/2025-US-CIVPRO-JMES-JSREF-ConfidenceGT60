@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4427",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "on a judgement\nree of court: 10\nbt where\nedness is not\nced by a contract\nting: 3 years\nstated or open\nnts: 3 years",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:33.584473",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:44.702534",
+  "summary": "on a judgement ree of court: 10 bt where edness is not ced by a contract ting: 3 years stated or open nts: 3 years",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 114,
+  "compression_ratio": 1.0
+}

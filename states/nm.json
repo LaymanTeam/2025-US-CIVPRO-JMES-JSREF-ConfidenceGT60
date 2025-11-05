@@ -1,0 +1,37 @@
+{
+  "state": "NM",
+  "state_code": "NM",
+  "domain_count": 9,
+  "subdomain_count": 19,
+  "total_snippets": 22,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/nm/adr.json"
+    },
+    {
+      "$ref": "../domains/nm/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/nm/class_action.json"
+    },
+    {
+      "$ref": "../domains/nm/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/nm/juries.json"
+    },
+    {
+      "$ref": "../domains/nm/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/nm/notice.json"
+    },
+    {
+      "$ref": "../domains/nm/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/nm/venue.json"
+    }
+  ]
+}

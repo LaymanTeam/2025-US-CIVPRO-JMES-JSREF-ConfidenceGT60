@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-EOJ-555",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "execution: Issuanc\ncontents\n \nNV ST 21.025 Wr\nof execution: Form\njudgment for mon\n \nNV ST 21.027 Wr\nto levy on property\nin safe-deposit box\nfinancial institutio\nSeparate writ requ\nservice of notice o\nwrit; effect of writ\n \nNV ST 21.030\nSatisfaction of\njudgment on joint\ncontract\n \nNV ST 21.040 Re\nof execution\n \nNV ST 21.050\nEnforcement of\njudgments requirin\npayment of money\ndelivery of proper\nperformance of oth\nact\n \nNV ST 21.060\nExecution may iss\nafter death of party\n \nNV ST 21.070\nExecution to issue\nsheriff\n \nNV ST 21.075 No\nof writ of executio\nService required; f\ncontents, Et seq.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 100
+  },
+  "extracted_date": "2025-11-05T02:38:29.534162",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:21.788612",
+  "summary": "Enforcement of judgments requirin payment of money delivery of proper performance of oth act",
+  "summary_method": "sumy",
+  "summary_char_count": 92,
+  "original_char_count": 589,
+  "compression_ratio": 0.16
+}

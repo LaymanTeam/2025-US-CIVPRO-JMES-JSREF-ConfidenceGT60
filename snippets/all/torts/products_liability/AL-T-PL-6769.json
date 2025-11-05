@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-T-PL-6769",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "Recovery of damages\nresulting from the\ncriminal or unlawful\nuse of a firearm,\nfirearm accessory, or\nammunition by a third\nparty\n \nIA ST \u00a7 683.1\n \nThe authority to bring\ncivil suit and right to\ne;recover against any\ntfirearms or ammunition\nentmanufacturer or\n tofederally licensed\nsiblefirearms or ammunition\ngencedealer for damages,\nabatement, or\ninjunctive relief arising\nortfrom or relating to\nthe lawful design,\nmanufacture, marking\nor sale of firearms or\nammunition to the\npublic shall be reserved\nsefulexclusively to the state\n \nKS ST 60-4501\nsease \ng\nction\nory\natory\nct\nenses\nrn or\nger,\nller\nlity,\n\nNone\n \n\nProduct liability claimA pers\nincludes any claimprovid\nbrought for harmin acc\ncaused by manufacture,this ac\ndesign, preparation,applic\nassembly, testing,gift la\nwarnings, marketing,state, \npackaging, or labelingattemp\nof the relevant productis not \n act in \nKS ST 60-3302crimin\n or adm\nprocee\n \nKS ST\n \n\non or healthcare\ner that acts\nordance with\nt or with the\nable anatomical\nw of another\nor in good faith\nts to do so,\nliable for the\na civil action,\nal prosecution,\ninistrative\nding\n 65-3237",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 172
+  },
+  "extracted_date": "2025-11-05T02:38:36.369739",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 136,
+      "offset_end": 137,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:28.997770",
+  "summary": "Product liability claimA pers includes any claimprovid brought for harmin acc caused by manufacture,this ac design, preparation,applic assembly, testing,gift la warnings, marketing,state, packaging, or labelingattemp of the relevant productis not act in KS ST 60-3302crimin or adm procee",
+  "summary_method": "sumy",
+  "summary_char_count": 287,
+  "original_char_count": 1105,
+  "compression_ratio": 0.26
+}

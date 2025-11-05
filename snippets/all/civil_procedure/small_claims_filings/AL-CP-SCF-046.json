@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-SCF-046",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "Florida Rules of CivilRevie\nProcedure applyand ju\nto amended andare pr\nsupplemental pleadingsaccord\n Florid\nFL ST RCP Rule 1.190Appel\n  \nFL ST SM CL RuleFL ST\n7.0207.230\n  \nService of pleadings\nand papers other than\nstatement of claim\nmust be filed with\ncourt before service or\nimmediately thereafter\n \nFL ST SM CL Rule\n7.080\n \n\n3.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:29.022326",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 118,
+      "offset_end": 124,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n7",
+      "type": "court_rule",
+      "offset_start": 315,
+      "offset_end": 321,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:10.148953",
+  "summary": "Florida Rules of CivilRevie Procedure applyand ju to amended andare pr supplemental pleadingsaccord Florid FL ST RCP Rule 1.190Appel",
+  "summary_method": "sumy",
+  "summary_char_count": 132,
+  "original_char_count": 331,
+  "compression_ratio": 0.4
+}

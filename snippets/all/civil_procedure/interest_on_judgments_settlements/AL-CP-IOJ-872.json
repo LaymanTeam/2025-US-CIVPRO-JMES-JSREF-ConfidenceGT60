@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-872",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(4) On January\n1, 1988, and for the\nentire year of 1988, the\nrate shall be nine and\nthree-quarters percent\nper annum.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:29.765758",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.378003",
+  "summary": "(4) On January 1, 1988, and for the entire year of 1988, the rate shall be nine and three-quarters percent per annum.",
+  "summary_method": "sumy",
+  "summary_char_count": 117,
+  "original_char_count": 117,
+  "compression_ratio": 1.0
+}

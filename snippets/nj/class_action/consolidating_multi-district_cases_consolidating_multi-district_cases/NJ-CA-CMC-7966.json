@@ -1,0 +1,34 @@
+{
+  "snippet_id": "NJ-CA-CMC-7966",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "When an action is pending in the superior court, and another action involving a common question of law or fact arising out of the same transaction(s) is pending in another court, the superior court on a party's or its own motion may remove the action from the other court and consolidate it with the action in the Superior Court (N.J. Court Rules, R. 4:38-1)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 64
+  },
+  "extracted_date": "2025-11-05T02:38:37.572733",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:35.699999",
+  "summary": "When an action is pending in the superior court, and another action involving a common question of law or fact arising out of the same transaction(s) is pending in another court, the superior court on a party's or its own motion may remove the action from the other court and consolidate it with the action in the Superior Court (N.J. Court Rules, R. 4:38-1)",
+  "summary_method": "sumy",
+  "summary_char_count": 358,
+  "original_char_count": 358,
+  "compression_ratio": 1.0
+}

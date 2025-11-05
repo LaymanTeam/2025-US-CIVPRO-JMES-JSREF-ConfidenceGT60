@@ -1,0 +1,77 @@
+{
+  "snippet_id": "AL-CP-EOJ-461",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "If the\njudgment is a lien upon\ns;real property, then to\nsatisfy the judgment\nout of the real property\nbelonging to the\njudgment debtor on the\nday when the judgment\nbecame a lien or at\n\nThe clerk or justice of\nthe peace shall issue the\nwrit of attachment upon\nreceiving an affidavit\nby or on behalf of\nplaintiff\n \nAZ ST \u00a7 12-1522\n \nAfter compliance with\nattachment provisions\nand upon the execution\nand filing of the\naffidavit and bond, the\nsuperior court judge\nor justice of the peace\nshall immediately issue\na writ of attachment\ndirected to the sheriff\nor any constable of\nany county where\nproperty of defendant\nis supposed to be,\ncommanding him to\nattach so much of the\n\n10 yearsAn ex\n proces\nAZ ST \u00a7 12-1551issued\n after t\nfive y\nof its e\njudgm\nby aff\npursua\nor an a\non it w\nfrom t\nentry \nor of i\n \nAZ ST\n \nRenew\nwithin\nentry \n \nAZ ST\n \nRenew\nwithin\n\necution or other\ns shall not be\n upon a judgment\nhe expiration of\nears from the date\nntry unless the\nent is renewed\nidavit or process\nnt to \u00a7 12-1612\nction is brought\nithin five years\nhe date of the\nof the judgment\nts renewal\n \u00a7 12-1551\nal by action\n five years of\nof judgment\n \u00a7 12-1611\nal by affidavit\n 90 days",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "plaintiff",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 222
+  },
+  "extracted_date": "2025-11-05T02:38:29.500615",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 319,
+      "offset_end": 320,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 701,
+      "offset_end": 702,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 994,
+      "offset_end": 995,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1081,
+      "offset_end": 1082,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1132,
+      "offset_end": 1133,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:19.550697",
+  "summary": "The clerk or justice of the peace shall issue the writ of attachment upon receiving an affidavit by or on behalf of plaintiff",
+  "summary_method": "sumy",
+  "summary_char_count": 125,
+  "original_char_count": 1166,
+  "compression_ratio": 0.11
+}

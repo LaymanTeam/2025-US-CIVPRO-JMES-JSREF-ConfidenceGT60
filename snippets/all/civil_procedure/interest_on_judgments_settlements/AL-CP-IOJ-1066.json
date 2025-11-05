@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1066",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "MONTANA\n \nMT ST 25-9-204 C\nto include interest \njudgment\n \nMT ST 25-9-205\nAmount of interes\n \nMT ST 25-9-710\nPrejudgment and\njudgment interest\n \n\ncircuit court prior to\na date one hundred\ntwenty days after the\ndemand or offer was\nreceived, then the\ncourt shall not award\nprejudgment interest\nto the claimant.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:29.787525",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.868790",
+  "summary": "circuit court prior to a date one hundred twenty days after the demand or offer was received, then the court shall not award prejudgment interest to the claimant.",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 308,
+  "compression_ratio": 0.53
+}

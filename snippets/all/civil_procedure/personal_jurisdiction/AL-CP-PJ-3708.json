@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-PJ-3708",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 173,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "App\n3.1 Jurisdiction\n \n\nof Justice shall have\nasesjurisdiction: (1)\nerover every matter,\ncase or controversy\narising within the\nterritorial limits of\nivethe Commonwealth\nof Puerto Rico, and\n(2) over persons\ndomiciled in this\n ofjurisdiction and over\nnon-domiciled persons\nwho have any contact\n.V, \u00a7with the jurisdiction\nthat is consistent\nwith the applicable\nconstitutional\nprovisions\n \n32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:31.516538",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7with', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 297,
+      "offset_end": 302,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:30.739219",
+  "summary": "of Justice shall have asesjurisdiction: (1) erover every matter, case or controversy arising within the territorial limits of ivethe Commonwealth of Puerto Rico, and (2) over persons domiciled in this ofjurisdiction and over non-domiciled persons who have any contact .V, \u00a7with the jurisdiction that is consistent with the applicable constitutional provisions",
+  "summary_method": "sumy",
+  "summary_char_count": 359,
+  "original_char_count": 399,
+  "compression_ratio": 0.9
+}

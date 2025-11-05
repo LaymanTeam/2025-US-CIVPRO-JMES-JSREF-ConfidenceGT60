@@ -1,0 +1,33 @@
+{
+  "snippet_id": "CT-J-JS&-8470",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CT",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "A trial shall be to a jury of 6 (Conn. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:38.157238",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:37.952610",
+  "summary": "A trial shall be to a jury of 6 (Conn. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 49,
+  "original_char_count": 49,
+  "compression_ratio": 1.0
+}

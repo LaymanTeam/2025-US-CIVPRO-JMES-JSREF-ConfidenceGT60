@@ -1,0 +1,94 @@
+{
+  "snippet_id": "AL-T-TR-6881",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "separate proceedin\nfor determination \namount; considera\nlimitations; maxim\namount of award\n \nKS ST 60-3703 Fi\nan amended plead\nclaim punitive dam\n \nKENTUCKY\n \nKY ST \u00a7 411.182\nAllocation of fault\ntort actions; award\nof damages; effect\nrelease\n \nKY ST \u00a7 411.184\nDefinitions; puniti\ndamages; proof of\npunitive damages\n \nKY ST \u00a7 411.186\nAssessment of pun\ndamages\n \nKY ST \u00a7 411.187\nSupersedeas bond\nto stay execution o\njudgment granting\nrelief during appea\nlimit; rescission of\nif assets diverted o\ndissipated\n \nKY ST \u00a7 411.188\nNotification of par\nholding subrogatio\nrights; collateral\nsource payments a\nsubrogation rights\nadmissible\n \nKY ST \u00a7 454.431\nRequirement for c\napproval of transfe\nstructured settleme\npayment rights; ex\nfindings that are\nrequired\n \n\ng\nof\ntions;\num\nling\ning to\nages\nNone\n \n in\n of\nve\nitive\nf\n any\nl;\n limit\nr\nties\nn\nnd\nourt\nr of\nnt\npress\n\nPlaintiff shall recover\npunitive damages\nonly upon proving, by\nclear and convincing\nevidence, that the\ndefendant from whom\nsuch damages are\nsought acted toward\nthe plaintiff with\noppression, fraud, or\nmalice\n \nKY ST \u00a7 411.184\n \n\nIn any action forNone\ndamages, whether \nin tort or contract,\ncollateral source\npayments, except life\ninsurance, the value\nof any premiums paid\nby or on behalf of the\nplaintiff for the same,\nand known subrogation\nrights shall be an\nadmissible fact in any\ncivil trial\n \nKY ST \u00a7 411.188",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 224
+  },
+  "extracted_date": "2025-11-05T02:38:36.621287",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 165,
+      "offset_end": 166,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 250,
+      "offset_end": 251,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 323,
+      "offset_end": 324,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 367,
+      "offset_end": 368,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 513,
+      "offset_end": 514,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 637,
+      "offset_end": 638,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1075,
+      "offset_end": 1076,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1362,
+      "offset_end": 1363,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:41:31.223292",
+  "summary": "In any action forNone damages, whether in tort or contract, collateral source payments, except life insurance, the value of any premiums paid by or on behalf of the plaintiff for the same, and known subrogation rights shall be an admissible fact in any civil trial",
+  "summary_method": "sumy",
+  "summary_char_count": 264,
+  "original_char_count": 1371,
+  "compression_ratio": 0.19
+}

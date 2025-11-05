@@ -1,0 +1,13 @@
+{
+  "state": "CA",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ca/class_action/class_actions_maintenance_based_on_particular_issues/CA-CA-CAM-7794.json"
+    }
+  ]
+}

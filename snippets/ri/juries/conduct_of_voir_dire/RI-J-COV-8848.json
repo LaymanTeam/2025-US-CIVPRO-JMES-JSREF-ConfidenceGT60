@@ -1,0 +1,37 @@
+{
+  "snippet_id": "RI-J-COV-8848",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "RI",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The court shall, on motion of either party, examine prospective jurors or the court may permit the parties or their attorneys to conduct the examination, which may be supplemented by the parties or their attorneys (R.I. Gen. Laws Section 9-10-14; R.I. Super.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:38.190306",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:12.916905",
+  "summary": "The court shall, on motion of either party, examine prospective jurors or the court may permit the parties or their attorneys to conduct the examination, which may be supplemented by the parties or their attorneys (R.I. Gen. Laws Section 9-10-14; R.I. Super.",
+  "summary_method": "sumy",
+  "summary_char_count": 258,
+  "original_char_count": 258,
+  "compression_ratio": 1.0
+}

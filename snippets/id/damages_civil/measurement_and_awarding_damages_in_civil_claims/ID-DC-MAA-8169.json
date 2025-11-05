@@ -1,0 +1,45 @@
+{
+  "snippet_id": "ID-DC-MAA-8169",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ID",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "Limitation on noneconomic damages (Idaho Code \u00a7 6-1603)\nWhen items of special damage are claimed, they shall be identified by category and the specific dollar amount may be stated; when items of general damage or punitive damages are claimed, no dollar amount or figure shall be included in the complaint beyond a statement reciting that the jurisdictional amount established for filing the action is satisfied (I.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 66
+  },
+  "extracted_date": "2025-11-05T02:38:37.866884",
+  "citations": [
+    {
+      "text": "FullLawCitation('Idaho Code \u00a7 6-1603', groups={'reporter': 'Idaho Code', 'section': '6-1603'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 35,
+      "offset_end": 54,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "Idaho Code",
+        "section": "6-1603"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:02.181379",
+  "summary": "Limitation on noneconomic damages (Idaho Code \u00a7 6-1603) When items of special damage are claimed, they shall be identified by category and the specific dollar amount may be stated; when items of general damage or punitive damages are claimed, no dollar amount or figure shall be included in the complaint beyond a statement reciting that the jurisdictional amount established for filing the action is satisfied (I.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 420,
+  "original_char_count": 420,
+  "compression_ratio": 1.0
+}

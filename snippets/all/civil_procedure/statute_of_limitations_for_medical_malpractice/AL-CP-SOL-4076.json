@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4076",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "st be\naintiff\u2019s\nstate that\nhave been\nattorney\nho has\ns that\n opinion\nble at trial\nxpert\u2019s\nast one\n\nst healthIn action ag\nr allegingcare provid\n error,malpractice\nfailure tomistake, or\non contractcure, based\n be broughtor tort, if p\nyears fromunder 18 ye\nf actionthen limitat\nshall be tol\nplaintiff rea\n1.07618 although\nperiod may\ntolled for m\nyears, or fo\none year af\nends.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 64
+  },
+  "extracted_date": "2025-11-05T02:38:33.009985",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.754702",
+  "summary": "st be aintiff\u2019s state that have been attorney ho has s that opinion ble at trial xpert\u2019s ast one",
+  "summary_method": "sumy",
+  "summary_char_count": 96,
+  "original_char_count": 373,
+  "compression_ratio": 0.26
+}

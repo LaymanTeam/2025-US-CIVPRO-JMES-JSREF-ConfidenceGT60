@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5279",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NH ST \u00a7 516:3\n \nA subpoena may be\nissued by the clerk\nvilof the court or by an\nentattorney or party in\nthe name of the clerk\nor as provided by R.\naltiesR.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:34.123326",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:01.242456",
+  "summary": "A subpoena may be issued by the clerk vilof the court or by an entattorney or party in the name of the clerk or as provided by R. altiesR.",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 154,
+  "compression_ratio": 0.9
+}

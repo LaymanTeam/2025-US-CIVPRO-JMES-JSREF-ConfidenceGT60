@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-4891",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "An employeethe su\nof the state who is \nrequired, as a directFL ST\nresult of employment, \nto appear as an official\nwitness to testify in the\ncourse of any action in\nany court of this state\nshall be considered to\nbe on duty during such\nappearance and shall\nbe entitled to per diem\nand travel expenses as\nprovided in s. 112.061.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:34.066473",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.694637",
+  "summary": "An employeethe su of the state who is required, as a directFL ST result of employment, to appear as an official witness to testify in the course of any action in any court of this state shall be considered to be on duty during such appearance and shall be entitled to per diem and travel expenses as provided in s. 112.061.",
+  "summary_method": "sumy",
+  "summary_char_count": 323,
+  "original_char_count": 325,
+  "compression_ratio": 0.99
+}

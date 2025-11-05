@@ -1,0 +1,12 @@
+{
+  "state": "MS",
+  "domain": "Class Action",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ms/class_action/consolidating_multi-district_cases_consolidating_multi-district_cases.json"
+    }
+  ]
+}

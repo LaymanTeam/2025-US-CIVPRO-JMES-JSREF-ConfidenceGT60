@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1363",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Post-judgment\ninterest shall be\ncalculated at the rate of\ntwelve percent (12%)\nper annum and accrue\non both the principal\namount of the judgment\nand the prejudgment\ninterest entered therein.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:29.825609",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:42.950100",
+  "summary": "Post-judgment interest shall be calculated at the rate of twelve percent (12%) per annum and accrue on both the principal amount of the judgment and the prejudgment interest entered therein.",
+  "summary_method": "sumy",
+  "summary_char_count": 190,
+  "original_char_count": 190,
+  "compression_ratio": 1.0
+}

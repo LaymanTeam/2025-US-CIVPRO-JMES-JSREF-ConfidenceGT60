@@ -1,0 +1,32 @@
+{
+  "snippet_id": "WV-A-IOM-7757",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "WV",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "A person acting as mediator has immunity in the same manner and to the same extent as a circuit judge (W. Va.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "judge",
+      "mediator"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:37.120568",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:16.724132",
+  "summary": "A person acting as mediator has immunity in the same manner and to the same extent as a circuit judge (W. Va.",
+  "summary_method": "sumy",
+  "summary_char_count": 109,
+  "original_char_count": 109,
+  "compression_ratio": 1.0
+}

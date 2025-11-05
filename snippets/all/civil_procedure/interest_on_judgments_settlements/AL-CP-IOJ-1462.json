@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1462",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 116,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Execution there\n\na governmental entity\nshall include an award\nfor exemplary or\npunitive damages,\nfor interest prior to\njudgments or for\nattorney\u2019s fees.",
+  "confidence_scores": {
+    "actionable": 0.91,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:29.839662",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:45.365671",
+  "summary": "a governmental entity shall include an award for exemplary or punitive damages, for interest prior to judgments or for attorney\u2019s fees.",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 152,
+  "compression_ratio": 0.89
+}

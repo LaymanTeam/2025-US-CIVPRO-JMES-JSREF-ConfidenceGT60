@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-CAR-201",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "MD R RCP CIR CT\nRule 2-231\n \nThe court may orderA clas\nthat notice be given, innot be\nsuch manner as it maycompr\ndirect, of the pendencythe ap\nof the action, of acourt;\nproposed settlement, ofrequir\nentry of judgment, or ofpropo\nany other proceedingsor com\nin the action, includinggiven \nnotice to the absentas the\n\ns action shall\n dismissed or\nomised without\nproval of the\n RCP CIR CT\n-231\ns action shall\n dismissed or\nomised without\nproval of the\n court may\ne notice of such\nsed dismissal\npromise to be\nin such manner\n court directs",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 94
+  },
+  "extracted_date": "2025-11-05T02:38:29.202030",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 16,
+      "offset_end": 22,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:13.564360",
+  "summary": "The court may orderA clas that notice be given, innot be such manner as it maycompr direct, of the pendencythe ap of the action, of acourt; proposed settlement, ofrequir entry of judgment, or ofpropo any other proceedingsor com in the action, includinggiven notice to the absentas the",
+  "summary_method": "sumy",
+  "summary_char_count": 284,
+  "original_char_count": 534,
+  "compression_ratio": 0.53
+}

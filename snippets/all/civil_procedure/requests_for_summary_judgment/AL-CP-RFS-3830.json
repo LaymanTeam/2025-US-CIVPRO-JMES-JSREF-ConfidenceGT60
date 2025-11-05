@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-RFS-3830",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "ND R RCP Rule 56\n \nThe motion shall beNo req\nserved at least 14docum\ndays before the timeadditio\nfixed for hearing.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:32.788232",
+  "citations": [
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:33.120953",
+  "summary": "The motion shall beNo req served at least 14docum days before the timeadditio fixed for hearing.",
+  "summary_method": "sumy",
+  "summary_char_count": 96,
+  "original_char_count": 115,
+  "compression_ratio": 0.83
+}

@@ -1,0 +1,37 @@
+{
+  "snippet_id": "PA-V-GFC-10395",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "PA",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "For the convenience of parties and witnesses, the court, upon petition of any party, may transfer an action to the appropriate court of any other county where the action could originally have been brought;\nWhere, upon petition and hearing thereon, the court finds that a fair and impartial trial cannot be held in the county for reasons stated of record, the court may order that the action be transferred \n(Pa. R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "could",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 71
+  },
+  "extracted_date": "2025-11-05T02:38:40.261052",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:43.115558",
+  "summary": "For the convenience of parties and witnesses, the court, upon petition of any party, may transfer an action to the appropriate court of any other county where the action could originally have been brought; Where, upon petition and hearing thereon, the court finds that a fair and impartial trial cannot be held in the county for reasons stated of record, the court may order that the action be transferred (Pa. R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 417,
+  "original_char_count": 418,
+  "compression_ratio": 1.0
+}

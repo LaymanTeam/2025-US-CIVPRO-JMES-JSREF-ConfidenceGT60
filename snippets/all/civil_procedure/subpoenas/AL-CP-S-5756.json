@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5756",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 116,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Aa witn\nwitness who is not acourt \nsalaried employee ofwhom\nthe Virgin Islands orto atte\nFederal governmentof the\nand who is not inthe su\ncustody and who isissue a\nrequired to attend,marsh\nas herein described,to arre\nin a judicial divisionand br\nin which he doesthe co\nnot reside, shall bewhere\nentitled to an additionalwas re\nallowance of $8 per \nday for subsistence5 V.I.C\n\ness disobeying a\nena duly served\norfeit to the party\ning his attendance\nages which he\nustain by the\n of the witness to\n, which forfeiture\nmages may be\nred by an action\n.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 97
+  },
+  "extracted_date": "2025-11-05T02:38:34.193759",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:09.864513",
+  "summary": "Aa witn witness who is not acourt salaried employee ofwhom the Virgin Islands orto atte Federal governmentof the and who is not inthe su custody and who isissue a required to attend,marsh as herein described,to arre in a judicial divisionand br in which he doesthe co not reside, shall bewhere entitled to an additionalwas re allowance of $8 per day for subsistence5 V.I.C",
+  "summary_method": "sumy",
+  "summary_char_count": 372,
+  "original_char_count": 545,
+  "compression_ratio": 0.68
+}

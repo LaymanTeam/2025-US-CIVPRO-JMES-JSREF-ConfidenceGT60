@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3442",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 136,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "or participating\nin negotiations,\nmediation, arbitration,\nor litigation involving\nsubject matter located\nin whole or in part\nwithin the state;\n(12) Doing any act\nfor the purpose of\ninfluencing legislation,\nadministrative rule-\nmaking or judicial\nor administrative\ndecision-making by\nany local, state, or\nfederal official whose\nofficial function is\nbeing performed within\nthe state, providing\nthat an appearance\nto contest personal\njurisdiction shall not be\nwithin this subsection;\n(13) The commission\nof any act which results\nin the accrual of an\naction in this state\nfor a violation of\nthe antitrust laws of\nthe United States or\nchapter 37-1; (14) The\ncommission of any act,\nthe basis of which is\nnot inconsistent with\nthe Constitution of\nthis state or with the\nConstitution of the\nUnited States.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 126
+  },
+  "extracted_date": "2025-11-05T02:38:31.462426",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:26.463135",
+  "summary": "or participating in negotiations, mediation, arbitration, or litigation involving subject matter located in whole or in part within the state; (12) Doing any act for the purpose of influencing legislation, administrative rule- making or judicial or administrative decision-making by any local, state, or federal official whose official function is being performed within the state, providing that an appearance to contest personal jurisdiction shall not be within this subsection; (13) The commission of any act which results in the accrual of an action in this state for a violation of the antitrust laws of the United States or chapter 37-1; (14) The commission of any act, the basis of which is not inconsistent with the Constitution of this state or with the Constitution of the United States.",
+  "summary_method": "sumy",
+  "summary_char_count": 797,
+  "original_char_count": 797,
+  "compression_ratio": 1.0
+}

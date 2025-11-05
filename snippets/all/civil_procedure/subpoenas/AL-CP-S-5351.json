@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5351",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Subject to subsection\n(d) of this rule, a\nperson commanded to\nproduce and permit the\ninspection and copying\nof records may, within\n10 days after service of\nthe subpoena or before\nthe time specified for\ncompliance if the time\nis less than 10 days\nafter service, serve\nupon the party or the\nattorney designated\nin the subpoena\nwritten objection to the\nsubpoena, setting forth\nthe specific grounds\nfor the objection.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 70
+  },
+  "extracted_date": "2025-11-05T02:38:34.133981",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.726965",
+  "summary": "Subject to subsection (d) of this rule, a person commanded to produce and permit the inspection and copying of records may, within 10 days after service of the subpoena or before the time specified for compliance if the time is less than 10 days after service, serve upon the party or the attorney designated in the subpoena written objection to the subpoena, setting forth the specific grounds for the objection.",
+  "summary_method": "sumy",
+  "summary_char_count": 413,
+  "original_char_count": 413,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,59 @@
+{
+  "snippet_id": "WV-A-AA-7756",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "WV",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "An award shall be made within the time fixed by the agreement, or if not so fixed, within such time as the court orders (W. Va. Code \u00a7 55-10-21)\nAn arbitrator may award punitive damages or other exemplary relief and may award reasonable attorney's fees, other reasonable expenses of arbitration, and other remedies considered just (W. Va. Code \u00a7 55-10-23)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:37.120407",
+  "citations": [
+    {
+      "text": "FullLawCitation('W. Va. Code \u00a7 55-10-21', groups={'reporter': 'W. Va. Code', 'section': '55-10-21'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 121,
+      "offset_end": 143,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "W. Va. Code",
+        "section": "55-10-21"
+      }
+    },
+    {
+      "text": "FullLawCitation('W. Va. Code \u00a7 55-10-23', groups={'reporter': 'W. Va. Code', 'section': '55-10-23'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 332,
+      "offset_end": 354,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "W. Va. Code",
+        "section": "55-10-23"
+      }
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:16.642205",
+  "summary": "An award shall be made within the time fixed by the agreement, or if not so fixed, within such time as the court orders (W. Va. Code \u00a7 55-10-21) An arbitrator may award punitive damages or other exemplary relief and may award reasonable attorney's fees, other reasonable expenses of arbitration, and other remedies considered just (W. Va. Code \u00a7 55-10-23)",
+  "summary_method": "sumy",
+  "summary_char_count": 355,
+  "original_char_count": 355,
+  "compression_ratio": 1.0
+}

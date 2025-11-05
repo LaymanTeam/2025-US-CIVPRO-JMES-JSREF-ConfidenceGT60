@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-IOJ-1079",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "MT ST 25-9-710\n \n(1) Except as provided\nin section 45-103.04,\ninterest as provided in\nsection 45-103 shall\naccrue on the unpaid\nbalance of unliquidated\nclaims from the date\nof the plaintiff\u2019s first\noffer of settlement\nwhich is exceeded by\nthe judgment until the\nentry of judgment if\nall of the following\nconditions are met:\n(a) The offer is made\nin writing upon the\ndefendant by certified\nmail, return receipt\nrequested, to allow\njudgment to be taken\nin accordance with the\nterms and conditions\nstated in the offer; (b)\nThe offer is made not\nless than ten days prior\nto the commencement\nof the trial; (c) A copy\nof the offer and proof\nof delivery to the\ndefendant in the form\n\nNoneIntere\n in sec\nshall n\nto the \njudgm\naction\nChapt\nAny a\nthe sta\nsubdiv\nor any\nthe sta\npolitic\nfor an\nor wro\nomiss\nwithin\nsuch e\nor em\n \nNE ST\n \n\nst as provided\ntion 45-103.02\not accrue prior\ndate of entry of\nent for: (1) Any\n arising under\ner 42; or (2)\nction involving\nte, a political\nision of the state,\n employee of\nte or any of its\nal subdivisions\ny negligent\nngful act or\nion accruing\n the scope of\nmployee\u2019s office\nployment.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 205
+  },
+  "extracted_date": "2025-11-05T02:38:29.789394",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.929548",
+  "summary": "st as provided tion 45-103.02 ot accrue prior date of entry of ent for: (1) Any arising under er 42; or (2) ction involving te, a political ision of the state, employee of te or any of its al subdivisions y negligent ngful act or ion accruing the scope of mployee\u2019s office ployment.",
+  "summary_method": "sumy",
+  "summary_char_count": 282,
+  "original_char_count": 1111,
+  "compression_ratio": 0.25
+}

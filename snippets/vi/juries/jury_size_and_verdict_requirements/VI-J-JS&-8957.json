@@ -1,0 +1,34 @@
+{
+  "snippet_id": "VI-J-JS&-8957",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VI",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "The jury shall consist of 12 persons, unless the parties consent to a lesser number (5 V.I.C.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:38.198959",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:52.524302",
+  "summary": "The jury shall consist of 12 persons, unless the parties consent to a lesser number (5 V.I.C.",
+  "summary_method": "sumy",
+  "summary_char_count": 93,
+  "original_char_count": 93,
+  "compression_ratio": 1.0
+}

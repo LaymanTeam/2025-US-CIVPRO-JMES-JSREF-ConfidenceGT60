@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-S-5654",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 107,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "sable failure\nnd any court of\n is a contempt of\nurt, punishable\nne not exceeding\nIf any party to an\n or proceeding\nnlawfully refuse\nlect to appear or\n therein, either\n or without the\nthe court may,\ntrike out the\n pleading, and\ndgment against\nrty as upon\nt or failure of\n 885.11\n person so\nenaed who,\nt reasonable\n neglects to\nr or refuses\nwer on oath\nng the execution\nh deed shall\nle to the party\nd in the sum of\namages and for\nurther damages\n party may sustain\ny, and may also",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 92
+  },
+  "extracted_date": "2025-11-05T02:38:34.180873",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.128709",
+  "summary": "sable failure nd any court of is a contempt of urt, punishable ne not exceeding If any party to an or proceeding nlawfully refuse lect to appear or therein, either or without the the court may, trike out the pleading, and dgment against rty as upon t or failure of 885.11 person so enaed who, t reasonable neglects to r or refuses wer on oath ng the execution h deed shall le to the party d in the sum of amages and for urther damages party may sustain y, and may also",
+  "summary_method": "sumy",
+  "summary_char_count": 468,
+  "original_char_count": 477,
+  "compression_ratio": 0.98
+}

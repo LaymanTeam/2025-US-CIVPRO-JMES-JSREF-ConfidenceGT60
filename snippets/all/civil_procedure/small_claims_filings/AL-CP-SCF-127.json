@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-SCF-127",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "GU ST SUPER CT MR\n5.1.8\n \n\ndefendant\n \nWY ST \u00a7 1-21-203\n \nSmall claims against\nU.S. government\nfor privately owned\nproperty damage or\nloss may be settled by\nagency head for not\nmore than $1,000\n \n31 U.S.C.A.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "defendant",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:29.067540",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 45,
+      "offset_end": 46,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:35.413998",
+  "summary": "Small claims against U.S. government for privately owned property damage or loss may be settled by agency head for not more than $1,000",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 207,
+  "compression_ratio": 0.65
+}

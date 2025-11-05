@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-PJ-3543",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 150,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A court of another\nstate does not have\njurisdiction under\nsubdivision 1, or a\ncourt of the home\nstate of the child has\ndeclined to exercise\njurisdiction on the\nground that this\nCommonwealth is the\nmore appropriate forum\nunder \u00a7 20-146.18\nor \u00a7 20-146.19, and\n(i) the child and the\nchild's parents, or the\nchild and at least one\nparent or a person\nacting as a parent,\nhave a significant\nconnection with this\nCommonwealth other\nthan mere physical\npresence and (ii)\nsubstantial evidence\nis available in this\nCommonwealth\nconcerning the child's\ncare, protection,\ntraining, and personal\nrelationships; 3.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 98
+  },
+  "extracted_date": "2025-11-05T02:38:31.489593",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 226,
+      "offset_end": 227,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 241,
+      "offset_end": 242,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:28.240554",
+  "summary": "A court of another state does not have jurisdiction under subdivision 1, or a court of the home state of the child has declined to exercise jurisdiction on the ground that this Commonwealth is the more appropriate forum under \u00a7 20-146.18 or \u00a7 20-146.19, and (i) the child and the child's parents, or the child and at least one parent or a person acting as a parent, have a significant connection with this Commonwealth other than mere physical presence and (ii) substantial evidence is available in this Commonwealth concerning the child's care, protection, training, and personal relationships; 3.",
+  "summary_method": "sumy",
+  "summary_char_count": 598,
+  "original_char_count": 598,
+  "compression_ratio": 1.0
+}

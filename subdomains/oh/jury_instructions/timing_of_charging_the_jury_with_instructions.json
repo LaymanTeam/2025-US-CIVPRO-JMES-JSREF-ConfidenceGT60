@@ -1,0 +1,16 @@
+{
+  "state": "OH",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/oh/jury_instructions/timing_of_charging_the_jury_with_instructions/OH-JI-TOC-9289.json"
+    },
+    {
+      "$ref": "../../snippets/oh/jury_instructions/timing_of_charging_the_jury_with_instructions/OH-JI-TOC-9290.json"
+    }
+  ]
+}

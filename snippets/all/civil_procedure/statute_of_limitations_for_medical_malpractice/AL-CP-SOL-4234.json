@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-SOL-4234",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Lim\nperiod shal\nextended fo\nten years fr\nof cause of\nexcept that\nA 2 shall ap\nperiods of l\nin actions b\nor on behal\nunder disab\n \nVA ST \u00a7 8.\n \n\nbased on\n foreign\ntient\u2019s body,\nion period\nended for\nom date\nscovered\nly should\niscovered.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "should"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:33.038934",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 136,
+      "offset_end": 137,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:41.525918",
+  "summary": "based on foreign tient\u2019s body, ion period ended for om date scovered ly should iscovered.",
+  "summary_method": "sumy",
+  "summary_char_count": 89,
+  "original_char_count": 234,
+  "compression_ratio": 0.38
+}

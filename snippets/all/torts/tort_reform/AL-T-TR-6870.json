@@ -1,0 +1,58 @@
+{
+  "snippet_id": "AL-T-TR-6870",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "le\nages\nNone\n \n01\nsfers\nment\n02\n03\ndure\n04\nalties\n55\n62\nn\n 23\nLimit on liability\nfor medical care\nor assistance in\n1emergencies\nility \nDC CODE \u00a7 7-401\n \nnsLimit on liability\nof physicians and\n\nIn any action for\nmedical negligence,\npunitive damages may\nbe awarded only if it\nis found that the injury\ncomplained of was\nmaliciously intended or\nwas the result of willful\nor wanton misconduct\nby the health care\nprovider, and may\nbe awarded only if\nseparately awarded\nby the finder of fact\nin a separate finding\nfrom any finding of\ncompensatory damages\n \nDE ST TI 18 \u00a7 6855\n \nNone\n \n\nIn any medicalNone\nnegligence action for \ndamages because of\nproperty damage or\nbodily injury, including\ndeath, there may\nbe introduced and\nshall be considered if\nintroduced any and\nall collateral source of\ncompensation\n \nDE ST TI 18 \u00a7 6862\n \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 144
+  },
+  "extracted_date": "2025-11-05T02:38:36.615184",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 143,
+      "offset_end": 144,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 562,
+      "offset_end": 563,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 813,
+      "offset_end": 814,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:30.969416",
+  "summary": "01 sfers ment 02 03 dure 04 alties 55 62 n 23 Limit on liability for medical care or assistance in 1emergencies ility",
+  "summary_method": "sumy",
+  "summary_char_count": 117,
+  "original_char_count": 830,
+  "compression_ratio": 0.14
+}

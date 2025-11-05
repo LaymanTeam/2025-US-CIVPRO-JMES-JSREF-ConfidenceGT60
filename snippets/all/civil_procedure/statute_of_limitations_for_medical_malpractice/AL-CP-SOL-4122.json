@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4122",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "wrongful \ning on orNV ST 41A\nr 1, 2002 \n alleged\n negligence\ne provider,\niding of\n services\nsent, or\nr omission\ny health\nr must be\nin 3 years\n injury or\nr after the\nintiff\u2019s\n injury or\nlaintiff\nhould have\nnjury.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:33.018522",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:38.969658",
+  "summary": "wrongful ing on orNV ST 41A r 1, 2002 alleged negligence e provider, iding of services sent, or r omission y health r must be in 3 years injury or r after the intiff\u2019s injury or laintiff hould have njury.",
+  "summary_method": "sumy",
+  "summary_char_count": 204,
+  "original_char_count": 211,
+  "compression_ratio": 0.97
+}

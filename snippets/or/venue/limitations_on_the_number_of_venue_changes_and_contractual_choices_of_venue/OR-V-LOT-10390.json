@@ -1,0 +1,41 @@
+{
+  "snippet_id": "OR-V-LOT-10390",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OR",
+  "domain": "Venue",
+  "subdomain": "Limitations on the Number of Venue Changes and Contractual Choices of Venue",
+  "text": "Neither party shall be entitled to more than one change of the place of trial, except for causes not in existence when the first change was allowed (ORS \u00a7 14.120)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:40.260594",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 153,
+      "offset_end": 154,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:24.273954",
+  "summary": "Neither party shall be entitled to more than one change of the place of trial, except for causes not in existence when the first change was allowed (ORS \u00a7 14.120)",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 162,
+  "compression_ratio": 1.0
+}

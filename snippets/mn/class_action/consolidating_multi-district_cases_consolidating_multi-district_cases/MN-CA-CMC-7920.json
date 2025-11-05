@@ -1,0 +1,35 @@
+{
+  "snippet_id": "MN-CA-CMC-7920",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "MN",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "When multiple cases pending in more than one judicial district involve common questions of fact or are otherwise related cases in which there is a special need for or desirability of central or coordinated judicial management, a motion by a party or a court's request for assignment of the cases to a single judge may be made to the chief justice of the supreme court (Minn. Gen. R. Prac.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 69
+  },
+  "extracted_date": "2025-11-05T02:38:37.568184",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:35.428196",
+  "summary": "When multiple cases pending in more than one judicial district involve common questions of fact or are otherwise related cases in which there is a special need for or desirability of central or coordinated judicial management, a motion by a party or a court's request for assignment of the cases to a single judge may be made to the chief justice of the supreme court (Minn. Gen. R. Prac.",
+  "summary_method": "sumy",
+  "summary_char_count": 388,
+  "original_char_count": 388,
+  "compression_ratio": 1.0
+}

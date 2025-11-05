@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-4962",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "IA ST \u00a7 622.67\n \nA subpoena must\nstate court from which\nissued, state title of\n\nThe subpoena shall\nbe directed to the\nperson therein named,\nrequiring the person to\nattend at a particular\ntime or place to testify\nas a witness, and it\nmay contain a clause\ndirecting the witness to\nbring with the witness\nany book, writing, or\nother thing under the\nwitness' control, which\nthe witness is bound\nby law to produce as\nevidence.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:34.077995",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.799800",
+  "summary": "The subpoena shall be directed to the person therein named, requiring the person to attend at a particular time or place to testify as a witness, and it may contain a clause directing the witness to bring with the witness any book, writing, or other thing under the witness' control, which the witness is bound by law to produce as evidence.",
+  "summary_method": "sumy",
+  "summary_char_count": 341,
+  "original_char_count": 421,
+  "compression_ratio": 0.81
+}

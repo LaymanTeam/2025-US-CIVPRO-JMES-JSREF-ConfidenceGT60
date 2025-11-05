@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4066",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "If\nutes ofdoes not rece\nreposewritten respo\nwithin 154-d\nperiod then c\nmay commen\nmedical malp\naction.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:33.007875",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.262940",
+  "summary": "If utes ofdoes not rece reposewritten respo within 154-d period then c may commen medical malp action.",
+  "summary_method": "sumy",
+  "summary_char_count": 102,
+  "original_char_count": 102,
+  "compression_ratio": 1.0
+}

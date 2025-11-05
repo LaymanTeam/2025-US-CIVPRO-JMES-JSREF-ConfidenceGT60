@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MN-J-JS&-8662",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MN",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "The jury may render verdict, after 6 hours of deliberation, upon an agreement by 5/6 of its number (Minn.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:38.174755",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:39.385281",
+  "summary": "The jury may render verdict, after 6 hours of deliberation, upon an agreement by 5/6 of its number (Minn.",
+  "summary_method": "sumy",
+  "summary_char_count": 105,
+  "original_char_count": 105,
+  "compression_ratio": 1.0
+}

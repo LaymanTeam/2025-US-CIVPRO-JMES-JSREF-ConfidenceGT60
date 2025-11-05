@@ -1,0 +1,35 @@
+{
+  "snippet_id": "KS-JI-TOC-9151",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "Ct. Rules Relating to Jury Use and Management)\nThe court must instruct the jury at the close of evidence, before argument, and may instruct the jury at any time before the jury is discharged (K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:39.172539",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:46.836792",
+  "summary": "Ct. Rules Relating to Jury Use and Management) The court must instruct the jury at the close of evidence, before argument, and may instruct the jury at any time before the jury is discharged (K.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 198,
+  "original_char_count": 198,
+  "compression_ratio": 1.0
+}

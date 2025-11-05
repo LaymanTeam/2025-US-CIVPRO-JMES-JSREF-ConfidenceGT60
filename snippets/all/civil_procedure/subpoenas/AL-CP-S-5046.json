@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5046",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "40:1485.6, shall be\npaid an appearance\nfee of $40 per day per\ncase or per hearing,\nwhen the witness's\npresence in court, at the\nadministrative hearing,\nor at a deposition is\nrequired by subpoena\nor other circumstance,\nand for which he is\npresent, regardless of\nwhether he actually\ntestifies.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:34.089642",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.739404",
+  "summary": "40:1485.6, shall be paid an appearance fee of $40 per day per case or per hearing, when the witness's presence in court, at the administrative hearing, or at a deposition is required by subpoena or other circumstance, and for which he is present, regardless of whether he actually testifies.",
+  "summary_method": "sumy",
+  "summary_char_count": 291,
+  "original_char_count": 291,
+  "compression_ratio": 1.0
+}

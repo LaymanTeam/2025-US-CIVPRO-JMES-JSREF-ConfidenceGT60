@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5643",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 106,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Requests\nfor subpoenas for\nwitnesses shall be\nfurnished the Clerk in\nadvance of the hearing\ndate so such subpoenas\nmay be issued in ample\ntime before the hearing.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.6,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:34.178985",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.911320",
+  "summary": "Requests for subpoenas for witnesses shall be furnished the Clerk in advance of the hearing date so such subpoenas may be issued in ample time before the hearing.",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 162,
+  "compression_ratio": 1.0
+}

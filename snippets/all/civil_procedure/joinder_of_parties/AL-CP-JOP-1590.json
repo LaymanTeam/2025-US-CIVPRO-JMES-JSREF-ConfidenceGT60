@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-JOP-1590",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "AK R RCP Rule 20\n \n\nprereq\nsubdiv\nsatisfi\nadditio\nprosec\naction\nindivi\nof the\ncreate\nIncons\nadjudi\nrespec\nmemb\nwhich\nincom\nof con\noppos\n(B) A\nrespec\nmemb\nwhich\npractic\ndispos\ninteres\nmemb\nto the \nsubsta\nimped\nprotec\nor (2) \noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\na who\ncourt \nquesti\nfact co\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\n\nuisites of\nision (a) are\ned, and in\nn: (1) The\nution of separate\ns by or against\ndual members\n class would\n a risk of (A)\nistent or varying\ncations with\nt to individual\ners of the class\n would establish\npatible standards\nduct for the party\ning the class, or\ndjudications with\nt to individual\ners of the class\n would as a\nal matter be\nitive of the\nts of the other\ners not parties\nadjudications or\nntially impair or\ne their ability to\nt their interests;\nThe party\ning the class\nted or refuses\non grounds\nlly applicable\nclass, thereby\ng appropriate\nnjunctive relief\nresponding\natory relief with\nt to the class as\nle; or (3) The\nfinds that the\nons of law or\nmmon to the\ners of the class\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 231
+  },
+  "extracted_date": "2025-11-05T02:38:30.503930",
+  "citations": [
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:48.073306",
+  "summary": "prereq subdiv satisfi additio prosec action indivi of the create Incons adjudi respec memb which incom of con oppos",
+  "summary_method": "sumy",
+  "summary_char_count": 115,
+  "original_char_count": 1209,
+  "compression_ratio": 0.1
+}

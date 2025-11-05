@@ -1,0 +1,37 @@
+{
+  "state": "NJ",
+  "state_code": "NJ",
+  "domain_count": 9,
+  "subdomain_count": 27,
+  "total_snippets": 34,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/nj/adr.json"
+    },
+    {
+      "$ref": "../domains/nj/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/nj/class_action.json"
+    },
+    {
+      "$ref": "../domains/nj/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/nj/juries.json"
+    },
+    {
+      "$ref": "../domains/nj/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/nj/notice.json"
+    },
+    {
+      "$ref": "../domains/nj/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/nj/venue.json"
+    }
+  ]
+}

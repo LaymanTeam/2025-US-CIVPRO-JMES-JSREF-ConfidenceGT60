@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5340",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Failure by\nrty without\nate cause to obey\noena served upon\nrty shall also\nt the party to the\nons provided in\n7(d).",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:34.132715",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.564658",
+  "summary": "Failure by rty without ate cause to obey oena served upon rty shall also t the party to the ons provided in 7(d).",
+  "summary_method": "sumy",
+  "summary_char_count": 113,
+  "original_char_count": 113,
+  "compression_ratio": 1.0
+}

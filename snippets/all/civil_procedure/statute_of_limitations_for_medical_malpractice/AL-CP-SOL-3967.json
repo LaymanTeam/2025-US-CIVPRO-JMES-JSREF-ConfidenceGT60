@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-SOL-3967",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "may the\nriod\nars from\nent causing\nt that the 7-\nwill not bar\ninor on or\nr\u2019s eighth\n11\n\n parties\nto extend\nod.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:32.985932",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.594009",
+  "summary": "may the riod ars from ent causing t that the 7- will not bar inor on or r\u2019s eighth 11",
+  "summary_method": "sumy",
+  "summary_char_count": 85,
+  "original_char_count": 109,
+  "compression_ratio": 0.78
+}

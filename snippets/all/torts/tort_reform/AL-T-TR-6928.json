@@ -1,0 +1,75 @@
+{
+  "snippet_id": "AL-T-TR-6928",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Commonwealth,\ntransportation dist\nor locality liable fo\ndamages in certain\ncases\n \nVA ST \u00a7 59.1-476\nApproval of transf\nof structured settle\npayment rights\n \nWASHINGTON\n \nWA ST 4.22.070\nPercentage of faul\nDetermination--\nException--Limita\n \nWA ST 4.56.260 A\nof future economic\ndamages--Proposa\nperiodic payments\nSecurity--Satisfact\nof judgment\n \nWA ST 19.205.03\nStructured settlem\npayment rights--\nTransfer--Order--\nExpress findings\n \nWA R SUPER CT\nCR 23 Class Actio\n \nWEST VIRGINIA\n \nWV ST \u00a7 29-12A-\nPunitive damages \nallowed; limitation\nnoneconomic loss\nand several liabilit\n \nWV ST \u00a7 46A-6H\nRequirement of co\napproval for certai\nstructured settleme\ntransfers\n \nWV ST \u00a7 55-7B-8\nLimit on liability f\nnoneconomic loss\n \n\nrict\nr\ners\nment\nIn an action based on\nfault seeking damages\nfor personal injury\nt--or property damage\nin which the future\ntionsdamages are at least\n$100,000, the court\nwardshall at the request\nof any party, enter\nl fora judgment which\n--provides for periodic\nionpayments\n \nWA ST 4.56.260\n0 \nent\n CIV\nns\nNone\n \n7\nnot\n on\n; joint\ny\n-3\nurt\nn\nnt\nor\n\nNone\n \nNone\n \n\nNoneNone\n  \nA defendant who hasNone\nbeen found liable for \ndamages for medical\ncare, lost earnings, or\nother economic losses,\nmay present evidence\nof payment to plaintiff\nby a collateral source\nand the court shall\nreduce the award of\ndamages accordingly\n \nWV ST \u00a7 55-7B-9a",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 211
+  },
+  "extracted_date": "2025-11-05T02:38:36.638859",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 89,
+      "offset_end": 90,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 490,
+      "offset_end": 491,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 584,
+      "offset_end": 585,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 669,
+      "offset_end": 670,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1343,
+      "offset_end": 1344,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:32.165271",
+  "summary": "rict r ers ment In an action based on fault seeking damages for personal injury t--or property damage in which the future tionsdamages are at least $100,000, the court wardshall at the request of any party, enter l fora judgment which --provides for periodic ionpayments",
+  "summary_method": "sumy",
+  "summary_char_count": 270,
+  "original_char_count": 1353,
+  "compression_ratio": 0.2
+}

@@ -1,0 +1,13 @@
+{
+  "state": "OK",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ok/venue/venue_transfer:_location_proximity_requirements/OK-V-VTL-10385.json"
+    }
+  ]
+}

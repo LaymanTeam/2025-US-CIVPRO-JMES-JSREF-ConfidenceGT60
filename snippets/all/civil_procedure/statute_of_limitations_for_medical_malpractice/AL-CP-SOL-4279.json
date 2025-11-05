@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-SOL-4279",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "\u00a7 \n406 \nring War;\nitation\n408\nere\ned by\n410\n More\nxist\n0102\nbitration\n0103\nrbitration\n\ntwo (2) year\nclaimant did\ndiscover the\nerror or omi\nwithin the tw\nyear limitati\ndespite exer\ndiligence, th\naction may b\nnot more tha\nyears after d\nact, error or\n \nWY ST \u00a7 1-\n \nNone\n \nsed onAction for in\ntort,person arisin\nt liabilitymedical, sur\nedor dental tre\n legal dutyomission or\nacts ormust be com\nered or towithin one (\ny healthfrom first di\nor healthof injury exc\nn must beaction must \nmandatorywithin three\nfrom date of\nomission or\n10102which is bas\n \n7 G.C.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 100
+  },
+  "extracted_date": "2025-11-05T02:38:33.045859",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 256,
+      "offset_end": 257,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:42.235322",
+  "summary": "sed onAction for in tort,person arisin t liabilitymedical, sur edor dental tre legal dutyomission or acts ormust be com ered or towithin one ( y healthfrom first di or healthof injury exc n must beaction must mandatorywithin three from date of omission or 10102which is bas",
+  "summary_method": "sumy",
+  "summary_char_count": 273,
+  "original_char_count": 556,
+  "compression_ratio": 0.49
+}

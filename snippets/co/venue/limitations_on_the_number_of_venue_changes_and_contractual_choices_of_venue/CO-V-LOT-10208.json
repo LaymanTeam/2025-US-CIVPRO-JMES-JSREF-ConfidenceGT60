@@ -1,0 +1,33 @@
+{
+  "snippet_id": "CO-V-LOT-10208",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CO",
+  "domain": "Venue",
+  "subdomain": "Limitations on the Number of Venue Changes and Contractual Choices of Venue",
+  "text": "If the place of trial is changed, the party securing the change shall not be permitted to apply for another change upon the same ground (C.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:40.242788",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.585982",
+  "summary": "If the place of trial is changed, the party securing the change shall not be permitted to apply for another change upon the same ground (C.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 145,
+  "compression_ratio": 1.0
+}

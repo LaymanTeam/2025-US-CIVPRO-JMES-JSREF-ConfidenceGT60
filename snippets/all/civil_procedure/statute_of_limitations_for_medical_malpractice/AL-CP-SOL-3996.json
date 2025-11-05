@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-SOL-3996",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Acti\non foreign o\nfraudulent c\nexceptions m\nbrought with\nlater of one \nfrom accrua\nas described\nor two (2) y\noccurrence, \nomission giv\naction\n \nID ST \u00a7 5-2\n \ned onAn action fo\n, orfor injury or\nr injuriespursuant to \ned byof contract, \nractice,otherwise ag\norneycertain healt\n pro seproviders ba\nffidavit,patient care \nriginal andcommenced\ncomplaint,than 2 years\n\n accidental,During thir\nnaldays after p\nnd leavingdecision, n\nbjectmay comm\nersonproceed wi\nssionalinvolving c\nor theissues subm\neenhearing pan\n orcourt with \noncealedof pending \n party bystay such p\nngdoer who \nrongfulID ST \u00a7 6-1\n or breach \nssional\n with\non then\nion\nrue\n person\njury or\nhould have\njury.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 104
+  },
+  "extracted_date": "2025-11-05T02:38:32.994124",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 150,
+      "offset_end": 151,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 589,
+      "offset_end": 590,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:36.151348",
+  "summary": "accidental,During thir naldays after p nd leavingdecision, n bjectmay comm ersonproceed wi ssionalinvolving c or theissues subm eenhearing pan orcourt with oncealedof pending party bystay such p ngdoer who rongfulID ST \u00a7 6-1 or breach ssional with on then ion rue person jury or hould have jury.",
+  "summary_method": "sumy",
+  "summary_char_count": 295,
+  "original_char_count": 669,
+  "compression_ratio": 0.44
+}

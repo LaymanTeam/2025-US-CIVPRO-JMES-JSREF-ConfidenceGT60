@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-4765",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AZ ST \u00a7 12-2211\n \nA witness shall be\nprivileged from arrest,\nexcept for treason,\nfelony and breach of\nthe peace, during his\nattendance at court,\nand in going to and\nreturning therefrom,\nallowing one day\nfor each twenty-five\nmiles from his place of\nabode.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:34.041816",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:51.719615",
+  "summary": "A witness shall be privileged from arrest, except for treason, felony and breach of the peace, during his attendance at court, and in going to and returning therefrom, allowing one day for each twenty-five miles from his place of abode.",
+  "summary_method": "sumy",
+  "summary_char_count": 236,
+  "original_char_count": 254,
+  "compression_ratio": 0.93
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5179",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "which a subpoena\nwas issued shall\nquash or modify the\nsubpoena if it (i) fails\nto allow reasonable\ntime for compliance,\n(ii) requires disclosure\nof privileged or other\nprotected matter and\nno exception or waiver\napplies, (iii) designates\nan improper place\nfor examination, or\n(iv) subjects a person\nto undue burden or\nexpense.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:34.107734",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.456051",
+  "summary": "which a subpoena was issued shall quash or modify the subpoena if it (i) fails to allow reasonable time for compliance, (ii) requires disclosure of privileged or other protected matter and no exception or waiver applies, (iii) designates an improper place for examination, or (iv) subjects a person to undue burden or expense.",
+  "summary_method": "sumy",
+  "summary_char_count": 326,
+  "original_char_count": 326,
+  "compression_ratio": 1.0
+}

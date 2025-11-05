@@ -1,0 +1,33 @@
+{
+  "snippet_id": "LA-V-GFC-10283",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "LA",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "Any party by contradictory motion may obtain a change of venue upon proof that he cannot obtain a fair and impartial trial because of the undue influence of an adverse party, prejudice existing in the public mind, or some other sufficient cause (La.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:40.250460",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:08.547486",
+  "summary": "Any party by contradictory motion may obtain a change of venue upon proof that he cannot obtain a fair and impartial trial because of the undue influence of an adverse party, prejudice existing in the public mind, or some other sufficient cause (La.",
+  "summary_method": "sumy",
+  "summary_char_count": 249,
+  "original_char_count": 249,
+  "compression_ratio": 1.0
+}

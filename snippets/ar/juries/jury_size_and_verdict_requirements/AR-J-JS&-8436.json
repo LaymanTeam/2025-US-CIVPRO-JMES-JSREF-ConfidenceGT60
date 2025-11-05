@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AR-J-JS&-8436",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AR",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "Where as many as 9 out of 12 jurors agree upon a verdict, the verdict shall be returned as the verdict of such jury; parties may stipulate that the jury shall consist of less than 12 jurors or that a verdict of a stated majority be taken as the verdict of the jury\n(ARCP Rule 48)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:38.152416",
+  "citations": [
+    {
+      "text": "Rule 48",
+      "type": "court_rule",
+      "offset_start": 271,
+      "offset_end": 278,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:59.905623",
+  "summary": "Where as many as 9 out of 12 jurors agree upon a verdict, the verdict shall be returned as the verdict of such jury; parties may stipulate that the jury shall consist of less than 12 jurors or that a verdict of a stated majority be taken as the verdict of the jury (ARCP Rule 48)",
+  "summary_method": "sumy",
+  "summary_char_count": 279,
+  "original_char_count": 279,
+  "compression_ratio": 1.0
+}

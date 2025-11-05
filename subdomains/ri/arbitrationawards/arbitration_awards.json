@@ -1,0 +1,13 @@
+{
+  "state": "RI",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ri/arbitrationawards/arbitration_awards/RI-A-AA-7649.json"
+    }
+  ]
+}

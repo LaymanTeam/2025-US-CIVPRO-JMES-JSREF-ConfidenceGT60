@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-CP-S-5527",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "SD ST \u00a7 15-6-45(a)\n \nA subpoena may also\ncommand the person\nto whom it is directed\nto produce the books,\npapers, documents,\nor tangible things\ndesignated therein; but\nthe court, upon motion\nmade promptly and in\nany event at or before\nthe time specified\nin the subpoena for\ncompliance therewith,\nmay: (1) Quash or\nmodify the subpoena\nif it is unreasonable\nand oppressive; or (2)\nCondition denial of\nthe motion upon the\n\nSD ST \u00a7 15-6-45(c)requir\n an atta\nA nonresident of thissheriff\nstate who is servedconsta\nwith subpoena in thiscomm\nstate shall be requiredarrest \nto obey the same;person\nprovided, that thebefore\nmileage required tooffice\nbe paid such witnessplace \nas provided in \u00a7attach\n15-6-45(c) shall betestim\ncomputed from thefor the\nplace of service of the \nsubpoena to the placeSD ST\nof attendance.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 131
+  },
+  "extracted_date": "2025-11-05T02:38:34.159914",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 425,
+      "offset_end": 426,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7attach', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 682,
+      "offset_end": 689,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:05.557549",
+  "summary": "SD ST \u00a7 15-6-45(c)requir an atta A nonresident of thissheriff state who is servedconsta with subpoena in thiscomm state shall be requiredarrest to obey the same;person provided, that thebefore mileage required tooffice be paid such witnessplace as provided in \u00a7attach 15-6-45(c) shall betestim computed from thefor the place of service of the subpoena to the placeSD ST of attendance.",
+  "summary_method": "sumy",
+  "summary_char_count": 384,
+  "original_char_count": 807,
+  "compression_ratio": 0.48
+}

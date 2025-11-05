@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-3972",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "I\nfinds that goo\nbelief did no\nand that no v\nclaim could b\nagainst health\nprovider then\nfees shall be \nagainst plain\ncounsel and m\nbe referred to\nfor disciplina\nof attorney.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "could",
+      "shall"
+    ],
+    "subjects": [
+      "attorney",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:32.986678",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.693171",
+  "summary": "finds that goo belief did no and that no v claim could b against health provider then fees shall be against plain counsel and m be referred to for disciplina of attorney.",
+  "summary_method": "sumy",
+  "summary_char_count": 170,
+  "original_char_count": 173,
+  "compression_ratio": 0.98
+}

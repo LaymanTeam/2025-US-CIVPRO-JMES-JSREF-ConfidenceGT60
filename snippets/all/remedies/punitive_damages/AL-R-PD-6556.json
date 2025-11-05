@@ -1,0 +1,105 @@
+{
+  "snippet_id": "AL-R-PD-6556",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "ILLINOIS\n \nIL ST CH 735\n5/2-604.1 Plea\npunitive dama\n \nIL ST CH 735\n5/2-1107.1 Ju\ninstruction in \nactions\n \nIL ST CH 735\n5/2-1115 Puni\ndamages not\nrecoverable in\nhealing art an\nmalpractice ca\n \nIL ST CH 735\n5/2-1115.05 L\non recovery o\ndamages in ca\nthan healing a\nmalpractice ca\n \nIL ST CH 735\n5/2-1207 Pun\ndamages\n \nINDIANA\n \nIN ST 34-51-3\nApplicability \n \nIN ST 34-51-3\nNecessity of e\nof facts\n \n\nClear and co\nevidence (sta\n \u00a7has been held\nding ofunconstitutio\ngeslaw)\n \n \u00a7IL ST CH 73\nry5/2-1115.05\ntort \n \u00a7\ntive\nd legal\nses\n \u00a7\nimitations\nf punitive\nses other\nrt or legal\nses\n \u00a7\nitive\nClear and co\nevidence\n-1 \nof chapterIN ST 34-51\n \n-2\nvidence\n\nnvincingEvil motive\ntutereckless and\nindifference\nnal by casehighly unrea\nrisk of harm\nwith a consc\n5 \u00a7indifference\nrights and sa\nothers (statu\nheld uncons\ncase law)\n \nIL ST CH 7\n5/2-1115.05\n \nnvincingNot specifie\n \nIN ST 34-51\n-3-2 \n\napplicable \ndamages\n \nID ST \u00a7 6-1\n \n or with aShall not ex\n outrageoustimes the a\n to aawarded to\nsonablefor the econ\n anddamages on\nioussuch claim \n to thelimitations \nfety ofapply in a c\nte has beenwhich a pla\ntitutional bydamages ag\nindividual o\nof death, bo\n35 \u00a7or physical\nto property\nany theory \ndue to an in\noccurrence\nthe individu\ncharged an\nof a crimin\nwhich a pe\nincarceratio\nbe a part of\n(statute has\nunconstitut\nlaw)\n \nIL ST CH 7\n5/2-1115.05\n \nPunitive da\nnot recover\nhealing art \nmalpractice\n \nIL ST CH 7\n5/2-1115\n \ndMay not be\nthe greater \n-3-2times the a\ncompensato\nawarded in\nor (2) fifty \ndollars ($50\n \nIN ST 34-5\n\nto punitive\n604\nceed three\nmount\n the claimant\nomic\n which\nis based;\nshall not\nase in\nintiff seeks\nainst an\nn account\ndily injury,\n damage\n based on\nor doctrine\ncident or\n for which\nal has been\nd convicted\nal act for\nriod of\nn is or may\n the sentence\n been held\nional by case\n35 \u00a7\nmages are\nable in\nand legal\n cases\n35 \u00a7\n more than\nof: (1) three\nmount of\nry damages\n the action;\nthousand\n,000)\n1-3-4",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 342
+  },
+  "extracted_date": "2025-11-05T02:38:36.085439",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7has', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 427,
+      "offset_end": 431,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7IL', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 474,
+      "offset_end": 477,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 508,
+      "offset_end": 509,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 528,
+      "offset_end": 529,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 579,
+      "offset_end": 580,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7indifference', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 751,
+      "offset_end": 764,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 912,
+      "offset_end": 913,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7or', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1149,
+      "offset_end": 1152,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1796,
+      "offset_end": 1797,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1836,
+      "offset_end": 1837,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:41:24.584616",
+  "summary": "nvincingEvil motive tutereckless and indifference nal by casehighly unrea risk of harm with a consc 5 \u00a7indifference rights and sa others (statu held uncons case law)",
+  "summary_method": "sumy",
+  "summary_char_count": 165,
+  "original_char_count": 1916,
+  "compression_ratio": 0.09
+}

@@ -1,0 +1,13 @@
+{
+  "state": "IA",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ia/juries/number_of_peremptory_challenges/IA-J-NOP-8581.json"
+    }
+  ]
+}

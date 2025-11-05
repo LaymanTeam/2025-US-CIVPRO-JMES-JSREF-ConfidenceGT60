@@ -1,0 +1,132 @@
+{
+  "snippet_id": "AL-CP-SCF-102",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "SOUTH DAKOTA\n \nSD ST \u00a7 15-39-48\nPlaintiff's statemen\nclaim to clerk--En\nin docket-- Signatu\nContents--Multipl\nclaims--Beginning\naction\n \nSD ST \u00a7 15-39-49\nAddresses of parti\nstated to clerk--Fil\nin docket\n \nSD ST \u00a7 15-39-52\nEntry fee--Summo\nnot required--State\nto clerk or magistr\nin lieu of pleading\nexemption\n \nSD ST \u00a7 15-39-57\nClaim of trial by c\nor jury by defenda\nAffidavit--Special\nin designated judic\ncircuit governing\nremoval to the reg\ncivil docket of the\ncourt--Entry fee an\nundertaking\n \nSD ST \u00a7 15-39-66\nSetoff or counterc\nstated by defendan\nNotice to plaintiff\nand postponement\nof hearing--Answe\nby plaintiff--Requ\nfor jury trial or\npetition for remov\non non-compulsor\ncounterclaims--\nProvisions not\ncompulsory\n \nSD ST \u00a7 15-39-78\nForms for use in s\nclaims procedure\n \n\nThe procedure shall\ninclude the beginning\nof actions with an entry\nt offee of $4 for actions up\ntryto $100, $10 for actions\nre--up to $1,000, and\ne$20 for actions over\n of$1,000, but without\nsummons, and without\nrequirement, except\nby special order of the\nesmagistrate or court,\ningof other pleading than\nthe written and signed\nstatement to the clerk\nof courts, or magistrate;\nnsno fee may be required\nmentof the state, its officers,\nateboards, agencies\n--Feeand commissions,\nor its political\nsubdivisions, in any\naction commenced by\nourtthe state or a political\nnt--subdivision\n rule \nialSD ST \u00a7 15-39-52\n \nular\nd\nlaim\nt--\nr\nest\nal\ny\nmall\n\nThe plaintiff initiating\nthe action or the\nplaintiff's attorney\nshall complete the\ninformation on the\nsmall claims form\navailable in the clerk\nof courts office, and\nprovide a written and\nsigned statement of\nthe cause of action to\nthe clerk who shall\ndocket the action;\nstatement must contain\nthe facts upon which\nthe claim is based and\nbe accompanied by\nsupporting documents;\na cause of action is\ndefined as a claim\narising out of the same\ntransaction or incident;\nmultiple claims or\ncauses of action by\nmultiple parties may\nbe brought against a\ndefendant, or against\ndefendants provided\nliability is joint and\nseveral; docketing\nby the clerk shall be\ndeemed the beginning\nof the action\n \nSD ST \u00a7 15-39-48\n \n\nThe plaintiff orNo pa\nattorney shall alsoany de\nprovide in writing tounder \nthe clerk the plaintiff'slieu th\nand the defendant'smay, f\nplace of residence,the da\nusual place of business,defend\nand the place ofto app\nemployment, or suchfile in\nthereof as the clerkwhich\nmay deem necessary,pendin\nincluding the street andremov\nnumber, if any; and thethe reg\nclerk shall file the sameof the\nin the docketmagis\n state t\nSD ST \u00a7 15-39-49the de\n to pro\nThe defendant withinby jur\nthe time for answercourt;\nmay, in the mannerthe req\nprovided in \u00a7 15-39-48,time p\nclaim any setoff ordeeme\ncounterclaim within theby the\njurisdiction of the courtjurisdi\nin civil casesclaims\n shall b\nSD ST \u00a7 15-39-66an aff\n a show\nare go\nthe fo\nproces\nand th\nhas a m\ndefens\nfor en\nfor tri\nor ma\nas the\nmust a\npetitio\nThe d\nalso d\nof $25\nthe pla\nand/or\nwhich\ndeterm\nis reas\nreceiv\n \nSD ST\n \n\nrty may appeal\ncision entered\nthis procedure.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "must",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "parties",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 505
+  },
+  "extracted_date": "2025-11-05T02:38:29.057309",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 143,
+      "offset_end": 144,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 212,
+      "offset_end": 213,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 318,
+      "offset_end": 319,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 504,
+      "offset_end": 505,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 731,
+      "offset_end": 732,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1376,
+      "offset_end": 1377,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2117,
+      "offset_end": 2118,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2552,
+      "offset_end": 2553,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2668,
+      "offset_end": 2669,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2810,
+      "offset_end": 2811,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:12.431191",
+  "summary": "The plaintiff orNo pa attorney shall alsoany de provide in writing tounder the clerk the plaintiff'slieu th and the defendant'smay, f place of residence,the da usual place of business,defend and the place ofto app employment, or suchfile in thereof as the clerkwhich may deem necessary,pendin including the street andremov number, if any; and thethe reg clerk shall file the sameof the in the docketmagis state t SD ST \u00a7 15-39-49the de to pro The defendant withinby jur the time for answercourt; may, in the mannerthe req provided in \u00a7 15-39-48,time p claim any setoff ordeeme counterclaim within theby the jurisdiction of the courtjurisdi in civil casesclaims shall b SD ST \u00a7 15-39-66an aff a show are go the fo proces and th has a m defens for en for tri or ma as the must a petitio The d also d of $25 the pla and/or which determ is reas receiv",
+  "summary_method": "sumy",
+  "summary_char_count": 847,
+  "original_char_count": 3040,
+  "compression_ratio": 0.28
+}

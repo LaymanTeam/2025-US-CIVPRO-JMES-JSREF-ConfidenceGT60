@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1422",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "If no\nsuch rate is specified,\ninterest on the principal\nsum shall be at the\njudgment rate provided\nin \u00a7 6.1-330.54.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:29.833844",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 102,
+      "offset_end": 103,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:44.210762",
+  "summary": "If no such rate is specified, interest on the principal sum shall be at the judgment rate provided in \u00a7 6.1-330.54.",
+  "summary_method": "sumy",
+  "summary_char_count": 115,
+  "original_char_count": 115,
+  "compression_ratio": 1.0
+}

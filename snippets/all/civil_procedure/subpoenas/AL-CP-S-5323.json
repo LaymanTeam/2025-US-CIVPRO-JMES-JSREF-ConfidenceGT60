@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-S-5323",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If thewarran\nfee is not then paid,sheriff\nhe shall be deemedwitnes\ndischarged.person\n attend\nNY CPLR \u00a7 2305into co\n withou\nAny person whosecause \nattendance is compelledor to a\nby a subpoena,pertin\nwhether or not actualprodu\ntestimony is taken,or oth\nshall receive for eachwas d\nday's attendance $15by the\nfor attendance feessubscr\nand $0.23 as travelafter i\nexpenses for eachcorrec\nmile to the place ofto wri\nattendance from themay f\nplace where he orwarran\nshe was served, andsheriff\nreturn.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:34.130428",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 101,
+      "offset_end": 102,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:02.252254",
+  "summary": "If thewarran fee is not then paid,sheriff he shall be deemedwitnes discharged.person attend NY CPLR \u00a7 2305into co withou Any person whosecause attendance is compelledor to a by a subpoena,pertin whether or not actualprodu testimony is taken,or oth shall receive for eachwas d day's attendance $15by the for attendance feessubscr and $0.23 as travelafter i expenses for eachcorrec mile to the place ofto wri attendance from themay f place where he orwarran she was served, andsheriff return.",
+  "summary_method": "sumy",
+  "summary_char_count": 490,
+  "original_char_count": 493,
+  "compression_ratio": 0.99
+}

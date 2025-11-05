@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-JOC-1530",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "NJ ST 2A:14-2.1 2\nyears; action by pa\nor other person for\ninjury to minor ch\njoinder with action\nbehalf of minor ch\n \nNJ R SUPER TAX\nSURR CTS CIV R\n4:27-1 Joinder of\nClaims\n \nNJ R SUPER TAX\nSURR CTS CIV R\n4:27-2 Joinder of\nRemedies; Fraudu\nConveyances\n \nNJ R SUPER TAX\nSURR CTS CIV R\n4:28-2 Claims by \nAgainst Fiduciarie\n \nNJ R SUPER TAX\nSURR CTS CIV R\n4:28-3 Claims by \nAgainst Spouse\n \nNJ R SUPER TAX\nSURR CTS CIV\nR. 4:30A [Entire\nControversy Doctr\n \nNEW MEXICO\n \nNM R DIST CT R\nRule 1-018 Joinde\nClaims and Remed\n \n\nclaim may join as many\nclaims as the party has\nrentagainst the opposing\nparty\nild; \n onNJ R SUPER TAX\nildSURR CTS CIV R.\n4:27-1\n \n.Failure to join claims\nrequired to be joined by\nthe entire controversy\ndoctrine results in\nthe preclusion of the\n.omitted claims to the\nextent required by\nlentthe entire controversy\ndoctrine\n \nNJ R SUPER TAX\n.SURR CTS CIV R.\nor4:30A\ns \n.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 165
+  },
+  "extracted_date": "2025-11-05T02:38:30.456476",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 481,
+      "offset_end": 487,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:36.844545",
+  "summary": ".Failure to join claims required to be joined by the entire controversy doctrine results in the preclusion of the .omitted claims to the extent required by lentthe entire controversy doctrine",
+  "summary_method": "sumy",
+  "summary_char_count": 191,
+  "original_char_count": 887,
+  "compression_ratio": 0.22
+}

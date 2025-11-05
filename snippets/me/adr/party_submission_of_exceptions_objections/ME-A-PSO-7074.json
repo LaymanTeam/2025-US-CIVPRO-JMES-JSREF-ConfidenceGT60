@@ -1,0 +1,33 @@
+{
+  "snippet_id": "ME-A-PSO-7074",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ME",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "Copy of presiding officer\u2019s report shall be provided to each party; each party has the opportunity to submit a response\n(5 M.R.S.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:36.749219",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:23.041307",
+  "summary": "Copy of presiding officer\u2019s report shall be provided to each party; each party has the opportunity to submit a response",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 129,
+  "compression_ratio": 0.92
+}

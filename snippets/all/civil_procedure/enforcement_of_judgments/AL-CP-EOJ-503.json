@@ -1,0 +1,71 @@
+{
+  "snippet_id": "AL-CP-EOJ-503",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "IL ST CH 735 \u00a7\n5/12-101 Lien of\njudgment\n \nINDIANA\n \nIN ST 32-35-2-33\nJudgment for plain\n \nIN ST 34-11-2-12\nSatisfaction of\njudgment after\nexpiration of twen\nyears\n \nIN ST 34-54-5-3\nEnforcement of\njudgment; costs\n \nIN ST 34-55-1-1\nEnforcement of\njudgments requirin\npayments of mone\nor delivery of real \npersonal property\n \nIN ST 34-55-1-2\nIssuance after laps\nten years\n \nIN ST 34-55-1-3 T\nkinds of execution\n \n\nom\nfrom\n in\n to\nt\nry of\nThe judgment may\nbe enforced in the\nsame manner as if it\ntiffhad been rendered in\nan action; costs may\nbe enforced in the\nsame manner as if the\njudgment had been\ntyrendered in an action;\nthe judgment is subject\nto an appeal, unless\notherwise provided in\nthe submission\n \nIN ST 34-54-5-3\n \ng\ny\nor\ne of\nhree\ns\n\nthereof shall take effect\n \nIL ST CH 735 \u00a7\n5/2-1304\n \nIn an action to recover\nthe possession of\npersonal property,\njudgment for the\nplaintiff may be for:\n(1) the delivery of the\nproperty, or the value\nof the property in case\ndelivery is not possible;\nand (2) damages for\nthe detention of the\nproperty\n \nIN ST 32-35-2-33\n \n\ncredits\nshall b\nby the\nin sup\nprocee\nexecu\n \nIL ST\n5/2-16\n \nLien o\nreal es\nseven \nbe rev\nexpira\n \nIL ST\n5/12-1\n \nEvery judgment andAfter \ndecree of any court ofexecu\nrecord of the Unitedonly o\nStates, of Indiana, or \nof any other state shallIN ST\nbe considered satisfied \nafter the expiration of\ntwenty (20) years\n \nIN ST 34-11-2-12\n \n\n to the judgment\ne reflected\n plaintiff\nplemental\ndings or\ntion\n CH 735 \u00a7\n02\nf judgment on\ntate lasts for\nyears; may\nived within\ntion period\n CH 735 \u00a7\n01\nlapse of 10 years,\ntion can be issued\nn leave of court\n 34-55-1-2",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "can"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 290
+  },
+  "extracted_date": "2025-11-05T02:38:29.515493",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 785,
+      "offset_end": 786,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1475,
+      "offset_end": 1476,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1552,
+      "offset_end": 1553,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:20.575831",
+  "summary": "Enforcement of judgments requirin payments of mone or delivery of real personal property",
+  "summary_method": "sumy",
+  "summary_char_count": 88,
+  "original_char_count": 1622,
+  "compression_ratio": 0.05
+}

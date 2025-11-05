@@ -1,0 +1,31 @@
+{
+  "snippet_id": "TX-N-PNR-9970",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "TX",
+  "domain": "Notice",
+  "subdomain": "Public Notice Requirements before an agency\u2019s intended: Hearing",
+  "text": "Mandatory, if requested by at least 25 persons, a governmental subdivision or agency, or an association having at least 25 members(Tex.",
+  "confidence_scores": {
+    "actionable": 0.61,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.7,
+    "modal_verbs": [],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:39.803434",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:13.856370",
+  "summary": "Mandatory, if requested by at least 25 persons, a governmental subdivision or agency, or an association having at least 25 members(Tex.",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 135,
+  "compression_ratio": 1.0
+}

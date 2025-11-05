@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-EOJ-673",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 64,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "App\n51.6 Process in be\nof and against pers\nnot parties\n \n32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:29.562983",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:24.901803",
+  "summary": "App 51.6 Process in be of and against pers not parties",
+  "summary_method": "sumy",
+  "summary_char_count": 54,
+  "original_char_count": 69,
+  "compression_ratio": 0.78
+}

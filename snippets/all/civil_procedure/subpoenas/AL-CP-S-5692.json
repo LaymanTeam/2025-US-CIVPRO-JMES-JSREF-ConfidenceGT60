@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5692",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 111,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "On timely\nmotion, the court by\nwhich a subpoena\nwas issued shall\nquash or modify the\nsubpoena if it: (i) fails\nto allow reasonable\ntime for compliance;\n(ii) requires a person\nwho is not a party or\nan officer of a party to\ntravel to a place more\nthan 100 miles from the\nplace where that person\nresides, is employed\nor regularly transacts\nbusiness in person,\nexcept that, subject\nto the provisions of\nclause (c)(3)(B)(iii) of\nthis rule, such a person\nmay in order to attend\ntrial be commanded to\n\nfor deposition, hearing\nor trial.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 95
+  },
+  "extracted_date": "2025-11-05T02:38:34.185942",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.792488",
+  "summary": "On timely motion, the court by which a subpoena was issued shall quash or modify the subpoena if it: (i) fails to allow reasonable time for compliance; (ii) requires a person who is not a party or an officer of a party to travel to a place more than 100 miles from the place where that person resides, is employed or regularly transacts business in person, except that, subject to the provisions of clause (c)(3)(B)(iii) of this rule, such a person may in order to attend trial be commanded to",
+  "summary_method": "sumy",
+  "summary_char_count": 493,
+  "original_char_count": 528,
+  "compression_ratio": 0.93
+}

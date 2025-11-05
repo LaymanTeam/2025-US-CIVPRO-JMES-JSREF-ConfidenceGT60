@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-JOP-1732",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Newparty \nparties may be addedif the \nand parties misjoined(1) Th\nmay be dropped bynumer\norder of the court,of all \nat any stage of theimpra\ncause, before or afterThere\njudgment, as the endsfact or\nof justice may requireto the \nand on terms which thecomm\ncourt may fix.predom\n\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:30.529617",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:50.745724",
+  "summary": "dual members, at a class action erior to other ble methods for r and efficient cation of the versy.",
+  "summary_method": "sumy",
+  "summary_char_count": 99,
+  "original_char_count": 376,
+  "compression_ratio": 0.26
+}

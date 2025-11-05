@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-PJ-3295",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 120,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A court may exercise\npersonal jurisdiction\nover a person, whether\nor not a resident of\nthis state, who lived\nwithin this state in a\nmarital or parental\nrelationship, or both,\nas to all obligations\nfor alimony and child\nsupport where the\nother party to the\nmarital relationship\ncontinues to reside in\nthis state.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:31.435112",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:23.763690",
+  "summary": "A court may exercise personal jurisdiction over a person, whether or not a resident of this state, who lived within this state in a marital or parental relationship, or both, as to all obligations for alimony and child support where the other party to the marital relationship continues to reside in this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 311,
+  "original_char_count": 311,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,15 @@
+{
+  "state": "CA",
+  "domain": "Damages Civil",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ca/damages_civil/measurement_and_awarding_damages_in_civil_claims.json"
+    },
+    {
+      "$ref": "../../subdomains/ca/damages_civil/statutes_and_regulations.json"
+    }
+  ]
+}

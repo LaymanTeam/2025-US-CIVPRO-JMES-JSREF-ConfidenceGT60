@@ -1,0 +1,31 @@
+{
+  "snippet_id": "OK-A-PSO-7179",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OK",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "No final order unless an opportunity is afforded to the party to file exceptions\n(75 Okl.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:36.759241",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:11.691909",
+  "summary": "No final order unless an opportunity is afforded to the party to file exceptions (75 Okl.",
+  "summary_method": "sumy",
+  "summary_char_count": 89,
+  "original_char_count": 89,
+  "compression_ratio": 1.0
+}

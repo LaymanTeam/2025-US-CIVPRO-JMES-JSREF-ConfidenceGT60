@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-EOJ-545",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "MO ST 511.350\nLiens on real\nestate established\nby judgment or\ndecrees in courts o\nrecord, exception-\nassociate circuit co\nprocedure required\nno administrative\namendments\n \nMO ST 511.360\nCommencement,\nextent and duratio\nlien--applicability \nduration of lien\n \nMO ST 511.370 S\nfacias to revive, m\nissue, when, Et seq\n \nMO ST 511.750\nEnforcement of\njudgment\n \nMONTANA\n \nMT ST 25-13-101\nTime limit for issu\nexecution\n \nMT ST 25-13-103\nExecution after de\nof party\n \nMT ST 25-13-104\nCompelling\ncontribution or\nrepayment--joint\ndebtor--surety\n \nMT ST 25-13-105\nCompelling\nrepayment--surety\nappeal\n \nMT ST 25-13-201\nJudgments for mo\nor the possession o\nproperty\n \n\nproperty\n \nMO ST 511.340\n \nfThe judgment may\n-be enforced in the\nurt,same manner as if it\n--had been rendered\nin an action, unless\notherwise provided in\nthe submission; and,\nin like manner, shall\nbe with costs, and\nn ofsubject to an appeal\nofor writ of error, unless\notherwise provided in\nthe submission\ncire \nayMO ST 511.750\n.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 153
+  },
+  "extracted_date": "2025-11-05T02:38:29.531354",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:21.558611",
+  "summary": "Liens on real estate established by judgment or decrees in courts o record, exception- associate circuit co procedure required no administrative amendments",
+  "summary_method": "sumy",
+  "summary_char_count": 155,
+  "original_char_count": 984,
+  "compression_ratio": 0.16
+}

@@ -1,0 +1,143 @@
+{
+  "snippet_id": "AL-T-TR-6862",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Application for\napproval of transfe\nnotice\n \nAL ST \u00a7 6-11-56\nWaiver; choice of\nlaw; procedures fo\nlife-contingent rig\nliability\n \nAL ST \u00a7 6-11-57\nApplicability\n \nAL ST \u00a7 6-11-58\nRelation to worker\ncompensation\nprovisions\n \nAL ST \u00a7 6-11-59\nConfidentiality of\nsettlement terms\n \nALASKA\n \nAK ST \u00a7 09.17.01\nNoneconomic dam\n \nAK ST \u00a7 09.17.04\nAward of damages\nperiodic payments\n \nAK ST \u00a7 09.17.07\nCollateral benefits\n \nAK ST \u00a7 09.17.08\nApportionment of\ndamages\n \nAK ST \u00a7 09.45.89\nLimitation on dam\ncollateral sources\n \nAK ST \u00a7 09.55.54\nAwards, collateral\nsource\n \nAK ST \u00a7 09.55.54\nLimitation on dam\nfrom health care\nprovider's services\n \nAK ST \u00a7 09.60.20\nConditions to tran\n\nr;\nr\nhts;\ns'\nThe fact finder shall\nreduce future economic\n0damages to present\nagesvalue\n \n0AK ST \u00a7 09.17.040\n; \n0\n0\n5\nages;\n8\n9\nages\n0\nsfers\n\nNone\n \n\nAfter the fact finder hasIn an a\nrendered an award torecove\na claimant, and afterfor pe\nthe court has awardedor wro\ncosts and attorneyall dam\nfees, a defendant mayfor no\nintroduce evidencelosses\nof amounts receivedto com\nor to be receivedfor pa\nby the claimant asinconv\ncompensation forphysic\nthe same injury fromdisfigu\ncollateral sources thatof enj\ndo not have a right orloss o\nsubrogationother \n damag\nAK ST \u00a7 09.17.070 \n AK ST\n \n\nction to\nr damages\nrsonal injury\nngful death,\nage claims\nneconomic\n shall be limited\npensation\nin, suffering,\nenience,\nal impairment,\nrement, loss\noyment of life,\nf consortium, and\nnon-pecuniary\ne\n \u00a7 09.17.010",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 237
+  },
+  "extracted_date": "2025-11-05T02:38:36.611141",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 51,
+      "offset_end": 52,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 136,
+      "offset_end": 137,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 168,
+      "offset_end": 169,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 229,
+      "offset_end": 230,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 292,
+      "offset_end": 293,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 327,
+      "offset_end": 328,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 381,
+      "offset_end": 382,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 420,
+      "offset_end": 421,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 464,
+      "offset_end": 465,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 520,
+      "offset_end": 521,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 565,
+      "offset_end": 566,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 639,
+      "offset_end": 640,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 767,
+      "offset_end": 768,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1231,
+      "offset_end": 1232,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1452,
+      "offset_end": 1453,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 15,
+  "last_updated": "2025-11-05T02:41:30.797043",
+  "summary": "ction to r damages rsonal injury ngful death, age claims neconomic shall be limited pensation in, suffering, enience, al impairment, rement, loss oyment of life, f consortium, and non-pecuniary e \u00a7 09.17.010",
+  "summary_method": "sumy",
+  "summary_char_count": 207,
+  "original_char_count": 1463,
+  "compression_ratio": 0.14
+}

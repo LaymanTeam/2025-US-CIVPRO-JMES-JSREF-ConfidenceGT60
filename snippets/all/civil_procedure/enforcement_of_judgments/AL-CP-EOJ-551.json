@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-EOJ-551",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "A judgment shall be\n\ncourt\n \nMT ST 25-13-203\n \nLands, tenements,\ngoods and chattels, not\nexempt by law, shall be\nsubject to the payment\nof debts, and shall be\nliable to be taken on\nexecution and sold\n \nNE ST \u00a7 25-1503\n \n\n5 yearsJudgm\n dorma\nNE ST \u00a7 25-1515have i\n betwe\nexecu\ntime o\nanothe\n \nNE ST\n \n\nent becomes\nnt if five years\nntervened\nen date of last\ntion issued and\nf suing out\nr writ\n \u00a7 25-1515",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:29.532842",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 208,
+      "offset_end": 209,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 247,
+      "offset_end": 248,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 392,
+      "offset_end": 393,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:21.700914",
+  "summary": "Lands, tenements, goods and chattels, not exempt by law, shall be subject to the payment of debts, and shall be liable to be taken on execution and sold",
+  "summary_method": "sumy",
+  "summary_char_count": 152,
+  "original_char_count": 401,
+  "compression_ratio": 0.38
+}

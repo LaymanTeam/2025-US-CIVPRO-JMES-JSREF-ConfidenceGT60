@@ -1,0 +1,35 @@
+{
+  "snippet_id": "UT-J-JS&-8917",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "UT",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "A jury shall consist of 8 persons, except that a jury shall be 4 persons in a case for damages of less than $20,000; the verdict shall be by not less than 3/4 of the jurors (Utah Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:38.196044",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:52.015773",
+  "summary": "A jury shall consist of 8 persons, except that a jury shall be 4 persons in a case for damages of less than $20,000; the verdict shall be by not less than 3/4 of the jurors (Utah Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 188,
+  "original_char_count": 188,
+  "compression_ratio": 1.0
+}

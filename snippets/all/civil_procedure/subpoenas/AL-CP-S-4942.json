@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-4942",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "ID R RCP Rule 45\n \nAny witness shall\nrespond to any lawful\nsubpoena of which\nhe or she has actual\nknowledge, if payment\nof the fee and mileage\nhas been tendered.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:34.074915",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.533294",
+  "summary": "Any witness shall respond to any lawful subpoena of which he or she has actual knowledge, if payment of the fee and mileage has been tendered.",
+  "summary_method": "sumy",
+  "summary_char_count": 142,
+  "original_char_count": 161,
+  "compression_ratio": 0.88
+}

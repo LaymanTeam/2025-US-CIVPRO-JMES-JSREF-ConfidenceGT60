@@ -1,0 +1,13 @@
+{
+  "state": "CO",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/co/adr/alternative_dispute_resolution/CO-A-ADR-6983.json"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "snippet_id": "AL-CP-ED-382",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "MICHIGAN\n \nMI R RCP MCR 2\nService And Filing\nPleadings And Oth\nDocuments\n \nMI R RCP MCR 2\nDuty to Disclose;\nGeneral Rules\nGoverning Discov\n \nMI R RCP MCR\n2.310 Requests\nFor Production Of\nDocuments And O\nThings; Entry On \nFor Inspection An\nOther Purposes\n \nMI R RCP MCR\n2.313 Failure to Se\nDisclosure or to\nProvide or to Perm\nDiscovery; Sanctio\n \nMI R RCP MCR 2\nPretrial Procedure\nConferences;\nScheduling Orders\n \nMINNESOTA\n \nMN ST RCP Rule\n16.02 Scheduling \nPlanning\n \nMN ST RCP Rule\n26.01 Required\nDisclosures\n \nMN ST RCP Rule\n26.02 Discovery\nMethods, Scope an\nLimits\n \nMN ST RCP Rule\n26.06 Discovery\nConference and\nDiscovery Plan\n\nNone\n \n.107\n Of\ner\n.302\nery\nther\nLand\nd\nrve\nit\nns\n.401\ns;\nNone\n \nand\nd\n\nMA R USDCT LR 16.6\n \nIf parties agree,\ndocuments may be\nserved by e-mail\n \nMI R RCP MCR 2.107\n \nRequest must specify\nform in which\nelectronically stored\ninformation is to be\nproduced, subject to\nobjection\n \nMI R RCP MCR 2.310\n \nIn Early Scheduling\nConference, court\nshould consider\ndiscovery, preservation,\nand claims of privilege\nof electronically stored\ninformation\n \nMI R RCP MCR 2.401\n \nA party must, without\nawaiting a discovery\nrequest, provide to the\nother parties a copy--\nor a description by\ncategory and location--\nof all documents,\nelectronically stored\ninformation\n \nMN ST RCP Rule\n26.01\n \nScheduling conference\nmust address discovery\nof electronically stored\ninformation\n \n\nParty need not provideAbsen\nelectronically storedcircum\ninformation due tomay n\nundue burden or costsancti\n produ\nMI R RCP MCR 2.302stored\n as resu\ngood-\n \nMI R \n \nParty need notAbsen\nprovide discovery ofcircum\nelectronically storedmay n\ninformation because ofsancti\nundue burden or cost;provid\ncourt may nonethelessstored\norder discovery foras resu\ngood causegood f\n  \nMN ST RCP RuleMN S\n26.0237.05\n  \nMN ST RCP Rule\n45.04\n \n\nt exceptional\nstances, court\not impose\nons for failing to\nce electronically\n information lost\nlt of routine,\nfaith operations\nRCP MCR 2.313\nt exceptional\nstances, court\not impose\nons for failing to\ne electronically\n information lost\nlt of routine,\naith operation\nT RCP Rule",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "should",
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 334
+  },
+  "extracted_date": "2025-11-05T02:38:29.393155",
+  "citations": [
+    {
+      "text": "Rule\n16",
+      "type": "court_rule",
+      "offset_start": 435,
+      "offset_end": 442,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n26",
+      "type": "court_rule",
+      "offset_start": 479,
+      "offset_end": 486,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n26",
+      "type": "court_rule",
+      "offset_start": 523,
+      "offset_end": 530,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n26",
+      "type": "court_rule",
+      "offset_start": 581,
+      "offset_end": 588,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n26",
+      "type": "court_rule",
+      "offset_start": 1294,
+      "offset_end": 1301,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n45",
+      "type": "court_rule",
+      "offset_start": 1805,
+      "offset_end": 1812,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:17.775935",
+  "summary": "Party need not provideAbsen electronically storedcircum information due tomay n undue burden or costsancti produ MI R RCP MCR 2.302stored as resu good-",
+  "summary_method": "sumy",
+  "summary_char_count": 151,
+  "original_char_count": 2092,
+  "compression_ratio": 0.07
+}

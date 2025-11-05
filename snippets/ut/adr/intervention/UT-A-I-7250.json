@@ -1,0 +1,33 @@
+{
+  "snippet_id": "UT-A-I-7250",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "UT",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "Any person not a party may file a signed, written petition to intervene \n(Utah Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:36.767220",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:42.394611",
+  "summary": "Any person not a party may file a signed, written petition to intervene (Utah Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 87,
+  "original_char_count": 88,
+  "compression_ratio": 0.99
+}

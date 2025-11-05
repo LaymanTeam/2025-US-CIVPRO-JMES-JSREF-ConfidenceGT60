@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-S-4818",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "court finds the motiona warr\nwas made or opposedto app\nin bad faith or withoutsubpo\nsubstantial justificationthis se\nor that one or moreshall i\nof the requirementsto app\nof the subpoena wasinform\noppressive.subjec\n that a \nCA CIV PRO \u00a7 1987.2in resp\n notice\nExcept as otherwiseissuan\nprovided by law,This n\nwitness' fees for eachmay b\nday's actual attendance,upon a\nwhen legally requiredthe ap\nto attend a civil actionperson\nor proceeding in thesubpo\nsuperior courts, areto the \n$35 a day and mileageurgenc\nactually traveled, bothperson\nways, $0.20 a mile.appea\n  \nCA GOVT \u00a7 68093CA C\n  \nWitnesses in civilIf a pe\ncases may demanda civil\nthe payment of theirissued\nmileage and fees forSectio\none day, in advance,to app\nand when so demandedreleas\nmay not be compelledto app\nto attend until themay is\nallowances are paidwarran\nexcept as hereinafterperson\nprovided for employeescourt \n\near pursuant\nurt order.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 141
+  },
+  "extracted_date": "2025-11-05T02:38:34.052201",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 234,
+      "offset_end": 235,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 573,
+      "offset_end": 574,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:52.541169",
+  "summary": "court finds the motiona warr was made or opposedto app in bad faith or withoutsubpo substantial justificationthis se or that one or moreshall i of the requirementsto app of the subpoena wasinform oppressive.subjec that a CA CIV PRO \u00a7 1987.2in resp notice Except as otherwiseissuan provided by law,This n witness' fees for eachmay b day's actual attendance,upon a when legally requiredthe ap to attend a civil actionperson or proceeding in thesubpo superior courts, areto the $35 a day and mileageurgenc actually traveled, bothperson ways, $0.20 a mile.appea",
+  "summary_method": "sumy",
+  "summary_char_count": 557,
+  "original_char_count": 906,
+  "compression_ratio": 0.61
+}

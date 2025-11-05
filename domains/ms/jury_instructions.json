@@ -1,0 +1,15 @@
+{
+  "state": "MS",
+  "domain": "Jury Instructions",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ms/jury_instructions/timing_of_charging_the_jury_with_instructions.json"
+    },
+    {
+      "$ref": "../../subdomains/ms/jury_instructions/written_instructions_in_the_jury_room.json"
+    }
+  ]
+}

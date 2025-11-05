@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-G-RFS-6495",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "\u00a7o\n3017c\n g\nnCivil penalties:a\n(1) Anyp\npromoter: whoa\nrecklessly mailsp\n\nrofessional\nnd amateur\nports: it shall be\nnlawful for: (1)\n governmental\nntity to sponsor,\nperate, advertise,\nromote, license,\nr authorize by\naw or compact,\nr (2) a person to\nponsor, operate,\ndvertise, or\nromote, pursuant\no the law or\nompact of a\novernmental\nntity, a lottery,\nweepstakes, or\nther betting,\nambling, or\nagering scheme\nased, directly\nr indirectly\nthrough the use\nf geographical\neferences or\ntherwise), on\nne or more\nompetitive\names in which\nmateur or\nrofessional\nthletes\narticipate, or",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 91
+  },
+  "extracted_date": "2025-11-05T02:38:35.982118",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7o', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 2,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:23.688253",
+  "summary": "rofessional nd amateur ports: it shall be nlawful for: (1) governmental ntity to sponsor, perate, advertise, romote, license, r authorize by aw or compact, r (2) a person to ponsor, operate, dvertise, or romote, pursuant o the law or ompact of a overnmental ntity, a lottery, weepstakes, or ther betting, ambling, or agering scheme ased, directly r indirectly through the use f geographical eferences or therwise), on ne or more ompetitive ames in which mateur or rofessional thletes articipate, or",
+  "summary_method": "sumy",
+  "summary_char_count": 498,
+  "original_char_count": 573,
+  "compression_ratio": 0.87
+}

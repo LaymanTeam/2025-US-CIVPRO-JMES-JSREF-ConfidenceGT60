@@ -1,0 +1,72 @@
+{
+  "snippet_id": "AL-G-RFS-6441",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "ND ST 53-11-02\nDisclosures\nrequired\n \nND ST 53-11-03\nPrize award\nrequired\n \nND ST 53-11-04\nExemptions\n \nND ST 53-11-05\nPenalty--\nRemedies\n \nOHIO\n \nNone\n \nOKLAHOMA\n \nOK ST T.\n15 \u00a7 775A.1\nLegislative\nfindings\n \nOK ST T.\n15 \u00a7 775A.2\nDefinitions\n \nOK ST T.\n15 \u00a7 775A.3\nRegistration with\nAttorney General\n \n\nPrize awards:\nno later than\nthirty days after\nmaking the\nrepresentation,\na shall provide\nthe prize, or\nwith a voucher,\ncertificate, or\nother document\ngiving the person\nthe unconditional\nright to receive\nthe prize, or\nprovide the\nperson with\neither any other\nprize listed in\nthe written prize\nnotice that is\navailable and\nthat is of equal or\ngreater value, or\nthe retail value of\nthe prize\n \nND ST 53-11-03\n \nExemptions\n \nND ST 53-11-04\n \nNoneNo\n  \nNoneTel\n mu\nAtt\n \nOK\n775\n \nTel\nmu\nbon\n \nOK\n775\n \nA c\ntele\n\nunlawful sales\nor advertising\npractices] and\nis subject to\napplicable\nprovisions of\nchapter 51-15\n \nND ST 53-11-0\n \nneNone\n \nemarketersNone\nst register with \norney General\n ST T. 15 \u00a7\nA.3\nemarketers\nst provide\nd\n ST T. 15 \u00a7\nA.5\nommercial\nphone seller\n\nperson suffering\npecuniary loss\nbecause of an\nintentional\nviolation of\nthis chapter\nmay bring an\naction in district\n5court to recover\ncosts, reasonable\nattorney's fees,\nand the greater\nof five hundred\ndollars or twice\nthe amount of\nthe pecuniary\nloss; this chapter\nprovides relief\nin addition to\nthe remedies\nor penalties\nprovided under\nother law\n \nND ST 53-11-05\n \nNoneN\n  \nNoneN\n  \n\none\none",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 239
+  },
+  "extracted_date": "2025-11-05T02:38:35.968843",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 177,
+      "offset_end": 178,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 221,
+      "offset_end": 222,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 256,
+      "offset_end": 257,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 992,
+      "offset_end": 993,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1032,
+      "offset_end": 1033,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:22.513691",
+  "summary": "person suffering pecuniary loss because of an intentional violation of this chapter may bring an action in district 5court to recover costs, reasonable attorney's fees, and the greater of five hundred dollars or twice the amount of the pecuniary loss; this chapter provides relief in addition to the remedies or penalties provided under other law",
+  "summary_method": "sumy",
+  "summary_char_count": 346,
+  "original_char_count": 1454,
+  "compression_ratio": 0.24
+}

@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-IOJ-1375",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 103,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "SC ST \u00a7 34-31-20\n \nAny person who is\nentitled to recover\ndamages, whether in\ns--the principal action\nst--or by counterclaim,\nationcross claim, or third-\nparty claim, is entitled\nto recover interest\nthereon from the day\nthat the loss or damage\noccurred, except during\nsuch time as the debtor\nis prevented by law, or\nby act of the creditor,\n\n(b) No award for\ndamages under this\nchapter shall include\npunitive or exemplary\ndamages or interest\nprior to judgment.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:29.827332",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:43.176563",
+  "summary": "Any person who is entitled to recover damages, whether in s--the principal action st--or by counterclaim, ationcross claim, or third- party claim, is entitled to recover interest thereon from the day that the loss or damage occurred, except during such time as the debtor is prevented by law, or by act of the creditor,",
+  "summary_method": "sumy",
+  "summary_char_count": 319,
+  "original_char_count": 458,
+  "compression_ratio": 0.7
+}

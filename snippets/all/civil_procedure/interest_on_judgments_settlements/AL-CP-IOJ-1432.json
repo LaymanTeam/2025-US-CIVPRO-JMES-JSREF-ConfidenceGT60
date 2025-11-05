@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1432",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 111,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "In any case where\na court is directed\non review to enter\njudgment on a verdict\nor in any case where\na judgment entered\non a verdict is wholly\nor partly affirmed on\nreview, interest on\nthe judgment or on\nthat portion of the\njudgment affirmed\nshall date back to and",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:29.835375",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.462659",
+  "summary": "In any case where a court is directed on review to enter judgment on a verdict or in any case where a judgment entered on a verdict is wholly or partly affirmed on review, interest on the judgment or on that portion of the judgment affirmed shall date back to and",
+  "summary_method": "sumy",
+  "summary_char_count": 263,
+  "original_char_count": 263,
+  "compression_ratio": 1.0
+}

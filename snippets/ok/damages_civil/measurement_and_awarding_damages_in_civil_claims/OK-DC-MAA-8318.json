@@ -1,0 +1,42 @@
+{
+  "snippet_id": "OK-DC-MAA-8318",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OK",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "St. \u00a7 1053)\nIn any civil action arising from a claimed bodily injury, the amount of compensation which a trier of fact may award a plaintiff for noneconomic loss shall not exceed $350,000 (23 Okl.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:37.882557",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 4,
+      "offset_end": 5,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:39.743782",
+  "summary": "St. \u00a7 1053) In any civil action arising from a claimed bodily injury, the amount of compensation which a trier of fact may award a plaintiff for noneconomic loss shall not exceed $350,000 (23 Okl.",
+  "summary_method": "sumy",
+  "summary_char_count": 196,
+  "original_char_count": 196,
+  "compression_ratio": 1.0
+}

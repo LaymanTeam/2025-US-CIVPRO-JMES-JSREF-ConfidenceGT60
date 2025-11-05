@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-S-5560",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "0 \nhenUT ST \u00a7 78B-1-146\nena \nEvery subpoena shall:\n1(a)(1)(A) issue from\nty tothe court in which the\nagesaction is pending; (a)\n(1)(B) state the title of\n8the action, the name of\ntthe court from which\nit is issued, the name\nand address of the party\nor attorney serving\n6the subpoena, and its\ncivil action number;\n(a)(1)(C) command\npt--each person to whom\nit is directed to appear\nto give testimony at\n5trial, or at hearing,\nor at deposition,\nor to appear and\nproduce for inspection,\ncopying, testing or\nsampling documents,\nelectronically stored\ninformation or\ntangible things in the\npossession, custody or\ncontrol of that person,\nor to copy documents\nor electronically\nstored information in\npossession, control,\nor custody of that\nperson and mail or\ndeliver copies before\ndate certain, or to\nappear and permit\ninspection of premises.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 137
+  },
+  "extracted_date": "2025-11-05T02:38:34.165739",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:06.139538",
+  "summary": "0 henUT ST \u00a7 78B-1-146 ena Every subpoena shall: 1(a)(1)(A) issue from ty tothe court in which the agesaction is pending; (a) (1)(B) state the title of 8the action, the name of tthe court from which it is issued, the name and address of the party or attorney serving 6the subpoena, and its civil action number; (a)(1)(C) command pt--each person to whom it is directed to appear to give testimony at 5trial, or at hearing, or at deposition, or to appear and produce for inspection, copying, testing or sampling documents, electronically stored information or tangible things in the possession, custody or control of that person, or to copy documents or electronically stored information in possession, control, or custody of that person and mail or deliver copies before date certain, or to appear and permit inspection of premises.",
+  "summary_method": "sumy",
+  "summary_char_count": 831,
+  "original_char_count": 833,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-DAC-PSI-6233",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Debtor and Creditor Relations/18 - Perfecting Security Interests.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Debtor and Creditor Relations",
+  "subdomain": "Perfecting Security Interests",
+  "text": "\u00a7 57A-9-312(b)\ntion may be\nsession for\nle negotiable\nents, goods,\nents, money,\ngible chattel\n or certificated\nties.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:35.259438",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:19.093986",
+  "summary": "\u00a7 57A-9-312(b) tion may be session for le negotiable ents, goods, ents, money, gible chattel or certificated ties.",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 115,
+  "compression_ratio": 0.99
+}

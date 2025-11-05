@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1152",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Interest on payments\n 157of principal or interest\nson any bonds in default\nshall accrue at the rate\nborne by such bonds\nS \u00a7from the date thereof\nnduntil paid or otherwise\ntionsatisfied.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:29.798458",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7from', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 122,
+      "offset_end": 127,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:36.250589",
+  "summary": "Interest on payments 157of principal or interest son any bonds in default shall accrue at the rate borne by such bonds S \u00a7from the date thereof nduntil paid or otherwise tionsatisfied.",
+  "summary_method": "sumy",
+  "summary_char_count": 184,
+  "original_char_count": 185,
+  "compression_ratio": 0.99
+}

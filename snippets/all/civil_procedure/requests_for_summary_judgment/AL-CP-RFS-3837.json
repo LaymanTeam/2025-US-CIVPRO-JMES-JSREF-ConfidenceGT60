@@ -1,0 +1,123 @@
+{
+  "snippet_id": "AL-CP-RFS-3837",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "For Claimant\n \nTN R RCP Rule 5\nFor Defending Par\n \nTN R RCP Rule 5\nSpecifying Materi\nFacts\n \nTN R RCP Rule\n56.04 Motion and\nProceedings There\n \nTN R RCP Rule\n56.05 Case Not Fu\nAdjudicated on M\n \nTN R RCP Rule 5\nForm of Affidavits\nFurther Testimony\nDefense Required\n \nTN R RCP Rule 5\nWhen Affidavits A\nUnavailable\n \nTN R RCP Rule 5\nAffidavits Made in\nFaith\n \nTEXAS\n \nTX R RCP Rule 1\nSummary Judgme\n \n\n6.02\nty\n6.03\nal\non\nlly\notion\n6.06\n;\n;\n6.07\nre\n6.08\n Bad\nAt any time after the\nadverse party has\n66aappeared or answered\nnt \nTX R RCP Rule 166a\n \n\nAt any time\n \nTX R RCP Rule 166a\n \n\nExcept on leave ofNo req\ncourt, with notice todocum\nopposing counsel,additio\nthe motion and any \nsupporting affidavitsTX R \nshall be filed and \nserved at least 21\ndays before the time\nspecified for hearing;\nexcept on leave of\ncourt, the adverse\nparty, not later than 7\ndays prior to the day\nof hearing may file\nand serve opposing\naffidavits or other\nwritten response\n \nTX R RCP Rule 166a\n \n\nuirement of\nentation in\nn to affidavits\nRCP Rule 166a",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 192
+  },
+  "extracted_date": "2025-11-05T02:38:32.793222",
+  "citations": [
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 24,
+      "offset_end": 30,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 60,
+      "offset_end": 66,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 102,
+      "offset_end": 109,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n56",
+      "type": "court_rule",
+      "offset_start": 153,
+      "offset_end": 160,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 204,
+      "offset_end": 210,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 276,
+      "offset_end": 282,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 324,
+      "offset_end": 330,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 375,
+      "offset_end": 381,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 166a",
+      "type": "court_rule",
+      "offset_start": 533,
+      "offset_end": 542,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 166a",
+      "type": "court_rule",
+      "offset_start": 569,
+      "offset_end": 578,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 166a",
+      "type": "court_rule",
+      "offset_start": 960,
+      "offset_end": 969,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 166a",
+      "type": "court_rule",
+      "offset_start": 1017,
+      "offset_end": 1026,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:40:33.247932",
+  "summary": "6.02 ty 6.03 al on lly otion 6.06 ; ; 6.07 re 6.08 Bad At any time after the adverse party has 66aappeared or answered nt TX R RCP Rule 166a",
+  "summary_method": "sumy",
+  "summary_char_count": 140,
+  "original_char_count": 1026,
+  "compression_ratio": 0.14
+}

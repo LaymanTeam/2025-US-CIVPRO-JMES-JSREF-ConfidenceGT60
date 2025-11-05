@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-T-PL-6833",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "Operation of vehic\nwith safety belts;\nexception; penalty\neducational progra\nby West Virginia S\nPolice\n \nWV ST \u00a7 46A-6-1\nPrivate causes of a\n \nWV ST \u00a7 55-18-2\nAuthority to bring\nagainst manufactu\nsellers, trade\nassociations or dea\nof firearms\n \nWISCONSIN\n \nWI ST 146.31 Blo\ntissue transfer serv\n \nWI ST 157.06\nAnatomical gifts\n \nWI ST 255.056 Dr\nrepository\n \nWI ST 895.506 Ci\nliability exemption\nweight gain and ob\nclaims\n \nWI ST 895.51 Civ\nliability exemption\nfood or emergency\nhousehold product\nemergency medica\nsupplies; donation\nsale, or distributio\n \nWYOMING\n \n\nlesWV ST \u00a7 55-18-2\n \n;\nm\ntate\n06\nction\n suit\nrers,\nlers\nNone\n \nod or\nices\nug\nvil\n:\nesity\nil\n:\ns;\nl\n,\nn\nNone\n \n\nAny person engaged\nin the processing,\ndistribution, or sale\nof food products,\nfor profit or not for\nprofit, who donates\nor sells, at a price not\nto exceed overhead\nand transportation\ncosts, qualified\nfood to a charitable\norganization, food\ndistribution service,\nor governmental unit\nis immune from civil\nliability for the death of\nor injury to individual\ncaused by the qualified\nfood donated or sold;\nsame for emergency\nhousehold products\n \nWI ST 895.51\n \nNone\n \n\nNoneThe p\n proces\ndistrib\nadmin\nuse of\npurpo\ntransfu\ntissues\nfor the\ntransp\ninto th\nshall h\nliabili\nof neg\nmisco\n \nWI ST\n \nA pers\nin goo\nto act,\nwith t\nwith t\nanatom\nof ano\nnot lia\nact in \ncrimin\nor adm\nprocee\n \nWI ST\n \nNoneA pers\n in acc\n\nrocurement,\nsing, storage,\nution,\nistration, or\n blood for the\nse of injecting,\nsing or of\n, organs, bones\n purposes of\nlanting them\ne human body\nave no civil\nty, except in cases\nligence or willful\nnduct\n 146.31\non who acts, or\nd faith attempts\n in accordance\nhis section or\nhe applicable\nical gift law\nther state is\nble for the\na civil action,\nal prosecution,\ninistrative\nding\n 157.06\non who acts\nordance with",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 311
+  },
+  "extracted_date": "2025-11-05T02:38:36.398833",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 110,
+      "offset_end": 111,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 148,
+      "offset_end": 149,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 575,
+      "offset_end": 576,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:30.212703",
+  "summary": "rocurement, sing, storage, ution, istration, or blood for the se of injecting, sing or of , organs, bones purposes of lanting them e human body ave no civil ty, except in cases ligence or willful nduct 146.31 on who acts, or d faith attempts in accordance his section or he applicable ical gift law ther state is ble for the a civil action, al prosecution, inistrative ding 157.06 on who acts ordance with",
+  "summary_method": "sumy",
+  "summary_char_count": 405,
+  "original_char_count": 1791,
+  "compression_ratio": 0.23
+}

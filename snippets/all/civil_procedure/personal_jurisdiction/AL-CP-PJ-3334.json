@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-PJ-3334",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 125,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 77\nJurisdiction over t\nand beneficiary - U\n202\n \n\nThe existence of\nany of the following\n76relationships between\nnsa person and this\nCommonwealth shall\n02constitute a sufficient\ntionbasis of jurisdiction to\nenable the tribunals of\n12this Commonwealth\nrusteeto exercise general\nTCpersonal jurisdiction\nover such person, or his\npersonal representative\nin the case of an\n\nwithin this state; (b)\nThe individual submits\nto the jurisdiction of\nthis state by consent in\na record, by entering a\ngeneral appearance or\nby filing a responsive\ndocument having the\neffect of waiving any\ncontest to personal\njurisdiction;\n \n(c) The individual\nresided with the child\nin this state; (d) The\nindividual resided in\nthis state and provided\nprenatal expenses or\nsupport for the child;\n(e) The child resides in\nthis state as a result of\nthe acts or directives\nof the individual; (f)\nThe individual engaged\nin sexual intercourse\nin this state and the\nchild may have been\nconceived by that act\nof intercourse; or (g)\nThere is any other basis\nconsistent with the\nConstitutions of the\nState of Oregon and\nthe United States for\nthe exercise of personal\njurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 186
+  },
+  "extracted_date": "2025-11-05T02:38:31.441641",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:24.660417",
+  "summary": "within this state; (b) The individual submits to the jurisdiction of this state by consent in a record, by entering a general appearance or by filing a responsive document having the effect of waiving any contest to personal jurisdiction;",
+  "summary_method": "sumy",
+  "summary_char_count": 238,
+  "original_char_count": 1141,
+  "compression_ratio": 0.21
+}

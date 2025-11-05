@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-818",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "l income tax\n intercepts and\nyments in excess\n current monthly\nupport obligation\ne applied to the\n child support\ne. Any payments\ness of the current\nly child support\ntion and the\n child support\ne shall be applied\naccrued interest\n unpaid child\nrt balance.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:29.759270",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.198741",
+  "summary": "l income tax intercepts and yments in excess current monthly upport obligation e applied to the child support e. Any payments ess of the current ly child support tion and the child support e shall be applied accrued interest unpaid child rt balance.",
+  "summary_method": "sumy",
+  "summary_char_count": 249,
+  "original_char_count": 254,
+  "compression_ratio": 0.98
+}

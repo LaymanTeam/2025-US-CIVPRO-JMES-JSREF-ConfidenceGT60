@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2623",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(a)\nistering a\nr accepting\nsteeship of\ntered trust,\nstee submits\nally to the\nction of the court\n proceeding\nsection 15-7-201\n code relating\ntrust that may\niated by any\nted person\nthe trust remains\nred.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:31.307755",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:08.686451",
+  "summary": "(a) istering a r accepting steeship of tered trust, stee submits ally to the ction of the court proceeding section 15-7-201 code relating trust that may iated by any ted person the trust remains red.",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 201,
+  "compression_ratio": 0.99
+}

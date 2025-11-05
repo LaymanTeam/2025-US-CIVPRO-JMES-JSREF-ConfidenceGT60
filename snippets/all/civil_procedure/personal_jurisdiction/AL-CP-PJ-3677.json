@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-PJ-3677",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 168,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 246\nEnforcement of fo\njudgment\n \n28 U.S.C.A., FRC\nRule 4 Summons\n \n\n(a) The district courts\nshall have original\n0jurisdiction without\nreignregard to amount in\ncontroversy of any\nnonjury civil action\nagainst a foreign state\nas defined in section\nt in1603(a) of this title\nas to any claim for\nrelief in personam with\n7respect to which the\nreignforeign state is not\nentitled to immunity\neither under sections\nP1605-1607 of this\ntitle or under any\napplicable international\nagreement.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:31.509272",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 52,
+      "offset_end": 58,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:30.329769",
+  "summary": "(a) The district courts shall have original 0jurisdiction without reignregard to amount in controversy of any nonjury civil action against a foreign state as defined in section t in1603(a) of this title as to any claim for relief in personam with 7respect to which the reignforeign state is not entitled to immunity either under sections P1605-1607 of this title or under any applicable international agreement.",
+  "summary_method": "sumy",
+  "summary_char_count": 411,
+  "original_char_count": 481,
+  "compression_ratio": 0.85
+}

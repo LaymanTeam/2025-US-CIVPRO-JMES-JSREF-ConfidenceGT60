@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5526",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nsubpoena shall state the\nname of the court, or\ntribunal, the title of the\nssaction or proceeding,\nand shall command\nivileach person to whom\n forit is directed to attend\n giveand give testimony at a\ntime and place therein\nspecified.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:34.159600",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:05.542018",
+  "summary": "subpoena shall state the name of the court, or tribunal, the title of the ssaction or proceeding, and shall command ivileach person to whom forit is directed to attend giveand give testimony at a time and place therein specified.",
+  "summary_method": "sumy",
+  "summary_char_count": 229,
+  "original_char_count": 233,
+  "compression_ratio": 0.98
+}

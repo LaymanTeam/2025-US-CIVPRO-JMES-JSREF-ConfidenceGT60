@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-ED-361",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "If the\nresponding party\nobjects to a requested\nform, or if no form is\nspecified in the request,\nthe responding party\nmust state the form\nor forms it intends\nto use.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:29.386696",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:17.355716",
+  "summary": "If the responding party objects to a requested form, or if no form is specified in the request, the responding party must state the form or forms it intends to use.",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 164,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5537",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The\n5.03subpoena also must\nstate in prominently\ndisplayed, bold-faced\ntext: \u201cThe failure to file\n\nWhen appearance is\nnot required, such\na subpoena shall\nalso require the\nperson to whom it is\ndirected to swear or\naffirm that the books,\npapers, documents,\nelectronically stored\ninformation or tangible\nthings are authentic\nto the best of that\nperson's knowledge,\ninformation, and belief\nand to state whether or\nnot all books, papers,\ndocuments, or tangible\nthings responsive to the\nsubpoena have been\nproduced for copying\nor inspection.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 83
+  },
+  "extracted_date": "2025-11-05T02:38:34.161575",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.537690",
+  "summary": "When appearance is not required, such a subpoena shall also require the person to whom it is directed to swear or affirm that the books, papers, documents, electronically stored information or tangible things are authentic to the best of that person's knowledge, information, and belief and to state whether or not all books, papers, documents, or tangible things responsive to the subpoena have been produced for copying or inspection.",
+  "summary_method": "sumy",
+  "summary_char_count": 436,
+  "original_char_count": 534,
+  "compression_ratio": 0.82
+}

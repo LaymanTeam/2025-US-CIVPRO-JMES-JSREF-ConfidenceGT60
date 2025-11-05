@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AZ-JI-QOW-9034",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AZ",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "Jurors are permitted to submit to the court written questions directed to witnesses or to the court; the jurors may take notes regarding the evidence \n(Ariz. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:39.160208",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:43.247550",
+  "summary": "Jurors are permitted to submit to the court written questions directed to witnesses or to the court; the jurors may take notes regarding the evidence (Ariz. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 165,
+  "compression_ratio": 0.99
+}

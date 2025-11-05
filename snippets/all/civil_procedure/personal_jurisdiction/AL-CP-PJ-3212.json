@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3212",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 111,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The event out\nof which the claim\narose occurred within\nthis State, regardless\nof where the plaintiff\nresided.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:31.420948",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:21.372191",
+  "summary": "The event out of which the claim arose occurred within this State, regardless of where the plaintiff resided.",
+  "summary_method": "sumy",
+  "summary_char_count": 109,
+  "original_char_count": 109,
+  "compression_ratio": 1.0
+}

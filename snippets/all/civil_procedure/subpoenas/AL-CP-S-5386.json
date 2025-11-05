@@ -1,0 +1,83 @@
+{
+  "snippet_id": "AL-CP-S-5386",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Liability of witnes\n \nOH ST \u00a7 1925.11\nSubpoena for witn\n \nOH ST \u00a7 2317.21\nAttachment of wit\nwho disobeys subp\n \nOH ST \u00a7 2317.22\nPunishment for\ncontempt\n \nOH ST \u00a7 2335.05\nWitness fees and\nmileage\n \nOH ST \u00a7 2335.06\nWitness fees and\nmileage in civil ca\n \nOH ST \u00a7 2743.05\nPowers to obtain\nevidence\n \nOH ST \u00a7 2743.06\nWitness fees and\nexpenses\n \nOH ST RCP Rule \nSubpoena\n \n\ns \nExcept as stated in\nsection 2743.63 of\nessthe Revised Code, the\ncourt of claims has\nthe same powers to\nnesssubpoena witnesses,\noenarequire the production\nof evidence, and punish\nfor contempt as the\ncourt of common pleas.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 104
+  },
+  "extracted_date": "2025-11-05T02:38:34.138802",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 28,
+      "offset_end": 29,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 64,
+      "offset_end": 65,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 118,
+      "offset_end": 119,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 160,
+      "offset_end": 161,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 203,
+      "offset_end": 204,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 258,
+      "offset_end": 259,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 302,
+      "offset_end": 303,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:03.347839",
+  "summary": "s Except as stated in section 2743.63 of essthe Revised Code, the court of claims has the same powers to nesssubpoena witnesses, oenarequire the production of evidence, and punish for contempt as the court of common pleas.",
+  "summary_method": "sumy",
+  "summary_char_count": 222,
+  "original_char_count": 591,
+  "compression_ratio": 0.38
+}

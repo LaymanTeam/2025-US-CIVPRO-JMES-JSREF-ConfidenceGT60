@@ -1,0 +1,31 @@
+{
+  "snippet_id": "FL-A-I-7004",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "Except for good cause shown, petitions for leave to intervene must be filed at least 20 days before the final hearing unless otherwise provided by law\n(28-106.205, F.A.C.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:36.742443",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:18.073643",
+  "summary": "Except for good cause shown, petitions for leave to intervene must be filed at least 20 days before the final hearing unless otherwise provided by law",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 170,
+  "compression_ratio": 0.88
+}

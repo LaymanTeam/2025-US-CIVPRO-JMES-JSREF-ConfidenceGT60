@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5108",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MA R SUBP CT OFF\nRule 2\n \nThe court in which a\nmatter is pending may\n.506by order or subpoena\nocommand a party\nor witness to appear\nfor the purpose of\ntestifying in open\ncourt on a date and\ntime certain and from\ntime to time and day\nto day thereafter until\nexcused by the court,\nand to produce notes,\nrecords, documents,\nphotographs, or other\nportable tangible\nthings as specified.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 70
+  },
+  "extracted_date": "2025-11-05T02:38:34.097286",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 17,
+      "offset_end": 23,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:01.607065",
+  "summary": "The court in which a matter is pending may .506by order or subpoena ocommand a party or witness to appear for the purpose of testifying in open court on a date and time certain and from time to time and day to day thereafter until excused by the court, and to produce notes, records, documents, photographs, or other portable tangible things as specified.",
+  "summary_method": "sumy",
+  "summary_char_count": 355,
+  "original_char_count": 381,
+  "compression_ratio": 0.93
+}

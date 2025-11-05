@@ -1,0 +1,36 @@
+{
+  "snippet_id": "IN-V-VTL-10260",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IN",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "If the parties do not agree on a change of venue, the court shall submit to the parties a written list of all adjoining counties, and the parties shall each alternately strike off the names of such counties and the action shall be sent to the county remaining not stricken under such procedure (Ind.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:40.247937",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.552142",
+  "summary": "If the parties do not agree on a change of venue, the court shall submit to the parties a written list of all adjoining counties, and the parties shall each alternately strike off the names of such counties and the action shall be sent to the county remaining not stricken under such procedure (Ind.",
+  "summary_method": "sumy",
+  "summary_char_count": 299,
+  "original_char_count": 299,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,42 @@
+{
+  "snippet_id": "WV-J-JS&-8982",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WV",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "R.C.P., Rule 47)\nThe parties may stipulate that the jury consist fewer than 6 or that a verdict of majority is sufficient (W. Va.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:38.201952",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 8,
+      "offset_end": 15,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:42.680118",
+  "summary": "R.C.P., Rule 47) The parties may stipulate that the jury consist fewer than 6 or that a verdict of majority is sufficient (W. Va.",
+  "summary_method": "sumy",
+  "summary_char_count": 129,
+  "original_char_count": 129,
+  "compression_ratio": 1.0
+}

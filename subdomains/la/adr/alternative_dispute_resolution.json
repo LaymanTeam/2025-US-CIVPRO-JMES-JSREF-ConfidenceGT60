@@ -1,0 +1,13 @@
+{
+  "state": "LA",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/la/adr/alternative_dispute_resolution/LA-A-ADR-7066.json"
+    }
+  ]
+}

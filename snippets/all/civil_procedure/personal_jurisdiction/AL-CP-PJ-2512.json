@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-PJ-2512",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "CT ST \u00a7 52-59b\n \n\nhome state of the\nchild on the date of\nthe commencement\nof the child custody\nproceeding; (2) This\nstate was the home\nstate of the child\nwithin six months of\nthe commencement\nof the child custody\nproceeding, the child is\nabsent from the state,\nand a parent or a person\nacting as a parent\ncontinues to reside in\nthis state; (3) A court of\nanother state does not\nhave jurisdiction under\nsubdivisions (1) or\n(2) of this subsection,\nthe child and at least\none parent or person\nacting as a parent have\na significant connection\nwith this state other\nthan mere physical\npresence, and there is\nsubstantial evidence\navailable in this state\nconcerning the child's\ncare, protection,\ntraining and personal\nrelationships; (4)\nA court of another\nstate which is the\nhome state of the\nchild has declined to\nexercise jurisdiction\non the ground that\nthis state is the more\nappropriate forum\nunder a provision\nsubstantially similar\nto section 46b-115q\nor section 46b-115r,\nthe child and at least\none parent or person\nacting as a parent have\na significant connection\nwith this state other\nthan mere physical\npresence, and there is\nsubstantial evidence\navailable in this state\n\njurisdi\nperson\nreside\nstate, \nElecti\nComm\nexerci\njurisdi\nnonres\nor the\nnonres\nwho m\nof mo\nanythi\nmakes\nexpen\nof two\nto or f\nof any\ncandid\n \nCT ST\n \nCusto\ndesign\nunder \nto 45a\nis sub\njurisdi\nwith r\nmatter\ncustod\n \nCT ST\n \n\nction over\ns who are\nnts of this\nthe State\nons Enforcement\nission may\nse personal\nction over any\nident person,\n agent of such\nident person,\nakes a payment\nney, gives\nng of value or\n a contribution or\nditure, in excess\n hundred dollars,\nor the benefit\n committee or\nate.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 292
+  },
+  "extracted_date": "2025-11-05T02:38:31.287933",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:06.778162",
+  "summary": "ction over s who are nts of this the State ons Enforcement ission may se personal ction over any ident person, agent of such ident person, akes a payment ney, gives ng of value or a contribution or diture, in excess hundred dollars, or the benefit committee or ate.",
+  "summary_method": "sumy",
+  "summary_char_count": 265,
+  "original_char_count": 1665,
+  "compression_ratio": 0.16
+}

@@ -1,0 +1,107 @@
+{
+  "snippet_id": "AL-CP-PJ-2831",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MARYLAND\n \nMD BUS OCCUP\nPROF \u00a7 17-3A-03\nReciprocal license\nsufficient for exerc\nof personal jurisdi\n \nMD CORP & ASS\n\u00a7 11-802 Consent \nservice\n \nMD CTS & JUD\nPRO \u00a7 6-102 Pers\ndomiciled or busin\nwith principal plac\nbusiness in State\n \nMD CTS & JUD P\n\u00a7 6-103 Cause of a\narising in State\n \nMD CTS & JUD P\n\u00a7 6-103.1 Jurisdic\nover nonresidents\nrelating to child\nsupport, spousal\nsupport, or counse\n \nMD CTS & JUD P\n\u00a7 6-103.2 Jurisdic\nover nonresidents\nrelating to paternit\nactions\n \nMD EST & TRST\n5-206 Form of pet\nfor probate\n \nMD EST & TRST\n6-101 Appointmen\npersonal represent\n \nMD EST & TRST\n13-302 Applicatio\nsubtitle\n \nMD FAMILY \u00a7\n9.5-108 Appearan\nand limited immun\n \n\nA court may exercise\npersonal jurisdiction\n &over a person, who\ndirectly or by an agent:\n(1) Transacts any\nisebusiness or performs\nctionany character of\nwork or service in the\nNSState; (2) Contracts\ntoto supply goods,\nfood, services, or\nmanufactured products\nin the State; (3) Causes\nonstortious injury in the\nessesState by an act or\ne ofomission in the State;\n(4) Causes tortious\ninjury in the State or\nROoutside of the State\nctionby an act or omission\noutside the State if\nhe regularly does\nROor solicits business,\ntionengages in any other\npersistent course of\nconduct in the State\nor derives substantial\nl feesrevenue from goods,\nfood, services, or\nROmanufactured products\ntionused or consumed\nin the State; (5) Has\nyan interest in, uses,\nor possesses real\nproperty in the State;\n \u00a7or (6) Contracts\nitionto insure or act as\nsurety for, or on, any\nperson, property, risk,\n \u00a7contract, obligation,\nt ofor agreement located,\nativeexecuted, or to be\nperformed within the\n \u00a7State at the time the\nn ofcontract is made, unless\nthe parties otherwise\nprovide in writing.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 291
+  },
+  "extracted_date": "2025-11-05T02:38:31.343750",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 29,
+      "offset_end": 30,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 116,
+      "offset_end": 117,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 248,
+      "offset_end": 249,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 301,
+      "offset_end": 302,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 409,
+      "offset_end": 410,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 628,
+      "offset_end": 629,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7or', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1452,
+      "offset_end": 1455,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7contract,', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1543,
+      "offset_end": 1553,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7State', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1638,
+      "offset_end": 1644,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:13.975471",
+  "summary": "PRO \u00a7 6-102 Pers domiciled or busin with principal plac business in State",
+  "summary_method": "sumy",
+  "summary_char_count": 73,
+  "original_char_count": 1731,
+  "compression_ratio": 0.04
+}

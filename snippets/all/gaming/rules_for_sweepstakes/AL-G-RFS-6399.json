@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-G-RFS-6399",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "Sweepstakes may invo\n mechanics of sweepstakes, inc\nay be awarded.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 10
+  },
+  "extracted_date": "2025-11-05T02:38:35.952699",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:21.665862",
+  "summary": "Sweepstakes may invo mechanics of sweepstakes, inc ay be awarded.",
+  "summary_method": "sumy",
+  "summary_char_count": 65,
+  "original_char_count": 66,
+  "compression_ratio": 0.98
+}

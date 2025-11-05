@@ -1,0 +1,33 @@
+{
+  "snippet_id": "CO-SOP-AE-10046",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CO",
+  "domain": "Service of Process",
+  "subdomain": "Automatic Expiration/Renewal",
+  "text": "A notice of lis pendens remains in effect until: (1) the underlying action is dismissed; (2) 49 days after a court order that the property/interest will not be affected; or (3) 49 days after final judgment on the underlying claim\nC.R.S.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:40.110198",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.544703",
+  "summary": "A notice of lis pendens remains in effect until: (1) the underlying action is dismissed; (2) 49 days after a court order that the property/interest will not be affected; or (3) 49 days after final judgment on the underlying claim",
+  "summary_method": "sumy",
+  "summary_char_count": 229,
+  "original_char_count": 236,
+  "compression_ratio": 0.97
+}

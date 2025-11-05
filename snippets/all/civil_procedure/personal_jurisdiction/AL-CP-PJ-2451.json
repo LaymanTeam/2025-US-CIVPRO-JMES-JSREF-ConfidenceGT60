@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-PJ-2451",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "0.10CA CIV PRO \u00a7 410.10\n \nhild\ngs;\nfrom\nn in\n\nforum to determine the\ncustody of the child\nunder \u00a7 9-19-207 or\n\u00a7 9-19-208; or (4) no\ncourt of any other State\nwould have jurisdiction\nunder the criteria\nspecified in subdivision\n(a)(1), (2), or (3)\nof this section.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:31.275455",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 96,
+      "offset_end": 97,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 110,
+      "offset_end": 111,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:04.777246",
+  "summary": "forum to determine the custody of the child under \u00a7 9-19-207 or \u00a7 9-19-208; or (4) no court of any other State would have jurisdiction under the criteria specified in subdivision (a)(1), (2), or (3) of this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 215,
+  "original_char_count": 261,
+  "compression_ratio": 0.82
+}

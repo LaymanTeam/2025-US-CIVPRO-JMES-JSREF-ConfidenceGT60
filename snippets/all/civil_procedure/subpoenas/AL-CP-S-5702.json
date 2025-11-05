@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5702",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 112,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If that showing\nis made, the court\nmay nonetheless\norder discovery\nfrom such sources\nif the requesting\nparty shows good\ncause, considering the\nlimitations of Rule\n26(b)(2)(C).",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:34.187228",
+  "citations": [
+    {
+      "text": "Rule\n26(b)",
+      "type": "court_rule",
+      "offset_start": 158,
+      "offset_end": 168,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:08.969273",
+  "summary": "If that showing is made, the court may nonetheless order discovery from such sources if the requesting party shows good cause, considering the limitations of Rule 26(b)(2)(C).",
+  "summary_method": "sumy",
+  "summary_char_count": 175,
+  "original_char_count": 175,
+  "compression_ratio": 1.0
+}

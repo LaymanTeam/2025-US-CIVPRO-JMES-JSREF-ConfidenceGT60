@@ -1,0 +1,72 @@
+{
+  "snippet_id": "AL-CP-ED-432",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Party must specifically\nrequest production of\ndata in electronic form\n \nTX R RCP Rule 196.4\n \nIn U.S. District\nCourt for Northern\nDistrict, Initial\nCase Management\nConference in patent\ncases must address\nelectronic discovery\nplan\n \n\n to the \nParty may objectactual\nto request forallega\nelectronically storedin the \ninformationtreat a\n data c\nTN R RCP Rule 34.02includ\n record\nand ta\nthat ar\nor con\nand th\nto the \nas if th\nsubjec\nreques\nof doc\noppos\nthe sta\nrules o\n \nTN ST\n \nJudge\nwheth\nprodu\nstored\nshould\nsancti\nnot or\nfor fai\nelectro\ninform\nresult \nfaith o\n \nTN R \n \nNoneDurin\n any st\nunless\nordere\nany pa\nwith a\nof the\ncontai\npetitio\nall doc\ncompi\nelectro\nor stor\ntangib\nare in \n\naction with\n notice of the\ntions contained\ncomplaint shall\nll documents,\nompilations,\ning electronically\ned or stored data,\nngible objects\ne in the custody\ntrol of such party\nat are relevant\nallegations,\ney were the\nt of a continuing\nt for production\numents from an\ning party under\nte of Tennessee\nf civil procedure\n \u00a7 29-34-205\n determines\ner failure to\nce electronically\n information\n be subject to\nons; judge may\nder sanctions\nling to produce\nnically stored\nation lost as\nof routine, good-\nperation\nRCP Rule 37.06\ng the pendency of\nay of discovery,\n otherwise\nd by the court,\nrty to the action\nctual notice\n allegations\nned in the\nn shall treat\numents, data\nlations, including\nnically recorded\ned data, and\nle objects that\nthe custody or",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may",
+      "should",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 244
+  },
+  "extracted_date": "2025-11-05T02:38:29.405730",
+  "citations": [
+    {
+      "text": "Rule 196",
+      "type": "court_rule",
+      "offset_start": 81,
+      "offset_end": 89,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 351,
+      "offset_end": 358,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1001,
+      "offset_end": 1002,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 1190,
+      "offset_end": 1197,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:18.896578",
+  "summary": "action with notice of the tions contained complaint shall ll documents, ompilations, ing electronically ed or stored data, ngible objects e in the custody trol of such party at are relevant allegations, ey were the t of a continuing t for production uments from an ing party under te of Tennessee f civil procedure \u00a7 29-34-205 determines er failure to ce electronically information be subject to ons; judge may der sanctions ling to produce nically stored ation lost as of routine, good- peration RCP Rule 37.06 g the pendency of ay of discovery, otherwise d by the court, rty to the action ctual notice allegations ned in the n shall treat uments, data lations, including nically recorded ed data, and le objects that the custody or",
+  "summary_method": "sumy",
+  "summary_char_count": 733,
+  "original_char_count": 1424,
+  "compression_ratio": 0.51
+}

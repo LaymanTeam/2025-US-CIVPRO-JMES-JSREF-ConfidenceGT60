@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-ED-441",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "If the\nresponding party\nobjects to a form or\nforms--or if no form\nwas specified in the\nrequest--the responding\nparty must state the\nform or forms it intends\nto use\n \nWA R SUPER CT CIV\nCR 34\n \nNoneNone\n  \n\ns guidelines,\nch records,\n, or documents\nverted shall be\n in conveniently\nible files and\nions made for\nning and using\n \u00a7 17.1-213",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:29.409975",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 324,
+      "offset_end": 325,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:19.084001",
+  "summary": "s guidelines, ch records, , or documents verted shall be in conveniently ible files and ions made for ning and using \u00a7 17.1-213",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 334,
+  "compression_ratio": 0.38
+}

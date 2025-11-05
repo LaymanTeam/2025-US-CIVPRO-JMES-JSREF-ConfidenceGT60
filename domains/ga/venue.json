@@ -1,0 +1,18 @@
+{
+  "state": "GA",
+  "domain": "Venue",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ga/venue/grounds_for_change_of_venue_(other_than_improper_venue).json"
+    },
+    {
+      "$ref": "../../subdomains/ga/venue/limitations_on_the_number_of_venue_changes_and_contractual_choices_of_venue.json"
+    },
+    {
+      "$ref": "../../subdomains/ga/venue/venue_transfer:_location_proximity_requirements.json"
+    }
+  ]
+}

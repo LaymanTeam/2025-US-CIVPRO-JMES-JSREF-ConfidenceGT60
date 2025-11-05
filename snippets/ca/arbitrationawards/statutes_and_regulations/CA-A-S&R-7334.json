@@ -1,0 +1,81 @@
+{
+  "snippet_id": "CA-A-S&R-7334",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Statutes & Regulations",
+  "text": "Cal Code Civ Proc \u00a7\u00a7 1141.10 through 1141.31\nCal Code Civ Proc \u00a7\u00a7 1280 through 1299.9\nCal Code Civ Proc \u00a7\u00a7 1775 through 1775.15\n1 CCR 1200 through 1440\nCal Rules of Court, Rule 3.221\nCal Rules of Court, Rule 3.726\nCal Rules of Court, Rule 3.800 through 3.898\nCal Rules of Court, Rule 10.780 through 10.783\nCal Rules of Court, Standard 1 through 17",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:37.077401",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 18,
+      "offset_end": 20,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 63,
+      "offset_end": 65,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 104,
+      "offset_end": 106,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 172,
+      "offset_end": 178,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 203,
+      "offset_end": 209,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 234,
+      "offset_end": 240,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 10",
+      "type": "court_rule",
+      "offset_start": 279,
+      "offset_end": 286,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:42:06.232172",
+  "summary": "Cal Code Civ Proc \u00a7\u00a7 1141.10 through 1141.31 Cal Code Civ Proc \u00a7\u00a7 1280 through 1299.9 Cal Code Civ Proc \u00a7\u00a7 1775 through 1775.15 1 CCR 1200 through 1440 Cal Rules of Court, Rule 3.221 Cal Rules of Court, Rule 3.726 Cal Rules of Court, Rule 3.800 through 3.898 Cal Rules of Court, Rule 10.780 through 10.783 Cal Rules of Court, Standard 1 through 17",
+  "summary_method": "sumy",
+  "summary_char_count": 347,
+  "original_char_count": 347,
+  "compression_ratio": 1.0
+}

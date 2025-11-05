@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-S-5093",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MD R RCP DIST\nCT Rule 3-514\nWhen Court May\nRequire Productio\nEvidence\n \n\na person served with\na subpoena to attend\na court proceeding\nn Of(including a proceeding\nbefore a master,\nauditor, or examiner)\nfiled promptly and,\nwhenever practicable,\nat or before the\ntime specified in\nthe subpoena for\ncompliance, the court\nmay enter an order\nthat justice requires\nto protect the person\nfrom annoyance,\nembarrassment,\noppression, or undue\nburden or expense,\nincluding one or more\nof the following: (1)\nthat the subpoena be\nquashed or modified;\n(2) that the subpoena\nbe complied with only\nat some designated\ntime or place other\nthan that stated in\nthe subpoena; (3)\nthat documents,\nelectronically\nstored information,\nor other tangible\nthings designated\nin the subpoena be\nproduced only upon\nthe advancement\nby the party serving\nthe subpoena of the\nreasonable costs of\nproducing them; or\n(4) that documents,\nelectronically stored\ninformation, or\nother tangible things\ndesignated in the\nsubpoena be delivered\nto the court at or before\nthe proceeding or\nbefore the time when\nthey are to be offered\nin evidence, subject to\nfurther order of court\n\nsubpoena shall state\nwith specificity reason\nfor the presence of\ncustodian\n \nMD R RCP DIST CT\nRule 3-510",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 202
+  },
+  "extracted_date": "2025-11-05T02:38:34.094952",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 17,
+      "offset_end": 23,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 1229,
+      "offset_end": 1235,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:57.957009",
+  "summary": "a person served with a subpoena to attend a court proceeding n Of(including a proceeding before a master, auditor, or examiner) filed promptly and, whenever practicable, at or before the time specified in the subpoena for compliance, the court may enter an order that justice requires to protect the person from annoyance, embarrassment, oppression, or undue burden or expense, including one or more of the following: (1) that the subpoena be quashed or modified; (2) that the subpoena be complied with only at some designated time or place other than that stated in the subpoena; (3) that documents, electronically stored information, or other tangible things designated in the subpoena be produced only upon the advancement by the party serving the subpoena of the reasonable costs of producing them; or (4) that documents, electronically stored information, or other tangible things designated in the subpoena be delivered to the court at or before the proceeding or before the time when they are to be offered in evidence, subject to further order of court",
+  "summary_method": "sumy",
+  "summary_char_count": 1060,
+  "original_char_count": 1239,
+  "compression_ratio": 0.86
+}

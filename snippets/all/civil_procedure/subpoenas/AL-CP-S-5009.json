@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5009",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "KS ST 60-245a\n \nSubpoenas may be\nissued by the clerk\nof the district court\nunder the seal of such\ncourt or by the judge to\ncompel the attendance\nof witnesses or for\nthe production of\ndocumentary evidence\nin the manner provided\nin K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:34.084824",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:55.456249",
+  "summary": "Subpoenas may be issued by the clerk of the district court under the seal of such court or by the judge to compel the attendance of witnesses or for the production of documentary evidence in the manner provided in K.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 220,
+  "original_char_count": 236,
+  "compression_ratio": 0.93
+}

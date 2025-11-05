@@ -1,0 +1,149 @@
+{
+  "snippet_id": "AL-CP-SOJ-3889",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "ID R RCP Rule 47\nprocedure\n \nILLINOIS\n \nIL ST CH 735 \u00a7\n5/2-1106 Perempto\nchallenges--Altern\njurors\n \nIL R S CT Rule 23\nVoir Dire Examina\nof Jurors and\nCautionary Instruc\n \nINDIANA\n \nIN ST TRIAL P\nRule 47 Jurors and\nPeremptory Challe\n \nIOWA\n \nIA R 1.915 Impan\njury\n \n\nof the prospective\n Juryjurors drawn from the\njury panel shall first\nbe conducted by the\ncourt; the attorney for\nthe plaintiff, and then\nthe attorney for the\ndefendant, and then the\nattorney for each other\nparty to the action shall\nthen be permitted to\npropound questions to\neach prospective juror\n \nID R RCP Rule 47\n \nThe court shall\nconduct the voir\ndire examination of\nryprospective jurors\nateand may permit the\nparties to submit\nadditional questions\n4to it or supplement the\ntionexamination by direct\ninquiry\ntions \nIL R S CT Rule 234\n \nThe court may permit\nthe parties or their\nattorneys to conduct\nthe examination or\nngesmay itself conduct the\nexamination\n \nIN ST TRIAL P Rule\n47\n \nOn demand of either\nparty, the juror shall\nelinganswer every question\npertinent to the inquiry,\nand other evidence may\nbe taken\n \n\nchallenges per party; if\nthere are coparties, the\ncourt shall determine\nthe degree of conflict\nof interest and allocate\nthe full number of\nperemptory challenges\nauthorized to each\nof the coparties,\nor apportion the\nauthorized peremptory\nchallenges between and\namong the coparties, or\nin its discretion allocate\nan equal or unequal\nnumber of peremptory\nchallenges to each of\nthe coparties\n \nID R RCP Rule 47\n \n5 peremptory\nchallenges per party;\nif there is more than\none party on any side,\nthe court may allow\neach side additional\nperemptory challenges,\nnot to exceed 3\n \nIL ST CH 735 \u00a7\n5/2-1106\n \n3 peremptory\nchallenges per side\n \nIN ST TRIAL P Rule\n47\n \nEach side must strike\nfour jurors; where there\nare two or more parties\nrepresented by different\ncounsel, the court may\nauthorize an additional\n\nshall be exercisedadditio\nalternatively, first bybe imp\nthe plaintiff \n ID R R\nID R RCP Rule 47 \n \nNoneUp to \n may b\n \nIL ST\n5/2-11\n \nNoneUp to \n may b\n \nIN ST\n47\n \nAfter all challenges areWhere\ncompleted, plaintifftwo or\nand defendant shallrepres\nalternately exercisecouns\ntheir strikesauthor\n numbe\nIA R 1.915impan\n\nnal jurors may\naneled\nCP Rule 47\n2 alternate jurors\ne impaneled\n CH 735 \u00a7\n06\n3 alternate jurors\ne impaneled\n TRIAL P Rule\n there are\n more parties\nented by different\nel, the court may\nize an additional\nr of jurors to be\neled",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "must",
+      "may",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties",
+      "attorney",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 410
+  },
+  "extracted_date": "2025-11-05T02:38:32.890601",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 53,
+      "offset_end": 54,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 111,
+      "offset_end": 118,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 196,
+      "offset_end": 203,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 576,
+      "offset_end": 583,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 234",
+      "type": "court_rule",
+      "offset_start": 797,
+      "offset_end": 805,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n47",
+      "type": "court_rule",
+      "offset_start": 945,
+      "offset_end": 952,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1485,
+      "offset_end": 1492,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1670,
+      "offset_end": 1671,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n47",
+      "type": "court_rule",
+      "offset_start": 1732,
+      "offset_end": 1739,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1974,
+      "offset_end": 1981,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 2229,
+      "offset_end": 2236,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2276,
+      "offset_end": 2277,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:40:34.137791",
+  "summary": "The court shall conduct the voir dire examination of ryprospective jurors ateand may permit the parties to submit additional questions 4to it or supplement the tionexamination by direct inquiry tions IL R S CT Rule 234",
+  "summary_method": "sumy",
+  "summary_char_count": 218,
+  "original_char_count": 2428,
+  "compression_ratio": 0.09
+}

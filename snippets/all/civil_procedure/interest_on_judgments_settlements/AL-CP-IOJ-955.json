@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-IOJ-955",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "If the date of\nthe breach or demand is\nnot established, interest\nshall be added by the\nclerk of the court, at\nsuch contractual rate,\nor at the rate of twelve\nper cent per annum\nfrom the date of the\ncommencement of\nthe action, provided,\nhowever, that in all\nactions based on\ncontractual obligations,\nupon a verdict,\nfinding or order for\njudgment against the\ncommonwealth for\npecuniary damages,\ninterest shall be\nadded by the clerk\nof the court to the\namount of damages,\nat the contract rate, if\nestablished, or at a rate\ncalculated pursuant\nto the provisions of\nsection six I from the\ndate of the breach or\ndemand.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 110
+  },
+  "extracted_date": "2025-11-05T02:38:29.773967",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:31.415041",
+  "summary": "If the date of the breach or demand is not established, interest shall be added by the clerk of the court, at such contractual rate, or at the rate of twelve per cent per annum from the date of the commencement of the action, provided, however, that in all actions based on contractual obligations, upon a verdict, finding or order for judgment against the commonwealth for pecuniary damages, interest shall be added by the clerk of the court to the amount of damages, at the contract rate, if established, or at a rate calculated pursuant to the provisions of section six I from the date of the breach or demand.",
+  "summary_method": "sumy",
+  "summary_char_count": 613,
+  "original_char_count": 613,
+  "compression_ratio": 1.0
+}

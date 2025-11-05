@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-SCF-060",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "KS ST 61-2704\nCommencement o\naction; fees and co\nauthorized only by\nlegislative enactm\nlimit on number o\nclaims\n \nKS ST 61-2705\nPleadings\n \nKS ST 61-2709\nAppeals\n \n\nplaintiff's small claim,\nthe clerk of the court\nfshall require from the\nsts;plaintiff a docket fee\nof $35, if the claim\nent;does not exceed $500;\nfor $55, if the claim\nexceeds $500; unless\nfor good cause shown\nthe judge waives the\nfee\n \nKS ST 61-2704\n \n\nthe recovery of a\nsmall claim shall be\nconsidered to have\nbeen commenced at\nthe time a person files\na written statement\nof the person's small\nclaim with the clerk\nof the court if, within\n90 days after the small\nclaim is filed, service\nof process is obtained\nor the first publication\nis made for service by\npublication; otherwise,\nthe action is deemed\ncommenced at the time\nof service of process or\nfirst publication\n \nKS ST 61-2704\n \nNo person may file\nmore than 20 small\nclaims under this act in\nthe same court during\nany calendar year\n \nKS ST 61-2704\n \n\nan action commencedby not\nunder this act shallspecif\nbe the statementor par\nof plaintiff's claim,appea\nwhich shall be on theruling\nform set forth by thejudgm\njudicial council and beof and\ndenominated a petition;with t\ndefendant who hasdistric\na claim against the10 day\nplaintiff, which arisesjudgm\nout of the transactionshall b\nor occurrence that isthe fil\nthe subject matter ofof app\nthe plaintiff's claim,appea\nshall file a statementthe cle\nof the defendant'sor the\nclaim on the form setwhich\nforth by the judicialtaken \ncouncil if the claimcase to\ndoes not exceed thefor ass\namount specifiedaccord\nin subsection (a) ofsectio\nKS ST 61-2703, and \namendments thereto; ifKS ST\nthe defendant's claim \nexceeds the amount\nspecified in subsection\n(a) of KS ST 61-2703,\nand amendments\nthereto, the defendant\nmay file a statement of\nthe defendant's claim\non the form set forth\nby the judicial council;\nno pleadings other\nthan those provided for\nherein shall be allowed;\nit shall be sufficient\nthat each pleading\nset forth a short and\nplain statement of the\nclaim, showing that\nthe pleader is entitled\nto relief, and contain a\ndemand for judgment\nfor the relief to which\nthe pleader deems\nentitled\n \nKS ST 61-2705\n \n\nice of appeal\nying the party\nties taking the\nl and the order,\n, decision or\nent complained\n shall be filed\nhe clerk of the\nt court within\ns after entry of\nent; an appeal\ne perfected upon\ning of the notice\neal; when the\nl is perfected,\nrk of the court\n judge from\n the appeal is\nshall refer the\n the chief judge\nignment in\nance with this\nn\n 61-2709",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "plaintiff",
+      "defendant",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 437
+  },
+  "extracted_date": "2025-11-05T02:38:29.029244",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:11.307860",
+  "summary": "an action commencedby not under this act shallspecif be the statementor par of plaintiff's claim,appea which shall be on theruling form set forth by thejudgm judicial council and beof and denominated a petition;with t defendant who hasdistric a claim against the10 day plaintiff, which arisesjudgm out of the transactionshall b or occurrence that isthe fil the subject matter ofof app the plaintiff's claim,appea shall file a statementthe cle of the defendant'sor the claim on the form setwhich forth by the judicialtaken council if the claimcase to does not exceed thefor ass amount specifiedaccord in subsection (a) ofsectio KS ST 61-2703, and amendments thereto; ifKS ST the defendant's claim exceeds the amount specified in subsection (a) of KS ST 61-2703, and amendments thereto, the defendant may file a statement of the defendant's claim on the form set forth by the judicial council; no pleadings other than those provided for herein shall be allowed; it shall be sufficient that each pleading set forth a short and plain statement of the claim, showing that the pleader is entitled to relief, and contain a demand for judgment for the relief to which the pleader deems entitled",
+  "summary_method": "sumy",
+  "summary_char_count": 1186,
+  "original_char_count": 2531,
+  "compression_ratio": 0.47
+}

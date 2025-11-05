@@ -1,0 +1,16 @@
+{
+  "state": "PR",
+  "domain": "Notice",
+  "subdomain": "Public Notice Requirements before an agency\u2019s intended: Comment Period Closing",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/pr/notice/public_notice_requirements_before_an_agency\u2019s_intended:_comment_period_closing/PR-N-PNR-9926.json"
+    },
+    {
+      "$ref": "../../snippets/pr/notice/public_notice_requirements_before_an_agency\u2019s_intended:_comment_period_closing/PR-N-PNR-9927.json"
+    }
+  ]
+}

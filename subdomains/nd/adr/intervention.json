@@ -1,0 +1,13 @@
+{
+  "state": "ND",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nd/adr/intervention/ND-A-I-7166.json"
+    }
+  ]
+}

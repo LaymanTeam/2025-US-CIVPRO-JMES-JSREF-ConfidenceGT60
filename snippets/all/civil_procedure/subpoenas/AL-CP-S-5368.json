@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5368",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 71,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "7A-454\nshall be in accordance\nwith rules established\nby the Office of\nIndigent Defense\nServices.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:34.135900",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.066048",
+  "summary": "shall be in accordance with rules established by the Office of Indigent Defense Services.",
+  "summary_method": "sumy",
+  "summary_char_count": 89,
+  "original_char_count": 96,
+  "compression_ratio": 0.93
+}

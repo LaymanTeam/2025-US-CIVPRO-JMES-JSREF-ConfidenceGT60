@@ -1,0 +1,115 @@
+{
+  "snippet_id": "AL-CP-ED-427",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "SOUTH DAKOTA\n \nSD ST \u00a7 15-6-5(i)\nService of discove\nrequests by electro\nmail or computer\ndiskette--Costs\n \nTENNESSEE\n \nTN ST \u00a7 29-34-20\nCommonsense\nconsumption;\ndefinitions\n \nTN R RCP Rule\n16.01 Scheduling \nPlanning Conferen\nand Orders\n \nTN R RCP Rule 2\nDiscovery Scope a\nLimits\n \nTN R RCP Rule 2\nDiscovery Confere\n \n\nNone\n \nry\nnic\nElectronically stored\ninformation includes\n5writings, drawings,\ngraphs, charts,\nphotographs, sound\nrecordings, images,\nphono-records, and\nother data in medium\nandwhich can be translated\ncesinto reasonably usable\nform\n \n6.02TN R RCP Rule 34.01\nnd \n6.06\nnce\n\nform)\n \nSC R RCP Rule 34\n \nAny party or attorney\nserving discovery\nrequests pursuant to \u00a7\n15-6-31, \u00a7 15-6-33, \u00a7\n15-6-34 or \u00a7 15-6-36\nshall also, upon receipt\nof a written request,\nserve those items on\nthe opposing party or\nattorney by electronic\nmail or computer\ndiskette.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "can",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 134
+  },
+  "extracted_date": "2025-11-05T02:38:29.403772",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 125,
+      "offset_end": 126,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n16",
+      "type": "court_rule",
+      "offset_start": 184,
+      "offset_end": 191,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 247,
+      "offset_end": 253,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 290,
+      "offset_end": 296,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 564,
+      "offset_end": 571,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 606,
+      "offset_end": 613,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 677,
+      "offset_end": 678,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 688,
+      "offset_end": 689,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 699,
+      "offset_end": 700,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 712,
+      "offset_end": 713,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:18.754489",
+  "summary": "ry nic Electronically stored information includes 5writings, drawings, graphs, charts, photographs, sound recordings, images, phono-records, and other data in medium andwhich can be translated cesinto reasonably usable form",
+  "summary_method": "sumy",
+  "summary_char_count": 223,
+  "original_char_count": 861,
+  "compression_ratio": 0.26
+}

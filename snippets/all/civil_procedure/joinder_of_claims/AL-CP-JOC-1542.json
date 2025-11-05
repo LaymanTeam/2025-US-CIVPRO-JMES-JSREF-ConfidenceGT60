@@ -1,0 +1,105 @@
+{
+  "snippet_id": "AL-CP-JOC-1542",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "TX FAMILY \u00a7 15\nJoinder of Claims \nRemedies; No Ele\nof Remedies\n \nTX R RCP Rule 5\nJoinder of Claims \nRemedies\n \nUTAH\n \nUT R RCP Rule 1\nJoinder of Claims \nRemedies\n \nVERMONT\n \nVT R RCP Rule 1\nJoinder of Claims \nRemedies\n \nVT R RCP Rule 3\nTrial by Jury or by\nCourt; Actions in \nand Equity\n \nVIRGINIA\n \nVA ST \u00a7 8.01-272\nPleading several\n\nclaim may join as many\n7.003claims as the party has\nandagainst the opposing\nctionparty\n \nTX R RCP Rule 51\n1 \nand\nA party asserting a\nclaim may join as many\n8claims as the party has\nandagainst the opposing\nparty\n \nUT R RCP Rule 18\n \nA party asserting a\nclaim may join as many\n8claims as the party has\nandagainst the opposing\nparty\n \n9VT R RCP Rule 18\n the \nLaw\nA party may join\nas many claims as\nthe party shall think\nnecessary.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 145
+  },
+  "extracted_date": "2025-11-05T02:38:30.460664",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 74,
+      "offset_end": 80,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 127,
+      "offset_end": 133,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 183,
+      "offset_end": 189,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 229,
+      "offset_end": 235,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 305,
+      "offset_end": 306,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 51",
+      "type": "court_rule",
+      "offset_start": 432,
+      "offset_end": 439,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 556,
+      "offset_end": 563,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 676,
+      "offset_end": 683,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:47.505103",
+  "summary": "VT R RCP Rule 3 Trial by Jury or by Court; Actions in and Equity",
+  "summary_method": "sumy",
+  "summary_char_count": 64,
+  "original_char_count": 761,
+  "compression_ratio": 0.08
+}

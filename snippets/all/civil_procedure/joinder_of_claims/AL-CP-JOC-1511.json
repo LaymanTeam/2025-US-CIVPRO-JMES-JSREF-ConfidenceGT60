@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-CP-JOC-1511",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "Rule 18(a) of the\nparty claim may \nallows joinder of \nThis table covers\ndoes not cover jo\nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST RCP Rule \nJoinder of claims a\nremedies\n \nAL ST RCP Rule \nJurisdiction and ve\n \nAL R RCP Rule 1\nJoinder of claims a\nremedies\n \nAL R RCP Rule 8\nJurisdiction and V\n \nALASKA\n \nAK R RCP Rule 1\nJoinder of Claims \nRemedies\n \nAK R ADMIN Ru\nConcurrent Jurisdi\n \n\n50 STATE STATU\nT\n Federal Rules of Civil Proced\njoin, as independent or alterna\ncontingent claims.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 88
+  },
+  "extracted_date": "2025-11-05T02:38:30.448045",
+  "citations": [
+    {
+      "text": "Rule 18(a)",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 10,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 224,
+      "offset_end": 230,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 8",
+      "type": "court_rule",
+      "offset_start": 271,
+      "offset_end": 277,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 317,
+      "offset_end": 323,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:32.525003",
+  "summary": "Federal Rules of Civil Proced join, as independent or alterna contingent claims.",
+  "summary_method": "sumy",
+  "summary_char_count": 80,
+  "original_char_count": 488,
+  "compression_ratio": 0.16
+}

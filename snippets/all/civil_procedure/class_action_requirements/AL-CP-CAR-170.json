@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-CAR-170",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "The noticethe co\nmust clearly andit only\nconcisely state in plain,and on\neasily understoodit is fa\nlanguage: (i) the natureand ad\nof the action; (ii) thethe pa\ndefinition of the classapprov\ncertified; (iii) thestatem\nclass claims, issues,any ag\nor defenses; (iv) thatin con\na class member maythe pr\nenter an appearancethe cla\nthrough an attorney ifprevio\nthe member so desires;under \n(v) that the court will(3), th\nexclude from the classrefuse\nany member whoa settl\nrequests exclusion;it affo\n(vi) that the judgment,oppor\nwhether favorable orexclus\nnot, must include allclass m\nmembers who do notan ear\nrequest exclusion;to req\n(vii) the time andbut di\nmanner for requestingany cl\nexclusion; and (viii) themay o\nbinding effect of a classpropo\njudgment on memberscourt \nunder subdivision(c)this su\n(3).the ob\n withdr\nID R RCP Rule 77the co\n  \nID R R\n \n\nproposal would\nlass members,\nurt may approve\n after a hearing\n finding that\nir, reasonable,\nequate; (3)\nrties seeking\nal must file a\nent identifying\nreement made\nnection with\noposal; (4) if\nss action was\nusly certified\nsubdivision (b)\ne court may\n to approve\nement unless\nrds a new\ntunity to request\nion to individual\nembers who had\nlier opportunity\nuest exclusion\nd not do so; (5)\nass member\nbject to the\nsal if it requires\napproval under\nbdivision (e);\njection may be\nawn only with\nurt's approval.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "will",
+      "must",
+      "would",
+      "may",
+      "must",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 221
+  },
+  "extracted_date": "2025-11-05T02:38:29.193890",
+  "citations": [
+    {
+      "text": "Rule 77t",
+      "type": "court_rule",
+      "offset_start": 825,
+      "offset_end": 833,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:37.422339",
+  "summary": "The noticethe co must clearly andit only concisely state in plain,and on easily understoodit is fa language: (i) the natureand ad of the action; (ii) thethe pa definition of the classapprov certified; (iii) thestatem class claims, issues,any ag or defenses; (iv) thatin con a class member maythe pr enter an appearancethe cla through an attorney ifprevio the member so desires;under (v) that the court will(3), th exclude from the classrefuse any member whoa settl requests exclusion;it affo (vi) that the judgment,oppor whether favorable orexclus not, must include allclass m members who do notan ear request exclusion;to req (vii) the time andbut di manner for requestingany cl exclusion; and (viii) themay o binding effect of a classpropo judgment on memberscourt under subdivision(c)this su (3).the ob withdr ID R RCP Rule 77the co",
+  "summary_method": "sumy",
+  "summary_char_count": 835,
+  "original_char_count": 1351,
+  "compression_ratio": 0.62
+}

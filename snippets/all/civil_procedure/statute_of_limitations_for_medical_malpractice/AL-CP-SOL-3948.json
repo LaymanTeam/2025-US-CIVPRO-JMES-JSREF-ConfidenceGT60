@@ -1,0 +1,58 @@
+{
+  "snippet_id": "AL-CP-SOL-3948",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "day extension\nof limitations\n \nCT ST \u00a7 52-5\nLimitation of \nfor injury to p\nor property ca\nnegligence, m\nor malpractice\n \nCT ST \u00a7 52-5\nWhen defenda\nabsence from \nexcluded\n \nCT ST \u00a7 52-5\nFraudulent co\nof cause of ac\n \nDELAWARE\n \nDE ST TI 10 \nSavings for in\npersons under\n \nDE ST TI 10 \nDefendant's a\nfrom State\n \nDE ST TI 10 \nOther savings\n \nDE ST TI 10 \nPersonal injur\n \n\nUTComplaint, in\npleading, or\n90a Priorapportionme\nuiry andcomplaint in \nood faithdamages aga\ngligencecare provider\n healthfrom persona\n Ninety-wrongful dea\n of statuteor contract, b\nprovider\u2019s ne\nshall contain\n84of attorney o\nactionreasonable in\nersonrise to good f\nused bythat grounds \nisconductaction or com\nTo show exis\ngood faith, cl\n90or claimant\u2019s\nnt'smust obtain a\nstate to beopinion signe\nsimilar health\nprovider, def\n95section 52-18\nncealmentthere appears\ntionevidence of m\nnegligence.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "defendant",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 138
+  },
+  "extracted_date": "2025-11-05T02:38:32.980033",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 37,
+      "offset_end": 38,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 127,
+      "offset_end": 128,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 178,
+      "offset_end": 179,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:35.099802",
+  "summary": "UTComplaint, in pleading, or 90a Priorapportionme uiry andcomplaint in ood faithdamages aga gligencecare provider healthfrom persona Ninety-wrongful dea of statuteor contract, b provider\u2019s ne shall contain 84of attorney o actionreasonable in ersonrise to good f used bythat grounds isconductaction or com To show exis good faith, cl 90or claimant\u2019s nt'smust obtain a state to beopinion signe similar health provider, def 95section 52-18 ncealmentthere appears tionevidence of m negligence.",
+  "summary_method": "sumy",
+  "summary_char_count": 489,
+  "original_char_count": 865,
+  "compression_ratio": 0.57
+}

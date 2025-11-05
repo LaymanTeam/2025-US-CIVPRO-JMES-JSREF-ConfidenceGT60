@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-A-I-6953",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AL",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "In contested cases, upon timely application, any person shall be permitted to intervene when a statute confers an unconditional right to intervene, or when the applicant has an individual interest in the outcome of the case as distinguished from a public interest and the representation of the interest of the applicant is inadequate\n(Code of Ala. \u00a7 41-22-14)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:36.734616",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 348,
+      "offset_end": 349,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:05.513551",
+  "summary": "In contested cases, upon timely application, any person shall be permitted to intervene when a statute confers an unconditional right to intervene, or when the applicant has an individual interest in the outcome of the case as distinguished from a public interest and the representation of the interest of the applicant is inadequate (Code of Ala. \u00a7 41-22-14)",
+  "summary_method": "sumy",
+  "summary_char_count": 359,
+  "original_char_count": 359,
+  "compression_ratio": 1.0
+}

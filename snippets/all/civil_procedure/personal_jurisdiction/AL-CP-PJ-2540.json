@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2540",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(E) Notwithstanding\nthe provisions of\nsubparagraphs (A)\nthrough (D), the court\nmay exercise personal\njurisdiction if there is\nany basis consistent\nwith the United States\nConstitution for the\nexercise of personal\njurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:31.293527",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:10.072595",
+  "summary": "(E) Notwithstanding the provisions of subparagraphs (A) through (D), the court may exercise personal jurisdiction if there is any basis consistent with the United States Constitution for the exercise of personal jurisdiction.",
+  "summary_method": "sumy",
+  "summary_char_count": 225,
+  "original_char_count": 225,
+  "compression_ratio": 1.0
+}

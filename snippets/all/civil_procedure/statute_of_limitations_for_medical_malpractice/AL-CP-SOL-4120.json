@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-SOL-4120",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Actio\nhealth care p\nfor injury or\ndeath occurr\nafter Octobe\narising from\nprofessional\nof health car\nor from prov\nprofessional\nwithout con\nfrom error o\nin practice b\ncare provide\nbrought with\nafter date of\nwithin 1 yea\nearlier of pla\ndiscovery of\ntime when p\nreasonably s\ndiscovered i\n \nNV ST 41A\n \nedicalAction for m\not beinjury must \n at least 60within 2 yea\nvice of aomission or\ne of claimissue except\ns) allegedarises from \nible forof foreign o\ne must bebody of clai\n oath andand foreign \ncription ofnot discover\numstancesreasonably c\ned injurieshave been d\n soughtwithin 2-yea\nthen action m\n-C:5brought with\nyears of the \n\nsent, orhim or her.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 111
+  },
+  "extracted_date": "2025-11-05T02:38:33.018277",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:38.899033",
+  "summary": "Actio health care p for injury or death occurr after Octobe arising from professional of health car or from prov professional without con from error o in practice b care provide brought with after date of within 1 yea earlier of pla discovery of time when p reasonably s discovered i",
+  "summary_method": "sumy",
+  "summary_char_count": 283,
+  "original_char_count": 646,
+  "compression_ratio": 0.44
+}

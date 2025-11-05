@@ -1,0 +1,31 @@
+{
+  "snippet_id": "GU-JI-S&R-9095",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "GU",
+  "domain": "Jury Instructions",
+  "subdomain": "Statutes & Regulations",
+  "text": "At the close of the evidence or at an earlier reasonable time that the court directs (Guam GRCP 51)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:39.166883",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.450527",
+  "summary": "At the close of the evidence or at an earlier reasonable time that the court directs (Guam GRCP 51)",
+  "summary_method": "sumy",
+  "summary_char_count": 99,
+  "original_char_count": 99,
+  "compression_ratio": 1.0
+}

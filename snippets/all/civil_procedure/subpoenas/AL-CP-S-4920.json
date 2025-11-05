@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4920",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "records of a patient\nwho is or has been\ncared for or treated at\nthe medical facility,\nit shall be sufficient\ncompliance therewith if\nthe custodian or other\nqualified witness within\nfive days after receipt\nof such subpoena,\ndelivers by registered\nor certified mail or\nby messenger a true\nand correct copy\n(which may be by any\nmethod described in\nrule 1001(4), Hawaii\nRules of Evidence)\nof all the medical\nrecords described\nin such subpoena to\nthe clerk of the court\nor the clerk's deputy\nauthorized to issue\nit, together with the\naffidavit described in\nsection 622-53.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 97
+  },
+  "extracted_date": "2025-11-05T02:38:34.071312",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:54.193205",
+  "summary": "records of a patient who is or has been cared for or treated at the medical facility, it shall be sufficient compliance therewith if the custodian or other qualified witness within five days after receipt of such subpoena, delivers by registered or certified mail or by messenger a true and correct copy (which may be by any method described in rule 1001(4), Hawaii Rules of Evidence) of all the medical records described in such subpoena to the clerk of the court or the clerk's deputy authorized to issue it, together with the affidavit described in section 622-53.",
+  "summary_method": "sumy",
+  "summary_char_count": 567,
+  "original_char_count": 567,
+  "compression_ratio": 1.0
+}

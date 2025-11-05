@@ -1,0 +1,43 @@
+{
+  "snippet_id": "FL-V-GFC-10223",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "\u00a7 47.121)\nFor the convenience of the parties or witnesses or in the interests of justice, the court may transfer any civil action to any other court in which it might have been brought (Fla. Stat.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "might"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:40.244310",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:00.255731",
+  "summary": "\u00a7 47.121) For the convenience of the parties or witnesses or in the interests of justice, the court may transfer any civil action to any other court in which it might have been brought (Fla. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 196,
+  "original_char_count": 196,
+  "compression_ratio": 1.0
+}

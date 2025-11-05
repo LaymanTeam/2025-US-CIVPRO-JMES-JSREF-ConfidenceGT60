@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1418",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 109,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The\nfinal order, judgment\nor decree entered\nshall provide for such\ninterest until such\nprincipal sum be\npaid.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:29.833144",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.109345",
+  "summary": "The final order, judgment or decree entered shall provide for such interest until such principal sum be paid.",
+  "summary_method": "sumy",
+  "summary_char_count": 109,
+  "original_char_count": 109,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-SCF-100",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "See\n 9-12-10; the\nl must be filed in\ng with the clerk\n division of the\nt Court where\nall claims action\ntered and by\naneously paying\npropriate appeal\ne most current\nn of the appeal\ns located on the\nary's website\nw.courts.ri.gov\nthe heading\nlic Resources,\n; by filing a\nrclaim, the\nant waives the\no appeal on a\nrclaim, and\nintiff has the\no appeal on a\nrclaim only\nIST CT SM CL\n.01",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(see|see also|cf\\.|compare|but see)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern"
+    ],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:29.055481",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:12.357451",
+  "summary": "See 9-12-10; the l must be filed in g with the clerk division of the t Court where all claims action tered and by aneously paying propriate appeal e most current n of the appeal s located on the ary's website w.courts.ri.gov the heading lic Resources, ; by filing a rclaim, the ant waives the o appeal on a rclaim, and intiff has the o appeal on a rclaim only",
+  "summary_method": "sumy",
+  "summary_char_count": 359,
+  "original_char_count": 378,
+  "compression_ratio": 0.95
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4398",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Can be reduced to\nle Instruments)-\nue date;\n the obligation of a party to p\nmade to the maker, an action t\nnuous period of 10 years;\nligation of a party to an unacce\nears after the date of the draft, \nks, traveler's checks: within 3 \nd for payment;\n\ns: Civil Procedure\ncts\n3\nnsactions we enter into.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "can"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:33.578071",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:44.069638",
+  "summary": "Can be reduced to le Instruments)- ue date; the obligation of a party to p made to the maker, an action t nuous period of 10 years; ligation of a party to an unacce ears after the date of the draft, ks, traveler's checks: within 3 d for payment;",
+  "summary_method": "sumy",
+  "summary_char_count": 245,
+  "original_char_count": 299,
+  "compression_ratio": 0.82
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5728",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 114,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "At the request of any\nparty a subpoena for\n\nrequir\n \n6 G.C\n \nFailur\nwithou\nexcuse\nsubpo\nthat pe\ndeeme\nthe co\nthe su\n \nGU ST\nRCP R\n \n\ned.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:34.190289",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:09.395346",
+  "summary": "Failur withou excuse subpo that pe deeme the co the su",
+  "summary_method": "sumy",
+  "summary_char_count": 54,
+  "original_char_count": 136,
+  "compression_ratio": 0.4
+}

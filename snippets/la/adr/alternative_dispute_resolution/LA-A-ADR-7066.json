@@ -1,0 +1,33 @@
+{
+  "snippet_id": "LA-A-ADR-7066",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "LA",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "Any party may request a pre-trial mediation conference\n(LAC 1:III.901 )",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:36.748377",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:08.052444",
+  "summary": "Any party may request a pre-trial mediation conference",
+  "summary_method": "sumy",
+  "summary_char_count": 54,
+  "original_char_count": 71,
+  "compression_ratio": 0.76
+}

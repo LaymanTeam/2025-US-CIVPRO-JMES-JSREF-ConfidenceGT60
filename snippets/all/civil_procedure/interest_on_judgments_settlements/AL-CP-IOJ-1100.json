@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-1100",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "As\nused in this subsection,\n\u201cprimarily\u201d means\nthe greater amount,\nquantity or quality of\nacts of the plaintiff\nor the defendant or,\nif there is more than\none defendant, the\ntotal delay caused by\nall defendants, that\nwould cause the trial\nto be continued past\n2 years after the date\nof the first service of\nthe summons.",
+  "confidence_scores": {
+    "actionable": 0.69,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:29.791892",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.271865",
+  "summary": "As used in this subsection, \u201cprimarily\u201d means the greater amount, quantity or quality of acts of the plaintiff or the defendant or, if there is more than one defendant, the total delay caused by all defendants, that would cause the trial to be continued past 2 years after the date of the first service of the summons.",
+  "summary_method": "sumy",
+  "summary_char_count": 318,
+  "original_char_count": 318,
+  "compression_ratio": 1.0
+}

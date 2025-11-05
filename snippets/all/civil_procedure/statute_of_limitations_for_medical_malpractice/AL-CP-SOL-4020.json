@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-SOL-4020",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "IA ST \u00a7 614\n \nAction arisi\nproviding or\nprovide prof\nservices by \ncare provide\non contract \nbrought with\nyears of occ\nof act on wh\nis based unl\nis not reason\ndiscoverable\nafter initial a\nlimitation pe\nnot begin to\ninjury is rea\ndiscoverable\nparty, but no\nbe commenc\nthan four ye\noccurrence o\nrise to cause\n \nKS ST 60-5\n\nersonbehalf of m\n deathwas under \nin medicalof age whe\nising fromomission al\nmay bein action oc\nin twomust be co\nhe earlierby the later\nlaimantminor\u2019s ten\nsonablyor the expir\n knownthe limitati\ndeath,applicable \nwrittenwho are no\nistence \ndeath forIA ST \u00a7 61\nges sought, \nn may be\n more than\ner date of\nf act or\neged to\n injury or\n injury\n caused\nbject\nlly left in\n.1\nng out ofNone\n failure to \nessional\na health\nr, not based\nmust be\nin two (2)\nurrence\nich action\ness injury\nably\n until\nct then\nriod shall\n run until\nsonably\n by injured\n action may\ned more\nars after\nf act giving\n of action.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "must",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 168
+  },
+  "extracted_date": "2025-11-05T02:38:33.000772",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 574,
+      "offset_end": 575,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:37.703988",
+  "summary": "ersonbehalf of m deathwas under in medicalof age whe ising fromomission al may bein action oc in twomust be co he earlierby the later laimantminor\u2019s ten sonablyor the expir knownthe limitati death,applicable writtenwho are no istence death forIA ST \u00a7 61 ges sought, n may be more than er date of f act or eged to injury or injury caused bject lly left in .1 ng out ofNone failure to essional a health r, not based must be in two (2) urrence ich action ess injury ably until ct then riod shall run until sonably by injured action may ed more ars after f act giving of action.",
+  "summary_method": "sumy",
+  "summary_char_count": 574,
+  "original_char_count": 911,
+  "compression_ratio": 0.63
+}

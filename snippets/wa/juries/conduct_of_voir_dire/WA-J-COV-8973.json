@@ -1,0 +1,34 @@
+{
+  "snippet_id": "WA-J-COV-8973",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WA",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "Jurors will be examined as to their qualifications, first by the plaintiff and then by the defendant (Rev.",
+  "confidence_scores": {
+    "actionable": 0.85,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:38.200519",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:40.563583",
+  "summary": "Jurors will be examined as to their qualifications, first by the plaintiff and then by the defendant (Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 106,
+  "compression_ratio": 1.0
+}

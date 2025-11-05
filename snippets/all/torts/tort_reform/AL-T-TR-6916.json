@@ -1,0 +1,115 @@
+{
+  "snippet_id": "AL-T-TR-6916",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "SOUTH CAROLI\n \nSC ST \u00a7 15-32-20\nCitation of article\n \nSC ST \u00a7 15-32-21\nDefinitions\n \nSC ST \u00a7 15-32-22\nNoneconomic dam\nlimit; exceptions;\nannual adjustment\nbased on Consume\nPrice Index\n \nSC ST \u00a7 15-32-23\nEmergency medic\nand obstetrical car\nexceptions\n \nSC ST \u00a7 15-32-24\nRights under other\n \nSC ST \u00a7 15-32-51\nClaims for punitiv\ndamages must\nbe prayed for in\ncomplaint; amoun\nshall not be specif\nplead\n \nSC ST \u00a7 15-32-52\nBifurcated trials;\nclear and convinci\nevidence standard;\nfactors for liability\ndetermination; rev\nof jury determinat\nmultiple defendan\n \nSC ST \u00a7 15-32-53\nAwards not to exc\ncertain limits; Rev\nand Fiscal Affairs\nOffice to calculate\nadjustments to\nmaximum awards;\npublication in Stat\nRegister\n \nSC ST \u00a7 15-38-10\nShort title\n \n\nNANone\n \n0\n0\n0\nages\nr\n0\nal\ne\n0\n acts\n0\ne\nt\nically\n0\nng\niew\nion;\nts\n0\need\nenue\ne\n\nNo award for damages\nunder this chapter\nshall include punitive\ndamages\n \nSC ST \u00a7 15-78-120\n \n\nNoneIn an a\n medic\nclaim \njudgm\nagains\ncare p\nof civ\nnonec\nis limi\nfor ea\n \nSC ST\n \n\nction on a\nal malpractice\nwhen final\nent is rendered\nt a single health\nrovider the limit\nil liability for\nonomic damages\nted to $350,000\nch claimant\n \u00a7 15-32-220",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 204
+  },
+  "extracted_date": "2025-11-05T02:38:36.633167",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 60,
+      "offset_end": 61,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 91,
+      "offset_end": 92,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 192,
+      "offset_end": 193,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 258,
+      "offset_end": 259,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 296,
+      "offset_end": 297,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 407,
+      "offset_end": 408,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 561,
+      "offset_end": 562,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 717,
+      "offset_end": 718,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 903,
+      "offset_end": 904,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1153,
+      "offset_end": 1154,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:41:31.916568",
+  "summary": "ction on a al malpractice when final ent is rendered t a single health rovider the limit il liability for onomic damages ted to $350,000 ch claimant \u00a7 15-32-220",
+  "summary_method": "sumy",
+  "summary_char_count": 160,
+  "original_char_count": 1164,
+  "compression_ratio": 0.14
+}

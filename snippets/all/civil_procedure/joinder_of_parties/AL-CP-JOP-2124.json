@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-2124",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 75,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(b) Where\nble or declaratory\nalone is sought,\nurt shall consider\n criteria set\nn subsections\nough (5) of\nision (a), and\nether the party\ning the class has\nor refused to act\nunds generally\nable to the class,\ny making final\nble or declaratory\nappropriate with\nt to the class.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:30.590878",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:59.118389",
+  "summary": "(b) Where ble or declaratory alone is sought, urt shall consider criteria set n subsections ough (5) of ision (a), and ether the party ing the class has or refused to act unds generally able to the class, y making final ble or declaratory appropriate with t to the class.",
+  "summary_method": "sumy",
+  "summary_char_count": 271,
+  "original_char_count": 272,
+  "compression_ratio": 1.0
+}

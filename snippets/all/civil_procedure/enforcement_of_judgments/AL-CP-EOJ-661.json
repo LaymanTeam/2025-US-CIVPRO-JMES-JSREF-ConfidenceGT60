@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-EOJ-661",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "\u00a7 23109\nProperty Liable\nto Execution: Not\n\nP\nP\n a\necific\nP\nst a\nThe writ of execution\nmust be issued in\nthe name of the\nGovernment of Guam,\nuesealed with the seal\nof the court, and\nStaysubscribed by the\njudge, and be directed\nto the marshal, and it\nmust intelligibly refer\neto the judgment, stating\nthe court, and if it be\nfor money, the amount\nthereof, and the amount\nnactually due thereon\n \n7 G.C.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:29.561816",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:24.620515",
+  "summary": "st a The writ of execution must be issued in the name of the Government of Guam, uesealed with the seal of the court, and Staysubscribed by the judge, and be directed to the marshal, and it must intelligibly refer eto the judgment, stating the court, and if it be for money, the amount thereof, and the amount nactually due thereon",
+  "summary_method": "sumy",
+  "summary_char_count": 331,
+  "original_char_count": 401,
+  "compression_ratio": 0.83
+}

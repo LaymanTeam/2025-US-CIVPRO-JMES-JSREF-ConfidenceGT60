@@ -1,0 +1,35 @@
+{
+  "snippet_id": "LA-CA-CAA-7884",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "LA",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Attorney\u2019s Fees: Any agreement entered by the parties that provides for the payment of attorney fees is subject to judicial approval; the court may allow the representative parties their reasonable expenses of litigation, including attorney's fees, when as a result of the class action a fund is made available, or a recovery or compromise is had that is beneficial to the class (La.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:37.564831",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:07.528273",
+  "summary": "Attorney\u2019s Fees: Any agreement entered by the parties that provides for the payment of attorney fees is subject to judicial approval; the court may allow the representative parties their reasonable expenses of litigation, including attorney's fees, when as a result of the class action a fund is made available, or a recovery or compromise is had that is beneficial to the class (La.",
+  "summary_method": "sumy",
+  "summary_char_count": 383,
+  "original_char_count": 383,
+  "compression_ratio": 1.0
+}

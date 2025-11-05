@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1253",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 86,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Interest on unpaid child\nsupport obligations\nmust be calculated\nunder section 14-09-25\naccording to the rate\ncurrently in effect\nunder this section\nregardless of the\ndate the obligations\nfirst became due and\nunpaid.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:29.809303",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:40.667020",
+  "summary": "Interest on unpaid child support obligations must be calculated under section 14-09-25 according to the rate currently in effect under this section regardless of the date the obligations first became due and unpaid.",
+  "summary_method": "sumy",
+  "summary_char_count": 215,
+  "original_char_count": 215,
+  "compression_ratio": 1.0
+}

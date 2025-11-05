@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-794",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(c) If\nsuch offer of settlement\nis not accepted prior\nto trial pursuant to\nsubsection (b) above,\nand the action reaches\na final judgment by\nthe court after trial, the\ncourt shall inquire as to\nwhether any prevailing\nclaimant made an",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:29.755984",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:27.656544",
+  "summary": "(c) If such offer of settlement is not accepted prior to trial pursuant to subsection (b) above, and the action reaches a final judgment by the court after trial, the court shall inquire as to whether any prevailing claimant made an",
+  "summary_method": "sumy",
+  "summary_char_count": 232,
+  "original_char_count": 232,
+  "compression_ratio": 1.0
+}

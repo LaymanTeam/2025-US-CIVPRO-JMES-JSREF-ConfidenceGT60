@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MI-CA-CAM-7915",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "MI",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "text": "When appropriate, the court may order that the action be maintained as a class action limited to particular issues or forms of relief (MCR 3.501)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:37.567608",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:09.127012",
+  "summary": "When appropriate, the court may order that the action be maintained as a class action limited to particular issues or forms of relief (MCR 3.501)",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 145,
+  "compression_ratio": 1.0
+}

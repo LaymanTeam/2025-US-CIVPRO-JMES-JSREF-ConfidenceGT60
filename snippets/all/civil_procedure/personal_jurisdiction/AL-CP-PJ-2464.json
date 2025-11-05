@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2464",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(3)\nAll courts having\njurisdiction under\nparagraph (1) or (2)\nhave declined to\nexercise jurisdiction\non the ground that a\ncourt of this state is\nthe more appropriate\nforum to determine the\ncustody of the child\nunder Section 3427 or\n3428.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:31.278342",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:05.946759",
+  "summary": "(3) All courts having jurisdiction under paragraph (1) or (2) have declined to exercise jurisdiction on the ground that a court of this state is the more appropriate forum to determine the custody of the child under Section 3427 or 3428.",
+  "summary_method": "sumy",
+  "summary_char_count": 237,
+  "original_char_count": 237,
+  "compression_ratio": 1.0
+}

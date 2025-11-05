@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5661",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 108,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If the\nment is not for\niately bringing\ntness before the\nor officer, a sum\ne fixed in which\ntness may give\nith surety for\npearance.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:34.182399",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.269497",
+  "summary": "If the ment is not for iately bringing tness before the or officer, a sum e fixed in which tness may give ith surety for pearance.",
+  "summary_method": "sumy",
+  "summary_char_count": 130,
+  "original_char_count": 130,
+  "compression_ratio": 1.0
+}

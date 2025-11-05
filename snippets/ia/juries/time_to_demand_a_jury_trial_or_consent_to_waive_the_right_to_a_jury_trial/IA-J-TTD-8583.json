@@ -1,0 +1,33 @@
+{
+  "snippet_id": "IA-J-TTD-8583",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded not later than 10 days after service of the last pleading; jury trial is waived if not demanded \n(Iowa R. Civ.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:38.166841",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.331375",
+  "summary": "A jury trial must be demanded not later than 10 days after service of the last pleading; jury trial is waived if not demanded (Iowa R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 139,
+  "original_char_count": 140,
+  "compression_ratio": 0.99
+}

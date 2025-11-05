@@ -1,0 +1,153 @@
+{
+  "snippet_id": "AL-CP-DAI-269",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "DE R CH CT Rule\n33 Interrogatories \nParties\n \nDE R SUPER\nCT RCP Rule 30\nDepositions Upon\nExamination\n \nDE R SUPER\nCT RCP Rule 31\nDepositions Upon\nWritten Questions\n \nDE R SUPER CT\nRCP Rule 32 Use \nDepositions In Co\nProceedings\n \nDE R SUPER CT \nRule 33 Interrogat\nTo Parties\n \nDE R COM PL\nCT CIV Rule 30\nDepositions Upon\nExamination\n \nDE R COM PL\nCT CIV Rule 31\nDepositions Of\nWitnesses Upon\nWritten Questions\n \nDE R COM PL CT\nCIV Rule 32 Use O\nDepositions In Co\nProceedings\n \nDE R COM PL\nCT CIV Rule 33\nInterrogatories To\nParties\n \nDISTRICT OF\nCOLUMBIA\n \nDC R RCP Rule 3\nDepositions by Or\nExamination\n \n\nDE R COM PL CT\nToCIV Rule 30\n \n Oral\nOf\nurt\nRCP\nories\n Oral\nf\nurt\nLeave of court must\nbe obtained if the\nplaintiff seeks to take\n0a deposition prior\nalto the expiration of\n30 days after service\nof the summons and\ncomplaint\n \n\nquestions upon all other\nparties\n \nDE R CH CT Rule 31\n \nDE R SUPER CT RCP\nRule 31\n \nDE R COM PL CT\nCIV Rule 31\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\n\nIf testimony is inNo mo\nnonstenographic form,withou\na transcript of the \nportions offered mustDC R\nbe provided \n \nDC R RCP Rule 32\n \n\nre than 40\nt leave of court\n RCP Rule 33",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 249
+  },
+  "extracted_date": "2025-11-05T02:38:29.299305",
+  "citations": [
+    {
+      "text": "Rule\n33",
+      "type": "court_rule",
+      "offset_start": 11,
+      "offset_end": 18,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 64,
+      "offset_end": 71,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 121,
+      "offset_end": 128,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 184,
+      "offset_end": 191,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 244,
+      "offset_end": 251,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 295,
+      "offset_end": 302,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 353,
+      "offset_end": 360,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 430,
+      "offset_end": 437,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 495,
+      "offset_end": 502,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 564,
+      "offset_end": 570,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 625,
+      "offset_end": 632,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 876,
+      "offset_end": 883,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 904,
+      "offset_end": 911,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 933,
+      "offset_end": 940,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 1273,
+      "offset_end": 1280,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 1317,
+      "offset_end": 1324,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:39:15.251738",
+  "summary": "ories Oral f urt Leave of court must be obtained if the plaintiff seeks to take 0a deposition prior alto the expiration of 30 days after service of the summons and complaint",
+  "summary_method": "sumy",
+  "summary_char_count": 173,
+  "original_char_count": 1324,
+  "compression_ratio": 0.13
+}

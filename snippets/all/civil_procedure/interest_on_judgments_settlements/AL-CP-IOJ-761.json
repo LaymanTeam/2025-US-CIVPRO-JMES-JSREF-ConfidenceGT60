@@ -1,0 +1,67 @@
+{
+  "snippet_id": "AL-CP-IOJ-761",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "\u00a7 7-4-12\nsupport awards\ned pursuant to\n9 shall accrue\nt at the rate\n per annum\nencing 30 days\nhe day such\n or payment is\n shall not be\nary for the party\nm the child\nrt is due to reduce\nch award to\nent in order to\nr such interest;\nurt shall have\ntion in applying\nving past due\nt.\n \u00a7 7-4-12.1\n a rule absolute\nen obtained\nt any officer\n payment of\n, as provided in\n \u00a7 15-13-4 and\n \u00a7 15-13-5, the\nall constitute\nme lien upon\noperty, both real\nrsonal, of the\nr as an ordinary\nent at law; and, if\nnctually paid, the\nd shall thereafter\nnterest at the rate\n per annum.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 114
+  },
+  "extracted_date": "2025-11-05T02:38:29.751691",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 280,
+      "offset_end": 281,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 364,
+      "offset_end": 365,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 379,
+      "offset_end": 380,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:26.963907",
+  "summary": "\u00a7 7-4-12 support awards ed pursuant to 9 shall accrue t at the rate per annum encing 30 days he day such or payment is shall not be ary for the party m the child rt is due to reduce ch award to ent in order to r such interest; urt shall have tion in applying ving past due t. \u00a7 7-4-12.1 a rule absolute en obtained t any officer payment of , as provided in \u00a7 15-13-4 and \u00a7 15-13-5, the all constitute me lien upon operty, both real rsonal, of the r as an ordinary ent at law; and, if nctually paid, the d shall thereafter nterest at the rate per annum.",
+  "summary_method": "sumy",
+  "summary_char_count": 552,
+  "original_char_count": 561,
+  "compression_ratio": 0.98
+}

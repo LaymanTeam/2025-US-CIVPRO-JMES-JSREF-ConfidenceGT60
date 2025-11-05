@@ -1,0 +1,44 @@
+{
+  "snippet_id": "MT-V-GFC-10331",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MT",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court or judge must, on motion, change the place of trial when there is reason to believe that an impartial trial cannot be had or when the convenience of witnesses and the ends of justice would be promoted by the change (25-2-201, MCA)\nWhen all the parties, by stipulation or by consent, agree that the place of trial may be changed, the court must order the change (25-2-202, MCA)\nAny party may move for and the court may order a change of venue when it appears: (1) by affidavit of either party, that the judge is a material witness for either party; (2) that, based on affidavit, a jury has been demanded and one or more of the parties cannot have a fair and impartial trial because of the bias or prejudice of the prospective jurors; (3) that the judge is disqualified from acting; or (4) that the judge is sick or unable to act (Title 25, Ch.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "would",
+      "may",
+      "must",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "jury",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 159
+  },
+  "extracted_date": "2025-11-05T02:38:40.254565",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:09.996622",
+  "summary": "The court or judge must, on motion, change the place of trial when there is reason to believe that an impartial trial cannot be had or when the convenience of witnesses and the ends of justice would be promoted by the change (25-2-201, MCA) When all the parties, by stipulation or by consent, agree that the place of trial may be changed, the court must order the change (25-2-202, MCA) Any party may move for and the court may order a change of venue when it appears: (1) by affidavit of either party, that the judge is a material witness for either party; (2) that, based on affidavit, a jury has been demanded and one or more of the parties cannot have a fair and impartial trial because of the bias or prejudice of the prospective jurors; (3) that the judge is disqualified from acting; or (4) that the judge is sick or unable to act (Title 25, Ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 852,
+  "original_char_count": 852,
+  "compression_ratio": 1.0
+}

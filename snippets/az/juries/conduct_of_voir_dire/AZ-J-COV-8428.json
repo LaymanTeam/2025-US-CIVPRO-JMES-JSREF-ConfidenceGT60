@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AZ-J-COV-8428",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AZ",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The court must question the jury panel and permit the parties to ask additional questions (Ariz. R. Civ.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:38.150930",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:34.287896",
+  "summary": "The court must question the jury panel and permit the parties to ask additional questions (Ariz. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 104,
+  "original_char_count": 104,
+  "compression_ratio": 1.0
+}

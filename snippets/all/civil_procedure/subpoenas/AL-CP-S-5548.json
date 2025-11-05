@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-S-5548",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 92,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "TX R RCP Rule 176.2\n \nA subpoena may be\nissued by: (a) the clerk\nof the appropriate\ndistrict, county, or\njustice court, who\nmust provide the\nestparty requesting the\nsubpoena with an\n76.1original and a copy\nfor each witness to\nbe completed by the\n76.2party; or (b) an attorney\nauthorized to practice\n\nA person may not be\nrequired by subpoena\nto appear or produce\ndocuments or other\nthings in a county that\nis more than 150 miles\nfrom where the person\nresides or is served.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:34.163626",
+  "citations": [
+    {
+      "text": "Rule 176",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 17,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:05.931147",
+  "summary": "A subpoena may be issued by: (a) the clerk of the appropriate district, county, or justice court, who must provide the estparty requesting the subpoena with an 76.1original and a copy for each witness to be completed by the 76.2party; or (b) an attorney authorized to practice",
+  "summary_method": "sumy",
+  "summary_char_count": 276,
+  "original_char_count": 471,
+  "compression_ratio": 0.59
+}

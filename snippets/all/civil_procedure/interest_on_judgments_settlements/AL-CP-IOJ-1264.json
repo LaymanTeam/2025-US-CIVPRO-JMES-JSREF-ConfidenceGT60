@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-IOJ-1264",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "OH ST \u00a7 1343.03\n \n\norder,\ndecree\n(c) In \nfor the\nfollow\n(i) Fro\nwhich\nwhom\nto be p\nfirst n\nin div\n(i) of t\nthe da\njudgm\ndecree\nThe p\nin div\n(i) of t\napply \nto who\nis to b\nreason\ndeterm\nrequir\ninsura\nliabili\ncondu\nthe pa\nto pay\nidentif\nnearly\nas pra\nnotice\nby cer\nthe ca\nhad ac\nthe da\nparty \nmoney\nfiled t\nwhich\ndecree\nbased \nwhich\ndecree\nrender\nshall a\nunder \nof this\ndamag\nin sec\nthe Re\nare fo\nof fac\n\n judgment, or\n was rendered;\nall other actions,\n longer of the\ning periods:\nm the date on\n the party to\n the money is\naid gave the\notice described\nision (C)(1)(c)\nhis section to\nte on which the\nent, order, or\n was rendered.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 130
+  },
+  "extracted_date": "2025-11-05T02:38:29.811967",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:41.009120",
+  "summary": "judgment, or was rendered; all other actions, longer of the ing periods: m the date on the party to the money is aid gave the otice described ision (C)(1)(c) his section to te on which the ent, order, or was rendered.",
+  "summary_method": "sumy",
+  "summary_char_count": 217,
+  "original_char_count": 626,
+  "compression_ratio": 0.35
+}

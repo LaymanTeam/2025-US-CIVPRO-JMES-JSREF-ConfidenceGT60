@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4062",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "MA ST 231\n \n medicalLimitation p\nay befor action al\nagainst amalpractice \nsional orexcept as pr\n unlessanother statu\ns been \n noticeMI ST 600.5\nle claim \naysClaim for m\nencementmalpractice \necificcommenced\n forlater of the a\ntice.time period \nticein section 58\ne reducedsections 585\nderor within 6 m\nstances.plaintiff disc\ncontain,should have\n, theclaim.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:33.006923",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.208826",
+  "summary": "medicalLimitation p ay befor action al against amalpractice sional orexcept as pr unlessanother statu s been noticeMI ST 600.5 le claim aysClaim for m encementmalpractice ecificcommenced forlater of the a tice.time period ticein section 58 e reducedsections 585 deror within 6 m stances.plaintiff disc contain,should have , theclaim.",
+  "summary_method": "sumy",
+  "summary_char_count": 333,
+  "original_char_count": 354,
+  "compression_ratio": 0.94
+}

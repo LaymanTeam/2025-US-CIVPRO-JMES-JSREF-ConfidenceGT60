@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4583",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "11\nreach ofNone\n under hand \nught to\n must be\nin four",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:33.846764",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:48.035510",
+  "summary": "11 reach ofNone under hand ught to must be in four",
+  "summary_method": "sumy",
+  "summary_char_count": 50,
+  "original_char_count": 53,
+  "compression_ratio": 0.94
+}

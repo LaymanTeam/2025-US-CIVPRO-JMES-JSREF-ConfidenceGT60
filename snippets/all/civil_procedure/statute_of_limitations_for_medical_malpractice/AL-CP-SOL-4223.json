@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-SOL-4223",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 49,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Ser\nnotice must b\nas prescribed\nservice of su\nand complain\ncertified mai\nreceipt reque\n \nUT ST \u00a7 78B\n \nRequest for\nprelitigation \nreview must \nwith the Divi\n\nled inMalpractice\nctionagainst heal\n careprovider mu\n notbrought with\ncific dollaryears from t\ne prayerof patient\u2019s \n may onlyof injury or \nnablereasonably s\ner thehave discov\ns.but limitatio\nmay not exc\n-3-409years from d\nalleged act, \nctionneglect, or o\n careIf malpracti\n not beinvolves wr\nuntilleaving of fo\nidesobject in pat\nefendantthen the acti\nf intentbe brought w\nn atyear from th\n prior topatient\u2019s dis\n action.foreign obje\ne indiscovery of\ntter orobject reaso\ned byshould have\nis or herIf health car\nmusthas fraudule\nneralconcealed h\nclaim; 2.misconduct,\nlved; 3.must be bro\nd placeone year fro\n; 4.earlier of pa\ns of claim;discovery of\nlegationsconcealmen\nt bytime patient\nefendant;should have\n of injuriesfraudulent c\nages \nvice ofUT ST \u00a7 78\ne made \n for\nmmons\nt or by\nl, return\nsted.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may",
+      "may",
+      "must",
+      "should"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 152
+  },
+  "extracted_date": "2025-11-05T02:38:33.036446",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 95,
+      "offset_end": 96,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 908,
+      "offset_end": 909,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:41.242010",
+  "summary": "led inMalpractice ctionagainst heal careprovider mu notbrought with cific dollaryears from t e prayerof patient\u2019s may onlyof injury or nablereasonably s er thehave discov s.but limitatio may not exc -3-409years from d alleged act, ctionneglect, or o careIf malpracti not beinvolves wr untilleaving of fo idesobject in pat efendantthen the acti f intentbe brought w n atyear from th prior topatient\u2019s dis action.foreign obje e indiscovery of tter orobject reaso ed byshould have is or herIf health car musthas fraudule neralconcealed h claim; 2.misconduct, lved; 3.must be bro d placeone year fro ; 4.earlier of pa s of claim;discovery of legationsconcealmen t bytime patient efendant;should have of injuriesfraudulent c ages vice ofUT ST \u00a7 78 e made for mmons t or by l, return sted.",
+  "summary_method": "sumy",
+  "summary_char_count": 783,
+  "original_char_count": 955,
+  "compression_ratio": 0.82
+}

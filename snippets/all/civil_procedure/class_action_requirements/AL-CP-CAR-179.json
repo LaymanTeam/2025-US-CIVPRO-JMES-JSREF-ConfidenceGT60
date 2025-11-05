@@ -1,0 +1,132 @@
+{
+  "snippet_id": "AL-CP-CAR-179",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "19.01 Persons to b\njoined if feasible\n \nKY ST RCP Rule\n19.02 Determinati\ncourt whenever jo\nnot feasible\n \nKY ST RCP Rule\n19.03 Pleading rea\nfor nonjoinder\n \nKY ST RCP Rule\n19.04 Exception o\nclass actions\n \nKY ST RCP Rule\n23.01 Prerequisite\nclass action\n \nKY ST RCP Rule\n23.02 Class action\nmaintainable\n \nKY ST RCP Rule\n23.03 Determinati\nby order whether\nclass action to be\nmaintained; notice\njudgment; actions\nconducted partially\nclass actions\n \nKY ST RCP Rule\n23.04 Orders in\nconduct of actions\n \nKY ST RCP Rule\n23.05 Dismissal o\ncompromise\n \nKY ST RCP Rule\n23.06 Appeals\n \nKY ST RCP Rule\n23.07 Class couns\n \nKY ST RCP Rule\n23.08 Attorney\u2019s f\nand nontaxable co\n \nLOUISIANA\n \n\neor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\non byare typical of the claims\ninderor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\nsonsinterests of the class\n \nKY ST RCP Rule\n23.01\nf \ns to\ns\non\n;\n as\nr\nel\nees\nsts\nOne or more members\nof a class may sue or be\n\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nKY ST RCP Rule\n23.02\n \nA class action is\nmaintainable if the\n\nprotect the interests ofthe co\nthe class and the parties \n KY ST\nKY ST RCP Rule23.05\n23.03 \n \nUpon a determinationAn ac\nthat an action may becertifi\n\nurt may direct\n RCP Rule\ntion previously\ned as a class",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 250
+  },
+  "extracted_date": "2025-11-05T02:38:29.198166",
+  "citations": [
+    {
+      "text": "Rule\n19",
+      "type": "court_rule",
+      "offset_start": 50,
+      "offset_end": 57,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n19",
+      "type": "court_rule",
+      "offset_start": 116,
+      "offset_end": 123,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n19",
+      "type": "court_rule",
+      "offset_start": 167,
+      "offset_end": 174,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 216,
+      "offset_end": 223,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 265,
+      "offset_end": 272,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 314,
+      "offset_end": 321,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 456,
+      "offset_end": 463,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 508,
+      "offset_end": 515,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 554,
+      "offset_end": 561,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 585,
+      "offset_end": 592,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 620,
+      "offset_end": 627,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 931,
+      "offset_end": 938,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 1154,
+      "offset_end": 1161,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:13.030552",
+  "summary": "KY ST RCP Rule 23.01 f s to s on ; as r el ees sts One or more members of a class may sue or be",
+  "summary_method": "sumy",
+  "summary_char_count": 95,
+  "original_char_count": 1410,
+  "compression_ratio": 0.07
+}

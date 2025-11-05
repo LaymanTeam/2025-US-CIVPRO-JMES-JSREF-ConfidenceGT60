@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-SOL-4034",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "KY ST \u00a7 41\n \nainst aAction for d\nrovideragainst phys\nencedcertain othe\nnt\u2019scare provide\nplainton breach of\nented totort, or othe\nw panelarising from\n of medicalcare must be\n may bewithin one y\n agreementdate of alleg\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:33.002151",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:36.719812",
+  "summary": "ainst aAction for d rovideragainst phys encedcertain othe nt\u2019scare provide plainton breach of ented totort, or othe w panelarising from of medicalcare must be may bewithin one y agreementdate of alleg .",
+  "summary_method": "sumy",
+  "summary_char_count": 202,
+  "original_char_count": 218,
+  "compression_ratio": 0.93
+}

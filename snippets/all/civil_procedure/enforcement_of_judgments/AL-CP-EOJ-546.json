@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-EOJ-546",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "When the judgment\nis for money or the\npossession of real or\ningpersonal property,\nthe same may be\nenforced by a writ of\nexecution; and if the\nathjudgment direct that the\ndefendant be arrested,\nthe execution may issue\nagainst the person of\nthe judgment debtor\nafter the return of an\nexecution against his\nproperty unsatisfied in\nwhole or in part.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:29.531514",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:21.583409",
+  "summary": "When the judgment is for money or the possession of real or ingpersonal property, the same may be enforced by a writ of execution; and if the athjudgment direct that the defendant be arrested, the execution may issue against the person of the judgment debtor after the return of an execution against his property unsatisfied in whole or in part.",
+  "summary_method": "sumy",
+  "summary_char_count": 345,
+  "original_char_count": 345,
+  "compression_ratio": 1.0
+}

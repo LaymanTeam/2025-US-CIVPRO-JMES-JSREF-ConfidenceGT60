@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4457",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "An action\nupon promissory notes,\nbills of exchange, and\nother written contracts\nfor the payment of\nmoney executed on\nor after September\n19, 1881, and before\nSeptember 1, 1982,\nmust be commenced\nwithin ten (10) years\nafter the cause of action\naccrues.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:33.601242",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.240686",
+  "summary": "An action upon promissory notes, bills of exchange, and other written contracts for the payment of money executed on or after September 19, 1881, and before September 1, 1982, must be commenced within ten (10) years after the cause of action accrues.",
+  "summary_method": "sumy",
+  "summary_char_count": 250,
+  "original_char_count": 250,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-RFS-3792",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Form 84 Motion f\nSummary Judgme\nPlaintiff\n \nAL ST RCP APP.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:32.767187",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:32.192760",
+  "summary": "Form 84 Motion f Summary Judgme Plaintiff",
+  "summary_method": "sumy",
+  "summary_char_count": 41,
+  "original_char_count": 58,
+  "compression_ratio": 0.71
+}

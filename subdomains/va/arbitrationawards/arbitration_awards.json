@@ -1,0 +1,13 @@
+{
+  "state": "VA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/va/arbitrationawards/arbitration_awards/VA-A-AA-7729.json"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "snippet_id": "ND-JI-QOW-9281",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "Ct. Rule 6.8)\nThe court may allow jurors to take notes during trial (N.D.R.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:39.185125",
+  "citations": [
+    {
+      "text": "Rule 6",
+      "type": "court_rule",
+      "offset_start": 4,
+      "offset_end": 10,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:19.175947",
+  "summary": "Ct. Rule 6.8) The court may allow jurors to take notes during trial (N.D.R.",
+  "summary_method": "sumy",
+  "summary_char_count": 75,
+  "original_char_count": 75,
+  "compression_ratio": 1.0
+}

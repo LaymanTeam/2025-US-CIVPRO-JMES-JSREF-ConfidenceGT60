@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-PJ-3539",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 150,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "pursuant to \u00a7 20-97\nprovided that proof\nof service of process\non a nonresident party\nis made by a law-\nenforcement officer or\nother person authorized\nto serve process in\nthe jurisdiction where\nthe nonresident party\nis located, (ii) been\nordered to pay spousal\nsupport or child support\npursuant to an order\nentered by any court of\ncompetent jurisdiction\nin this Commonwealth\nhaving in personam\njurisdiction over such\nperson, or (iii) shown\nby personal conduct in\nthis Commonwealth,\nas alleged by\naffidavit, that the\nperson conceived or\nfathered a child in this\nCommonwealth; 9.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 94
+  },
+  "extracted_date": "2025-11-05T02:38:31.488876",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:27.783635",
+  "summary": "pursuant to \u00a7 20-97 provided that proof of service of process on a nonresident party is made by a law- enforcement officer or other person authorized to serve process in the jurisdiction where the nonresident party is located, (ii) been ordered to pay spousal support or child support pursuant to an order entered by any court of competent jurisdiction in this Commonwealth having in personam jurisdiction over such person, or (iii) shown by personal conduct in this Commonwealth, as alleged by affidavit, that the person conceived or fathered a child in this Commonwealth; 9.",
+  "summary_method": "sumy",
+  "summary_char_count": 576,
+  "original_char_count": 576,
+  "compression_ratio": 1.0
+}

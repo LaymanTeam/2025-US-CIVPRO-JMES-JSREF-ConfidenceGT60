@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2680",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 48,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "person\" shall include\nany person who was, at\nthe time of the contract\nor tort, a resident of\nthe state of Iowa but\nwho removed from\nthe state before the\ncommencement of such\naction or proceedings\nand ceased to be a\nresident of Iowa or,\na resident who has\nremained continuously\nabsent from the state\nfor at least a period of\nsix months following\ncommission of the\ntort.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:31.317184",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:10.036431",
+  "summary": "person\" shall include any person who was, at the time of the contract or tort, a resident of the state of Iowa but who removed from the state before the commencement of such action or proceedings and ceased to be a resident of Iowa or, a resident who has remained continuously absent from the state for at least a period of six months following commission of the tort.",
+  "summary_method": "sumy",
+  "summary_char_count": 368,
+  "original_char_count": 368,
+  "compression_ratio": 1.0
+}

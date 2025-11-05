@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4230",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 50,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "-3-416\nAction for in\nto person ba\nmedical or s\ntreatment or\nmust be com\nwithin three\ndate of incid\nwithin two y\nthe later of d\nof injury or \nreasonably s\nbeen discov\nin no event \nseven years \nof incident.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:33.037540",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:41.426032",
+  "summary": "-3-416 Action for in to person ba medical or s treatment or must be com within three date of incid within two y the later of d of injury or reasonably s been discov in no event seven years of incident.",
+  "summary_method": "sumy",
+  "summary_char_count": 201,
+  "original_char_count": 204,
+  "compression_ratio": 0.99
+}

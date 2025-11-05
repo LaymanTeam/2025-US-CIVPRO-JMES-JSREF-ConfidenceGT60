@@ -1,0 +1,172 @@
+{
+  "snippet_id": "AL-CP-DAI-310",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "of Depositions in C\nProceedings\n \nRI R RCP Rule 33\nInterrogatories to\nParties\n \nSOUTH CAROLI\n \nSC R RCP Rule 30\nDepositions Upon\nExamination\n \nSC R RCP Rule 31\nDepositions Upon\nWritten Questions\n \nSC R RCP Rule 32\nUse Of Deposition\nCourt Proceedings\n \nSC R RCP Rule 33\nInterrogatories To\nParties\n \nSOUTH DAKOTA\n \nSD ST \u00a7 15-6-30(\nWhen depositions\nbe taken\n \nSD ST \u00a7 15-6-30(\nNotice of examina\nGeneral requireme\nSpecial notice--\nNonstenographic\nrecording--Produc\nof documents and\nthings--Deposition\norganization\n \nSD ST \u00a7 15-6-30(\nExamination and c\nexamination--Reco\nof examination--O\nObjection\n \nSD ST \u00a7 15-6-30(\nSchedule and\nduration--Motion \n\nourt\nNANo time limit\nprescribed\n \n OralSC R RCP Rule 30\n \ns In\nLeave of court must\nbe obtained if the\na)plaintiff seeks to take\n maya deposition prior\nto the expiration of\n30 days after service\nb)of the summons and\ntion--complaint\nnts-- \nSD ST \u00a7 15-6-30(a)\n \ntion\n of\nc)\nross-\nrd\nath--\nd)\nto\n\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nRI R RCP Rule 31\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nSC R RCP Rule 31\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross-\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross-questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions,\na party may serve\nrecross-questions upon\nall other parties\n \nSD ST \u00a7 15-6-31(a)\n \n\nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in court \nproceedings is notSC R \nspecified \n \nSC R RCP Rule 32\n \nForm of presentationNo lim\nof nonstenographicprescr\ntestimony in court \nproceedings is notSD ST\nspecified \n \nSD ST \u00a7 15-6-30(b)\n \n\nre than 50\nt leave of court\nRCP Rule 33\nit on number\nibed\n \u00a7 15-6-33(a)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 348
+  },
+  "extracted_date": "2025-11-05T02:38:29.315436",
+  "citations": [
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 43,
+      "offset_end": 50,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 104,
+      "offset_end": 111,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 152,
+      "offset_end": 159,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 206,
+      "offset_end": 213,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 261,
+      "offset_end": 268,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 319,
+      "offset_end": 320,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 364,
+      "offset_end": 365,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 519,
+      "offset_end": 520,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 602,
+      "offset_end": 603,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 693,
+      "offset_end": 700,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 889,
+      "offset_end": 890,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1052,
+      "offset_end": 1059,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1432,
+      "offset_end": 1439,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1808,
+      "offset_end": 1809,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 1941,
+      "offset_end": 1948,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2066,
+      "offset_end": 2067,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 2114,
+      "offset_end": 2121,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2141,
+      "offset_end": 2142,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 18,
+  "last_updated": "2025-11-05T02:39:16.200673",
+  "summary": "s In Leave of court must be obtained if the a)plaintiff seeks to take maya deposition prior to the expiration of 30 days after service b)of the summons and tion--complaint nts-- SD ST \u00a7 15-6-30(a)",
+  "summary_method": "sumy",
+  "summary_char_count": 196,
+  "original_char_count": 2153,
+  "compression_ratio": 0.09
+}

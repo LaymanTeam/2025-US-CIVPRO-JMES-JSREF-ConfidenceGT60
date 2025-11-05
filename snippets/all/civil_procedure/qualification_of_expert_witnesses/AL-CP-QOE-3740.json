@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-QOE-3740",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "fication of\nts in Family\nases\n the Alabama\nrm Parentage\narty objecting\nlts of genetic\n may call genetic\n experts to testify\n \u00a7 26-17-621",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:32.695707",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 125,
+      "offset_end": 126,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:31.242588",
+  "summary": "fication of ts in Family ases the Alabama rm Parentage arty objecting lts of genetic may call genetic experts to testify \u00a7 26-17-621",
+  "summary_method": "sumy",
+  "summary_char_count": 132,
+  "original_char_count": 136,
+  "compression_ratio": 0.97
+}

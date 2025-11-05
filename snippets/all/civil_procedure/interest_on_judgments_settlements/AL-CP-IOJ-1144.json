@@ -1,0 +1,127 @@
+{
+  "snippet_id": "AL-CP-IOJ-1144",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "2046-i Actions aga\nagency\n \nNY PUB AUTH \u00a7\n2047-o Actions ag\nagency\n \nNY PUB AUTH \u00a7\n2049-oo Actions\nagainst authority\n \nNY PUB AUTH \u00a7\n2049-p Actions ag\nauthority\n \nNY PUB AUTH \u00a7\n2050-o Actions ag\nagency\n \nNY PUB AUTH \u00a7\n2050-oo Actions\nagainst authority\n \nNY PUB AUTH \u00a7\n2051-o Actions ag\nthe authority\n \nNY PUB AUTH \u00a7\n2053-q Actions ag\nthe authority\n \nNY PUB AUTH \u00a7\n2490-o Actions ag\nauthority\n \nNY PUB AUTH \u00a7\n2670 Actions agai\nauthority\n \nNY PUB AUTH \u00a7\n2767 Actions agai\nauthority\n \nNY PUB AUTH \u00a7\n2793 Actions agai\nauthority\n \nNY PUB AUTH \u00a7\n3316 Actions agai\ncorporation\n \nNY PUB AUTH \u00a7\n3415 Actions agai\ncorporation\n \n\ninstbe paid by the authority\nupon any judgment\nfor which it is liable,\nother than a judgment\nainston its bonds, shall be\nthe rate prescribed by\nsection three-a of the\ngeneral municipal law.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 143
+  },
+  "extracted_date": "2025-11-05T02:38:29.797566",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 40,
+      "offset_end": 41,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 81,
+      "offset_end": 82,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 131,
+      "offset_end": 132,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 175,
+      "offset_end": 176,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 216,
+      "offset_end": 217,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 266,
+      "offset_end": 267,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 314,
+      "offset_end": 315,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 362,
+      "offset_end": 363,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 406,
+      "offset_end": 407,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 450,
+      "offset_end": 451,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 494,
+      "offset_end": 495,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 538,
+      "offset_end": 539,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 584,
+      "offset_end": 585,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:36.092751",
+  "summary": "instbe paid by the authority upon any judgment for which it is liable, other than a judgment ainston its bonds, shall be the rate prescribed by section three-a of the general municipal law.",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 808,
+  "compression_ratio": 0.23
+}

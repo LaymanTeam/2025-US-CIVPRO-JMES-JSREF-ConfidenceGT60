@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-IOJ-893",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "MAINE\n \nME ST T. 14 \u00a7 16\nB Interest before\njudgment\n \nME ST T. 14 \u00a7 16\nInterest after judgm\n \nME R RAP Rule 1\nCosts and Interest \nJudgments in Civi\nCases\n \n\n \nLegal interest shall\nattach from date of\njudicial demand, on all\njudgments, sounding in\ndamages, \u201cex delicto\u201d,\nwhich may be rendered\nby any of the courts.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:29.767997",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 20,
+      "offset_end": 21,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 66,
+      "offset_end": 67,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 103,
+      "offset_end": 109,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:29.789552",
+  "summary": "Legal interest shall attach from date of judicial demand, on all judgments, sounding in damages, \u201cex delicto\u201d, which may be rendered by any of the courts.",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 313,
+  "compression_ratio": 0.49
+}

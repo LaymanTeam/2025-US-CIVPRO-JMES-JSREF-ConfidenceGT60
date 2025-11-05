@@ -1,0 +1,97 @@
+{
+  "snippet_id": "AL-CP-ED-340",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Electronic Discovery\nFiling and Disclosure\nRequirements\nResponding party must\nproduce electronically\nstored information\nin form in which\nordinarily maintained\nor form that is\nreasonably usable,\nif request does not\nspecify form\n \nAL ST RCP Rule 34\n \nAL R RCP Rule 34\n \nScheduling order may\naddress disclosure\nor discovery of\nelectronically stored\ninformation\n \nAK R RCP Rule 16\n \nIn responding to\ninterrogatories, party\n\ns: Civil Procedure\nng discovery and filing of elec\nion (e.g., family law) and loca\nExceptions toPrese\nElectronic DiscoveryStorin\nRequirementsDisco\nParty need notAt dis\nprovide discovery ofconfer\nelectronically storedreques\ninformation if notorder,\nreasonably accessibleconfer\nbecause of undueto elec\nburden or costinclud\n form, \nAL ST RCP Rule 26protec\n  \nAL R RCP Rule 26AL ST\n  \nAL R \n \nParty need notAbsen\nprovide discoverycircum\nof electronicallymay n\nstored informationsancti\nfrom sources thatprodu\nparty identifies as notstored\nreasonably accessibleas resu\nbecause of unduegood-\nburden or cost \n AK R\n\ntronically stored\nl federal district\nrving and\ng Electronic\nvery\ncovery\nence, party may\nt, or court may\n that parties\n on issues related\ntronic discovery,\ning preservation,\nand privilege or\ntion\n RCP Rule 26\nRCP Rule 26\nt exceptional\nstances, court\not impose\nons for failing to\nce electronically\n information lost\nlt of routine,\nfaith operations\n RCP Rule 37",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 204
+  },
+  "extracted_date": "2025-11-05T02:38:29.381773",
+  "citations": [
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 239,
+      "offset_end": 246,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 258,
+      "offset_end": 265,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 16",
+      "type": "court_rule",
+      "offset_start": 369,
+      "offset_end": 376,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26p",
+      "type": "court_rule",
+      "offset_start": 759,
+      "offset_end": 767,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26A",
+      "type": "court_rule",
+      "offset_start": 785,
+      "offset_end": 793,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 1228,
+      "offset_end": 1235,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 1240,
+      "offset_end": 1247,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 1379,
+      "offset_end": 1386,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:39:16.929207",
+  "summary": "s: Civil Procedure ng discovery and filing of elec ion (e.g., family law) and loca Exceptions toPrese Electronic DiscoveryStorin RequirementsDisco Party need notAt dis provide discovery ofconfer electronically storedreques information if notorder, reasonably accessibleconfer because of undueto elec burden or costinclud form, AL ST RCP Rule 26protec",
+  "summary_method": "sumy",
+  "summary_char_count": 350,
+  "original_char_count": 1386,
+  "compression_ratio": 0.25
+}

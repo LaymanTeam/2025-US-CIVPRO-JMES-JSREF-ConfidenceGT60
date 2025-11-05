@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5223",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MT ST 26-2-111\n \nThe clerks of the\nseveral courts and\nTrialjudges of the county\nioncourts shall on\ne;application of any\n; byperson having a cause\nsor any matter pending\nin court, issue a\nsubpoena for witnesses\nmunder the seal of the\nncourt, inserting all the\nnames required by\ngiblethe applicant in one\nourt;subpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:34.115090",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.125413",
+  "summary": "The clerks of the several courts and Trialjudges of the county ioncourts shall on e;application of any ; byperson having a cause sor any matter pending in court, issue a subpoena for witnesses munder the seal of the ncourt, inserting all the names required by giblethe applicant in one ourt;subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 300,
+  "original_char_count": 317,
+  "compression_ratio": 0.95
+}

@@ -1,0 +1,154 @@
+{
+  "snippet_id": "AL-CP-CAR-162",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "COLUMBIA\n \nDC R RCP Rule 1\nRequired Joinder o\nParties\n \nDC R RCP Rule 2\nClass Actions\n \nDC R RCP Rule\n23-I Class Actions\nProcedure for\nDetermining Whet\nAction May Be\nMaintained as Cla\nAction; Additiona\nNotice Requireme\n \nFLORIDA\n \nFL ST \u00a7 768.733\nBonds in class acti\nlimitations\n \nFL ST RCP Rule 1\nParties\n \nFL ST RCP Rule 1\nClass Actions\n \nGEORGIA\n \nGA ST \u00a7 9-11-19\nJoinder of persons\nneeded for just\nadjudication\n \n\na member or members\nto sue or be sued on\n9behalf of the class\nfare: the class is so\nnumerous that joinder\nof all members is\n3impracticable; there\nare questions of law\nor fact common to\nthe class; the claims\n:or defenses of the\nrepresentative parties\nherare typical of the claims\nor defenses of the class;\nssand the representative\nlparties will fairly and\nntsadequately protect the\ninterests of the class\n \nDC R RCP Rule 23\n \nThe prerequisites for\na member or members\nto sue or be sued on\nons;behalf of the class\nare: the class is so\nnumerous that joinder\n.210of all members is\nimpracticable; there\nare questions of law\n.220or fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nFL ST RCP Rule 1.220\n \nThe prerequisites for\na member or members\nto sue or be sued on\nbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\nimpracticable; there\nare questions of law\n\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nDC R RCP Rule 23\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nFL ST RCP Rule 1.220\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\n\nin which monetarynot be\nrelief is sought, thecompr\ncourt shall direct tothe ap\nthe members of thejudicia\nclass the best noticejudicia\npracticable underrequir\nthe circumstances,propo\nincluding individualor com\nnotice to all membersgiven \nwho can be identifiedas it d\nthrough reasonable \neffortDC R\n  \nDC R RCP Rule 23\n \nIn any class actionA clas\nin which monetarynot be\nrelief is sought, thecompr\ncourt shall direct tothe ap\nthe members of thejudicia\nclass the best noticejudicia\npracticable underrequir\nthe circumstances,propo\nincluding individualor com\nnotice to all membersgiven \nwho can be identifiedas it d\nthrough reasonable \neffortFL ST\n  \nFL ST RCP Rule 1.220\n \nIn any class actionA clas\nin which monetarynot be\nrelief is sought, thecompr\ncourt shall direct tothe ap\nthe members of thejudicia\nclass the best noticejudicia\npracticable underrequir\nthe circumstances,propo\nincluding individualor com\n\n withdrawn or\nomised without\nproval of the\nl authority;\nl authority may\ne notice of such\nsed dismissal\npromise to be\nin such manner\nirects\n RCP Rule 23\ns action shall\n withdrawn or\nomised without\nproval of the\nl authority;\nl authority may\ne notice of such\nsed dismissal\npromise to be\nin such manner\nirects\n RCP Rule 1.220\ns action shall\n withdrawn or\nomised without\nproval of the\nl authority;\nl authority may\ne notice of such\nsed dismissal\npromise to be",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "will",
+      "will",
+      "shall",
+      "can",
+      "shall",
+      "can",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 615
+  },
+  "extracted_date": "2025-11-05T02:38:29.190773",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 20,
+      "offset_end": 26,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 65,
+      "offset_end": 71,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 97,
+      "offset_end": 104,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 237,
+      "offset_end": 238,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 291,
+      "offset_end": 297,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 318,
+      "offset_end": 324,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 357,
+      "offset_end": 358,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 833,
+      "offset_end": 840,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1280,
+      "offset_end": 1286,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1780,
+      "offset_end": 1787,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 2109,
+      "offset_end": 2115,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2617,
+      "offset_end": 2624,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 2964,
+      "offset_end": 2970,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 3357,
+      "offset_end": 3364,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 3524,
+      "offset_end": 3530,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 15,
+  "last_updated": "2025-11-05T02:41:37.224369",
+  "summary": "in which monetarynot be relief is sought, thecompr court shall direct tothe ap the members of thejudicia class the best noticejudicia practicable underrequir the circumstances,propo including individualor com notice to all membersgiven who can be identifiedas it d through reasonable effortDC R",
+  "summary_method": "sumy",
+  "summary_char_count": 294,
+  "original_char_count": 3666,
+  "compression_ratio": 0.08
+}

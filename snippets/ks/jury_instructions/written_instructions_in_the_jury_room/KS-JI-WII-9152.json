@@ -1,0 +1,33 @@
+{
+  "snippet_id": "KS-JI-WII-9152",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "The jury instructions shall be recorded or reduced to writing and made available to the jurors during deliberations (Kan. Sup.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:39.172689",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:07.439905",
+  "summary": "The jury instructions shall be recorded or reduced to writing and made available to the jurors during deliberations (Kan. Sup.",
+  "summary_method": "sumy",
+  "summary_char_count": 126,
+  "original_char_count": 126,
+  "compression_ratio": 1.0
+}

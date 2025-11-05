@@ -1,0 +1,77 @@
+{
+  "snippet_id": "AL-CP-JOC-1553",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "App.V, \u00a7\n14.1\n \n9\nt\n.V, \u00a7\nims\n.V,\nSParty may join,\nas independent or\n 18alternative claims, as\nmany claims as it has\nagainst opposing party\n \nVI ST FRCP Rule 18\n \n\nRule 18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nGU ST SUPER CT\nRCP Rule 18\n \nWhenever a claim is\none cognizable only\nafter another claim has\nbeen prosecuted to a\nconclusion, the two\nclaims may be joined\nin a single action;\nhowever, the court\nmay not decide the\ncontingent claim until\nthere is a judgment on\nthe principal claim\n \n32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 132
+  },
+  "extracted_date": "2025-11-05T02:38:30.463310",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 24,
+      "offset_end": 25,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 153,
+      "offset_end": 160,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 164,
+      "offset_end": 171,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 463,
+      "offset_end": 470,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:47.684991",
+  "summary": "Whenever a claim is one cognizable only after another claim has been prosecuted to a conclusion, the two claims may be joined in a single action; however, the court may grant relief in that action only in accordance with the relative substantive rights of the parties",
+  "summary_method": "sumy",
+  "summary_char_count": 267,
+  "original_char_count": 737,
+  "compression_ratio": 0.36
+}

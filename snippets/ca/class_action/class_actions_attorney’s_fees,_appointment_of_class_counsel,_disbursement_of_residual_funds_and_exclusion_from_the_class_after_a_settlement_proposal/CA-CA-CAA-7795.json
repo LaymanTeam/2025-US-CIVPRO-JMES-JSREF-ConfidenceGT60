@@ -1,0 +1,42 @@
+{
+  "snippet_id": "CA-CA-CAA-7795",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Attorney\u2019s Fees: Any agreement that has been entered into with respect to the payment of attorney's fees or the submission of an application for the approval of attorney's fees must be set forth in full in any application for approval of the dismissal or settlement of an action that has been certified as a class action (Cal Rules of Court, Rule 3.769)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 62
+  },
+  "extracted_date": "2025-11-05T02:38:37.551443",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 342,
+      "offset_end": 348,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:06.264205",
+  "summary": "Attorney\u2019s Fees: Any agreement that has been entered into with respect to the payment of attorney's fees or the submission of an application for the approval of attorney's fees must be set forth in full in any application for approval of the dismissal or settlement of an action that has been certified as a class action (Cal Rules of Court, Rule 3.769)",
+  "summary_method": "sumy",
+  "summary_char_count": 353,
+  "original_char_count": 353,
+  "compression_ratio": 1.0
+}

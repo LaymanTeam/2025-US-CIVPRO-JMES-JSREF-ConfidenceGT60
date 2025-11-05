@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1032",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 49,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "If either party serves\na written offer of\nsettlement, the other\nparty may serve a\nwritten acceptance or\na written counteroffer\nwithin 30 days.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:29.782929",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.188245",
+  "summary": "If either party serves a written offer of settlement, the other party may serve a written acceptance or a written counteroffer within 30 days.",
+  "summary_method": "sumy",
+  "summary_char_count": 142,
+  "original_char_count": 142,
+  "compression_ratio": 1.0
+}

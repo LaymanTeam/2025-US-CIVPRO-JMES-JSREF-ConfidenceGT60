@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-EOJ-470",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "(e)\nA description of the\nviceproperty to be levied\nofupon to satisfy the\nattachment\n\n \nWhere the defendant\nis a natural person,\nall of the following\nproperty may be\nattached: (1) Interests\nin real property except\nleasehold estates\nwith unexpired terms\nof less than one\nyear.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:29.502513",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:19.765685",
+  "summary": "(e) A description of the viceproperty to be levied ofupon to satisfy the attachment",
+  "summary_method": "sumy",
+  "summary_char_count": 83,
+  "original_char_count": 274,
+  "compression_ratio": 0.3
+}

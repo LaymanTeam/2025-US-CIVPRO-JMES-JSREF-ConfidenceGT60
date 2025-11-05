@@ -1,0 +1,64 @@
+{
+  "snippet_id": "AL-G-RFS-6423",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "(b) a\nsponsor shall no\nrepresent that a\nperson has won \nunconditionally\nwill be the winn\nof a prize or\nrepresent that he\nor she has won a\nprize, unless all\nof the following\nconditions are\nmet: (1) the\nperson is given\nthe prize withou\nobligation; (2) t\nperson is notifie\nat no expense\nto him or her\nwithin 15 days\nof winning the\nprize; and (3) th\nrepresentation\nis not false,\ndeceptive, or\nmisleading;\nsee provisions\napplicable to\ncivil actions and\npenalties\n \nIL ST CH 815 \u00a7\n525/20\n \n\ns\no\ni\n \nI\n \nEnforcementT\nby consumer;o\na consumerp\nwho suffers losss\nby reason ofb\nany intentionalc\n,violation mayu\nbring a civilp\naction to enforces\ne,that provision; at\nconsumer whot\nis successful ina\nutsuch an actions\nshall recover the \ntgreater of $500 orI\ntwice the amount5\norof the pecuniary \nloss, reasonable\nerattorney's\nfees, and court\ncosts incurred\nby bringing\nsuch action;\nenforcement\nby Attorney\nGeneral or\nState's Attorney;\ntviolation of any\nheof the provisions\ndof this Act is\nan unlawful\npractice under the\nConsumer Fraud\nand Deceptive\neBusiness\nPractices Act;\nall remedies,\npenalties, and\nauthority granted\nto the Attorney\nGeneral or State's\nAttorney by\nthat Act shall\nbe available to\nhim or her for the\nenforcement of\nthis Act\n\name document\nr other like\nnducement\nD ST \u00a7 48-603D\nelecommunications\nr related service;\nrohibition of\nweepstakes\noxes and\nonditions upon\nse of prize\nromotions to\nolicit authority\no provide\nelecommunications\nnd related\nervices\nL ST CH 815 \u00a7\n05/2II",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "will",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(see|see also|cf\\.|compare|but see)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 248
+  },
+  "extracted_date": "2025-11-05T02:38:35.960685",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 473,
+      "offset_end": 474,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1272,
+      "offset_end": 1273,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1469,
+      "offset_end": 1470,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:22.144878",
+  "summary": "EnforcementT by consumer;o a consumerp who suffers losss by reason ofb any intentionalc ,violation mayu bring a civilp action to enforces e,that provision; at consumer whot is successful ina utsuch an actions shall recover the tgreater of $500 orI twice the amount5 orof the pecuniary loss, reasonable erattorney's fees, and court costs incurred by bringing such action; enforcement by Attorney General or State's Attorney; tviolation of any heof the provisions dof this Act is an unlawful practice under the Consumer Fraud and Deceptive eBusiness Practices Act; all remedies, penalties, and authority granted to the Attorney General or State's Attorney by that Act shall be available to him or her for the enforcement of this Act",
+  "summary_method": "sumy",
+  "summary_char_count": 730,
+  "original_char_count": 1477,
+  "compression_ratio": 0.49
+}

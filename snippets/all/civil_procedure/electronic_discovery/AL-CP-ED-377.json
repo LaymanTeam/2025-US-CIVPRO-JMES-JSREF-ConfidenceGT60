@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-ED-377",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "1461\n \nCourt may direct\nattorney to appear\nfor conferences to\nconsider, among other\nthings, discovery of\nelectronically stored\ninformation\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:29.391418",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:17.670713",
+  "summary": "Court may direct attorney to appear for conferences to consider, among other things, discovery of electronically stored information",
+  "summary_method": "sumy",
+  "summary_char_count": 131,
+  "original_char_count": 150,
+  "compression_ratio": 0.87
+}

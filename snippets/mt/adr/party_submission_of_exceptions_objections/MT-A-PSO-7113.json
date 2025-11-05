@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MT-A-PSO-7113",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MT",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "No final decision until an opportunity has been afforded to each party adversely affected to file exceptions\n(2-4-621, MCA; ARM 1.3.223; ARM 1.7.101)",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:36.752790",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:09.576782",
+  "summary": "No final decision until an opportunity has been afforded to each party adversely affected to file exceptions",
+  "summary_method": "sumy",
+  "summary_char_count": 108,
+  "original_char_count": 149,
+  "compression_ratio": 0.72
+}

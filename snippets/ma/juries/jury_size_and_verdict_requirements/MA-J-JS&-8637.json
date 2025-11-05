@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MA-J-JS&-8637",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "5/6 of the jury is sufficient to render a verdict (ALM GL ch.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:38.171725",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:44.078970",
+  "summary": "5/6 of the jury is sufficient to render a verdict (ALM GL ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 61,
+  "original_char_count": 61,
+  "compression_ratio": 1.0
+}

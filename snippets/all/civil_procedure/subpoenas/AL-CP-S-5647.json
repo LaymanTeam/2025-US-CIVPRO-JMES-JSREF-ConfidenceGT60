@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-S-5647",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 107,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A subpoena may\nnesscommand the person\nsto whom it is directed\nto produce the books,\nness'papers, documents\nor tangible things\ndesignated therein\n \nssWI ST 805.07\n \nThe subpoena need not\nbe sealed, and may be\nsigned and issued as\nfollows: By any judge\nor clerk of a court or\nct tocourt commissioner\nor municipal judge,\nwithin the territory in\nwhich the officer or\nthe court of which he\nor she is the officer\nhas jurisdiction, to\nrequire the attendance\nof witnesses and their\nproduction of lawful\ninstruments of evidence\nin any action, matter\nor proceeding pending\nor to be examined into\nbefore any court or\nmagistrate.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 105
+  },
+  "extracted_date": "2025-11-05T02:38:34.179773",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.983756",
+  "summary": "A subpoena may nesscommand the person sto whom it is directed to produce the books, ness'papers, documents or tangible things designated therein",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 617,
+  "compression_ratio": 0.23
+}

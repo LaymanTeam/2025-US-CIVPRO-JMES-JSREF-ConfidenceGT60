@@ -1,0 +1,70 @@
+{
+  "snippet_id": "AL-CP-JOP-1652",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Summoned in by C\n \nCT R SUPER CT \n\u00a7 9-19 --Nonjoind\nand Misjoinder of\nParties\n \nDELAWARE\n \nDE ST TI 13 \u00a7 19\nNotice; opportunit\nbe heard; joinder\n \nDE R CH CT Rule\n13 Counterclaim A\nCross-Claim\n \nDE R CH CT Rule\nParties Plaintiff A\nDefendant; Capaci\n \nDE R CH CT Rule\nJoinder Of Person\nNeeded For Just\nAdjudication\n \nDE R CH CT Rule\nPermissive Joinde\nParties\n \nDE R CH CT Rule\n21 Misjoinder And\nNonjoinder Of Par\n \nDE R CH CT Rule\nClass Actions\n \n\nourt\nCIV\ner\nA person who is\nsubject to service of\n24process and whose\ny tojoinder will not\ndeprive the Court\nof jurisdiction over\nthe subject matter of\nndthe action shall be\njoined as a party in\nthe action if (1) in\n 17the person's absence\nndcomplete relief cannot\ntybe accorded among\nthose already parties,\n 19or (2) the person claims\nsan interest relating to\nthe subject of the action\nand is so situated that\nthe disposition of the\n 20action in the person's\nr Ofabsence may (i) as a\npractical matter impair\nor impede the person's\nability to protect that\ninterest or (ii) leave\ntiesany of the persons\nalready parties subject\n 23to a substantial risk\nof incurring double,\nmultiple, or otherwise\ninconsistent obligations\nby reason of the\nclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 211
+  },
+  "extracted_date": "2025-11-05T02:38:30.515858",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 34,
+      "offset_end": 35,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 103,
+      "offset_end": 104,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n13",
+      "type": "court_rule",
+      "offset_start": 158,
+      "offset_end": 165,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 371,
+      "offset_end": 378,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:49.242508",
+  "summary": "DE R CH CT Rule Joinder Of Person Needed For Just Adjudication",
+  "summary_method": "sumy",
+  "summary_char_count": 62,
+  "original_char_count": 1201,
+  "compression_ratio": 0.05
+}

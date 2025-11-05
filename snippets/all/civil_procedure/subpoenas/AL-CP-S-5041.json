@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5041",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "13\nFailure to comply \nsubpoena\n \n\nlledstored information,\nrt;in his possession or\nunder his control, if a\nreasonably accurate\naintdescription thereof is\ntgiven; but the court\narin which the action\nis pending in its\ndiscretion may vacate\nor modify the subpoena\nif it is unreasonable\nlledor oppressive.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:34.089125",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.597879",
+  "summary": "lledstored information, rt;in his possession or under his control, if a reasonably accurate aintdescription thereof is tgiven; but the court arin which the action is pending in its discretion may vacate or modify the subpoena if it is unreasonable lledor oppressive.",
+  "summary_method": "sumy",
+  "summary_char_count": 266,
+  "original_char_count": 300,
+  "compression_ratio": 0.89
+}

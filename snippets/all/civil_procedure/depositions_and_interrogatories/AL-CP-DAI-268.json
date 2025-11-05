@@ -1,0 +1,139 @@
+{
+  "snippet_id": "AL-CP-DAI-268",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "of deposition\n \nCT R SUPER CT \n\u00a7 13-6 Interrogato\nIn General\n \nCT R SUPER CT \n\u00a7 13-26 Depositio\nGeneral\n \nCT R SUPER CT\nCIV \u00a7 13-27 --\nNotice of Depositi\nGeneral Requirem\nSpecial Notice;\nNonstenographic\nRecording; Produc\nof Documents and\nThings; Depositio\nOrganization\n \nCT R SUPER CT\nCIV \u00a7 13-28 --\nPersons before Wh\nDeposition Taken;\nSubpoenas\n \nCT R SUPER CT \n\u00a7 13-29 --Place of\nDeposition\n \nCT R SUPER CT \n\u00a7 13-30 --Depositi\nProcedure\n \nCT R SUPER CT\nCIV \u00a7 13-31 --Use\nDepositions in Co\nProceedings\n \nDELAWARE\n \nDE R CH CT Rule\nDepositions Upon\nExamination\n \nDE R CH CT Rule\n31 Depositions Up\nWritten Questions\n \nDE R CH CT Rule\nUse Of Deposition\nCourt Proceedings\n\nCIV\nries;\nCIV\nns; In\non;\nents;\ntion\nn of\nom\nCIV\nCIV\non\n of\nurt\nLeave of Court must\nbe obtained only if\n 30the plaintiff seeks to\n Oraltake a deposition prior\nto the expiration of\n30 days after service\nof the summons and\noncomplaint\n \nDE R CH CT Rule 30\n 32 \ns InDE R SUPER CT RCP\nRule 30\n\nWithin 14 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 7 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 7 days\nafter being served with\nredirect questions, a\n\nIf testimony is inNo lim\nnonstenographic form,prescr\na transcript of the \nportions offered mustDE R \nbe provided \n DE R \nDE R CH CT Rule 32Rule 3\n  \nDE R SUPER CT RCPDE R \nRule 32CIV R\n  \nDE R COM PL CT\nCIV Rule 33\n\nit on number is\nibed\nCH CT Rule 33\nSUPER CT RCP\n3\nCOM PL CT\nule 33",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 286
+  },
+  "extracted_date": "2025-11-05T02:38:29.298839",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 31,
+      "offset_end": 32,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 78,
+      "offset_end": 79,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 124,
+      "offset_end": 125,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 289,
+      "offset_end": 290,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 363,
+      "offset_end": 364,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 410,
+      "offset_end": 411,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 459,
+      "offset_end": 460,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n31",
+      "type": "court_rule",
+      "offset_start": 574,
+      "offset_end": 581,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 915,
+      "offset_end": 922,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 950,
+      "offset_end": 957,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32R",
+      "type": "court_rule",
+      "offset_start": 1392,
+      "offset_end": 1400,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32C",
+      "type": "court_rule",
+      "offset_start": 1432,
+      "offset_end": 1440,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 1467,
+      "offset_end": 1474,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 1503,
+      "offset_end": 1510,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:39:15.217677",
+  "summary": "on of urt Leave of Court must be obtained only if 30the plaintiff seeks to Oraltake a deposition prior to the expiration of 30 days after service of the summons and oncomplaint",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 1542,
+  "compression_ratio": 0.11
+}

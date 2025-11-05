@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-IOJ-801",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "ID ST \u00a7 12-301\n \nNone(a) Ev\n excep\noperat\nchild s\nshall b\nthereo\nin Sec\n(b) Ev\narising\nof law\nsuppo\ninteres\n\nery judgment\nt those arising by\nion of law from\nupport orders\near interest\nn as provided\ntion 2-1303.\nery judgment\n by operation\n from a child\nrt order shall bear\nt as provided in",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:29.756891",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:27.805180",
+  "summary": "ery judgment t those arising by ion of law from upport orders ear interest n as provided tion 2-1303. ery judgment by operation from a child rt order shall bear t as provided in",
+  "summary_method": "sumy",
+  "summary_char_count": 177,
+  "original_char_count": 288,
+  "compression_ratio": 0.61
+}

@@ -1,0 +1,13 @@
+{
+  "state": "MA",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ma/adr/alternative_dispute_resolution/MA-A-ADR-7090.json"
+    }
+  ]
+}

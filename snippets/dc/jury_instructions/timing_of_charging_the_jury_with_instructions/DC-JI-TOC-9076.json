@@ -1,0 +1,42 @@
+{
+  "snippet_id": "DC-JI-TOC-9076",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DC",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The court may instruct the jury at any time after trial begins and before the jury is discharged (D.C. SCR-Civil Rule 51)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:39.164709",
+  "citations": [
+    {
+      "text": "Rule 51",
+      "type": "court_rule",
+      "offset_start": 113,
+      "offset_end": 120,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:07.013625",
+  "summary": "The court may instruct the jury at any time after trial begins and before the jury is discharged (D.C. SCR-Civil Rule 51)",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 121,
+  "compression_ratio": 1.0
+}

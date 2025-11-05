@@ -1,0 +1,21 @@
+{
+  "state": "NC",
+  "domain": "ArbitrationAwards",
+  "subdomain_count": 4,
+  "total_snippets": 5,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nc/arbitrationawards/arbitration_awards.json"
+    },
+    {
+      "$ref": "../../subdomains/nc/arbitrationawards/immunity_of_mediators,_arbitrators_and_adr_neutrals.json"
+    },
+    {
+      "$ref": "../../subdomains/nc/arbitrationawards/statutes_and_regulations.json"
+    },
+    {
+      "$ref": "../../subdomains/nc/arbitrationawards/timing_for_notice_of_arbitration_hearing.json"
+    }
+  ]
+}

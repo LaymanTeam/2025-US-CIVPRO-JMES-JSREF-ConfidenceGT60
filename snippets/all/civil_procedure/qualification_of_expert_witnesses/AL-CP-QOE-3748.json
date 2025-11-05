@@ -1,0 +1,145 @@
+{
+  "snippet_id": "AL-CP-QOE-3748",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "604 Interpreters\n \nHI ST \u00a7 626-1, Ru\n702 Testimony by\nexperts\n \nIDAHO\n \nID ST \u00a7 6-1012 Pr\nof community stan\nof health care prac\nin malpractice cas\n \nID ST \u00a7 6-1013\nTestimony of expe\nwitness on commu\nstandard\n \nID R REV Rule 70\nTestimony by expe\nwitnesses\n \nILLINOIS\n \nIL ST CH 730 \u00a7\n5/5-2-5 Expert wit\ndefendant's fitness\ninsanity or mental\nillness\n \nIL ST CH 735 \u00a7\n5/2-622 Healing a\nmalpractice\n \nIL ST CH 735 \u00a7\n5/8-911 Language\ninterpreter's privile\n \nIL ST CH 735 \u00a7\n5/8-912 Interprete\nthe deaf and hard o\nhearing's privilege\n \nIL ST CH 735 \u00a7\n5/8-1401 Languag\ninterpreter\n \nIL ST CH 735\n\u00a7 5/8-1402\nAccommodation f\nhearing disability\n \n\nle\nNo; an expert\nneed only possess\noofprofessional knowledge\ndardand expertise coupled\nticewith actual knowledge\neof applicable\ncommunity standard\nto which testimony is\nrtaddressed\nnity \nID ST \u00a7 6-1013\n \n2\nrt\nYes\n \nIL ST CH 735 \u00a7\nness;5/8-2501\n, \nrt\nge\nr for\nf\ne\nor\n\nNo\n \nID ST \u00a7 6-1013\n \nWitness must qualify as\nexpert by knowledge,\nskill, experience,\ntraining, or education\n \nID R REV Rule 702\n \nYes: in determining\nwhether a witness\nqualifies as an expert,\nthe court should\nconsider, inter alia,\nwhether the witness\nhas devoted a majority\nof his or her time in\nthe preceding five\nyears to medical\npractice, teaching, or\nresearch in relation\nto the medical care\nand type of treatment\nat issue which gave\nrise to the medical\nproblem of which the\nplaintiff complains; if\nthe proposed expert\nis retired, he or\nshe must \u201cprovide\nevidence of attendance\nand completion of\ncontinuing education\ncourses for 3 years\nprevious to giving\ntestimony\u201d\n \nIL ST CH 735 \u00a7\n5/8-2501\n\nNoneNone\n  \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "should",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 278
+  },
+  "extracted_date": "2025-11-05T02:38:32.700689",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 25,
+      "offset_end": 26,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 78,
+      "offset_end": 79,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 155,
+      "offset_end": 156,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 70",
+      "type": "court_rule",
+      "offset_start": 219,
+      "offset_end": 226,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 281,
+      "offset_end": 282,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 364,
+      "offset_end": 365,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 411,
+      "offset_end": 412,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 467,
+      "offset_end": 468,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 543,
+      "offset_end": 544,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 589,
+      "offset_end": 590,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 831,
+      "offset_end": 832,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 866,
+      "offset_end": 867,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 916,
+      "offset_end": 917,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 702",
+      "type": "court_rule",
+      "offset_start": 1025,
+      "offset_end": 1033,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1592,
+      "offset_end": 1593,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 15,
+  "last_updated": "2025-11-05T02:40:31.412573",
+  "summary": "Yes: in determining whether a witness qualifies as an expert, the court should consider, inter alia, whether the witness has devoted a majority of his or her time in the preceding five years to medical practice, teaching, or research in relation to the medical care and type of treatment at issue which gave rise to the medical problem of which the plaintiff complains; if the proposed expert is retired, he or she must \u201cprovide evidence of attendance and completion of continuing education courses for 3 years previous to giving testimony\u201d",
+  "summary_method": "sumy",
+  "summary_char_count": 540,
+  "original_char_count": 1624,
+  "compression_ratio": 0.33
+}

@@ -1,0 +1,13 @@
+{
+  "state": "KY",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ky/adr/alternative_dispute_resolution/KY-A-ADR-7060.json"
+    }
+  ]
+}

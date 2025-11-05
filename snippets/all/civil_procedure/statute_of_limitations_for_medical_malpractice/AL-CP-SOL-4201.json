@@ -1,0 +1,56 @@
+{
+  "snippet_id": "AL-CP-SOL-4201",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "be servedfor damages\nants ason placemen\nules forinadvertent,\nmmonsor unintentio\nt andof foreign o\ndbody of pati\ns maynegligent pl\ncoveryappliance or\nductionin or on pati\n andlicensed hea\nWithinprovider act\ntwentyscope of pro\nrvice ofto medical, \n extensionor dental tre\nan sixtyor operation\ned forbrought with\nartiesyears from d\nate infrom when d\nnference.reasonably s\neterminesbeen made, \nn is notlimitation pe\npassenot be less t\ndiationyears from p\nhenof leaving o\ne filedor apparatus\ner of sixty \nediator\u2019sSC ST \u00a7 15-\nn or before \n limitation\n9-125\n\n onbring action\ngical,licensed he\natment,provider ac\n operationscope of pr\nhealth careunder age o\ning withinat time of t\nfessionomission, o\nghton which c\n years afteraction is ba\nmission,limitation p\n on whichfiling actio\nion is basedtolled for n\nee yearsthan seven \nery ofminority an\nm whenthan one ye\n shoulddisability is\niscovered.Limitation \neriodtolled for m\need sixany period \nate ofparent or g\nActiondefendant\u2019s\n basedhealth care\nt andhave comm\n accidental,or collusion\nnal leavingto bring act\nbject inbehalf of in\nent or \nacement ofSC ST \u00a7 15\n apparatus \nent byFiling of N\nlth careIntent to Fi\ning withinall applicab\nfession dueperiods\nsurgical, \natmentSC ST \u00a7 15\n must be \nin two\niscovery or\niscovery\nhould have\nhowever,\nriod may\nhan three\nlacement\nf appliance\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 205
+  },
+  "extracted_date": "2025-11-05T02:38:33.032079",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 515,
+      "offset_end": 516,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1099,
+      "offset_end": 1100,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1220,
+      "offset_end": 1221,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:43.482521",
+  "summary": "onbring action gical,licensed he atment,provider ac operationscope of pr health careunder age o ing withinat time of t fessionomission, o ghton which c years afteraction is ba mission,limitation p on whichfiling actio ion is basedtolled for n ee yearsthan seven ery ofminority an m whenthan one ye shoulddisability is iscovered.Limitation eriodtolled for m eed sixany period ate ofparent or g Actiondefendant\u2019s basedhealth care t andhave comm accidental,or collusion nal leavingto bring act bject inbehalf of in ent or acement ofSC ST \u00a7 15 apparatus ent byFiling of N lth careIntent to Fi ing withinall applicab fession dueperiods surgical, atmentSC ST \u00a7 15 must be in two iscovery or iscovery hould have however, riod may han three lacement f appliance .",
+  "summary_method": "sumy",
+  "summary_char_count": 755,
+  "original_char_count": 1324,
+  "compression_ratio": 0.57
+}

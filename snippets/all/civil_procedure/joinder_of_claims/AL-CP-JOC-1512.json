@@ -1,0 +1,78 @@
+{
+  "snippet_id": "AL-CP-JOC-1512",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "state statutes and rules of civi\ninder of claims in bankruptcy c\nGeneral Provisions\nPermitting Joinder of\nClaims\nA party asserting a\nclaim may join as many\n18claims as the party has\nndagainst the opposing\nparty\n \n82AL ST RCP Rule 18\nnue \nAL R RCP Rule 18\n8 \nnd\n2\nenue\nA party asserting a\nclaim may join as many\n8claims as the party has\nandagainst the opposing\nparty\n \nle 45AK R RCP Rule 18\nction \n\n0020 SURVEYS 7\nTORY SURVEYS: Civil Law\nJoinder of Claims\nhomson Reuters August 2023\nure provides: \"A party asserti\ntive claims, as many claims a\nl procedure regarding joinder \nourt and federal courts of spec\nJoinder of Remedies\nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nAL ST RCP Rule 18\n \nAL R RCP Rule 18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\n\ns: Civil Procedure\nng a claim, counterclaim, cros\ns it has against an opposing pa\nof claims in state court civil ac\nial jurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 234
+  },
+  "extracted_date": "2025-11-05T02:38:30.448548",
+  "citations": [
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 225,
+      "offset_end": 232,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 247,
+      "offset_end": 254,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 382,
+      "offset_end": 389,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 906,
+      "offset_end": 913,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 925,
+      "offset_end": 932,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:32.540816",
+  "summary": "s: Civil Procedure ng a claim, counterclaim, cros s it has against an opposing pa of claims in state court civil ac ial jurisdiction.",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 1294,
+  "compression_ratio": 0.1
+}

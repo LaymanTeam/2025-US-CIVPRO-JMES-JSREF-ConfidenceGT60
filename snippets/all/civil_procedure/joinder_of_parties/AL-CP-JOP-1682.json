@@ -1,0 +1,99 @@
+{
+  "snippet_id": "AL-CP-JOP-1682",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "FLORIDA\n \nFL ST \u00a7 46.041 Jo\nof certain makers,\nendorsers, etc., of\nnegotiable instrum\n \nFL ST \u00a7 46.051 Jo\nof products liabilit\ninsurers\n \nFL ST \u00a7 61.518 N\nopportunity to be\nheard; joinder\n \nFL ST \u00a7 65.051 R\nestate; removing\nclouds; joinder\n \nFL ST \u00a7 85.041 Jo\n \nFL ST RCP Rule 1\nCounterclaims and\nCrossclaims\n \nFL ST RCP Rule 1\nParties\n \nFL ST RCP Rule 1\nClass Actions\n \nFL ST RCP Rule\n1.250 Misjoinder a\nNonjoinder of Par\n \n\nAny person may at\nany time be made a\ninderparty if that person's\npresence is necessary\nor proper to a complete\nentsdetermination of the\ncause.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 103
+  },
+  "extracted_date": "2025-11-05T02:38:30.520464",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 94,
+      "offset_end": 95,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 144,
+      "offset_end": 145,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 196,
+      "offset_end": 197,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 248,
+      "offset_end": 249,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 272,
+      "offset_end": 278,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 321,
+      "offset_end": 327,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 348,
+      "offset_end": 354,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n1",
+      "type": "court_rule",
+      "offset_start": 381,
+      "offset_end": 387,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:49.775852",
+  "summary": "FL ST \u00a7 46.041 Jo of certain makers, endorsers, etc., of negotiable instrum",
+  "summary_method": "sumy",
+  "summary_char_count": 75,
+  "original_char_count": 568,
+  "compression_ratio": 0.13
+}

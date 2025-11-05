@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-IOJ-742",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "DC CODE \u00a7 28-3302\n \nOn December 1,\nMarch 1, June 1,\nand September 1 of\neach year, the Chief\nFinancial Officer shall\nset the rate of interest\nthat shall be payable on\njudgments or decrees\nfor the calendar quarter\nbeginning January\n1 and adjust the rate\n\nof this State.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:29.748957",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 8,
+      "offset_end": 9,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:26.514630",
+  "summary": "On December 1, March 1, June 1, and September 1 of each year, the Chief Financial Officer shall set the rate of interest that shall be payable on judgments or decrees for the calendar quarter beginning January 1 and adjust the rate",
+  "summary_method": "sumy",
+  "summary_char_count": 231,
+  "original_char_count": 267,
+  "compression_ratio": 0.87
+}

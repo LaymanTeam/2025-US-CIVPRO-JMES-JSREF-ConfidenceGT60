@@ -1,0 +1,79 @@
+{
+  "snippet_id": "AL-CP-ED-379",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Rule 2-433 Sancti\n \nMD R RCP CIR C\nRule 2-504 Schedu\nOrder\n \nMD R RCP CIR\nCT Rule 2-504.1\nScheduling Confe\n \nMASSACHUSET\n \nMA ST RCP Rule\nGeneral Provision\nGoverning Discov\n \nMA R USDCT LR\nPatent Proceeding\n \n\nons\nT\nling\nrence\nTSNone\n \n 26\ns\nery\n 16.6\ns\n\nRule 2-422\n \nScheduling order may\ncontain provisions\nfor discovery of\nelectronically stored\ninformation\n \nMD R RCP CIR CT\nRule 2-504\n \nScheduling Conference\norder may require\nthat parties complete\nsufficient initial\ndiscovery to enable\nthem to participate\nin conference and\nmake decisions\nregarding, among\nother things, issues\nrelated to discovery of\nelectronically stored\ninformation\n \nMD R RCP CIR CT\nRule 2-504.1\n \nThe purpose of an\nelectronically stored\ninformation conference\nis for the parties to\ndevelop a plan relating\nto the discovery of\nelectronically stored\ninformation.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 130
+  },
+  "extracted_date": "2025-11-05T02:38:29.392176",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 6,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 35,
+      "offset_end": 41,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 77,
+      "offset_end": 83,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 255,
+      "offset_end": 261,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 377,
+      "offset_end": 383,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 658,
+      "offset_end": 664,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:17.722071",
+  "summary": "Scheduling Conference order may require that parties complete sufficient initial discovery to enable them to participate in conference and make decisions regarding, among other things, issues related to discovery of electronically stored information",
+  "summary_method": "sumy",
+  "summary_char_count": 249,
+  "original_char_count": 836,
+  "compression_ratio": 0.3
+}

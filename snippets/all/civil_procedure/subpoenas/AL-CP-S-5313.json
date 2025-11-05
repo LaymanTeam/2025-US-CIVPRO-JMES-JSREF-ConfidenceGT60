@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-CP-S-5313",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 67,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NM R DIST CT RCP\nRule 1-045\n \nNM R MUN CT P Rule\n8-602\n \nAny person may\ncomply with a\nsubpoena duces tecum\nfor a trial, hearing or\nexamination by having\nthe requisite books,\ndocuments or things\nproduced by a person\nable to identify them\nand testify respecting\n\nAny personFailur\nsubpoenaed shall bea subp\npaid or tendered inby a ju\nadvance authorizedoffice\ntraveling expenses andshall b\none day's witness fee ata cont\nthe time of service.A sub\n shall a\nNY CPLR \u00a7 2303the pe\n behalf\nwas is\n\ne to comply with\noena issued\ndge, clerk or\nr of the court\ne punishable as\nempt of court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 106
+  },
+  "extracted_date": "2025-11-05T02:38:34.128685",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 17,
+      "offset_end": 23,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n8",
+      "type": "court_rule",
+      "offset_start": 44,
+      "offset_end": 50,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 460,
+      "offset_end": 461,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:02.098312",
+  "summary": "Any personFailur subpoenaed shall bea subp paid or tendered inby a ju advance authorizedoffice traveling expenses andshall b one day's witness fee ata cont the time of service.A sub shall a NY CPLR \u00a7 2303the pe behalf was is",
+  "summary_method": "sumy",
+  "summary_char_count": 224,
+  "original_char_count": 577,
+  "compression_ratio": 0.39
+}

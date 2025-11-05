@@ -1,0 +1,16 @@
+{
+  "state": "LA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/la/juries/jury_size_and_verdict_requirements/LA-J-JS&-8608.json"
+    },
+    {
+      "$ref": "../../snippets/la/juries/jury_size_and_verdict_requirements/LA-J-JS&-8609.json"
+    }
+  ]
+}

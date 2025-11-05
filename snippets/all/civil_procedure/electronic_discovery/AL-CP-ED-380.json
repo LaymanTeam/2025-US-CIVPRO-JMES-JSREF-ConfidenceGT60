@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-ED-380",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "Within\n14 days after such\nconference the parties\nshall file with the\ncourt the plan and a\nstatement concerning\nany issues upon which\nthe parties cannot\nagree.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:29.392258",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:17.747099",
+  "summary": "Within 14 days after such conference the parties shall file with the court the plan and a statement concerning any issues upon which the parties cannot agree.",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 158,
+  "compression_ratio": 1.0
+}

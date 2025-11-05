@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1185",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 75,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "NY PUB AUTH \u00a7\n1299-rr\n \nThe rate of interest to\nbe paid by the authority\nupon any judgment for\nwhich it is liable shall\nnot exceed four per\ncentum per annum.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:29.801814",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:38.307764",
+  "summary": "The rate of interest to be paid by the authority upon any judgment for which it is liable shall not exceed four per centum per annum.",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 157,
+  "compression_ratio": 0.85
+}

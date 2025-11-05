@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-SOL-3976",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "n must\ndant\u2019s\n right to\n, and\nin medical\nnformation\nintiff\u2019s\nment in\nstigate\nrepare\n must\nase of\ntected\nation by\nhealth care\n1-9.2\nmedical\nn which\niquidated\nade for\nss, then\nst contain\nand\ntain and\nde for\ndamages\n $10,000,\n\n act orattorney ha\ncurred.costs and fe\nby physicia\n3-71or other he\nprovider fo\neriodcompiling, \n medicalrecords, an\nactionexpressly a\nreign objectrecords be \nt\u2019s body isinjured per\ner negligentstates that r\n act orneeded for \ndiscovered.medical ma\naction, then\n3-72care provid\nsend injure\nrequested r\nletter statin\ndoes not ha\nor control o\nwithin 21 d\nreceiving in\nperson\u2019s re\nBeginning \nday followi\nof request, \nperiod shal\nuntil date r\nletter statin\nare not in c\ncontrol of p\nreceived by\nperson or a\nLimitation \nbe tolled on\nTolling per\nexceed 90 d\ninjured per\ncourt for ex\ntolling peri\n90 days du\nto receive r\nletter statin\nin custody \nof provider\ndays.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 151
+  },
+  "extracted_date": "2025-11-05T02:38:32.989725",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.760719",
+  "summary": "act orattorney ha curred.costs and fe by physicia 3-71or other he provider fo eriodcompiling, medicalrecords, an actionexpressly a reign objectrecords be t\u2019s body isinjured per er negligentstates that r act orneeded for discovered.medical ma action, then 3-72care provid send injure requested r letter statin does not ha or control o within 21 d receiving in person\u2019s re Beginning day followi of request, period shal until date r letter statin are not in c control of p received by person or a Limitation be tolled on Tolling per exceed 90 d injured per court for ex tolling peri 90 days du to receive r letter statin in custody of provider days.",
+  "summary_method": "sumy",
+  "summary_char_count": 646,
+  "original_char_count": 880,
+  "compression_ratio": 0.73
+}

@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-R-PD-6520",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "T\nmages may be sought, limitatio\n must be followed when punitiv\n federal and state statutes aut\netting out requirements for seek\ns on punitive damages, this tab\nn, medical malpractice, consum\nndStandard of\nPunitive Dam\nClear and co\nevidence\n-20 \nges notAL ST \u00a7 6-1\n other \nar and\nidence\ntions\n-21\nges not to\n limits\n-22\nistrial if\nntioned\n jury\n-23\non of\nourt to\nngs;\nevant\nl court to\n reassess\n\n0020 SURVEYS 25\nTUTORY SURVEYS: Civil L\nPunitive Damages\nhomson Reuters August 2023\nto reward the plaintiff in cases\n and to deter future similar acti\ns part of efforts to stem civil \nhese measures usually take th\nns on the amount of punitive d\ne damages are sought, and mec\nhorizing or restricting the awa\ning punitive damages in civil \nle includes statutes that addres\ner protection, and claims aga\n Proof forConduct G\nagesto Punitive \nnvincingConsciously\ndeliberately\nin oppressio\n1-20wantonness,\nwith regard \nplaintiff\n \nAL ST \u00a7 6-1\n \n\naws: Remedies\n where compensatory damage\nvity by the defendant or others\nlitigiousness, reduce perceive\ne form of restrictions on the \namages that can be awarded, sp\nhanisms for review of punitive \nrd of punitive damages, as w\nactions.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "can"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 196
+  },
+  "extracted_date": "2025-11-05T02:38:36.071824",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 259,
+      "offset_end": 260,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 927,
+      "offset_end": 928,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:54.187708",
+  "summary": "mages may be sought, limitatio must be followed when punitiv federal and state statutes aut etting out requirements for seek s on punitive damages, this tab n, medical malpractice, consum ndStandard of Punitive Dam Clear and co evidence -20 ges notAL ST \u00a7 6-1 other ar and idence tions -21 ges not to limits -22 istrial if ntioned jury -23 on of ourt to ngs; evant l court to reassess",
+  "summary_method": "sumy",
+  "summary_char_count": 384,
+  "original_char_count": 1171,
+  "compression_ratio": 0.33
+}

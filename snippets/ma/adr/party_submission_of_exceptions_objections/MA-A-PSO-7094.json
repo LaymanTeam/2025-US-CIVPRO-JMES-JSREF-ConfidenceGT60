@@ -1,0 +1,53 @@
+{
+  "snippet_id": "MA-A-PSO-7094",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MA",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "30A, \u00a7 11)\nEach party at the time of ruling made or sought should have an opportunity to raise objection\n(801 CMR 1.01)",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:36.750849",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 5,
+      "offset_end": 6,
+      "method": "eyecite"
+    },
+    {
+      "text": "FullCaseCitation('801 CMR 1', groups={'volume': '801', 'reporter': 'CMR', 'page': '1'}, metadata=FullCaseCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, court=None, plaintiff=None, defendant=None, extra=None, antecedent_guess=None, resolved_case_name_short=None, resolved_case_name=None))",
+      "type": "fullcasecitation",
+      "offset_start": 106,
+      "offset_end": 115,
+      "method": "eyecite",
+      "metadata": {
+        "volume": "801",
+        "reporter": "CMR",
+        "page": "1"
+      }
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:08.709936",
+  "summary": "Each party at the time of ruling made or sought should have an opportunity to raise objection",
+  "summary_method": "sumy",
+  "summary_char_count": 93,
+  "original_char_count": 119,
+  "compression_ratio": 0.78
+}

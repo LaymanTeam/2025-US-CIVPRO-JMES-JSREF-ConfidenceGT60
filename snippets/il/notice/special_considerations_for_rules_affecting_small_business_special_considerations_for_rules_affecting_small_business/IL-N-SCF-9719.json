@@ -1,0 +1,33 @@
+{
+  "snippet_id": "IL-N-SCF-9719",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "IL",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Must reduce the economic impact of the rule on small businesses using specified methods, if legal and feasible; if rule may have an adverse impact on small businesses, must prepare an economic impact analysis(5 ILCS 100/5-30; 1 Ill. Adm. Code 100.415)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:39.784474",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.571519",
+  "summary": "Must reduce the economic impact of the rule on small businesses using specified methods, if legal and feasible; if rule may have an adverse impact on small businesses, must prepare an economic impact analysis(5 ILCS 100/5-30; 1 Ill. Adm. Code 100.415)",
+  "summary_method": "sumy",
+  "summary_char_count": 251,
+  "original_char_count": 251,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-T-TR-6949",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "\u00a7 166ib\nItemized verdict\nand court decision\ninstallment payme\nfuture damages\n \nEnd of Document\n\nvery\nvery;\n;\nnt of\n\n\u00a9 2023 Thoms\n\n27 V.I\n \non Reuters.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:36.641316",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:34.222005",
+  "summary": "\u00a7 166ib Itemized verdict and court decision installment payme future damages",
+  "summary_method": "sumy",
+  "summary_char_count": 76,
+  "original_char_count": 150,
+  "compression_ratio": 0.51
+}

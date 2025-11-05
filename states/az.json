@@ -1,0 +1,37 @@
+{
+  "state": "AZ",
+  "state_code": "AZ",
+  "domain_count": 9,
+  "subdomain_count": 19,
+  "total_snippets": 23,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/az/adr.json"
+    },
+    {
+      "$ref": "../domains/az/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/az/class_action.json"
+    },
+    {
+      "$ref": "../domains/az/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/az/juries.json"
+    },
+    {
+      "$ref": "../domains/az/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/az/notice.json"
+    },
+    {
+      "$ref": "../domains/az/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/az/venue.json"
+    }
+  ]
+}

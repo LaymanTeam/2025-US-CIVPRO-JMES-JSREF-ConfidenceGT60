@@ -1,0 +1,92 @@
+{
+  "snippet_id": "AL-CP-SOL-4051",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "excluding clai\non sexual acts\n \nME ST T. 24 \nNotice of clai\nsuit\n \nMARYLAND\n \nMD CTS & JU\n\u00a7 3-2A-04 Cla\nwith Director;\nof arbitrators\n \nMD CTS & JU\n\u00a7 5-109 Suits \nhealth care pr\n \nMD CTS & JU\n\u00a7 5-201 Perso\ndisabilities\n \nMD CTS & JU\n\u00a7 5-203 Fraud\nactions\n \nMD CTS & JU\n\u00a7 5-205 Perso\npresent in Sta\n \nMASSACHU\n \nMA ST 231 \u00a7\nMalpractice a\nagainst provid\nhealth care; tr\n \nMA ST 231 \u00a7\nMalpractice c\nad damnum p\n \n\nms based\n\u00a7 2903\nm before\nMedical malp\nclaim must fi\nD PROfiled with Di\nims filedof the Health\n selectionArbitration O\ncondition pre\ncommencing\nD PROmalpractice a\nagainstcircuit court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 111
+  },
+  "extracted_date": "2025-11-05T02:38:33.004907",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 90,
+      "offset_end": 91,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 148,
+      "offset_end": 149,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 192,
+      "offset_end": 193,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 233,
+      "offset_end": 234,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 269,
+      "offset_end": 270,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 321,
+      "offset_end": 322,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 380,
+      "offset_end": 381,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 420,
+      "offset_end": 421,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:37.055838",
+  "summary": "ms based \u00a7 2903 m before Medical malp claim must fi D PROfiled with Di ims filedof the Health selectionArbitration O condition pre commencing D PROmalpractice a againstcircuit court.",
+  "summary_method": "sumy",
+  "summary_char_count": 182,
+  "original_char_count": 594,
+  "compression_ratio": 0.31
+}

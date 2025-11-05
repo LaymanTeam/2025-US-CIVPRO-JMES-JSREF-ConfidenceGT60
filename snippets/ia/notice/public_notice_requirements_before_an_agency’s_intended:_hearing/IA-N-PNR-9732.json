@@ -1,0 +1,41 @@
+{
+  "snippet_id": "IA-N-PNR-9732",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Notice",
+  "subdomain": "Public Notice Requirements before an agency\u2019s intended: Hearing",
+  "text": "Mandatory, if requested by 25 persons, by a governmental subdivision, by the administrative rules review committee, by an agency, or by an association not less than 25 members; must be held 20 days after publication of the notice(Iowa Code \u00a7 17A.4; 000 IAC 0.X; 11 IAC 6.5)",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:39.785411",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 240,
+      "offset_end": 241,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:01.552878",
+  "summary": "Mandatory, if requested by 25 persons, by a governmental subdivision, by the administrative rules review committee, by an agency, or by an association not less than 25 members; must be held 20 days after publication of the notice(Iowa Code \u00a7 17A.4; 000 IAC 0.X; 11 IAC 6.5)",
+  "summary_method": "sumy",
+  "summary_char_count": 273,
+  "original_char_count": 273,
+  "compression_ratio": 1.0
+}

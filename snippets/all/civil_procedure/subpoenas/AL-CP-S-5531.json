@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5531",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 19-5-8\nunishment for\nntempt described\n-5-8 shall be\nows: when the\ns fails to attend,\ndience to the\nena, except in\nf demand and\n to pay his fees,\nurt or officer\nine the witness\nm not exceeding\nn other cases the\nor officer may\nwitness in a sum\nceeding $50 nor\nan $5, or may\non him in the\n jail, there to\n until he shall\nt to be sworn or\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:34.160555",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:05.640822",
+  "summary": "\u00a7 19-5-8 unishment for ntempt described -5-8 shall be ows: when the s fails to attend, dience to the ena, except in f demand and to pay his fees, urt or officer ine the witness m not exceeding n other cases the or officer may witness in a sum ceeding $50 nor an $5, or may on him in the jail, there to until he shall t to be sworn or .",
+  "summary_method": "sumy",
+  "summary_char_count": 335,
+  "original_char_count": 338,
+  "compression_ratio": 0.99
+}

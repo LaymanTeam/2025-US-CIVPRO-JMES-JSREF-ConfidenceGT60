@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5384",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "ND ST 31-01-16\n \nA witness who is\nsubpoenaed in two or\nmore cases by the same\nparty shall be entitled\nto one compensation\nonly from such party\nfor the same day's\nattendance or travel.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:34.138044",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.311469",
+  "summary": "A witness who is subpoenaed in two or more cases by the same party shall be entitled to one compensation only from such party for the same day's attendance or travel.",
+  "summary_method": "sumy",
+  "summary_char_count": 166,
+  "original_char_count": 183,
+  "compression_ratio": 0.91
+}

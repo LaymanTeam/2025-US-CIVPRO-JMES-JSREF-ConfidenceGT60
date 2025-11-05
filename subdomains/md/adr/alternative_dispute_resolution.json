@@ -1,0 +1,13 @@
+{
+  "state": "MD",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/md/adr/alternative_dispute_resolution/MD-A-ADR-7079.json"
+    }
+  ]
+}

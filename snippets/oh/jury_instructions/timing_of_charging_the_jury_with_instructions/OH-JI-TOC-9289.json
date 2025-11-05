@@ -1,0 +1,36 @@
+{
+  "snippet_id": "OH-JI-TOC-9289",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OH",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The court may give some or all of its instructions to the jury prior to counsel's arguments; at the commencement and during the course of the trial, the court may give the jury cautionary and other instructions related to law and procedure (Ohio Civ.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:39.185772",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:36.268920",
+  "summary": "The court may give some or all of its instructions to the jury prior to counsel's arguments; at the commencement and during the course of the trial, the court may give the jury cautionary and other instructions related to law and procedure (Ohio Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 250,
+  "original_char_count": 250,
+  "compression_ratio": 1.0
+}

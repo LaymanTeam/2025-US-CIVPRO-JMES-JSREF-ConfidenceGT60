@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5693",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 111,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A party or an\nattorney responsible\nfor the issuance\nand service of a\nsubpoena shall take\nreasonable steps to\navoid imposing undue\nburden or expense\non a person subject\nto that subpoena.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:34.186031",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.808695",
+  "summary": "A party or an attorney responsible for the issuance and service of a subpoena shall take reasonable steps to avoid imposing undue burden or expense on a person subject to that subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 185,
+  "original_char_count": 185,
+  "compression_ratio": 1.0
+}

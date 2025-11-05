@@ -1,0 +1,47 @@
+{
+  "snippet_id": "CA-A-ICH-6981",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "ADR",
+  "subdomain": "Independent Central Hearing Panel",
+  "text": "Office of Administrative Hearings; the director shall appoint and maintain a staff of full-time, and may appoint pro tempore part-time, administrative law judges\n(Cal Gov Code \u00a7 11370.2; Cal Gov Code \u00a7 11370.3)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:36.738459",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 176,
+      "offset_end": 177,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 200,
+      "offset_end": 201,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:06.189163",
+  "summary": "Office of Administrative Hearings; the director shall appoint and maintain a staff of full-time, and may appoint pro tempore part-time, administrative law judges (Cal Gov Code \u00a7 11370.2; Cal Gov Code \u00a7 11370.3)",
+  "summary_method": "sumy",
+  "summary_char_count": 210,
+  "original_char_count": 210,
+  "compression_ratio": 1.0
+}

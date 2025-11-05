@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-JOP-2123",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 75,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "All persons\nmay be joined in one\n\ninsuff\nto sup\naction\nit is lik\namoun\nrecove\nclass m\nso sm\nthe ex\nof adm\naction\nclass a\nequita\nrelief \nthe co\n(1) the\nforth i\n(1) thr\nsubdiv\n(2) wh\noppos\nacted \non gro\napplic\nthereb\nequita\nrelief \nrespec\nWhere\nand ot\nsough\nconsid\nin bot\nand (b\n \nPA ST\n \nMisjoinder of parties(a) Pre\nis not ground forClass \ndismissal of an action.more \nParties may be droppedclass m\nor added by order ofsued a\nthe court on motion ofparties\nany party or of its ownall onl\ninitiative at any stageis so n\nof the action and onjoinde\nsuch terms as are just.is imp\nAny claim against athere a\nparty may be severedlaw or\nand proceeded withto the \nseparately.claims\n of the\nRI R RCP Rule 21parties\n\nicient in amount\nport separate\ns; (7) whether\nely that the\nt which may be\nred by individual\nembers will be\nall in relation to\npense and effort\ninistering the\n as not to justify a\nction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 170
+  },
+  "extracted_date": "2025-11-05T02:38:30.590762",
+  "citations": [
+    {
+      "text": "Rule 21p",
+      "type": "court_rule",
+      "offset_start": 690,
+      "offset_end": 698,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:59.093314",
+  "summary": "icient in amount port separate s; (7) whether ely that the t which may be red by individual embers will be all in relation to pense and effort inistering the as not to justify a ction.",
+  "summary_method": "sumy",
+  "summary_char_count": 184,
+  "original_char_count": 891,
+  "compression_ratio": 0.21
+}

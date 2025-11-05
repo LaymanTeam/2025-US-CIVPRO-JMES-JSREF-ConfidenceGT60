@@ -1,0 +1,43 @@
+{
+  "snippet_id": "DC-SOP-RFD-10058",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DC",
+  "domain": "Service of Process",
+  "subdomain": "Release Following Dismissal/Failure to Serve Complaint",
+  "text": "Claimants must release a notice of lis pendens within 30 days after dismissal or termination of the underlying claim\nD.C. Code \u00a7 42-1207",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:40.111782",
+  "citations": [
+    {
+      "text": "FullLawCitation('D.C. Code \u00a7 42-1207', groups={'reporter': 'D.C. Code', 'section': '42-1207'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 117,
+      "offset_end": 136,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "D.C. Code",
+        "section": "42-1207"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:40.910184",
+  "summary": "Claimants must release a notice of lis pendens within 30 days after dismissal or termination of the underlying claim D.C. Code \u00a7 42-1207",
+  "summary_method": "sumy",
+  "summary_char_count": 136,
+  "original_char_count": 136,
+  "compression_ratio": 1.0
+}

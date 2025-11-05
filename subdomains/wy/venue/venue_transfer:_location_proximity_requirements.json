@@ -1,0 +1,13 @@
+{
+  "state": "WY",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wy/venue/venue_transfer:_location_proximity_requirements/WY-V-VTL-10473.json"
+    }
+  ]
+}

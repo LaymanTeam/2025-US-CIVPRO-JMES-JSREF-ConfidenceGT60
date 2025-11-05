@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-4979",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "IA ST \u00a7 622.74\n \nWhen a county or\ncity or any party\nhas paid the fees of\nany witness, and the\nsame is afterward\ncollected from the\ndefendant or adverse\nparty, the county, city\nor person so paying\nthe same shall, upon\nthe production of the\nreceipt of such witness\nor other satisfactory\nevidence, be entitled to\nsuch fee.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:34.080677",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:55.037493",
+  "summary": "When a county or city or any party has paid the fees of any witness, and the same is afterward collected from the defendant or adverse party, the county, city or person so paying the same shall, upon the production of the receipt of such witness or other satisfactory evidence, be entitled to such fee.",
+  "summary_method": "sumy",
+  "summary_char_count": 302,
+  "original_char_count": 319,
+  "compression_ratio": 0.95
+}

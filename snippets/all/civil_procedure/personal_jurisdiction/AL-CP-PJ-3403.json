@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3403",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 130,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The districtCusto\nor appropriate housingdesign\ncourt of this state shallunder \nexercise jurisdictionsubjec\nin both law and equityjurisdi\nover any landlord orwith r\ntenant with respect tomatter\nany conduct in thiscustod\nstate governed by this \nchapter or with respectRI ST\nto any claim arising \nfrom a transaction\nsubject to this chapter.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:31.451567",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:25.856084",
+  "summary": "The districtCusto or appropriate housingdesign court of this state shallunder exercise jurisdictionsubjec in both law and equityjurisdi over any landlord orwith r tenant with respect tomatter any conduct in thiscustod state governed by this chapter or with respectRI ST to any claim arising from a transaction subject to this chapter.",
+  "summary_method": "sumy",
+  "summary_char_count": 334,
+  "original_char_count": 337,
+  "compression_ratio": 0.99
+}

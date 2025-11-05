@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-PJ-2679",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Personal\nction may be\nsed over any\n who engages\n conduct in this\noverned by this\nr.\n \u00a7 716A.6",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:31.316863",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 85,
+      "offset_end": 86,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:10.015389",
+  "summary": "Personal ction may be sed over any who engages conduct in this overned by this r.",
+  "summary_method": "sumy",
+  "summary_char_count": 81,
+  "original_char_count": 93,
+  "compression_ratio": 0.87
+}

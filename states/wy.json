@@ -1,0 +1,31 @@
+{
+  "state": "WY",
+  "state_code": "WY",
+  "domain_count": 7,
+  "subdomain_count": 17,
+  "total_snippets": 17,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/wy/adr.json"
+    },
+    {
+      "$ref": "../domains/wy/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/wy/class_action.json"
+    },
+    {
+      "$ref": "../domains/wy/juries.json"
+    },
+    {
+      "$ref": "../domains/wy/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/wy/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/wy/venue.json"
+    }
+  ]
+}

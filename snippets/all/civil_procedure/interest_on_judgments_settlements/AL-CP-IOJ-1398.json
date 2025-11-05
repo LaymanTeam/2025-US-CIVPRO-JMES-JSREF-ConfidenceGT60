@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-IOJ-1398",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 107,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "shall conform to the\ncontract and shall bear\nthe interest agreed upon\nby the parties, which\nshall be specified in\nthe judgment.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:29.830494",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:43.535911",
+  "summary": "shall conform to the contract and shall bear the interest agreed upon by the parties, which shall be specified in the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 127,
+  "original_char_count": 127,
+  "compression_ratio": 1.0
+}

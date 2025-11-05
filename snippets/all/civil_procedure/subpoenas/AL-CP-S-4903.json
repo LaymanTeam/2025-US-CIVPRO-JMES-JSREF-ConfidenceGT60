@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-4903",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "An officer who\nholds such witness\nimprisoned after seeing\nhis or her subpoena or\nbeing satisfied of the\nfact that such person\nwas a witness shall\nbe liable for false\nimprisonment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:34.068435",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.909987",
+  "summary": "An officer who holds such witness imprisoned after seeing his or her subpoena or being satisfied of the fact that such person was a witness shall be liable for false imprisonment.",
+  "summary_method": "sumy",
+  "summary_char_count": 179,
+  "original_char_count": 179,
+  "compression_ratio": 1.0
+}

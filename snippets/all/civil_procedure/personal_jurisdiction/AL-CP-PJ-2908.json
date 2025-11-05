@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-PJ-2908",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MI ST 722.1201\n \nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal\nof this state may\nexercise personal\njurisdiction over a\nnonresident individual\nor the individual's\nguardian or conservator\nif: (1) the individual\nis personally served\nwith a summons or\ncomparable document\n\n procee\nMI ST 600.735by a tr\n before\na trust\nthat is\nin a pr\nsubjec\njurisdi\nin whi\nhave b\nadditio\nwithin\nreceip\ndeman\nsettlor\nfails to\nas req\ninstrum\nto rem\nof com\nsurcha\nmay d\n \nMI ST\n \nEnvironmental Rights.Custo\nAs to any cause ofdesign\naction arising underunder \nsections 116B.01 tosubjec\n116B.13, the districtjurisdi\ncourt may exercisewith r\npersonal jurisdictionmatter\nover any foreigncustod\ncorporation or any \nnonresident individualMN S\nin the same manner as \nif it were a domesticForeig\ncorporation or theRepre\nindividual wereA fore\na resident of thisrepres\n\nding commenced\nust beneficiary\n registration,\nee of a trust\n not registered\noper place is\nt to the personal\nction of a court\nch the trust could\neen registered.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "could"
+    ],
+    "subjects": [
+      "court",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 168
+  },
+  "extracted_date": "2025-11-05T02:38:31.358658",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:15.421118",
+  "summary": "procee MI ST 600.735by a tr before a trust that is in a pr subjec jurisdi in whi have b additio within receip deman settlor fails to as req instrum to rem of com surcha may d",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 1052,
+  "compression_ratio": 0.17
+}

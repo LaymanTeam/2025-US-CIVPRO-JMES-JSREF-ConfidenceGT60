@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-1961",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "The court shall not\norder such joinder\nunless it finds for\nspecific reasons stated\non the record that the\ninterests of judicial\neconomy and of non-\nparties which would\nbe served by such\njoinder substantially\noutweigh the interests\nof the named parties in\nnot joining additional\nparties.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:30.567034",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:55.312468",
+  "summary": "The court shall not order such joinder unless it finds for specific reasons stated on the record that the interests of judicial economy and of non- parties which would be served by such joinder substantially outweigh the interests of the named parties in not joining additional parties.",
+  "summary_method": "sumy",
+  "summary_char_count": 286,
+  "original_char_count": 286,
+  "compression_ratio": 1.0
+}

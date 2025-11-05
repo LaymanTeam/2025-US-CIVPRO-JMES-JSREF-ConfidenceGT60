@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NM-DC-MAA-8283",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NM",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "Except for punitive damages and medical care and related benefits, the aggregate dollar amount recoverable by all persons for or arising from any injury or death to a patient as a result of malpractice shall not exceed $600,000 per occurrence (N.M. Stat.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:37.878219",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:48.158773",
+  "summary": "Except for punitive damages and medical care and related benefits, the aggregate dollar amount recoverable by all persons for or arising from any injury or death to a patient as a result of malpractice shall not exceed $600,000 per occurrence (N.M. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 254,
+  "original_char_count": 254,
+  "compression_ratio": 1.0
+}

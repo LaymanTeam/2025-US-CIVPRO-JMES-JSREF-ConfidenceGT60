@@ -1,0 +1,21 @@
+{
+  "state": "IL",
+  "domain": "Class Action",
+  "subdomain_count": 4,
+  "total_snippets": 4,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/il/class_action/class_actions_attorney\u2019s_fees,_appointment_of_class_counsel,_disbursement_of_residual_funds_and_exclusion_from_the_class_after_a_settlement_proposal.json"
+    },
+    {
+      "$ref": "../../subdomains/il/class_action/class_actions_interlocutory_appeals_of_class_certification.json"
+    },
+    {
+      "$ref": "../../subdomains/il/class_action/class_actions_maintenance_based_on_particular_issues.json"
+    },
+    {
+      "$ref": "../../subdomains/il/class_action/consolidating_multi-district_cases_consolidating_multi-district_cases.json"
+    }
+  ]
+}

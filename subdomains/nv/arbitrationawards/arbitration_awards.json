@@ -1,0 +1,19 @@
+{
+  "state": "NV",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 3,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nv/arbitrationawards/arbitration_awards/NV-A-AA-7538.json"
+    },
+    {
+      "$ref": "../../snippets/nv/arbitrationawards/arbitration_awards/NV-A-AA-7539.json"
+    },
+    {
+      "$ref": "../../snippets/nv/arbitrationawards/arbitration_awards/NV-A-AA-7540.json"
+    }
+  ]
+}

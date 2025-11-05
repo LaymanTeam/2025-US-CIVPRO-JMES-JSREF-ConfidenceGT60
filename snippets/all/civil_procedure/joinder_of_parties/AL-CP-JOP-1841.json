@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-JOP-1841",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Judgment\nmay be given for one\nor more of the plaintiffs\naccording to their\nrespective rights to\nrelief and against one\nor more defendants\n\nof the\nthe de\nundes\nconce\nlitigat\nin the \nforum\ndifficu\nbe enc\nmanag\naction\n \nME R\n \nMisjoinder of parties(a) Pre\nis not ground forClass \ndismissal of an action.more \nSo long as one of theclass m\noriginal plaintiffs andsued a\none of the originalparties\ndefendants remainall onl\nas parties to theis so n\naction, parties may bejoinde\ndropped or added (a)is imp\nby amendment to athere a\npleading pursuant tolaw or\nRule 2-341 or (b) byto the \norder of the court onclaims\nmotion of any party orof the\non its own initiative atparties\nany stage of the actionthe cla\nand on such terms asof the\nare just.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 131
+  },
+  "extracted_date": "2025-11-05T02:38:30.546552",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 550,
+      "offset_end": 556,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:52.769269",
+  "summary": "of the the de undes conce litigat in the forum difficu be enc manag action",
+  "summary_method": "sumy",
+  "summary_char_count": 74,
+  "original_char_count": 734,
+  "compression_ratio": 0.1
+}

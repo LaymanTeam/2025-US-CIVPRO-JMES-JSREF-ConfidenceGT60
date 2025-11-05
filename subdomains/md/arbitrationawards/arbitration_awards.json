@@ -1,0 +1,16 @@
+{
+  "state": "MD",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/md/arbitrationawards/arbitration_awards/MD-A-AA-7468.json"
+    },
+    {
+      "$ref": "../../snippets/md/arbitrationawards/arbitration_awards/MD-A-AA-7470.json"
+    }
+  ]
+}

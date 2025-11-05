@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-1768",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "A person is\ncontingently necessary\nif (1) complete relief\niescannot be accorded\nin his absence among\nssthose already parties, or\n(2) he claims an interest\nrelating to the property\ngalor transaction which is\nersthe subject of the action\nand he is so situated\ninderthat the disposition\nt;of the action in his\nabsence may (i) as\na practical matter\nsubstantially impair\nor impede his ability\nto protect that interest\nor (ii) leave any of the\npersons already parties\nsubject to a substantial\nrisk of incurring\ndouble, multiple, or\notherwise inconsistent\nobligations by reason\nof his claimed interest.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:30.535740",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.309101",
+  "summary": "A person is contingently necessary if (1) complete relief iescannot be accorded in his absence among ssthose already parties, or (2) he claims an interest relating to the property galor transaction which is ersthe subject of the action and he is so situated inderthat the disposition t;of the action in his absence may (i) as a practical matter substantially impair or impede his ability to protect that interest or (ii) leave any of the persons already parties subject to a substantial risk of incurring double, multiple, or otherwise inconsistent obligations by reason of his claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 595,
+  "original_char_count": 595,
+  "compression_ratio": 1.0
+}

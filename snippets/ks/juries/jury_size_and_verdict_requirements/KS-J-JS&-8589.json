@@ -1,0 +1,35 @@
+{
+  "snippet_id": "KS-J-JS&-8589",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "The parties may stipulate that the jury consist of less than 12 and that a verdict majority is sufficient;\nWhen the jury consists of 12 members, the agreement of 10 jurors is sufficient to render a verdict; in all other cases, the verdict must be by agreement of all the jurors \n(K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:38.167323",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:46.627902",
+  "summary": "The parties may stipulate that the jury consist of less than 12 and that a verdict majority is sufficient; When the jury consists of 12 members, the agreement of 10 jurors is sufficient to render a verdict; in all other cases, the verdict must be by agreement of all the jurors",
+  "summary_method": "sumy",
+  "summary_char_count": 277,
+  "original_char_count": 286,
+  "compression_ratio": 0.97
+}

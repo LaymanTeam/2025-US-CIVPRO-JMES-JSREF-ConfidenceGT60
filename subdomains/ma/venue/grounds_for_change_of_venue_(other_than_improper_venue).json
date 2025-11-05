@@ -1,0 +1,13 @@
+{
+  "state": "MA",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ma/venue/grounds_for_change_of_venue_(other_than_improper_venue)/MA-V-GFC-10301.json"
+    }
+  ]
+}

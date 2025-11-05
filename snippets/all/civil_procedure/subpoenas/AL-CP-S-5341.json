@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-5341",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "RCP \u00a7 1A-1,\n5\npoenaed witness\nault thereof shall\n and pay, in\nctions or special\ndings, to the",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:34.132776",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 4,
+      "offset_end": 5,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:02.585720",
+  "summary": "5 poenaed witness ault thereof shall and pay, in ctions or special dings, to the",
+  "summary_method": "sumy",
+  "summary_char_count": 80,
+  "original_char_count": 93,
+  "compression_ratio": 0.86
+}

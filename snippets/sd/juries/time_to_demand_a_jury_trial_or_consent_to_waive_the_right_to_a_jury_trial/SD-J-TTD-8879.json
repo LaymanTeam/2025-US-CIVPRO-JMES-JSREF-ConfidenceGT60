@@ -1,0 +1,33 @@
+{
+  "snippet_id": "SD-J-TTD-8879",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "SD",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded not later than 10 days after service of the last pleading (S.D.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:38.192762",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:51.673669",
+  "summary": "A jury trial must be demanded not later than 10 days after service of the last pleading (S.D.",
+  "summary_method": "sumy",
+  "summary_char_count": 93,
+  "original_char_count": 93,
+  "compression_ratio": 1.0
+}

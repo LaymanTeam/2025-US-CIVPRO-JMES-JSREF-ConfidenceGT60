@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-758",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "GA ST \u00a7 48-6-76\n \nNo award for damages\nunder Article 2, State\nTort Claims, shall\ninclude prejudgment\ninterest.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:29.751020",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:26.894618",
+  "summary": "No award for damages under Article 2, State Tort Claims, shall include prejudgment interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 92,
+  "original_char_count": 110,
+  "compression_ratio": 0.84
+}

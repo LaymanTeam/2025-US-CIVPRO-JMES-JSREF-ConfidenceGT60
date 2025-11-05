@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4065",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Medical malp\nclaim; accrual\nlimitations\n \nMI ST 600.58\nDisabilities of\nor insanity at \nof claim; year\ntacking; remo\ninfancy disabi\nmedical malp\nexception; app\nto imprisonme\ndisability\n \nMI ST 600.58\nAbsence from\n \nMI ST 600.58\n \nMI ST 600.58\nFraudulent co\nof claim or id\nperson liable, \n \nMI ST 600.58\nTolling of stat\nlimitations or \n \n\nracticebreached by \n;action that sh\noccurred to c\nwith standard\n51breach cause\n infancyinjury; and n\naccrualall defendant\n of grace;in relation to\nval ofClaimant and\nlity;professional \nracticemust coopera\nlicationeach other re\nntreview of me\nrecords and o\nrelevant info\n53No later than\n statefrom receipt \nhealth profes\n54 Warfacility must \nwritten respo\n55claimant or c\nncealmentrepresentativ\nentity ofcontaining an\ndiscoveryto each speci\nnotice was re\n56to contain.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 119
+  },
+  "extracted_date": "2025-11-05T02:38:33.007809",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.249361",
+  "summary": "racticebreached by ;action that sh occurred to c with standard 51breach cause infancyinjury; and n accrualall defendant of grace;in relation to val ofClaimant and lity;professional racticemust coopera licationeach other re ntreview of me records and o relevant info 53No later than statefrom receipt health profes 54 Warfacility must written respo 55claimant or c ncealmentrepresentativ entity ofcontaining an discoveryto each speci notice was re 56to contain.",
+  "summary_method": "sumy",
+  "summary_char_count": 460,
+  "original_char_count": 804,
+  "compression_ratio": 0.57
+}

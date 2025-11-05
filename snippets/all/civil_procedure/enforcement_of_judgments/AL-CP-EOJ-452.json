@@ -1,0 +1,85 @@
+{
+  "snippet_id": "AL-CP-EOJ-452",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "This table covers\nmeans such as jud\nThis table exclude\nproperty), exempt\ngovernment entiti\nfraudulent transfe\nprocedures under\nJurisdiction and\nRelevant Law\nALABAMA\n \nAL ST \u00a7 6-2-32\nCommencement o\nactions -- Twenty \n \nAL ST \u00a7 6-6-70 O\nwhat property and\npersons; endorsem\non writ; taking\nof property into\npossession\n \nAL ST \u00a7 6-6-71\nProceedings with\ngarnishees\n \nAL ST \u00a7 6-6-72 L\non joint or separat\nproperty\n \nAL ST \u00a7 6-6-73 L\nin any county; hol\nof attached proper\n \nAL ST \u00a7 6-6-74 B\nwrits\n \n\n50 STATE STATU\nT\n federal statutes and rules of ci\ngment liens and levy of execu\ns creditors\u2019 remedies for secure\nions, regulation of debt collecto\nes as creditors, debt collection\nrs to avoid debt collection, as\n the Uniform Foreign Money J\nGeneral Enforcement\nProcedure\nIf the party in whose\nfavor the judgment is\ngiven is in possession\nfof the property in\nyearscontroversy, he\nshall retain it or, if\nnthe property is in\npossession of the\nentofficer seizing it, he\nshall deliver it to the\nsuccessful party, and a\nwrit of execution will\nissue for the damages\nand costs of the action;\nif the property is in\npossession of the losing\nparty, the execution\nevyshall command the\nesheriff to take the\nproperty in controversy\nand deliver it to the\nevysuccessful party and,\ndingif the property cannot\ntybe had, that he make\nthe value thereof out of\nranchthe goods and chattels,\nlands and tenements\nof the party and his\n\n0020 SURVEYS 5\nTORY SURVEYS: Civil Law\nEnforcement of Judgments\nhomson Reuters August 2023\nvil procedure, and state statute\ntion against the debtor\u2019s prope\nd debt (including mortgage for\nrs and collection agencies, deb\n processes involving insurance\nsignment for the benefit of cr\nudgments Recognition Act and\nRegistration of\nJudgment and\nAttachment of\nProperty\nAttachments may be\nlevied on real estate,\nwhether a fee simple\nor any less legal estate,\nor on personal property\nof the defendant or\nmay be executed\nby summoning any\nperson indebted to the\ndefendant or liable\nto him on a contract\nfor the delivery of\npersonal property or\nfor the payment of\nmoney which may\nbe discharged by the\ndelivery of personal\nproperty or on a\ncontract payable in\npersonal property or\na person having in his\npossession, or under\nhis control, any money\nor effects belonging to\nthe defendant; and the\nofficer executing the\nwrit must endorse such\nlevy or service thereon\n\ns: Civil Procedure\ns, regarding enforcement of ju\nrty.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "will",
+      "may",
+      "may",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 409
+  },
+  "extracted_date": "2025-11-05T02:38:29.497546",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 173,
+      "offset_end": 174,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 224,
+      "offset_end": 225,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 323,
+      "offset_end": 324,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 368,
+      "offset_end": 369,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 416,
+      "offset_end": 417,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 473,
+      "offset_end": 474,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:19.327062",
+  "summary": "federal statutes and rules of ci gment liens and levy of execu s creditors\u2019 remedies for secure ions, regulation of debt collecto es as creditors, debt collection rs to avoid debt collection, as the Uniform Foreign Money J General Enforcement Procedure If the party in whose favor the judgment is given is in possession fof the property in yearscontroversy, he shall retain it or, if nthe property is in possession of the entofficer seizing it, he shall deliver it to the successful party, and a writ of execution will issue for the damages and costs of the action; if the property is in possession of the losing party, the execution evyshall command the esheriff to take the property in controversy and deliver it to the evysuccessful party and, dingif the property cannot tybe had, that he make the value thereof out of ranchthe goods and chattels, lands and tenements of the party and his",
+  "summary_method": "sumy",
+  "summary_char_count": 891,
+  "original_char_count": 2411,
+  "compression_ratio": 0.37
+}

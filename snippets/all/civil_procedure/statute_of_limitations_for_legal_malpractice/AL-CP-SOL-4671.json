@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-SOL-4671",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "based on inj\nperson or to\nanother not \nunder contra\notherwise sp\nmust be com\nwithin three\n \nSC ST \u00a7 15-\n \nAction brou\nsection 15-3\n\u201cmust be co\nwithin three\nafter the per\nor by the ex\nreasonable d\nshould have\nthat he had a\naction.\u201d\n \nSC ST \u00a7 15-\n \n\nmalpractice\nreasonably\ndiscovered\noccurrence\nupon which\nbased then \nbe commen\nthree (3) ye\nact or acts o\nmalpractice\nreasonably\ndiscovered\n \nRI ST \u00a7 9-1\n \nd onNone\nligation \nxpress or\nept for as\nsection\nust be\n within\nAction\nury to\n rights of\narising\nct or\necified\nmenced\n years.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "should"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 97
+  },
+  "extracted_date": "2025-11-05T02:38:33.866933",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 98,
+      "offset_end": 99,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 395,
+      "offset_end": 396,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:50.299721",
+  "summary": "d onNone ligation xpress or ept for as section ust be within Action ury to rights of arising ct or ecified menced years.",
+  "summary_method": "sumy",
+  "summary_char_count": 120,
+  "original_char_count": 527,
+  "compression_ratio": 0.23
+}

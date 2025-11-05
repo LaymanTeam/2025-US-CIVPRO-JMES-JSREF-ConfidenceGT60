@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4474",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Action of annulment\nof a relatively null\ncontract: 5 years\n \nThe action of the\nobligee must be\nbrought within 1\nyear from the time he\nlearned or should have\nlearned of the act, or\nthe result of the failure\nto act, of the obligor\nthat the obligee seeks\nto annul, but never\nafter three years from\nthe date of that act or\nresult.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "should"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:33.607977",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.551389",
+  "summary": "The action of the obligee must be brought within 1 year from the time he learned or should have learned of the act, or the result of the failure to act, of the obligor that the obligee seeks to annul, but never after three years from the date of that act or result.",
+  "summary_method": "sumy",
+  "summary_char_count": 265,
+  "original_char_count": 326,
+  "compression_ratio": 0.81
+}

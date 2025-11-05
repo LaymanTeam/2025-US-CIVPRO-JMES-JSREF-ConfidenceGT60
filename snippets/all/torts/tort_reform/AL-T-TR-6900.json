@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-T-TR-6900",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Limitation on\nnoneconomic\ndamages--jury not\nto be informed\nof limit--limit--\npunitive damages,\nrequirements--ann\nincrease on damag\nlimit, amount--\nnonseverability cla\n \nMO ST 538.215\nDamage itemizatio\nby trier of fact--ex\nnoneconomic dam\nto be reduced by c\n \nMO ST 538.220\nDamages, how pai\nsecurity required\nfor future damage\npayments, when,\nduration--attorney\nfees--death of judg\ncreditor, effect\n \nMO R RCP Rule 5\nClass Actions\n \nMONTANA\n \nMT ST 25-9-403\nRequest for\nperiodic payment\nof future damages\nnonmalpractice cla\n \nMT ST 25-9-404\nPayment of attorne\nfees\n \nMT ST 25-9-411\nMedical malpracti\nnoneconomic dam\nlimitation\n \nMT ST 25-9-412\nPeriodic payment \nfuture damages in\nmedical malpractic\ncases\n \n\nual\nes\nuse\nn\ncess\nages\nourt\nd--\n's\nment\n2.08\nIn an action for\npersonal injury,\nproperty damage, or\nwrongful death in\nwhich $100,000 or\n--more of future damages\nimsis awarded, the court\nmay order the future\ndamages to be paid\nyin whole or in part by\nperiodic payments\n \nMT ST 25-9-403\nce \nages\nof\ne\n\nPunitive damages may\nbe awarded when the\ndefendant has been\nfound guilty of actual\nfraud or actual malice\n \nMT ST 27-1-221\n \n\nIn an action arisingNonec\nfrom bodily injury ormeans\ndeath when the totalnonmo\nward is in excess ofinclud\n$50,000, a plaintiff\u2019slimite\nrecovery must beand m\nreduced by any amountsuffer\npaid or payable fromdistres\na collateral sourcedisfigu\nthat does not haveof soc\nsubrogation rightsconso\n to rep\nMT ST 27-1-308humil\n  \nMT S\n \n\nonomic loss\n subjective,\nnetary loss,\ning but not\nd to physical\nental pain and\ning, emotional\ns, inconvenience,\nrement, loss\niety, loss of\nrtium, injury\nutation, and\niation\nT 25-9-411",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 258
+  },
+  "extracted_date": "2025-11-05T02:38:36.626265",
+  "citations": [
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 409,
+      "offset_end": 415,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:31.547925",
+  "summary": "In an action arisingNonec from bodily injury ormeans death when the totalnonmo ward is in excess ofinclud $50,000, a plaintiff\u2019slimite recovery must beand m reduced by any amountsuffer paid or payable fromdistres a collateral sourcedisfigu that does not haveof soc subrogation rightsconso to rep MT ST 27-1-308humil",
+  "summary_method": "sumy",
+  "summary_char_count": 315,
+  "original_char_count": 1643,
+  "compression_ratio": 0.19
+}

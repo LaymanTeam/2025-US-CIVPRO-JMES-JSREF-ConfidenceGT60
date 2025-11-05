@@ -1,0 +1,43 @@
+{
+  "snippet_id": "CA-J-JS&-8445",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "The jury may consist of 12 jurors or any number less than 12, upon which the parties may agree (Cal Code Civ Proc \u00a7 220; Cal Const, Art.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:38.153720",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 114,
+      "offset_end": 115,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:34.359393",
+  "summary": "The jury may consist of 12 jurors or any number less than 12, upon which the parties may agree (Cal Code Civ Proc \u00a7 220; Cal Const, Art.",
+  "summary_method": "sumy",
+  "summary_char_count": 136,
+  "original_char_count": 136,
+  "compression_ratio": 1.0
+}

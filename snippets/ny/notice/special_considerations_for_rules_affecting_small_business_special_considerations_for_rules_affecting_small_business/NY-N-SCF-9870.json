@@ -1,0 +1,40 @@
+{
+  "snippet_id": "NY-N-SCF-9870",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Must consider utilizing approaches that will accomplish the objectives of applicable statutes while minimizing any adverse economic impact on small businesses(NY CLS St Admin P Act \u00a7 202-b)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "will"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:39.796307",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 181,
+      "offset_end": 182,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:23.658914",
+  "summary": "Must consider utilizing approaches that will accomplish the objectives of applicable statutes while minimizing any adverse economic impact on small businesses(NY CLS St Admin P Act \u00a7 202-b)",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 189,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-S-5619",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 103,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Amount of allowa\nto witnesses for\nattendance; how a\nwhen made\n \nWV R RCP Rule 4\nSubpoena\n \nWV R CT CL Rul\nWitnesses\n \n\nnce \nIn any case at law,\nndupon a party making\naffidavit that a\nparticular book of\n5accounts, or other\nwriting or paper is\nimportant for him to\ne 12have in the trial of his\ncause, he may procure\nfrom the clerk of the\ncourt in which the\naction is pending a\nsubpoena duces tecum\nrequiring any party to\nthe action to appear\nbefore the court on a\nday named therein,\nand bring with him\nand produce before\nsuch court such book\nof accounts, or other\nwriting or paper, as\nis specified in such\nprocess, in order that\nthe same may be used\nas evidence on the trial\nof the action.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 133
+  },
+  "extracted_date": "2025-11-05T02:38:34.175522",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 73,
+      "offset_end": 79,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:07.510615",
+  "summary": "nce In any case at law, ndupon a party making affidavit that a particular book of 5accounts, or other writing or paper is important for him to e 12have in the trial of his cause, he may procure from the clerk of the court in which the action is pending a subpoena duces tecum requiring any party to the action to appear before the court on a day named therein, and bring with him and produce before such court such book of accounts, or other writing or paper, as is specified in such process, in order that the same may be used as evidence on the trial of the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 567,
+  "original_char_count": 687,
+  "compression_ratio": 0.83
+}

@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-EOJ-454",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "al of Judgment\n action to enforce\ngun before lapse\nyears but has\nen completed,\nd, or determined,\n pendens\nen filed, lien\nues and may be\ned despite lapse\n years\n \u00a7 6-9-211\nment cannot be\nd after lapse of\nrs from entry\n \u00a7 6-9-190\necution shall\nn judgment\nich execution\nt been sued out\n 10 years of its\nuntil it has been\nd by appropriate\nn or action under",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:29.497964",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 218,
+      "offset_end": 219,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:19.370030",
+  "summary": "al of Judgment action to enforce gun before lapse years but has en completed, d, or determined, pendens en filed, lien ues and may be ed despite lapse years \u00a7 6-9-211 ment cannot be d after lapse of rs from entry \u00a7 6-9-190 ecution shall n judgment ich execution t been sued out 10 years of its until it has been d by appropriate n or action under",
+  "summary_method": "sumy",
+  "summary_char_count": 346,
+  "original_char_count": 352,
+  "compression_ratio": 0.98
+}

@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-PJ-2491",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "CO ST \u00a7 14-5-201\n \n(1) Except as otherwise\nprovided in section\n1413-204, a court\nof this state has\njurisdiction to make an\ninitial child-custody\ndetermination only\nif: (a) This state is\nthe home state of the\nchild on the date of\nthe commencement\nof the proceeding, or\nwas the home state\nof the child within\nsix months before the\ncommencement of the\nproceeding and the\nchild is absent from\nthis state but a parent\nor person acting as a\nparent continues to live\nin this state; (b) A court\n\nto only a person who\napplies for such permit\nto the state licensing\nauthority and who:\n(a) Operates a winery\nlocated in the United\nStates and holds all\nstate and federal\nlicenses, permits, or\nboth, necessary to\noperate the winery,\nincluding the federal\nwinemaker's and\nblender's basic permit;\n(b) Expressly submits\nto personal jurisdiction\nin Colorado state\nand federal courts\nfor civil, criminal,\nand administrative\nproceedings and\nexpressly submits\nto venue in the\ncity and county of\nDenver, Colorado,\nas proper venue for\nany proceedings that\nmay be initiated by\nor against the state\nlicensing authority;\nand (c) Except as\nprovided in sections\n12-47-402(1) and\n12-47-406(3), does not\ndirectly or indirectly\nhave any financial\ninterest in a Colorado\nwholesaler or retailer.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 210
+  },
+  "extracted_date": "2025-11-05T02:38:31.284445",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:06.376717",
+  "summary": "to only a person who applies for such permit to the state licensing authority and who: (a) Operates a winery located in the United States and holds all state and federal licenses, permits, or both, necessary to operate the winery, including the federal winemaker's and blender's basic permit; (b) Expressly submits to personal jurisdiction in Colorado state and federal courts for civil, criminal, and administrative proceedings and expressly submits to venue in the city and county of Denver, Colorado, as proper venue for any proceedings that may be initiated by or against the state licensing authority; and (c) Except as provided in sections 12-47-402(1) and 12-47-406(3), does not directly or indirectly have any financial interest in a Colorado wholesaler or retailer.",
+  "summary_method": "sumy",
+  "summary_char_count": 774,
+  "original_char_count": 1262,
+  "compression_ratio": 0.61
+}

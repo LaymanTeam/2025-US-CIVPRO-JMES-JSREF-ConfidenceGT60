@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3319",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 123,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "nce \nOR R RCP ORCP 4\n \n\nsection or in any other\nlaw of this state may\nnot be used to acquire\npersonal jurisdiction for\na tribunal of the state to\nmodify a child support\norder of another state\nunless the requirements\nof Section 601-611 of\nthis title or Section 41\nof this act are met.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:31.438747",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:24.316204",
+  "summary": "section or in any other law of this state may not be used to acquire personal jurisdiction for a tribunal of the state to modify a child support order of another state unless the requirements of Section 601-611 of this title or Section 41 of this act are met.",
+  "summary_method": "sumy",
+  "summary_char_count": 259,
+  "original_char_count": 283,
+  "compression_ratio": 0.92
+}

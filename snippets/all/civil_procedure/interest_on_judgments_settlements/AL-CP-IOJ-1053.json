@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-1053",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "All other\njudgments or decrees\nshall bear interest at a\nper annum rate set by\nthe judge hearing the\ncomplaint from a date\ndetermined by such\njudge to be fair but in\nno event prior to the\nfiling of the complaint.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:29.785584",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.591032",
+  "summary": "All other judgments or decrees shall bear interest at a per annum rate set by the judge hearing the complaint from a date determined by such judge to be fair but in no event prior to the filing of the complaint.",
+  "summary_method": "sumy",
+  "summary_char_count": 211,
+  "original_char_count": 211,
+  "compression_ratio": 1.0
+}

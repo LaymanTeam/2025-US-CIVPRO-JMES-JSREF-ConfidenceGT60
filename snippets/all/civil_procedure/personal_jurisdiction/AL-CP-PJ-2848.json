@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-2848",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 65,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MD FAMILY \u00a7 10-304\n \nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal\nof the commonwealth\nmay exercise personal\njurisdiction over a\nnonresident individual\nor the individual's\nguardian or conservator\npursuant to the\nprovisions of chapter\ntwo hundred and\ntwenty-three A or\nunder this section.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:31.348481",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:14.277433",
+  "summary": "In a proceeding to establish, enforce, or modify a support order or to determine parentage, a tribunal of the commonwealth may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator pursuant to the provisions of chapter two hundred and twenty-three A or under this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 323,
+  "original_char_count": 344,
+  "compression_ratio": 0.94
+}

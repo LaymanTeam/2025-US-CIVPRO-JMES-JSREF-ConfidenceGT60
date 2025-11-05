@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-S-5657",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 108,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Clerk shall\n2issue subpoena, signed\nforbut otherwise blank,\nto party requesting\ncasesit, who completes it\nbefore service; attorney\n3also may issue and sign\norsubpoena on behalf of\nnedcourt; details on service\n \n9WY R RCP Rule 45\nto \n5\n\nA witness may not be\nserved with a summons\nor sued in a county\nin which he does not\nreside while going,\nreturning or attending\nin obedience to a\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:34.181610",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 221,
+      "offset_end": 228,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:08.181787",
+  "summary": "A witness may not be served with a summons or sued in a county in which he does not reside while going, returning or attending in obedience to a subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 390,
+  "compression_ratio": 0.39
+}

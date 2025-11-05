@@ -1,0 +1,136 @@
+{
+  "snippet_id": "AL-CP-DAI-315",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "TX R RCP Rule 1\nObjections to Tim\nand Place of Oral\nDeposition\n \nTX R RCP Rule\n199.5 Examination\nObjection, and\nConduct During O\nDepositions\n \nTX R RCP Rule 1\nHearing on Object\n \nTX R RCP Rule 2\nProcedure for Not\nDeposition Upon\nWritten Questions\n \nTX R RCP Rule 2\nCompelling Witne\nAttend\n \nTX R RCP Rule\n200.3 Questions a\nObjections\n \nTX R RCP Rule\n200.4 Conducting\nthe Deposition Up\nWritten Questions\n \nTX R RCP Rule 2\nSignature and Cha\n \nTX R RCP Rule 2\nCertification\n \nTX R RCP Rule 2\nDelivery\n \nTX R RCP Rule 2\nExhibits\n \nTX R RCP Rule 2\nMotion to Suppres\n \nTX R RCP Rule 2\nUse\n \nUTAH\n \n\n99.4\ne\n,\nral\n99.6\nions\n00.1\nicing\n00.2\nss to\nnd\non\n03.1\nnges\n03.2\n03.3\n03.4\n03.5\ns\n03.6\nWith some exceptions,\na party may not seek\ndiscovery before the\n\nof the deposition on\nwritten questions\n \nTX R RCP Rule 200.3\n \nWithin 14 days after\nthe notice and written\nquestions are served, a\n\nIf deposition is inNo mo\nnonstenographicwithou\nform, the party shall \n\nre than 25\nt leave of court",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 185
+  },
+  "extracted_date": "2025-11-05T02:38:29.317191",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 15,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n199",
+      "type": "court_rule",
+      "offset_start": 74,
+      "offset_end": 82,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 152,
+      "offset_end": 158,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 188,
+      "offset_end": 194,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 258,
+      "offset_end": 264,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n200",
+      "type": "court_rule",
+      "offset_start": 300,
+      "offset_end": 308,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n200",
+      "type": "court_rule",
+      "offset_start": 345,
+      "offset_end": 353,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 414,
+      "offset_end": 420,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 450,
+      "offset_end": 456,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 482,
+      "offset_end": 488,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 509,
+      "offset_end": 515,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 536,
+      "offset_end": 542,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 572,
+      "offset_end": 578,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 200",
+      "type": "court_rule",
+      "offset_start": 796,
+      "offset_end": 804,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:39:16.318782",
+  "summary": "99.4 e , ral 99.6 ions 00.1 icing 00.2 ss to nd on 03.1 nges 03.2 03.3 03.4 03.5 s 03.6 With some exceptions, a party may not seek discovery before the",
+  "summary_method": "sumy",
+  "summary_char_count": 151,
+  "original_char_count": 976,
+  "compression_ratio": 0.15
+}

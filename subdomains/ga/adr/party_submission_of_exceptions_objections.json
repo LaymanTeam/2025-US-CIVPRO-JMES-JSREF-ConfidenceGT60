@@ -1,0 +1,13 @@
+{
+  "state": "GA",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ga/adr/party_submission_of_exceptions_objections/GA-A-PSO-7018.json"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5116",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A subpoena may\nbe issued only in\naccordance with this\nrule or MCR 2.305,\n2.621(C), 9.112(D),\n9.115(I)(1), or 9.212.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:34.098573",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:58.518054",
+  "summary": "A subpoena may be issued only in accordance with this rule or MCR 2.305,",
+  "summary_method": "sumy",
+  "summary_char_count": 72,
+  "original_char_count": 115,
+  "compression_ratio": 0.63
+}

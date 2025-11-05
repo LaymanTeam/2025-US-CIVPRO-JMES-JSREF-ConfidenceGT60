@@ -1,0 +1,35 @@
+{
+  "snippet_id": "LA-J-JS&-8608",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "LA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "Cases shall be tried by a jury of 12, unless the parties stipulate that the case shall be tried by 6 jurors (La.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:38.169194",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:35.009258",
+  "summary": "Cases shall be tried by a jury of 12, unless the parties stipulate that the case shall be tried by 6 jurors (La.",
+  "summary_method": "sumy",
+  "summary_char_count": 112,
+  "original_char_count": 112,
+  "compression_ratio": 1.0
+}

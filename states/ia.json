@@ -1,0 +1,40 @@
+{
+  "state": "IA",
+  "state_code": "IA",
+  "domain_count": 10,
+  "subdomain_count": 22,
+  "total_snippets": 24,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/ia/adr.json"
+    },
+    {
+      "$ref": "../domains/ia/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/ia/class_action.json"
+    },
+    {
+      "$ref": "../domains/ia/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/ia/juries.json"
+    },
+    {
+      "$ref": "../domains/ia/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/ia/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/ia/notice.json"
+    },
+    {
+      "$ref": "../domains/ia/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/ia/venue.json"
+    }
+  ]
+}

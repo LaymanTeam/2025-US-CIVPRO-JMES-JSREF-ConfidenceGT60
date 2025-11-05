@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOJ-3878",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "This table\nurors in a master\n jury service, or\ner of Alternate\ns Impaneled\n6 alternate jurors\ne impaneled\n RCP Rule 47",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:32.886073",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 111,
+      "offset_end": 118,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:33.956111",
+  "summary": "This table urors in a master jury service, or er of Alternate s Impaneled 6 alternate jurors e impaneled RCP Rule 47",
+  "summary_method": "sumy",
+  "summary_char_count": 116,
+  "original_char_count": 118,
+  "compression_ratio": 0.98
+}

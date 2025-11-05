@@ -1,0 +1,149 @@
+{
+  "snippet_id": "AL-R-PD-6591",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "NC ST \u00a7 1D-1\nStandards for \nof punitive da\n \nNC ST \u00a7 1D-2\nElection of\nextracompens\nremedies\n \nNC ST \u00a7 1D-2\nLimitation of \nrecovery\n \nNC ST \u00a7 1D-2\nDriving while\nexemption fro\n \nNC ST \u00a7 1D-3\nBifurcated tria\n \nNC ST \u00a7 1D-3\nPunitive dama\nawards\n \nNC ST \u00a7 1D-4\ninstructions\n \nNC ST \u00a7 1D-4\nFrivolous or m\nactions; attorn\n \nNC ST \u00a7 1D-5\nJudicial review\naward\n \nNORTH DAK\n \nND ST 32-03\nWhen court o\nmay give exem\ndamages\n \nND ST 32-03\nDamages pres\nby this chapte\nexemplary da\n \nND ST 32-29\nRemedies--Fe\nexpenses of ar\nproceedings\n \n\n5\nrecovery\nmages\n0\natory\n5\namount of\n6\n impaired;\nm cap\n0\nl\n5\nges\n0 Jury\n5\nalicious\neys' fees\n0\n of\nOTAClear and co\nevidence\n.2-11 \nr juryND ST \u00a7 32-\nplary \n-35\ncribed\nr exclude\nmages\n.3-21\nes and\nbitration\n\nnvincingOppression,\nactual malic\n \n03.2-11ND ST \u00a7 32\n \n\nfrom a defe\noperation o\nvehicle if th\nof the defen\noperating th\nvehicle wo\nto an offen\nwhile impa\n \nNC ST \u00a7 20\n \nNC ST \u00a7 20\n \nNC ST \u00a7 20\n \nNC ST \u00a7 1D\n \n fraud, orShall not ex\netimes the a\ncompensato\n-03.2-11or two hun\nthousand d\nwhichever \nprovided, h\nno award o\ndamages m\nmade if the\nis not entitl\ncompensato\n \nND ST \u00a7 3\n \n\nndant's\nf a motor\ne actions\ndant in\ne motor\nuld give rise\nse of driving\nired under\n-138.1\n-138.2\n-138.5\n-26\nceed two\nmount of\nry damages\ndred fifty\nollars,\nis greater;\nowever, that\nf exemplary\nay be\n claimant\ned to\nry damages\n2-03.2-11",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 260
+  },
+  "extracted_date": "2025-11-05T02:38:36.100717",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 51,
+      "offset_end": 52,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 100,
+      "offset_end": 101,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 139,
+      "offset_end": 140,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 182,
+      "offset_end": 183,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 213,
+      "offset_end": 214,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 249,
+      "offset_end": 250,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 277,
+      "offset_end": 278,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 323,
+      "offset_end": 324,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 669,
+      "offset_end": 670,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 781,
+      "offset_end": 782,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 895,
+      "offset_end": 896,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 908,
+      "offset_end": 909,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 921,
+      "offset_end": 922,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 934,
+      "offset_end": 935,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1107,
+      "offset_end": 1108,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:41:25.413438",
+  "summary": "ndant's f a motor e actions dant in e motor uld give rise se of driving ired under -138.1 -138.2 -138.5 -26 ceed two mount of ry damages dred fifty ollars, is greater; owever, that f exemplary ay be claimant ed to ry damages 2-03.2-11",
+  "summary_method": "sumy",
+  "summary_char_count": 234,
+  "original_char_count": 1349,
+  "compression_ratio": 0.17
+}

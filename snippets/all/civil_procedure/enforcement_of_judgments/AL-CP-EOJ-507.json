@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-EOJ-507",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "t--requiring the payment\nof money, or the\ndelivery of the\nenspossession of property,\nare to be enforced by\ns--execution\n \nIA ST \u00a7 626.1\nhen \nchesExecutions may issue\nat any time before the\nLiensjudgment is barred\nnts--by the statute of\npertylimitations; and upon\nthose in the district and\nappellate courts, into\nany county which the\nparty ordering may\ndirect\n \nIA ST \u00a7 626.2\ners \nhin\nt\nber\nt\nwrit--\nance\nance\nord\nries\nnd",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:29.516873",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 128,
+      "offset_end": 129,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 367,
+      "offset_end": 368,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:20.658638",
+  "summary": "hen chesExecutions may issue at any time before the Liensjudgment is barred nts--by the statute of pertylimitations; and upon those in the district and appellate courts, into any county which the party ordering may direct",
+  "summary_method": "sumy",
+  "summary_char_count": 221,
+  "original_char_count": 420,
+  "compression_ratio": 0.53
+}

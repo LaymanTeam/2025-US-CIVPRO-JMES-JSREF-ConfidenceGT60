@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-EOJ-679",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 64,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "App.V, \u00a751.8\n51.1 \n \n\nent may be\nd if sale of\nty fails\n.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:29.563471",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a751.8', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 12,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:23.488751",
+  "summary": "ent may be d if sale of ty fails",
+  "summary_method": "sumy",
+  "summary_char_count": 32,
+  "original_char_count": 62,
+  "compression_ratio": 0.52
+}

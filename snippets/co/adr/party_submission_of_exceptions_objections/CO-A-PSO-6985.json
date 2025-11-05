@@ -1,0 +1,31 @@
+{
+  "snippet_id": "CO-A-PSO-6985",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CO",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "May file exceptions within 30 days of the decision\n(C.R.S.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 10
+  },
+  "extracted_date": "2025-11-05T02:38:36.739133",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:21.953803",
+  "summary": "May file exceptions within 30 days of the decision",
+  "summary_method": "sumy",
+  "summary_char_count": 50,
+  "original_char_count": 58,
+  "compression_ratio": 0.86
+}

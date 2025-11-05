@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-CP-S-5478",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 83,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "PA ST RCP Rule 2\nForm of Subpoena\n \nPA ST RCP Rule 2\nForm of Notice to\nAttend\n \nPA ST RCP Rule 2\nForm of Notice to\nProduce\n \nPA ST RCP Rule\n234.9 Notice and\nAcknowledgemen\nReceipt of Subpoe\nMail\n \n\n34.6\n34.7\n34.8\nt of\nna by\n\nusually-travelled route\nfrom the place named\nin the subpoena and\nwho remains there\novernight shall be\npaid commutation of\nlodging and subsistence\nfor each such night in\nan additional amount\nequal to the per diem\nwitness fee.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:34.151688",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 46,
+      "offset_end": 52,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 90,
+      "offset_end": 96,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n234",
+      "type": "court_rule",
+      "offset_start": 135,
+      "offset_end": 143,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:04.830467",
+  "summary": "usually-travelled route from the place named in the subpoena and who remains there overnight shall be paid commutation of lodging and subsistence for each such night in an additional amount equal to the per diem witness fee.",
+  "summary_method": "sumy",
+  "summary_char_count": 224,
+  "original_char_count": 449,
+  "compression_ratio": 0.5
+}

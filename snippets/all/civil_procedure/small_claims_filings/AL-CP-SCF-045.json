@@ -1,0 +1,89 @@
+{
+  "snippet_id": "AL-CP-SCF-045",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "Application \nAllowance of App\nFrom the Small Cl\nand Conciliation\n \nFLORIDA\n \nFL ST \u00a7 34.041 Fi\nfees\n \nFL ST RCP Rule\n1.190 Amended\nand Supplemental\nPleadings\n \nFL ST SM CL Ru\n7.010 Title and Sc\n \nFL ST SM CL Ru\n7.020 Applicabilit\nof Rules of Civil\nProcedure\n \nFL ST SM CL Ru\n7.040 Clerical and\nAdministrative Du\nof Clerk\n \nFL ST SM CL Ru\n7.050 Commencem\nof Action; Stateme\nClaim\n \n\nbits,\nFiling a new small\nclaims action: for\nclaims for damages\n02for $500 or less, $5;\nfor claims over $500\nand up to $2,500, $10;\nefor claims in excess of\n of$2,500, $45\n \nDC R RCP Rule 202\ne 5 \neal\nfor\neal\naims\n$50 for claims less than\n$100; $75 for claims of\nling$100 or more but not\nmore than $500; $170\nfor claims of $500 or\nmore but not more than\n$2,500; $295 for claims\nof $2,500 but not more\nthan $15,000; $395\nfor claims more than\nle$15,000\nope \nFL ST \u00a7 34.041\nle \ny\nle\nties\nle\nent\nnt of\n\nActions are\ncommenced by filing\na statement of claim,\nverification, and notice\n(together with an\nexact copy for each\ndefendant), printed\non plain white paper\napproximately 8 \u00bd\ninches wide by 11\ninches long\n \nDC R SM CL Rule 3\n \nMust file statement\nof claim; clerk may\nassist in preparation\nand other papers to\nbe filed at request of\nlitigant, but clerk is\nnot required to prepare\npapers on constructive\nservice, substituted\nservice, supplementary\nproceedings, or\ndiscovery\n \nFL ST SM CL Rule\n7.050\n \n\nNo party is requiredForm \nto file an answer, plea,Allow\nor defense in writing,from t\nexcept to assert a set-and C\noff or counterclaimBranc\n Divisi\nDC R SM CL Rule 5 \n DC R\nApp.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "litigant",
+      "defendant",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 288
+  },
+  "extracted_date": "2025-11-05T02:38:29.022120",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 83,
+      "offset_end": 84,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n1",
+      "type": "court_rule",
+      "offset_start": 112,
+      "offset_end": 118,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 202",
+      "type": "court_rule",
+      "offset_start": 564,
+      "offset_end": 572,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 843,
+      "offset_end": 844,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 1099,
+      "offset_end": 1105,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n7",
+      "type": "court_rule",
+      "offset_start": 1367,
+      "offset_end": 1373,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 1539,
+      "offset_end": 1545,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:10.118134",
+  "summary": "No party is requiredForm to file an answer, plea,Allow or defense in writing,from t except to assert a set-and C off or counterclaimBranc Divisi DC R SM CL Rule 5",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 1557,
+  "compression_ratio": 0.1
+}

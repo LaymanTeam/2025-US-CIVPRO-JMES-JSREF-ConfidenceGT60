@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-5473",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 82,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OR ST \u00a7 44.558\n \nEvery witness, exceptCourt \na salaried police officerbench\nattending a coroner'smay e\ninquest during workingimpos\nhours, shall be paid atsancti\nthe rate of $5 per dayimpos\nduring the necessaryand ad\nperiod of attendance.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:34.151049",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:04.721850",
+  "summary": "Every witness, exceptCourt a salaried police officerbench attending a coroner'smay e inquest during workingimpos hours, shall be paid atsancti the rate of $5 per dayimpos during the necessaryand ad period of attendance.",
+  "summary_method": "sumy",
+  "summary_char_count": 219,
+  "original_char_count": 237,
+  "compression_ratio": 0.92
+}

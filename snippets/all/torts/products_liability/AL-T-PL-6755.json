@@ -1,0 +1,157 @@
+{
+  "snippet_id": "AL-T-PL-6755",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "DISTRICT OF\nCOLUMBIA\n \nDC CODE \u00a7 7-15\nImmunity\n \nDC CODE \u00a7 7-25\nDefinitions\n \nDC CODE \u00a7 7-25\nLiability\n \nDC CODE \u00a7 7-25\nExemptions\n \nDC CODE \u00a7 7-25\nFirearms Bounty F\n \nDC CODE \u00a7 7-25\nDefinitions\n \nDC CODE \u00a7 7-25\nLiability\n \nDC CODE \u00a7 7-25\nExemptions\n \nDC CODE \u00a7 50-1\nEvidentiary effect;\nbasis for civil liabi\n \nFLORIDA\n \nFL ST \u00a7 90.407\nSubsequent remed\nmeasures\n \nFL ST \u00a7 499.029\nCancer Drug Dona\nProgram\n \nFL ST \u00a7 765.517\nRights and duties \ndeath\n \nFL ST \u00a7 768.1256\nGovernment rules\ndefense\n \n\nAny manufacturer\nor dealer of firearms\nwho can be shown\n31.17by a preponderance\nof the evidence to\nhave knowingly and\n31.01willfully engaged in the\nillegal sale of a firearm\nshall be held strictly\n31.02liable in tort\n \nDC CODE \u00a7 7-2531.02\n31.03 \nAny manufacturer,\nimporter, or dealer of\n31.04an assault weapon or\nundmachine gun shall be\nheld strictly liable in\n51.01tort, without regard\nto fault or proof of\ndefect, for all direct and\n51.02consequential damages\nthat arise from bodily\ninjury or death if the\n51.03bodily injury or death\nproximately results\nfrom the discharge of\n707the assault weapon or\nmachine gun in the\nlityDistrict of Columbia\n \nDC CODE \u00a7 7-2551.02\n \nExcept as permitted\nby this section, a\nlegal action against\niala firearms dealer\nor manufacturer on\nbehalf of the state or its\nagencies is prohibited\ntion \nFL ST \u00a7 790.331\n \nat\n\nNone\n \nNone\n \n\nNoneA pers\n accord\nsubch\napplic\ngift la\nstate, \ngood f\nis not \nact in \ncrimin\nor adm\nprocee\n \nDC C\n \nNoneA pers\n in goo\nwithou\naccord\nof this\nthe an\nlaws o\nor a fo\nor atte\nmay n\nto any\nfor da\nnot be\ncrimin\nand m\nsubjec\npenalt\nin any\nprocee\n\non that acts in\nance with this\napter or with the\nable anatomical\nw of another\nor attempts in\naith to do so,\nliable for the\na civil action,\nal prosecution,\ninistrative\nding\nODE \u00a7 7-1531.17\non who acts\nd faith and\nt negligence in\n with the terms\n part or under\natomical gift\nf another state\nreign country,\nmpts to do so,\not be subject\n civil action\nmages, may\n subject to any\nal proceeding,\nay not be\nt to discipline,\ny, or liability\n administrative\nding",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "can",
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 365
+  },
+  "extracted_date": "2025-11-05T02:38:36.364402",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 31,
+      "offset_end": 32,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 57,
+      "offset_end": 58,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 86,
+      "offset_end": 87,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 113,
+      "offset_end": 114,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 141,
+      "offset_end": 142,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 176,
+      "offset_end": 177,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 205,
+      "offset_end": 206,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 232,
+      "offset_end": 233,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 260,
+      "offset_end": 261,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 327,
+      "offset_end": 328,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 370,
+      "offset_end": 371,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 413,
+      "offset_end": 414,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 456,
+      "offset_end": 457,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 722,
+      "offset_end": 723,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1152,
+      "offset_end": 1153,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1328,
+      "offset_end": 1329,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1776,
+      "offset_end": 1777,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 17,
+  "last_updated": "2025-11-05T02:41:28.636990",
+  "summary": "31.03 Any manufacturer, importer, or dealer of 31.04an assault weapon or undmachine gun shall be held strictly liable in 51.01tort, without regard to fault or proof of defect, for all direct and 51.02consequential damages that arise from bodily injury or death if the 51.03bodily injury or death proximately results from the discharge of 707the assault weapon or machine gun in the lityDistrict of Columbia",
+  "summary_method": "sumy",
+  "summary_char_count": 406,
+  "original_char_count": 2052,
+  "compression_ratio": 0.2
+}

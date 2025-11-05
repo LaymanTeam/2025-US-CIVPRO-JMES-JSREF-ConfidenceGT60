@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2961",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 76,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Alegal r\ncourt of this stateshall b\nmay exercise personalthe jur\njurisdiction over anycourts\nnonresident or hisin all c\nor her executor orand pr\nadministrator as to anbroug\naction or proceedinghim, h\nauthorized by thisadmin\nsection in the mannerlegal r\notherwise provided byeither \nlaw.nonres\n for da\nMO ST 407.1107or pro\n action\ngrowi\nout of\noperat\nAn ap\nsuch n\nexecu\nor oth\nrepres\nsecret\nMisso\nattorn\nupon w\nserved\nin suit\nto suc\nprocee\nagreem\nnonres\nproces\nserved\nsame \nvalidit\nserved\n \nMO S\n \n\n Vehicle Drivers.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:31.369624",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:16.561306",
+  "summary": "Alegal r court of this stateshall b may exercise personalthe jur jurisdiction over anycourts nonresident or hisin all c or her executor orand pr administrator as to anbroug action or proceedinghim, h authorized by thisadmin section in the mannerlegal r otherwise provided byeither law.nonres for da MO ST 407.1107or pro action growi out of operat An ap such n execu or oth repres secret Misso attorn upon w served in suit to suc procee agreem nonres proces served same validit served",
+  "summary_method": "sumy",
+  "summary_char_count": 483,
+  "original_char_count": 515,
+  "compression_ratio": 0.94
+}

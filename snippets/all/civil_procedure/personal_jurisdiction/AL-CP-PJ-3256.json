@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3256",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 115,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Any such act shall be\nconsidered to be the\ndoing of an insurance\n\nis section does\neclude other\nds of obtaining\nction over a\n, beneficiary, or\nperson receiving\nty from the trust.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:31.429090",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:22.973060",
+  "summary": "is section does eclude other ds of obtaining ction over a , beneficiary, or person receiving ty from the trust.",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 177,
+  "compression_ratio": 0.63
+}

@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-PJ-2449",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Any person,\nnot a member of the\nBar of Arkansas,\nwho shall commit or\nwho shall conspire\nto commit any act\ndefined by the law of\nthis state to be barratry\nor maintenance, or who\nshall solicit for himself\nor for another person\nwho is not a member of\nthe Bar of Arkansas in\nany manner or by any\nmethod the handling\nof claims or litigation\ninvolving injuries to\npersons or damage\nto property, in such\na manner as would\nconstitute the practice\nof law, shall be deemed\nto have submitted\nhimself to the personal\njurisdiction of any\ncircuit or chancery",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "would",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 101
+  },
+  "extracted_date": "2025-11-05T02:38:31.274785",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:05.678926",
+  "summary": "Any person, not a member of the Bar of Arkansas, who shall commit or who shall conspire to commit any act defined by the law of this state to be barratry or maintenance, or who shall solicit for himself or for another person who is not a member of the Bar of Arkansas in any manner or by any method the handling of claims or litigation involving injuries to persons or damage to property, in such a manner as would constitute the practice of law, shall be deemed to have submitted himself to the personal jurisdiction of any circuit or chancery",
+  "summary_method": "sumy",
+  "summary_char_count": 544,
+  "original_char_count": 544,
+  "compression_ratio": 1.0
+}

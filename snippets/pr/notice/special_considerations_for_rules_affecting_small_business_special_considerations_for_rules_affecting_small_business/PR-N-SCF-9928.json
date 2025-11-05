@@ -1,0 +1,33 @@
+{
+  "snippet_id": "PR-N-SCF-9928",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "PR",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Agency may, at its discretion, modify financial penalties and reporting requirements for small businesses and provide a description of financial impact on small businesses(3 L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.85,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:39.800181",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:36.470635",
+  "summary": "Agency may, at its discretion, modify financial penalties and reporting requirements for small businesses and provide a description of financial impact on small businesses(3 L.P.R.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 182,
+  "original_char_count": 182,
+  "compression_ratio": 1.0
+}

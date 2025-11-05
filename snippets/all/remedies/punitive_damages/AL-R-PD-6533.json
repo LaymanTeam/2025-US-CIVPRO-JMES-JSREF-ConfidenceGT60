@@ -1,0 +1,121 @@
+{
+  "snippet_id": "AL-R-PD-6533",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "disclosure; civ\nliability; fee; d\n \nAZ ST \u00a7 44-4\nDamages\n \nAZ ST \u00a7 44-1\nHomeowner a\nrecover dama\n \nAZ ST \u00a7 44-1\nLiability\n \nAZ ST \u00a7 44-1\nSurety bond;\nprocedures to\nor establish; c\naction at law; \nliability\n \nAZ ST \u00a7 44-1\nAction for rec\ndamages by b\n \nAZ ST \u00a7 44-1\nVoidable cont\nwaiver voidab\ndamages\n \nAZ ST \u00a7 46-4\nAllowing life \nof a vulnerabl\nto be endange\nneglect; viola\nclassification;\nremedy; defin\n \nAZ ST \u00a7 49-2\nEnforcement;\nfund; inspecti\ninformation g\ncivil penalties\n \nARKANSAS\n \nAR ST \u00a7 16-5\nStandards for \npunitive dama\n \nAR ST \u00a7 16-5\nBurden of pro\naward of puni\ndamages\n\nil\nefinition\n03\n378.05\nction to\nges\n695\n708\n obtain\nlaim by\nlimit of\n711\novery of\nuyer\n796\nracts;\nle;\n55\nor health\ne adult\nred by\ntion;\n civil\nition\n87\n use of\nons and\nathering;\nDefendant is\ncompensator\n5-206 \naward ofAR ST \u00a7 16-\nges \nPlaintiff\u2019s bu\n5-207of proof is cl\nof forconvincing e\ntive \nAR ST \u00a7 16-\n\n liable forEither or bo\ny damagesfollowing ag\nfactors were\n55-206and related t\ninjury for w\nrdencompensato\near andwere awarde\nvidencedefendant k\nought to hav\n55-207light of the s\n\nth of the(a) Shall no\ngravatingthan the gre\n presentthe followi\no theTwo hundr\nhichthousand d\nry damages($250,000)\nd: (1) thethree times\nnew orof compens\ne known, indamages aw\nurroundingin the actio\n\nt be more\nater of\nng: (1)\ned fifty\nollars\n; or (2)\n the amount\natory\narded\nn, not to",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 245
+  },
+  "extracted_date": "2025-11-05T02:38:36.075814",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 42,
+      "offset_end": 43,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 65,
+      "offset_end": 66,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 105,
+      "offset_end": 106,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 130,
+      "offset_end": 131,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 214,
+      "offset_end": 215,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 257,
+      "offset_end": 258,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 308,
+      "offset_end": 309,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 412,
+      "offset_end": 413,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 496,
+      "offset_end": 497,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 540,
+      "offset_end": 541,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 808,
+      "offset_end": 809,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 885,
+      "offset_end": 886,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:41:54.605450",
+  "summary": "th of the(a) Shall no gravatingthan the gre presentthe followi o theTwo hundr hichthousand d ry damages($250,000) d: (1) thethree times new orof compens e known, indamages aw urroundingin the actio",
+  "summary_method": "sumy",
+  "summary_char_count": 197,
+  "original_char_count": 1356,
+  "compression_ratio": 0.15
+}

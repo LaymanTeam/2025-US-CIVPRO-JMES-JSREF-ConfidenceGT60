@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-2660",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "IN ST TRIAL P Rule\n4.4\n \nIf a foreign corporation\nmakes a contract with\na resident of Iowa\nionto be performed in\nwhole or in part by\neither party in Iowa,\nor if such foreign\nalcorporation commits\na tort in whole or in\npart in Iowa against a\nresident of Iowa, such\nacts shall be deemed\n\nbasis consistent with\nthe constitutions of\nIndiana and the United\nStates for the exercise\nof personal jurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:31.314653",
+  "citations": [
+    {
+      "text": "Rule\n4",
+      "type": "court_rule",
+      "offset_start": 14,
+      "offset_end": 20,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:09.592809",
+  "summary": "basis consistent with the constitutions of Indiana and the United States for the exercise of personal jurisdiction.",
+  "summary_method": "sumy",
+  "summary_char_count": 115,
+  "original_char_count": 401,
+  "compression_ratio": 0.29
+}

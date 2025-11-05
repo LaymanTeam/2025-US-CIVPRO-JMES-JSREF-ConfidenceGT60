@@ -1,0 +1,13 @@
+{
+  "state": "RI",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ri/juries/jury_size_and_verdict_requirements/RI-J-JS&-8846.json"
+    }
+  ]
+}

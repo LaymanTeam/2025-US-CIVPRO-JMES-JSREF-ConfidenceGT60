@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-2253",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "A person\nwho is subject to\nservice of process shall\nbe joined as a party\nin the action if: (a) In\nassthe person's absence\ns;complete relief cannot\nbe accorded among\nthose already parties; or\n(b) The person claims\ncrossan interest relating to\nthe subject of the action\nand is so situated that\ntiesthe disposition of the\ndant;action in the person's\nabsence may: 1.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:30.612667",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:01.637203",
+  "summary": "A person who is subject to service of process shall be joined as a party in the action if: (a) In assthe person's absence s;complete relief cannot be accorded among those already parties; or (b) The person claims crossan interest relating to the subject of the action and is so situated that tiesthe disposition of the dant;action in the person's absence may: 1.",
+  "summary_method": "sumy",
+  "summary_char_count": 362,
+  "original_char_count": 362,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-IOJ-835",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Structured, periodic,\nor other nonlump-\nsum payments ordered\npursuant to section\n668.3, subsection 7,\nshall reflect interest\nin accordance with\nannuity principles\n \nIA ST \u00a7 668.13\n \nExcept as otherwise\nprovided in accordance\nrestwith law, and including\nany judgment rendered\non or after July 1, 1973,\nrestagainst the state or\nany agency or political\ninuesubdivision of the\nll;state: (a) Any judgment\n ratesrendered by a court of\nthis state before July\n1, 1980, shall bear\nrestinterest as follows: (1)\nOn and after the day\non which the judgment\nis rendered and before\nJuly 1, 1980, at the rate\nof 8% per annum; (2)\non and after July 1,\n1980, and before July\n1, 1982, at the rate of\n12% per annum; (3)\non and after July 1,\n1982, and before July\n1, 1986, at the rate of\n15% per annum; and\n(4) on and after July\n1, 1986, at the rate\nprovided by subsection\n(e).",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 153
+  },
+  "extracted_date": "2025-11-05T02:38:29.761963",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 171,
+      "offset_end": 172,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:28.589683",
+  "summary": "Structured, periodic, or other nonlump- sum payments ordered pursuant to section 668.3, subsection 7, shall reflect interest in accordance with annuity principles",
+  "summary_method": "sumy",
+  "summary_char_count": 162,
+  "original_char_count": 856,
+  "compression_ratio": 0.19
+}

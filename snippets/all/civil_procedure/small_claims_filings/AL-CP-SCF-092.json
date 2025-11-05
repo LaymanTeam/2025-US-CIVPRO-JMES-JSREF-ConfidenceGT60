@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-SCF-092",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "\u00a7 55\nAppeals generally\n \n\nOK ST T. 12 \u00a7 1764\n \nIn district court, $150\nfiling fee for civil\nactions worth $10,000\nor less\n \nOK ST T. 28 \u00a7 152\n \nUpon filing the motion\nrequesting transfer, the\ndefendant shall pay to\nfthe clerk of the court\nfan amount equal to\nthe difference between\nthe fee paid by the\ndefendant as required\nnsferby ORS 46.570 and\nthe fee required of\na defendant under\neesORS 21.160.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:29.052986",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 38,
+      "offset_end": 39,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 136,
+      "offset_end": 137,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:12.136830",
+  "summary": "In district court, $150 filing fee for civil actions worth $10,000 or less",
+  "summary_method": "sumy",
+  "summary_char_count": 74,
+  "original_char_count": 399,
+  "compression_ratio": 0.19
+}

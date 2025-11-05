@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-IOJ-1237",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 84,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "NC ST \u00a7 1C-1828\nf just \nTo the amount awarded\nas compensation by\nthe commissioners or a\njury or judge, the judge\nshall add interest at the\nrate of six percent (6%)\nper annum on said\namount from the date\nof taking to the date\nof judgment.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:29.807450",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:40.055531",
+  "summary": "f just To the amount awarded as compensation by the commissioners or a jury or judge, the judge shall add interest at the rate of six percent (6%) per annum on said amount from the date of taking to the date of judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 220,
+  "original_char_count": 237,
+  "compression_ratio": 0.93
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-PJ-3000",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 83,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(2) A\ner of a duly\nzed state, county,\nnicipal peace\nf another state of\nited States who\n this state in fresh\nt under authority\n Uniform Act\nsh Pursuit shall\nmed to have\nhis or her consent\nubject to the\nf this state, and\nction by the\ner shall constitute\nent contact\nhis state for the",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:31.380043",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.343159",
+  "summary": "er of a duly zed state, county, nicipal peace f another state of ited States who this state in fresh t under authority Uniform Act sh Pursuit shall med to have his or her consent ubject to the f this state, and ction by the er shall constitute ent contact his state for the",
+  "summary_method": "sumy",
+  "summary_char_count": 273,
+  "original_char_count": 281,
+  "compression_ratio": 0.97
+}

@@ -1,0 +1,43 @@
+{
+  "snippet_id": "DC-JI-TFS-9075",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "DC",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "At the close of the evidence or earlier as directed by the court; after the close of evidence a party may file a request for instructions on issues that could not have reasonably been anticipated (D.C. SCR-Civil Rule 51)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "could"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:39.164607",
+  "citations": [
+    {
+      "text": "Rule 51",
+      "type": "court_rule",
+      "offset_start": 212,
+      "offset_end": 219,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:06.996549",
+  "summary": "At the close of the evidence or earlier as directed by the court; after the close of evidence a party may file a request for instructions on issues that could not have reasonably been anticipated (D.C. SCR-Civil Rule 51)",
+  "summary_method": "sumy",
+  "summary_char_count": 220,
+  "original_char_count": 220,
+  "compression_ratio": 1.0
+}

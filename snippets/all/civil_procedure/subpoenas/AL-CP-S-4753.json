@@ -1,0 +1,53 @@
+{
+  "snippet_id": "AL-CP-S-4753",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AK ST \u00a7 09.20.150\n \nCourt may void or\nmodify subpoena if\nit is unreasonable\nor oppressive, or it\nmay condition denial\nof motion to quash\n\nvoce, \nwhich\nhear a\nengag\ncase, a\nis suff\nthe pa\nimpos\npayme\n \nAL ST\n \nFailur\nwithou\nexcuse\nsubpo\nthat pe\ndeeme\nthe co\nthe su\n \nAL ST\n \nWitness fee of $12.50A witn\nfor not more than threedisobe\nhours, or $25 for eachserved\nday; mileage of over 30shall a\nmiles is reimbursed atthe pa\nrate allowed for statethe att\nemployeeswitnes\n and al\nAK R ADMIN Rule 7that pa\n by the\nwitnes\nforfeit\nmay b\ncivil a\n \nAK ST\n \nFailur\nsubpo\ndeeme\ncourt\n \n\nin open court,\n the court must\nt any time, unless\ned in the trial of a\nnd, if the excuse\nicient, release\nrty from any fine\ned, without the\nnt of costs.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 139
+  },
+  "extracted_date": "2025-11-05T02:38:34.040168",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 7t",
+      "type": "court_rule",
+      "offset_start": 486,
+      "offset_end": 493,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:51.474360",
+  "summary": "Witness fee of $12.50A witn for not more than threedisobe hours, or $25 for eachserved day; mileage of over 30shall a miles is reimbursed atthe pa rate allowed for statethe att employeeswitnes and al AK R ADMIN Rule 7that pa by the witnes forfeit may b civil a",
+  "summary_method": "sumy",
+  "summary_char_count": 260,
+  "original_char_count": 726,
+  "compression_ratio": 0.36
+}

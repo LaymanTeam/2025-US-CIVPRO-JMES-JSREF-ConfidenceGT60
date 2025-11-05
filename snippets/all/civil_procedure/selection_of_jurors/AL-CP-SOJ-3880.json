@@ -1,0 +1,133 @@
+{
+  "snippet_id": "AL-CP-SOJ-3880",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "47\nThe court may permit\nthe parties or their\n0attorneys to conduct\nthe examination or\nmay itself conduct the\nexamination\n7 \nAK R RCP Rule 47\n \nThe court conducts\nthe examination but\n47may allow the parties\noror their counsel to ask\nDire;additional questions\n \nAZ ST RCP Rule 47(b)\n \nThe court conducts\nthe examination but\n1may allow the parties\nor their counsel to ask\n--additional questions\n by \nAR R RCP Rule 47\n\nto be impaneled\n \nAL ST RCP Rule 47\n \n3 peremptory\nchallenges per side,\nbut where multiple\nparties having adverse\ninterests are aligned\non the same side, 3\nperemptory challenges\nare allowed to each\nsuch party represented\nby a different attorney\n \nAK R RCP Rule 47\n \n4 peremptory\nchallenges per side; if\ntwo or more parties on\na side have an adverse\ninterest, the court\nmay allow additional\nperemptory challenges,\nbut each side shall have\nan equal number of\nperemptory challenges;\nif the parties on a side\nare unable to agree\nupon the allocation of\nperemptory challenges\namong themselves,\nthe allocation shall be\ndetermined by the court\n \nAZ ST RCP Rule 47(e)\n \n3 peremptory\nchallenges per side\n \nAR R RCP Rule 47\n \n\nThe court hasAltern\ndiscretion to setimpan\nprocedures for the \nexercise of challengesAK R\n  \nAK R RCP Rule 47\n \nThe parties exerciseUp to \ntheir challenges bymay b\nalternate strikes on \nthe list of jurors,AZ ST\nbeginning with the \nplaintiff, until the\nperemptory challenges\nare exhausted\n \nAZ ST RCP Rule 47(a)\n \nEach party is furnishedUp to \nwith a list, from whichjurors\neach may strike theimpan\nnames of 3 jurors and \nreturn the list so struckAR R\nto the judge \n \n\nate jurors may be\neled\n RCP Rule 47\n6 alternate jurors\ne impaneled\n RCP Rule 47(f)\n2 additional\n may be\neled\n RCP Rule 47",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "plaintiff",
+      "party",
+      "parties",
+      "attorney",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 293
+  },
+  "extracted_date": "2025-11-05T02:38:32.886830",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 133,
+      "offset_end": 140,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47(b)",
+      "type": "court_rule",
+      "offset_start": 270,
+      "offset_end": 280,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 406,
+      "offset_end": 413,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 443,
+      "offset_end": 450,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 671,
+      "offset_end": 678,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47(e)",
+      "type": "court_rule",
+      "offset_start": 1063,
+      "offset_end": 1073,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1120,
+      "offset_end": 1127,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1233,
+      "offset_end": 1240,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47(a)",
+      "type": "court_rule",
+      "offset_start": 1431,
+      "offset_end": 1441,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1627,
+      "offset_end": 1634,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47(f)",
+      "type": "court_rule",
+      "offset_start": 1671,
+      "offset_end": 1681,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1713,
+      "offset_end": 1720,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:40:33.984539",
+  "summary": "The court conducts the examination but 1may allow the parties or their counsel to ask --additional questions by AR R RCP Rule 47",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 1720,
+  "compression_ratio": 0.07
+}

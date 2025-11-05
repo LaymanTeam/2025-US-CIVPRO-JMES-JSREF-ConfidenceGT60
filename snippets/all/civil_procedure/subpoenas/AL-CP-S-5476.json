@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5476",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 82,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Every witness,\nexcept a salaried police\nofficer attending a\ncoroner's inquest\nduring working hours,\nshall be paid mileage\nat the rate of $0.07\nfor each mile circular\nactually and necessarily\ntravelled between the\nplace named in the\nsubpoena and the place\nof residence of the\nwitness.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:34.151307",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.797099",
+  "summary": "Every witness, except a salaried police officer attending a coroner's inquest during working hours, shall be paid mileage at the rate of $0.07 for each mile circular actually and necessarily travelled between the place named in the subpoena and the place of residence of the witness.",
+  "summary_method": "sumy",
+  "summary_char_count": 283,
+  "original_char_count": 283,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "SC-CA-CAA-8032",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "SC",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "A minimum percentage (50%) of residual funds must be distributed to the South Carolina Bar Foundation (Rule 23, SCRCP)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:37.579956",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 103,
+      "offset_end": 110,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:43.687722",
+  "summary": "A minimum percentage (50%) of residual funds must be distributed to the South Carolina Bar Foundation (Rule 23, SCRCP)",
+  "summary_method": "sumy",
+  "summary_char_count": 118,
+  "original_char_count": 118,
+  "compression_ratio": 1.0
+}

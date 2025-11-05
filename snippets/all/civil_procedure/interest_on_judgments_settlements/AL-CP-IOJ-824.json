@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-IOJ-824",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "IN ST 24-4.6-1-101\n \nWhenever, by final\ndecree or judgment,\na sum of money is\nadjudged to be due any\nperson from the state,\nan execution shall not\nissue but the judgment\nshall draw interest at\nan annual rate of six\n\nIC 1971, 24- 4.5 or this\narticle; (b) And from\nthe date an itemized\nbill shall have been\nrendered and payment\ndemanded on an\naccount stated, account\nclosed or for money\nhad and received for\nthe use of another and\nretained without his\nconsent.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:29.760093",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.309905",
+  "summary": "Whenever, by final decree or judgment, a sum of money is adjudged to be due any person from the state, an execution shall not issue but the judgment shall draw interest at an annual rate of six",
+  "summary_method": "sumy",
+  "summary_char_count": 193,
+  "original_char_count": 458,
+  "compression_ratio": 0.42
+}

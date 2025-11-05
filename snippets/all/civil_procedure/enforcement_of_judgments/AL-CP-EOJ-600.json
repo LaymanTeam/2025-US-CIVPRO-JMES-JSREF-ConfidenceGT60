@@ -1,0 +1,90 @@
+{
+  "snippet_id": "AL-CP-EOJ-600",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "TN ST \u00a7 28-3-110\nMiscellaneous acti\naffidavit\n \nTN R USDCTED \n69.1 Application F\nWrit Of Execution\n \nTEXAS\n \n\nWhen a party is\nentitled to enforce\na judgment for the\npayment of money, a\nwrit of execution or\na writ of execution\nthby garnishment may\nissue; party seeking\nexecution shall make\nourtsapplication for a writ\nand shall serve a copy\nof said application\nupon adverse counsel;\noriginal of the\n Realapplication will be\nfiled with the clerk,\ntogether with the\nappropriate number\nof copies; counsel\nshall also prepare and\nfile a United States\nMarshals Service Form\n285 for each person\nto be served; clerk\nptionwill issue the writ\nand forward it, along\nwith other documents,\nto the United States\nMarshal for service;\nUnited States Marshal\n;will make a return of\nservice to the clerk and\nwill mail a copy of the\nreturn to counsel for\nding;the executing party\nies, \nTN R USDCTED LR\n69.1\n \nons;\nLR\nor\nA judgment creditor\nis entitled to aid from\n\nIf judgment is for\nspecific property,\ncourt may issue writ\nof possession or other\nsufficient process\n \nTN ST \u00a7 26-1-101\n \nMoney judgments are\nenforced by execution\n \nTN ST \u00a7 26-1-103\n \nThe court may: (1)\norder the judgment\n\n10 yearsJudgm\n revive\nTN ST \u00a7 25-5-105 \n TN ST\nTN ST \u00a7 28-3-110 \n \nOn the expirationA dor\nof the four-yearmay b\n\nent may be\nd by scire facias\n \u00a7 25-4-101\nmant judgment\ne revived by scire",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall",
+      "will",
+      "shall",
+      "will",
+      "will",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "counsel",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 235
+  },
+  "extracted_date": "2025-11-05T02:38:29.549930",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1053,
+      "offset_end": 1054,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1116,
+      "offset_end": 1117,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1196,
+      "offset_end": 1197,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1221,
+      "offset_end": 1222,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1311,
+      "offset_end": 1312,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:22.841452",
+  "summary": "When a party is entitled to enforce a judgment for the payment of money, a writ of execution or a writ of execution thby garnishment may issue; party seeking execution shall make ourtsapplication for a writ and shall serve a copy of said application upon adverse counsel; original of the Realapplication will be filed with the clerk, together with the appropriate number of copies; counsel shall also prepare and file a United States Marshals Service Form 285 for each person to be served; clerk ptionwill issue the writ and forward it, along with other documents, to the United States Marshal for service; United States Marshal ;will make a return of service to the clerk and will mail a copy of the return to counsel for ding;the executing party ies,",
+  "summary_method": "sumy",
+  "summary_char_count": 752,
+  "original_char_count": 1354,
+  "compression_ratio": 0.56
+}

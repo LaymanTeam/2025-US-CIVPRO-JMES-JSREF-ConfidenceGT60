@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MS-V-LOT-10316",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "Venue",
+  "subdomain": "Limitations on the Number of Venue Changes and Contractual Choices of Venue",
+  "text": "A civil suit shall not be removed more than once (Miss.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:40.253190",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:09.513294",
+  "summary": "A civil suit shall not be removed more than once (Miss.",
+  "summary_method": "sumy",
+  "summary_char_count": 55,
+  "original_char_count": 55,
+  "compression_ratio": 1.0
+}

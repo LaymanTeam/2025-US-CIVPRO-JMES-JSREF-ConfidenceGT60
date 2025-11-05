@@ -1,0 +1,123 @@
+{
+  "snippet_id": "AL-CP-EOJ-591",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 48,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "thereon\n \nSC ST \u00a7 15-35-51\nClerk shall keep\nabstract of judgme\n \nSC ST \u00a7 15-35-52\nEntries in abstract\njudgments; index t\njudgments\n \nSC ST \u00a7 15-35-53\nJudgment roll\n \nSC ST \u00a7 15-35-54\nDocketing transcri\nwith clerks of othe\ncourts; effect there\n \nSC ST \u00a7 15-35-81\nJudgments lien on\nestate continue for\nyears\n \nSC ST \u00a7 15-35-82\nJudgments do not\nconstitute a lien on\nexempt property\n \nSC ST \u00a7 15-35-83\nPayment of taxes b\nlienholders\n \nSC ST \u00a7 15-35-84\nAttorneys as agent\njudgment creditors\nservice of process\n \nSC ST \u00a7 15-35-85\nTermination of age\nfor service of proc\n \nSC ST \u00a7 15-35-86\nEnrollment of\nappointments and\nrevocations\n \nSC ST \u00a7 15-35-87\nService of process\nother manner suffi\n \nSC ST \u00a7 15-39-10\nKinds of execution\n \n\njudgment for the\ncollection of such\n0installments as have\nbecome due and shall\nntsbe in the usual form\nbut shall have endorsed\n0thereon, by the attorney\n ofor person issuing\noit, a direction to the\nsheriff to collect the\namount due on such\n0judgment, with interest\nand costs.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 170
+  },
+  "extracted_date": "2025-11-05T02:38:29.546750",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 71,
+      "offset_end": 72,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 139,
+      "offset_end": 140,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 172,
+      "offset_end": 173,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 251,
+      "offset_end": 252,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 314,
+      "offset_end": 315,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 387,
+      "offset_end": 388,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 437,
+      "offset_end": 438,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 513,
+      "offset_end": 514,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 571,
+      "offset_end": 572,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 633,
+      "offset_end": 634,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 690,
+      "offset_end": 691,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:39:22.619411",
+  "summary": "judgment for the collection of such 0installments as have become due and shall ntsbe in the usual form but shall have endorsed 0thereon, by the attorney ofor person issuing oit, a direction to the sheriff to collect the amount due on such 0judgment, with interest and costs.",
+  "summary_method": "sumy",
+  "summary_char_count": 274,
+  "original_char_count": 998,
+  "compression_ratio": 0.27
+}

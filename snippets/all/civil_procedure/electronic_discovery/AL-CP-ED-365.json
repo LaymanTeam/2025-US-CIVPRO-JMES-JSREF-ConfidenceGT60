@@ -1,0 +1,67 @@
+{
+  "snippet_id": "AL-CP-ED-365",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "When\nmaking an order under\nthis Section, the court\nmay determine whether\nthe likely burden\nor expense of the\nproposed discovery,\nincluding electronically\nstored information,\noutweighs the likely\nbenefit, taking into\naccount the amount\nin controversy, the\nresources of the parties,\nthe importance of the\nissues in the litigation,\nand the importance of\nthe requested discovery\nin resolving the issues\n \nIL R S CT Rule 201\n \n\nID R RCP Rule 26compi\n electro\nor stor\ntangib\nare in \ncontro\nand th\nto the \nas if th\nsubjec\nreques\nof doc\noppos\n \nID ST\n \nAbsen\ncircum\ncourt \nsancti\nrules o\nfailing\nelectro\ninform\nresult \ngood-\nof an e\ninform\n \nID R R\n \nNoneNone\n  \n\nlations, including\nnically recorded\ned data, and\nle objects that\nthe custody or\nl of such party\nat are relevant\nallegations,\ney were the\nt of a continuing\nt for production\numents from an\ning party\n \u00a7 39-8706\nt exceptional\nstances, a\nmay not impose\nons under these\nn a party for\n to provide\nnically stored\nation lost as a\nof the routine,\nfaith operation\nlectronic\nation system\nCP Rule 37",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 182
+  },
+  "extracted_date": "2025-11-05T02:38:29.388714",
+  "citations": [
+    {
+      "text": "Rule 201",
+      "type": "court_rule",
+      "offset_start": 411,
+      "offset_end": 419,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26c",
+      "type": "court_rule",
+      "offset_start": 432,
+      "offset_end": 440,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 854,
+      "offset_end": 855,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 37",
+      "type": "court_rule",
+      "offset_start": 1035,
+      "offset_end": 1042,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:17.447263",
+  "summary": "When making an order under this Section, the court may determine whether the likely burden or expense of the proposed discovery, including electronically stored information, outweighs the likely benefit, taking into account the amount in controversy, the resources of the parties, the importance of the issues in the litigation, and the importance of the requested discovery in resolving the issues",
+  "summary_method": "sumy",
+  "summary_char_count": 398,
+  "original_char_count": 1042,
+  "compression_ratio": 0.38
+}

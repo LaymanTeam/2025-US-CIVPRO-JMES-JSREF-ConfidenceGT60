@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-G-RFS-6511",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "\u00a7\n56105\n\nmatter inp\nviolation ofo\nsubsection (b)p\nshall be liable tos\nthe United Statess\nofin an amount \nof $10,000 per2\nviolation for3\neach mailing to \nan individualA\nof nonmailable \ndmatter; or2\nwho fails to3\ncomply with the \nrequirements of\nsubsection (c)(2)\nshall be liable to\nthe United States;\ne(2) enforcement:\nhe Postal\ntService shall,\nin accordance\nwith the same\noprocedures as set\nforth in section\n3012(b), provide\nfor the assessment\nleof civil penalties\nunder this section\n \n39 U.S.C.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 79
+  },
+  "extracted_date": "2025-11-05T02:38:35.983986",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:23.874883",
+  "summary": "matter inp violation ofo subsection (b)p shall be liable tos the United Statess ofin an amount of $10,000 per2 violation for3 each mailing to an individualA of nonmailable dmatter; or2 who fails to3 comply with the requirements of subsection (c)(2) shall be liable to the United States; e(2) enforcement: he Postal tService shall, in accordance with the same oprocedures as set forth in section 3012(b), provide for the assessment leof civil penalties under this section",
+  "summary_method": "sumy",
+  "summary_char_count": 470,
+  "original_char_count": 497,
+  "compression_ratio": 0.95
+}

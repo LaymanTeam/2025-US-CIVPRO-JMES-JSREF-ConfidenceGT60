@@ -1,0 +1,44 @@
+{
+  "snippet_id": "UT-A-AA-7712",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "UT",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "\u00a7 78B-11-120)\nFor court-annexed nonbinding arbitration, the arbitrator(s) shall prepare and file with the court an award within 20 days after the conclusion of the hearing (Utah R. Ct. ADR 102)\nAn arbitrator may award punitive damages or other exemplary relief and may award reasonable attorney's fees and other reasonable expenses of arbitration (Utah Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:37.116163",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:24.955545",
+  "summary": "For court-annexed nonbinding arbitration, the arbitrator(s) shall prepare and file with the court an award within 20 days after the conclusion of the hearing (Utah R. Ct. ADR 102) An arbitrator may award punitive damages or other exemplary relief and may award reasonable attorney's fees and other reasonable expenses of arbitration (Utah Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 348,
+  "original_char_count": 362,
+  "compression_ratio": 0.96
+}

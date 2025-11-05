@@ -1,0 +1,40 @@
+{
+  "snippet_id": "KY-N-SCF-9743",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "KY",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "If small business may be impacted, the administrative body must e-mail a copy of the regulation to the CEO of the Commission on Small Business Advocacy within 1 working day after the regulation is filed(KRS \u00a7 13A.270)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:39.786345",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 207,
+      "offset_end": 208,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:07.927182",
+  "summary": "If small business may be impacted, the administrative body must e-mail a copy of the regulation to the CEO of the Commission on Small Business Advocacy within 1 working day after the regulation is filed(KRS \u00a7 13A.270)",
+  "summary_method": "sumy",
+  "summary_char_count": 217,
+  "original_char_count": 217,
+  "compression_ratio": 1.0
+}

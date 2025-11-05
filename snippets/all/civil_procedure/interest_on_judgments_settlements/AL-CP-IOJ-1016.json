@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-1016",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "of settlement which\nis made and rejected\nby the plaintiff, and is\nfiled with the court.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 16
+  },
+  "extracted_date": "2025-11-05T02:38:29.781109",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:25.803182",
+  "summary": "of settlement which is made and rejected by the plaintiff, and is filed with the court.",
+  "summary_method": "sumy",
+  "summary_char_count": 87,
+  "original_char_count": 87,
+  "compression_ratio": 1.0
+}

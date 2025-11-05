@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3605",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 158,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "thstanding s.\n, a court may\nse personal\nction over a\n who is the\nt of a petition\nnder s. 980.02\nhough the\n is not served\nvided under s.\n(1) or (2) with\nied petition and\nons or with an\nfor detention\ns. 980.04(1)\ne person has\nd a probable\nhearing under s.\n(2).",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:31.500648",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:29.306740",
+  "summary": "thstanding s. , a court may se personal ction over a who is the t of a petition nder s. 980.02 hough the is not served vided under s. (1) or (2) with ied petition and ons or with an for detention s. 980.04(1) e person has d a probable hearing under s. (2).",
+  "summary_method": "sumy",
+  "summary_char_count": 256,
+  "original_char_count": 258,
+  "compression_ratio": 0.99
+}

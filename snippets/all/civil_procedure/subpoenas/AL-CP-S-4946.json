@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4946",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "An attorney\nuleadmitted to practice\nlaw in this state, as an\nofficer of the court,\nmay also issue and\nsign such subpoena on\nbehalf of (a) a court\nin which the attorney\nhas appeared for a\nparty; or (b) a court\nin which a production\nis compelled by the\nsubpoena, if the\nproduction pertains\nto an action pending\nin a court where the\nattorney has appeared\nfor a party in that case.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:34.075761",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:54.589703",
+  "summary": "An attorney uleadmitted to practice law in this state, as an officer of the court, may also issue and sign such subpoena on behalf of (a) a court in which the attorney has appeared for a party; or (b) a court in which a production is compelled by the subpoena, if the production pertains to an action pending in a court where the attorney has appeared for a party in that case.",
+  "summary_method": "sumy",
+  "summary_char_count": 377,
+  "original_char_count": 377,
+  "compression_ratio": 1.0
+}

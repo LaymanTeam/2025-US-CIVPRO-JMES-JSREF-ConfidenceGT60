@@ -1,0 +1,35 @@
+{
+  "snippet_id": "KS-SOP-RFD-10076",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "Service of Process",
+  "subdomain": "Release Following Dismissal/Failure to Serve Complaint",
+  "text": "The party filing a pendency of the action notice shall within 30 days after any satisfaction of the judgment entered in such action, or any other final disposition thereof, cause to be filed with such clerk of the district court a notice that all claims in such action are released\nK.S.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:40.113673",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:02.390050",
+  "summary": "The party filing a pendency of the action notice shall within 30 days after any satisfaction of the judgment entered in such action, or any other final disposition thereof, cause to be filed with such clerk of the district court a notice that all claims in such action are released",
+  "summary_method": "sumy",
+  "summary_char_count": 281,
+  "original_char_count": 288,
+  "compression_ratio": 0.98
+}

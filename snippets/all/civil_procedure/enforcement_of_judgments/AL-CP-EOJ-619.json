@@ -1,0 +1,52 @@
+{
+  "snippet_id": "AL-CP-EOJ-619",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "A judgment is rendered\nby the court when\nit is signed by the\njudge or by the clerk\nat the judge's written\naultdirection; judgment\nis entered when it is\nfiled in the office of\nthe clerk of court;\nentjudgment is perfected\nby the taxation of costs\nand the insertion of the\namount thereof in the\njudgment; judgment\nttedis granted when given\nisfyorally in open court on\nthe record; judge or the\nformclerk upon the written\nentsorder of the judge may\nsign the judgment;\njudgment shall be\nentered by the clerk\nentsupon rendition; after\natteran order or judgment\nis entered, either party\nmay serve upon the\nionother a written notice\nentof entry containing the\ndate of entry; notice\niefof entry of judgment\norderor order must be given\nwithin 21 days after\ny ofthe entry of judgment\norceor order to constitute\nnotice\n \nWI ST 806.06\n of \n;\n\n(e) the court in which\nor the justice by whom\nit was rendered; (f) the\ndate of docketing the\njudgment; (g) there\nshall also be a column\nfor the notation of\nexecutions, if any shall\nbe issued, upon the\njudgment\n \nWV ST \u00a7 38-3-5\n \nAt the time of entry of\na judgment directing\nin whole or in part the\npayment of money, or\na judgment naming\na spouse, and upon\npayment of the exact\namount of the fee\nprescribed, the clerk\nof circuit court shall\nenter the judgment\nin the judgment\nand lien docket,\narranged alphabetically,\nincluding all of the\nfollowing: (a) The\nfull name and place\nof residence of each\njudgment debtor and\nof the spouse or former\nspouse of the judgment\ndebtor if the spouse is\nnamed in a judgment.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "must",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 277
+  },
+  "extracted_date": "2025-11-05T02:38:29.556448",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1047,
+      "offset_end": 1048,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:23.649643",
+  "summary": "A judgment is rendered by the court when it is signed by the judge or by the clerk at the judge's written aultdirection; judgment is entered when it is filed in the office of the clerk of court; entjudgment is perfected by the taxation of costs and the insertion of the amount thereof in the judgment; judgment ttedis granted when given isfyorally in open court on the record; judge or the formclerk upon the written entsorder of the judge may sign the judgment; judgment shall be entered by the clerk entsupon rendition; after atteran order or judgment is entered, either party may serve upon the ionother a written notice entof entry containing the date of entry; notice iefof entry of judgment orderor order must be given within 21 days after y ofthe entry of judgment orceor order to constitute notice",
+  "summary_method": "sumy",
+  "summary_char_count": 805,
+  "original_char_count": 1538,
+  "compression_ratio": 0.52
+}

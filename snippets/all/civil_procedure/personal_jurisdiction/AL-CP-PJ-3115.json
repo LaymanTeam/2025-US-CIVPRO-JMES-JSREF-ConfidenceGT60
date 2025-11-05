@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-PJ-3115",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 98,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "NJ ST 2A:34-65\n \n(a) In a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage,\na tribunal of this state\nmay exercise personal\njurisdiction over a\nnonresident individual\nor the individual's\nguardian or conservator\nif: (1) the individual\nis personally served\nwith notice within\nthis state; (2) the\nindividual submits\nto the jurisdiction of\nthis state by consent,\nby entering a general\nappearance or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\npersonal jurisdiction;\n(3) the individual\nresided with the child\nin this state; (4) the\n\nNoneCusto\n design\nunder \nTransf\nis sub\njurisdi\nwith r\nmatter\ncustod\n \nNM S\n \n\ndians.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 108
+  },
+  "extracted_date": "2025-11-05T02:38:31.401019",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:19.676834",
+  "summary": "(a) In a proceeding to establish or enforce a support order or to determine parentage, a tribunal of this state may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if: (1) the individual is personally served with notice within this state; (2) the individual submits to the jurisdiction of this state by consent, by entering a general appearance or by filing a responsive document having the effect of waiving any contest to personal jurisdiction; (3) the individual resided with the child in this state; (4) the",
+  "summary_method": "sumy",
+  "summary_char_count": 568,
+  "original_char_count": 671,
+  "compression_ratio": 0.85
+}

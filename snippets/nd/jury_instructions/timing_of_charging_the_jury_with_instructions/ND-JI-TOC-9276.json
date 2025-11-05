@@ -1,0 +1,42 @@
+{
+  "snippet_id": "ND-JI-TOC-9276",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "P. Rule 51)\nThe court may charge the jury when the evidence is concluded or after the argument\n(N.D.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:39.184650",
+  "citations": [
+    {
+      "text": "Rule 51",
+      "type": "court_rule",
+      "offset_start": 3,
+      "offset_end": 10,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:59.127229",
+  "summary": "P. Rule 51) The court may charge the jury when the evidence is concluded or after the argument",
+  "summary_method": "sumy",
+  "summary_char_count": 94,
+  "original_char_count": 100,
+  "compression_ratio": 0.94
+}

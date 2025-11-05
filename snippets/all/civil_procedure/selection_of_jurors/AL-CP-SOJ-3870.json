@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-SOJ-3870",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "Method of\nExamination of\nJurors\nThe court may permit\nthe parties or their\n0attorneys to conduct\nlythe examination or\nmay itself conduct the\n5examination\n \nAL ST RCP Rule 47\n \n\n0020 SURVEYS 13\nTORY SURVEYS: Civil Law\nSelection of Jurors\nhomson Reuters August 2023\n Procedure, \"The court may p\nrt examines the jurors, it must p\n ask any of their additional que\nallenges provided by 28 U.S.C\noir dire may be eliminated by t\ne has a relationship with a pa\n involving like questions of fa\ne been exercised, a juror whos\ne without assigning any cause.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:32.885170",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 165,
+      "offset_end": 172,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:33.868498",
+  "summary": "TORY SURVEYS: Civil Law Selection of Jurors homson Reuters August 2023 Procedure, \"The court may p rt examines the jurors, it must p ask any of their additional que allenges provided by 28 U.S.C oir dire may be eliminated by t e has a relationship with a pa involving like questions of fa e been exercised, a juror whos e without assigning any cause.",
+  "summary_method": "sumy",
+  "summary_char_count": 350,
+  "original_char_count": 545,
+  "compression_ratio": 0.64
+}

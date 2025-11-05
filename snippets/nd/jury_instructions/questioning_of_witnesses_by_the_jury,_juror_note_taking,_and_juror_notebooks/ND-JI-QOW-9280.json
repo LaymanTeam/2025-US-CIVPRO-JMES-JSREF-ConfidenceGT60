@@ -1,0 +1,33 @@
+{
+  "snippet_id": "ND-JI-QOW-9280",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "The trial court may allow a juror to submit a question to be asked of a witness (N.D.R.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:39.185051",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:48.734516",
+  "summary": "The trial court may allow a juror to submit a question to be asked of a witness (N.D.R.",
+  "summary_method": "sumy",
+  "summary_char_count": 87,
+  "original_char_count": 87,
+  "compression_ratio": 1.0
+}

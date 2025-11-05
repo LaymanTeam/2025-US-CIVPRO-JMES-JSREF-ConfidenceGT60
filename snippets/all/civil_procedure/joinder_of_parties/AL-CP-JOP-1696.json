@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-1696",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If the joined party\nobjects to venue and\nhis joinder would\nrender the venue of the\naction improper, he\nshall be dismissed from\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "would",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:30.523228",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:50.039209",
+  "summary": "If the joined party objects to venue and his joinder would render the venue of the action improper, he shall be dismissed from the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 138,
+  "compression_ratio": 1.0
+}

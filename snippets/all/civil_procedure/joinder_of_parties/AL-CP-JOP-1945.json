@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-JOP-1945",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "RCP RULE 23\ntion may be\nined as a class\n if: (a) The class\numerous that\nr of all members\nracticable; and\nere are questions\n or fact common\nclass; and (c)\naims or defenses\n representative\n are typical of\nims or defenses\n class; and (d)\npresentative\n will fairly and\nately protect the\nts of the class;\n addition (e)\ne prosecution of\nrate action by\ninst individual\ners of the class\n create a risk\n Inconsistent or\ng adjudications\nespect to\ndual members\n class which\n establish\npatible standards\nduct for the party\ning the class; or\njudications with\nt to individual\ners of the class\n would as a\nal matter be\nitive of the\nts of the other\ners not parties\nadjudications or\nntially impair or\ne their ability to\nt their interests;\nThe party\ning the class\nted or refused\non grounds",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "will",
+      "would"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 140
+  },
+  "extracted_date": "2025-11-05T02:38:30.564936",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:54.950395",
+  "summary": "tion may be ined as a class if: (a) The class umerous that r of all members racticable; and ere are questions or fact common class; and (c) aims or defenses representative are typical of ims or defenses class; and (d) presentative will fairly and ately protect the ts of the class; addition (e) e prosecution of rate action by inst individual ers of the class create a risk Inconsistent or g adjudications espect to dual members class which establish patible standards duct for the party ing the class; or judications with t to individual ers of the class would as a al matter be itive of the ts of the other ers not parties adjudications or ntially impair or e their ability to t their interests; The party ing the class ted or refused on grounds",
+  "summary_method": "sumy",
+  "summary_char_count": 747,
+  "original_char_count": 771,
+  "compression_ratio": 0.97
+}

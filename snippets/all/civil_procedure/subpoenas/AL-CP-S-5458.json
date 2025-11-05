@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5458",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 81,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OR ST \u00a7 44.556\n \nA police officer shall\nnot be ordered to\nreturn by the court or\ntribunal for subsequent\nproceedings beyond\nthe day stated in the\nsubpoena requiring\nthe officer to give",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:34.149682",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:04.530174",
+  "summary": "A police officer shall not be ordered to return by the court or tribunal for subsequent proceedings beyond the day stated in the subpoena requiring the officer to give",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 184,
+  "compression_ratio": 0.91
+}

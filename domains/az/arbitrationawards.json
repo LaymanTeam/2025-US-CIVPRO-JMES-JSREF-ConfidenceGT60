@@ -1,0 +1,18 @@
+{
+  "state": "AZ",
+  "domain": "ArbitrationAwards",
+  "subdomain_count": 3,
+  "total_snippets": 4,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/az/arbitrationawards/arbitration_awards.json"
+    },
+    {
+      "$ref": "../../subdomains/az/arbitrationawards/immunity_of_mediators,_arbitrators_and_adr_neutrals.json"
+    },
+    {
+      "$ref": "../../subdomains/az/arbitrationawards/timing_for_notice_of_arbitration_hearing.json"
+    }
+  ]
+}

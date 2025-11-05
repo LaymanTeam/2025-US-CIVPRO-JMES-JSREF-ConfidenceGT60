@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2374",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "federal and state long-arm s\nGeneral \u201cLong Arm\u201d\nJurisdiction\nAn appropriate basis\nexists for service of\nprocess outside of this\nstate upon a person\nor entity in any action\nhenin this state when\npalthe person or entity\noinghas such contacts\nwith this state that\nthe prosecution of\n2the action against the\nrusteeperson or entity in this\nstate is not inconsistent\nwith the constitution\n9of this state or the\nmitedConstitution of the\nUnited States; or, the\nperson or entity is\n1sued in the capacity of\nyguardian of a ward, or\nexecutor, administrator,\nor other personal\n1representative of an\nionestate, for the acts or\nomissions of a decedent\nor ward, and the person\n2or entity so sued does\nalnot otherwise have\nsufficient contacts\n\n0020 SURVEYS 10\nTORY SURVEYS: Civil Law\nPersonal Jurisdiction\nThomson Reuters April 2023\n the residents of the state in wh\n under which a nonresident ma\ntes, under which certain acts o\n) to the court's jurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 157
+  },
+  "extracted_date": "2025-11-05T02:38:31.256295",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:03.897553",
+  "summary": "TORY SURVEYS: Civil Law Personal Jurisdiction Thomson Reuters April 2023 the residents of the state in wh under which a nonresident ma tes, under which certain acts o ) to the court's jurisdiction.",
+  "summary_method": "sumy",
+  "summary_char_count": 197,
+  "original_char_count": 943,
+  "compression_ratio": 0.21
+}

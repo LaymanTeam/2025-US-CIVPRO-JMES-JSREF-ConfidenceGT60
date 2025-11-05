@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-PJ-3288",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 119,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "the district attorney or\nmotion by the Office\nof Juvenile Affairs, as\nprovided in OK ST T.\n10A \u00a7 2-7-504.",
+  "confidence_scores": {
+    "actionable": 0.61,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.7,
+    "modal_verbs": [],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:31.434265",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 95,
+      "offset_end": 96,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:23.635172",
+  "summary": "the district attorney or motion by the Office of Juvenile Affairs, as provided in OK ST T.",
+  "summary_method": "sumy",
+  "summary_char_count": 90,
+  "original_char_count": 105,
+  "compression_ratio": 0.86
+}

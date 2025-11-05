@@ -1,0 +1,40 @@
+{
+  "snippet_id": "MO-LOA-EOD-9517",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MO",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Time of disability shall not be deemed portion of limitation period; however, a person shall bring an action within 3 years after such disability is removed, but no later than 21 years after the cause of such action has accrued\n\u00a7 516.030 R.S.Mo.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:39.603219",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 228,
+      "offset_end": 229,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:23.209551",
+  "summary": "Time of disability shall not be deemed portion of limitation period; however, a person shall bring an action within 3 years after such disability is removed, but no later than 21 years after the cause of such action has accrued \u00a7 516.030 R.S.Mo.",
+  "summary_method": "sumy",
+  "summary_char_count": 245,
+  "original_char_count": 245,
+  "compression_ratio": 1.0
+}

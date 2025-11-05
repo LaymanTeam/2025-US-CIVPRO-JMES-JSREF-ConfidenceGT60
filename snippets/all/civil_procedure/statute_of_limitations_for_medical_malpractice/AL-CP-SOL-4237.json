@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4237",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "WASHINGTO\n \nWA ST 4.16.1\nTolling of stat\nActions, when\ncommenced o\ncommenced\n \nWA ST 4.16.1\nStatute tolled \nabsence from \nconcealment, \n \nWA ST 4.16.1\nStatute tolled \npersonal disab\n \nWA ST 4.16.2\nStatute tolled-\nas to enemy a\n \nWA ST 4.16.2\nStatute tolled-\nperson in mili\nservice of Uni\n \nWA ST 4.16.2\nStatute tolled \njudicial proce\n \nWA ST 4.16.2\nCoexisting dis\n \nWA ST 4.16.3\nfor injuries re\nfrom health ca\nrelated service\nPhysicians, de\n\nNPrior to comm\naction agains\n70care provider\nute--on profession\n deemednegligence, p\nr notmust provide\nwith at least \ndays notice o\n80to commence\nbyNotice must \nstate,by regular m\netc.registered ma\ncertified mai\n90receipt reque\nbyby addressing\nilityto defendant \ndepositing it \n10office with p\n-By warprepaid.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 116
+  },
+  "extracted_date": "2025-11-05T02:38:33.039682",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:41.568128",
+  "summary": "NPrior to comm action agains 70care provider ute--on profession deemednegligence, p r notmust provide with at least days notice o 80to commence byNotice must state,by regular m etc.registered ma certified mai 90receipt reque byby addressing ilityto defendant depositing it 10office with p -By warprepaid.",
+  "summary_method": "sumy",
+  "summary_char_count": 304,
+  "original_char_count": 751,
+  "compression_ratio": 0.4
+}

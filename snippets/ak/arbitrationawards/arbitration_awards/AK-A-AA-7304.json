@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AK-A-AA-7304",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "AK",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "An award shall be made within the time specified by the agreement to arbitrate or, if no time is specified, within the time ordered by the court (Alaska Stat.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:37.073843",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:08.881770",
+  "summary": "An award shall be made within the time specified by the agreement to arbitrate or, if no time is specified, within the time ordered by the court (Alaska Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 158,
+  "compression_ratio": 1.0
+}

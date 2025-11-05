@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-SOL-4136",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "-5-13NM ST \u00a7 4\n \nApplicable\nperiod for m\nclaim shall\nupon subm\nclaim to me\ncommissio\nnot begin to\nuntil thirty \npanel\u2019s fina\nmade and e\npermanent \ncommissio\nserved on c\n\nr six\ne when\n occurs shall\nis or her\nay to file\n1-5-13\n limitation\nalpractice\n be tolled\nission of\ndical review\nn and shall\n run again\ndays after\nl decision is\nntered into\nrecords of\nn and copy is\nlaimant and",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:33.021036",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 11,
+      "offset_end": 12,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:39.268359",
+  "summary": "r six e when occurs shall is or her ay to file 1-5-13 limitation alpractice be tolled ission of dical review n and shall run again days after l decision is ntered into records of n and copy is laimant and",
+  "summary_method": "sumy",
+  "summary_char_count": 204,
+  "original_char_count": 378,
+  "compression_ratio": 0.54
+}

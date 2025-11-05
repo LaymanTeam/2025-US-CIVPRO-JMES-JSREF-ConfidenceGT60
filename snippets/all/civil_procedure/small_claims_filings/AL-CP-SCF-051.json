@@ -1,0 +1,99 @@
+{
+  "snippet_id": "AL-CP-SCF-051",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "The complaint shall be\nfiled in the appropriate\ndivision of the judicial\ncircuit, as provided by\nRule 3(c) of the District\nCourt Rules of Civil\nProcedure\n \nHI R DIST CT SM CL\nRule 2\n \nActions in such small\nclaims department\nshall be deemed\ncommenced by the\nplaintiff subscribing\nto, verifying and filing\na claim as hereinafter\nprovided\n \nID ST \u00a7 1-2302\n \nThe claim shall\ncontain the name\nof the plaintiff and\nthe name of the\ndefendant, followed\nby a statement, in brief\nand concise form, of\nthe nature and amount\nof the claim and the\ntime the claim accrued,\nand shall also state\nthe address of the\ndefendant, if known to\nthe plaintiff\n \nID ST \u00a7 1-2305\n \n\nUpon filing a claim, theSuch a\nclerk shall furnish tobe file\nthe plaintiff a form ofmagis\nanswer and instructions \nto the defendant,ID ST\nwhich, among other \nmatters shall advise theAny a\ndefendant that if themay a\ndefendant desires todistric\nhave a hearing on theprovid\nmatter, the defendantand by\nmust sign, completeany pa\nand file the answer withor doe\nthe clerk; instructionsnot ha\nalso shall notify theappea\ndefendant that if the \ndefendant does not signID R S\nand file the answer \nwithin 21 days from the\ndate of service on the\ndefendant, judgment\nwill be entered as\nrequested in the claim\n \nID ST \u00a7 1-2303\n \nIf no answer is filed\nwithin 21 days,\n\nppeal shall\nd with the\ntrate's division\n \u00a7 1-2312\nggrieved party\nppeal to the\nt court as\ned in these rules\n law; however,\nrty who defaults\ns not appear will\nve any right to\nl the judgment\nM CL Rule 15",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "must",
+      "shall",
+      "will",
+      "shall",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 270
+  },
+  "extracted_date": "2025-11-05T02:38:29.024577",
+  "citations": [
+    {
+      "text": "Rule 3(c)",
+      "type": "court_rule",
+      "offset_start": 97,
+      "offset_end": 106,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 175,
+      "offset_end": 181,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 344,
+      "offset_end": 345,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 643,
+      "offset_end": 644,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1259,
+      "offset_end": 1260,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1350,
+      "offset_end": 1351,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 15",
+      "type": "court_rule",
+      "offset_start": 1502,
+      "offset_end": 1509,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:10.318074",
+  "summary": "ppeal shall d with the trate's division \u00a7 1-2312 ggrieved party ppeal to the t court as ed in these rules law; however, rty who defaults s not appear will ve any right to l the judgment M CL Rule 15",
+  "summary_method": "sumy",
+  "summary_char_count": 198,
+  "original_char_count": 1509,
+  "compression_ratio": 0.13
+}

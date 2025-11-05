@@ -1,0 +1,92 @@
+{
+  "snippet_id": "AL-G-RFS-6430",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "PROP \u00a7 11A-119\nAdvertising\nrestrictions\n \nMASSACHUSET\n \nNone\n \nMICHIGAN\n \nNone\n \nMINNESOTA\n \nMN ST \u00a7 82A.09\nAdvertising\n \nMN ST \u00a7 83.45\nAdvertising;\nspecific\nprohibitions\n \nMN ST \u00a7\n325F.755 Prize\nnotices and\nsolicitations\n \n\nTSNoneNo\n  \nNoneNo\n  \nRegarding prizeNo\nnotices and \nsolicitations:\ndisclosures\nrequired, prize\naward required,\nadvertising media\nexempt from\nliability, certain\nsolicitations\nexempt, and\nviolations\n \nMN ST \u00a7\n325F.755\n \n\nneNone\n \nneNone\n \nneViolation is\nsubject to MN\nST \u00a7 8.31,\nwhich authorize\ninvestigation by\nattorney general\n \nMN ST \u00a7\n325F.755\n \n\nNoneN\n  \nNoneN\n  \nNothing in thisM\nsection shallc\nbe construedi\nsto permit ano\nactivity otherwisep\nprohibited by law;a\n(b) a violationt\nof this section isa\nalso a violation ofg\nsections 325F.68e\nto 325F.71p\n[preventiont\nof consumerp\nfraud] and isp\nsubject to sectiona\n8.31 [duties ofo\nattorney general];p\n(c) whoeverf\nintentionallyd\nviolates thisa\nsection may bei\nfined not morea\nthan $10,000 org\nimprisoned fore\nnot more than twoo\nyears, or both;s\nit is evidencef\nof intent if thed\nviolation occurso\nafter the Office \nof the AttorneyM\nGeneral has \nnotified a personS\nby certified maili\nthat the persono\nis in violation ofp\nthis section; (d) at\nperson sufferingd\npecuniary lossa\n\none\none\nembership\namping: it\ns a deceptive\nr misleading\nractice for an\ndvertisement\nhat offers travel,\nccommodations,\nifts, meals, or\nntertainment\nublished\no induce\nrospective\nurchasers to visit\n campground\nr attend a sales\nresentation to:\nail to completely\nisclose rules\nnd procedures\nf travel,\nccommodations,\nifts, meals, or\nntertainment are\nffered through a\nweepstakes; or,\nail to specifically\nisclose the odds\nf winning\nN ST \u00a7 82A.09\nubdivided lands:\nt is a deceptive\nr misleading\nractice to fail\no completely\nisclose rules\nnd procedures",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 268
+  },
+  "extracted_date": "2025-11-05T02:38:35.963568",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 5,
+      "offset_end": 6,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 99,
+      "offset_end": 100,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 128,
+      "offset_end": 129,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 179,
+      "offset_end": 180,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 431,
+      "offset_end": 432,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 495,
+      "offset_end": 496,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 561,
+      "offset_end": 562,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1684,
+      "offset_end": 1685,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:41:22.285792",
+  "summary": "one one embership amping: it s a deceptive r misleading ractice for an dvertisement hat offers travel, ccommodations, ifts, meals, or ntertainment ublished o induce rospective urchasers to visit campground r attend a sales resentation to: ail to completely isclose rules nd procedures f travel, ccommodations, ifts, meals, or ntertainment are ffered through a weepstakes; or, ail to specifically isclose the odds f winning",
+  "summary_method": "sumy",
+  "summary_char_count": 422,
+  "original_char_count": 1796,
+  "compression_ratio": 0.23
+}

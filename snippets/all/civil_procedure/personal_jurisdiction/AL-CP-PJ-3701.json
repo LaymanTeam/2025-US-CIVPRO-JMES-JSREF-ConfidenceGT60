@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-PJ-3701",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 172,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "declined to exercise\njurisdiction on the\nground that Guam is\nthe more appropriate\nforum under section\n207 or 208, and: (A)\nthe child and the child's\nparents, or the child\nand at least one (1)\nparent or a person\nacting as a parent, have\na significant connection\nwith Guam other than\nmere physical presence;\nand (B) substantial\nevidence is available in\nGuam concerning the\nchild's care, protection,\ntraining, and personal\nrelationships; (3)\nall courts having\njurisdiction under\nparagraph (1) or (2)\nhave declined to\nexercise jurisdiction\non the ground that\nthe Superior Court\nof Guam is the more\nappropriate forum to\ndetermine the custody\nof the child under\nsection 207 or 208;\nor (4) no court of any\nother State would have\njurisdiction under the\ncriteria specified in\nparagraph (1), (2), or\n(3).",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 133
+  },
+  "extracted_date": "2025-11-05T02:38:31.515383",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:32.467025",
+  "summary": "declined to exercise jurisdiction on the ground that Guam is the more appropriate forum under section 207 or 208, and: (A) the child and the child's parents, or the child and at least one (1) parent or a person acting as a parent, have a significant connection with Guam other than mere physical presence; and (B) substantial evidence is available in Guam concerning the child's care, protection, training, and personal relationships; (3) all courts having jurisdiction under paragraph (1) or (2) have declined to exercise jurisdiction on the ground that the Superior Court of Guam is the more appropriate forum to determine the custody of the child under section 207 or 208; or (4) no court of any other State would have jurisdiction under the criteria specified in paragraph (1), (2), or (3).",
+  "summary_method": "sumy",
+  "summary_char_count": 794,
+  "original_char_count": 794,
+  "compression_ratio": 1.0
+}

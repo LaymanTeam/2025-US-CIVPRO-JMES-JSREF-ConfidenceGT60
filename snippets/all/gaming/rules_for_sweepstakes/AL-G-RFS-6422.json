@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-G-RFS-6422",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "a written\npromotional prize\noffer must contain\nthe specified\ndisclosures\nin a clear and\nconspicuous\nstatement at the\nonset of the offer\n \nIL ST CH 815 \u00a7\n525/25\n \nExemptions and\nexceptions\n \nIL ST CH 815 \u00a7\n525/32\n \nIL ST CH 815 \u00a7\n525/35\n \n\nneDeceptive\npractices: (a)\nno sponsor may\nrequire a person\nto pay money as\na condition of\nawarding a prize\nor as a condition\nof allowing the\nperson to receiv\nuse, compete\nfor, or obtain\ninformation abo\na prize.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:35.960095",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 151,
+      "offset_end": 152,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 203,
+      "offset_end": 204,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 227,
+      "offset_end": 228,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:22.129403",
+  "summary": "neDeceptive practices: (a) no sponsor may require a person to pay money as a condition of awarding a prize or as a condition of allowing the person to receiv use, compete for, or obtain information abo a prize.",
+  "summary_method": "sumy",
+  "summary_char_count": 210,
+  "original_char_count": 449,
+  "compression_ratio": 0.47
+}

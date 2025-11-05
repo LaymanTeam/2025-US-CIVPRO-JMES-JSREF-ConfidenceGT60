@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5557",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "TX R RCP Rule 176.6\n \nA party causing a\nsubpoena to issue must\ntake reasonable steps to\navoid imposing undue\nburden or expense on\nthe person served.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:34.164898",
+  "citations": [
+    {
+      "text": "Rule 176",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 17,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:06.079221",
+  "summary": "A party causing a subpoena to issue must take reasonable steps to avoid imposing undue burden or expense on the person served.",
+  "summary_method": "sumy",
+  "summary_char_count": 126,
+  "original_char_count": 148,
+  "compression_ratio": 0.85
+}

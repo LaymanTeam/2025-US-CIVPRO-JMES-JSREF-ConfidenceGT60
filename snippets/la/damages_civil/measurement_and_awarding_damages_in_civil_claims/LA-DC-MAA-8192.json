@@ -1,0 +1,31 @@
+{
+  "snippet_id": "LA-DC-MAA-8192",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "LA",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "No specific monetary amount of damages shall be included in the allegations or prayer for relief of any original, amended, or incidental demand (La.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:37.869742",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:34.911375",
+  "summary": "No specific monetary amount of damages shall be included in the allegations or prayer for relief of any original, amended, or incidental demand (La.",
+  "summary_method": "sumy",
+  "summary_char_count": 148,
+  "original_char_count": 148,
+  "compression_ratio": 1.0
+}

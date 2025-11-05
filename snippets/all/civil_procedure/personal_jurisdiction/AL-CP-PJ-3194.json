@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-PJ-3194",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 108,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(5) Local\nServices, Goods or\nContracts.--In any\naction which: a. Arises\nout of a promise,\nmade anywhere to the\nplaintiff or to some\nthird party for the\nplaintiff's benefit,\nby the defendant to\nperform services within\nthis State or to pay\nfor services to be\nperformed in this State\nby the plaintiff; or b.\nArises out of services\nactually performed\nfor the plaintiff by\nthe defendant within\nthis State, or services\nactually performed\nfor the defendant by\nthe plaintiff within\nthis State if such\nperformance within this\nState was authorized\nor ratified by the\ndefendant; or c. Arises\nout of a promise,\nmade anywhere to the\nplaintiff or to some\nthird party for the\nplaintiff's benefit,\nby the defendant to\ndeliver or receive\nwithin this State, or\nto ship from this State\ngoods, documents of\ntitle, or other things of\nvalue; or d. Relates to\ngoods, documents of\ntitle, or other things of\nvalue shipped from this\nState by the plaintiff\nto the defendant on his\norder or direction; or\ne. Relates to goods,\ndocuments of title,\nor other things of\nvalue actually received\n\nand complaint within\nthis State; (2) The\nindividual submits\nto the jurisdiction of\nthis State by consent,\nby entering a general\nappearance, or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\npersonal jurisdiction;\n(3) The individual\nresided with the child\nin this State; (4) The\nindividual resided in\nthis State and provided\nprenatal expenses or\nsupport for the child;\n(5) The child resides\nin this State as a result\nof the acts or directives\nof the individual; (6)\nThe individual engaged\nin sexual intercourse\nin this State and the\nchild may have been\nconceived by that\nact of intercourse;\n(7) The individual\nasserted paternity in\nan affidavit which has\nbeen filed with the\nclerk of superior court;\nor (8) There is any\nother basis consistent\nwith the constitutions\nof this State and the\nUnited States for the\nexercise of personal\njurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 330
+  },
+  "extracted_date": "2025-11-05T02:38:31.417988",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:20.999860",
+  "summary": "(5) Local Services, Goods or Contracts.--In any action which: a. Arises out of a promise, made anywhere to the plaintiff or to some third party for the plaintiff's benefit, by the defendant to perform services within this State or to pay for services to be performed in this State by the plaintiff; or b. Arises out of services actually performed for the plaintiff by the defendant within this State, or services actually performed for the defendant by the plaintiff within this State if such performance within this State was authorized or ratified by the defendant; or c. Arises out of a promise, made anywhere to the plaintiff or to some third party for the plaintiff's benefit, by the defendant to deliver or receive within this State, or to ship from this State goods, documents of title, or other things of value; or d. Relates to goods, documents of title, or other things of value shipped from this State by the plaintiff to the defendant on his order or direction; or e. Relates to goods, documents of title, or other things of value actually received",
+  "summary_method": "sumy",
+  "summary_char_count": 1060,
+  "original_char_count": 1934,
+  "compression_ratio": 0.55
+}

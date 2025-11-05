@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4367",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/14 - Statutes of Limitations for Intentional Torts.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Intentional Torts",
+  "text": "Statute\n--is tolled while\n-potential plaintiff\nact\n\n  \n1 year3 yea\n  \n2 years2 yea\n  \n2 years2 yea\n  \n\nyear \n \nrs1010 y\nyears \n \nrs33 ye\nyears \n \nrs66 ye\nyears \n \n\nears\nars\nars",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:33.503812",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:43.638980",
+  "summary": "Statute --is tolled while -potential plaintiff act",
+  "summary_method": "sumy",
+  "summary_char_count": 50,
+  "original_char_count": 176,
+  "compression_ratio": 0.28
+}

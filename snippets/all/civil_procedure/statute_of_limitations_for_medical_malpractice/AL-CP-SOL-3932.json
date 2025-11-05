@@ -1,0 +1,58 @@
+{
+  "snippet_id": "AL-CP-SOL-3932",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Any\nt fails to\nred facts\nty will be\nmissal for\ne a claim\n-551\nd anyAction upon\ngs inor liability, e\nctionor implied, m\ncommenced\n maythree years e\nn adlimitation pe\nse orwaived by c\nount \nmagesAK ST \u00a7 09\nded for \n purposesAction for p\ninjury or dea\n55.547arising unde\nmust be com\nwithin two y\naccrual of ca\naction\n \nAK ST \u00a7 09\n \n\nof\n-482\n a contractTime perio\nxpressto eighth bi\nust beof person e\n withincommence\nxcept ifpersonal in\nriod ispart of limi\nontractpursuant to\n09.10.070\n.10.053 \nAK ST \u00a7 0\nersonal \nth, not\nr contract,\nmenced\nears of\nuse of\n.10.070\n\nd prior\nrthday\nntitled to\n action for\njury is not a\ntation period\n section\n9.10.140",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "must"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 119
+  },
+  "extracted_date": "2025-11-05T02:38:32.974061",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 199,
+      "offset_end": 200,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 322,
+      "offset_end": 323,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 497,
+      "offset_end": 498,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:34.825966",
+  "summary": "Any t fails to red facts ty will be missal for e a claim -551 d anyAction upon gs inor liability, e ctionor implied, m commenced maythree years e n adlimitation pe se orwaived by c ount magesAK ST \u00a7 09 ded for purposesAction for p injury or dea 55.547arising unde must be com within two y accrual of ca action",
+  "summary_method": "sumy",
+  "summary_char_count": 309,
+  "original_char_count": 644,
+  "compression_ratio": 0.48
+}

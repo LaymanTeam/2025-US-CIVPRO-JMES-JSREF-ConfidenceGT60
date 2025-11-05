@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5189",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 54,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "T 491.330\n witness so\ned shall show\nonable excuse\nt appearing,\nuired by the\nena, he shall\ncharged, either\nr without\nnt of the costs\n attachment,\ndiscretion of\nsociate circuit\n but if he fail\nw any good\nfficient reason\nt attending, he\ne fined in such\ns the associate\n judge shall think\nable to impose,\nceeding $20,\nay be committed\nuch fine and\nre paid, in like\nr as persons may",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 71
+  },
+  "extracted_date": "2025-11-05T02:38:34.109545",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.616784",
+  "summary": "witness so ed shall show onable excuse t appearing, uired by the ena, he shall charged, either r without nt of the costs attachment, discretion of sociate circuit but if he fail w any good fficient reason t attending, he e fined in such s the associate judge shall think able to impose, ceeding $20, ay be committed uch fine and re paid, in like r as persons may",
+  "summary_method": "sumy",
+  "summary_char_count": 362,
+  "original_char_count": 376,
+  "compression_ratio": 0.96
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-DAI-265",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "res\nf\nons\nWith some exceptions,\na party may not seek\n30discovery before\n Oralsubmission of the\nproposed Case\nManagement Order\n31pursuant to C.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:29.297700",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:15.128006",
+  "summary": "res f ons With some exceptions, a party may not seek 30discovery before Oralsubmission of the proposed Case Management Order 31pursuant to C.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 147,
+  "original_char_count": 148,
+  "compression_ratio": 0.99
+}

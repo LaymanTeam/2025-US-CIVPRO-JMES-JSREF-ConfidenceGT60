@@ -1,0 +1,37 @@
+{
+  "state": "SD",
+  "state_code": "SD",
+  "domain_count": 9,
+  "subdomain_count": 17,
+  "total_snippets": 22,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/sd/adr.json"
+    },
+    {
+      "$ref": "../domains/sd/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/sd/class_action.json"
+    },
+    {
+      "$ref": "../domains/sd/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/sd/juries.json"
+    },
+    {
+      "$ref": "../domains/sd/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/sd/notice.json"
+    },
+    {
+      "$ref": "../domains/sd/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/sd/venue.json"
+    }
+  ]
+}

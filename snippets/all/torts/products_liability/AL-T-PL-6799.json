@@ -1,0 +1,92 @@
+{
+  "snippet_id": "AL-T-PL-6799",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "consumer\n \nMT ST 27-1-720\nLiability--defect in\ndesign of firearms\nammunition\n \nMT ST 61-4-204 F\nagreement--produc\nliability\n \nMT ST 61-4-505\nDealer exemption-\nliability to\nmanufacturer\n \nMT ST 72-17-207\nExamination--auto\nliability\n \nNEBRASKA\n \nNE ST \u00a7 25-21,18\nTerms, defined\n \nNE ST \u00a7 25-21,18\nAction based on st\nliability in tort; bro\nagainst seller or le\nwhen\n \nNE ST \u00a7 25-21,18\nProduct liability ac\nbased upon neglig\nor defective design\ntesting, or labeling\ndefense\n \nNE ST \u00a7 25-224\nActions on produc\nliability\n \nNE ST \u00a7 71-2443\nImmunity\n \nNE ST \u00a7 71-4841\nImmunity\n \n\ngovernmental unit; the\nstate may sue under\nthis section on its own\nbehalf or on behalf of\n ora local governmental\nunit, or both\n \nilingMT ST 7-1-115\nt \nIn a products liability\naction, no firearm or\nammunition may be\n-considered defective\nin design on the basis\nthat the benefits\nof the product do\nnot outweigh the\npsy--risk of injury posed\nby its potential to\ncause serious injury,\ndamage, or death when\ndischarged\n \nMT ST 27-1-720\n \nNone\n \n0\n1\nrict\nught\nssor;\n2\ntion;\nent\n,\n;\nt\n\nNone\n \n\nMT S\n \nProduct liabilityA pers\naction shall meanwith r\nany action broughtcare in\nagainst a manufacturer,with t\nseller, or lessor of aUnifo\nproduct, regardless ofGift A\nthe substantive legalapplic\ntheory upon whichgift la\nthe action is brought,state, \nfor or on account ofgood f\npersonal injury, death,is not \nor property damageact in \ncaused by or resultingcrimin\nfrom the manufacture,or adm\nconstruction,procee\ndesign, formulation, \ninstallation,NE ST\npreparation, assembly, \ntesting, packaging, or\nlabeling of a product,\nor the failure to warn\nagainst a danger in\nthe use, misuse, or\nintended use of any\nproduct\n \nNE ST \u00a7 25-21,180\n \n\nT 72-17-207\non that acts\neasonable\n accordance\nhe Revised\nrm Anatomical\nct or with the\nable anatomical\nw of another\nor attempts in\naith to do so,\nliable for the\na civil action,\nal prosecution,\ninistrative\nding\n \u00a7 71-4841",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 309
+  },
+  "extracted_date": "2025-11-05T02:38:36.379141",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 250,
+      "offset_end": 251,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 284,
+      "offset_end": 285,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 371,
+      "offset_end": 372,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 478,
+      "offset_end": 479,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 523,
+      "offset_end": 524,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 550,
+      "offset_end": 551,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1682,
+      "offset_end": 1683,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1908,
+      "offset_end": 1909,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:41:29.490283",
+  "summary": "Product liability ac based upon neglig or defective design testing, or labeling defense",
+  "summary_method": "sumy",
+  "summary_char_count": 87,
+  "original_char_count": 1917,
+  "compression_ratio": 0.05
+}

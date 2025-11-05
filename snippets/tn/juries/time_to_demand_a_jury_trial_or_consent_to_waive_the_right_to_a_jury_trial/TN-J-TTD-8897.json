@@ -1,0 +1,32 @@
+{
+  "snippet_id": "TN-J-TTD-8897",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "P. 38.02)\nFailure of party to make demand constitutes a waiver by the party of trial by jury (Tenn. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:38.194409",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:36.984197",
+  "summary": "Failure of party to make demand constitutes a waiver by the party of trial by jury (Tenn. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 97,
+  "original_char_count": 107,
+  "compression_ratio": 0.91
+}

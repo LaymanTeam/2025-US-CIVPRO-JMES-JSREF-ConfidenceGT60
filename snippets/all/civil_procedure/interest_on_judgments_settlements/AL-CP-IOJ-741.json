@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-CP-IOJ-741",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Pre-judgment and\njudgment interest\n \nDISTRICT OF\nCOLUMBIA\n \nDC CODE \u00a7 15-11\nInterest on judgme\non contracts made\nelsewhere\n \nDC CODE \u00a7 15-9\nPrejudgment and\njudgment interest\n \nDC CODE \u00a7 28-3\nRate of interest no\nexpressed and on\njudgments\n \nFLORIDA\n \nFL ST \u00a7 55.03\nJudgments; rate of\ninterest, generally\n \n\nThe rate of interest on\njudgments and decrees,\nwhere the judgment or\n0decree is not against the\nntDistrict of Columbia,\nor its officers, or its\nemployees acting\nwithin the scope of\n08their employment\nor where the rate of\ninterest is not fixed by\ncontract, shall be 70%\n302of the rate of interest\ntset by the Secretary of\nthe Treasury pursuant\nto section 6621 of the\nInternal Revenue Code\nof 1986.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 118
+  },
+  "extracted_date": "2025-11-05T02:38:29.748821",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 68,
+      "offset_end": 69,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 133,
+      "offset_end": 134,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 184,
+      "offset_end": 185,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 256,
+      "offset_end": 257,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:26.497189",
+  "summary": "The rate of interest on judgments and decrees, where the judgment or 0decree is not against the ntDistrict of Columbia, or its officers, or its employees acting within the scope of 08their employment or where the rate of interest is not fixed by contract, shall be 70% 302of the rate of interest tset by the Secretary of the Treasury pursuant to section 6621 of the Internal Revenue Code of 1986.",
+  "summary_method": "sumy",
+  "summary_char_count": 396,
+  "original_char_count": 702,
+  "compression_ratio": 0.56
+}

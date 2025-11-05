@@ -1,0 +1,16 @@
+{
+  "state": "PA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/pa/arbitrationawards/arbitration_awards/PA-A-AA-7636.json"
+    },
+    {
+      "$ref": "../../snippets/pa/arbitrationawards/arbitration_awards/PA-A-AA-7638.json"
+    }
+  ]
+}

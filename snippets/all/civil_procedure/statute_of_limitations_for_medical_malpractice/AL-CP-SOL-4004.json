@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SOL-4004",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Wr\nreport must b\nto affidavit o\nAffiant was u\nto obtain req\nconsultation \npending expi\nlimitations pe\nthis case, affi\nwritten repor\nfiled within 9\nfiling compla\ndefendant do\nto respond w\nor other plea\n30 days after\nservice of aff\nreport or (3) \nor his attorne\nrequested exa\nand copying \nbut party req\ncomply has f\nproduce reco\n60 days of re\nrequest then \nand written r\nmust be filed\n90 days of re\nof records re\nand defendan\ninvolved with\nproviding rec\n\nied by\nith the\nare,\ncedures\nts relevant\nions at\nase\u201d.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:32.996499",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:36.246499",
+  "summary": "Wr report must b to affidavit o Affiant was u to obtain req consultation pending expi limitations pe this case, affi written repor filed within 9 filing compla defendant do to respond w or other plea 30 days after service of aff report or (3) or his attorne requested exa and copying but party req comply has f produce reco 60 days of re request then and written r must be filed 90 days of re of records re and defendan involved with providing rec",
+  "summary_method": "sumy",
+  "summary_char_count": 447,
+  "original_char_count": 506,
+  "compression_ratio": 0.88
+}

@@ -1,0 +1,13 @@
+{
+  "state": "ID",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/id/arbitrationawards/arbitration_awards/ID-A-AA-7415.json"
+    }
+  ]
+}

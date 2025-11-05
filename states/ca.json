@@ -1,0 +1,37 @@
+{
+  "state": "CA",
+  "state_code": "CA",
+  "domain_count": 9,
+  "subdomain_count": 26,
+  "total_snippets": 27,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/ca/adr.json"
+    },
+    {
+      "$ref": "../domains/ca/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/ca/class_action.json"
+    },
+    {
+      "$ref": "../domains/ca/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/ca/juries.json"
+    },
+    {
+      "$ref": "../domains/ca/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/ca/notice.json"
+    },
+    {
+      "$ref": "../domains/ca/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/ca/venue.json"
+    }
+  ]
+}

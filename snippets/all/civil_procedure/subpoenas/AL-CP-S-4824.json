@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-4824",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "CA GOVT \u00a7 68097\n \nAny peace officer, as\nthat term is defined\nin Chapter 4.5\n(commencing with\nSection 830) of Title 3\nof Part 2 of the Penal\nCode, any firefighter,\nany state employee, any\ntrial court employee, or\nany county employee,\nwho is obliged by\na subpoena issued\npursuant to Section\n68097.1 to attend as a\nwitness, shall receive\nthe salary or other\ncompensation to which\nhe or she is normally\nentitled from the public\nentity by which he\nor she is employed\nduring the time that\nhe or she travels to\nand from the place\nwhere the court or\nother tribunal is located\nand while he or she\nis required to remain\nat that place pursuant\nto the subpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 121
+  },
+  "extracted_date": "2025-11-05T02:38:34.053678",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 8,
+      "offset_end": 9,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:52.622275",
+  "summary": "Any peace officer, as that term is defined in Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, any firefighter, any state employee, any trial court employee, or any county employee, who is obliged by a subpoena issued pursuant to Section 68097.1 to attend as a witness, shall receive the salary or other compensation to which he or she is normally entitled from the public entity by which he or she is employed during the time that he or she travels to and from the place where the court or other tribunal is located and while he or she is required to remain at that place pursuant to the subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 631,
+  "original_char_count": 649,
+  "compression_ratio": 0.97
+}

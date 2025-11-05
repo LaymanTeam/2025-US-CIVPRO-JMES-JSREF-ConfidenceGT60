@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4089",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "of complaint\nwill be dismi\nIf attorney tr\nwas unable to\nrequired cons\nthen certifica\nbe executed w\ndetails that a\nmade at least\ngood faith at\nwith three (3\nexperts and t\nthose contact\nagree to cons\ntheory of cas\nonly \u201cres ips\nor \u201cinformed\nthen attorney\nexecute certi\nto that effect \nconsultation \nis not needed\ncertificate req\nonly applies \nin which plai\nrepresented b\nattorney.",
+  "confidence_scores": {
+    "actionable": 0.69,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 67
+  },
+  "extracted_date": "2025-11-05T02:38:33.012846",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:38.099932",
+  "summary": "of complaint will be dismi If attorney tr was unable to required cons then certifica be executed w details that a made at least good faith at with three (3 experts and t those contact agree to cons theory of cas only \u201cres ips or \u201cinformed then attorney execute certi to that effect consultation is not needed certificate req only applies in which plai represented b attorney.",
+  "summary_method": "sumy",
+  "summary_char_count": 375,
+  "original_char_count": 378,
+  "compression_ratio": 0.99
+}

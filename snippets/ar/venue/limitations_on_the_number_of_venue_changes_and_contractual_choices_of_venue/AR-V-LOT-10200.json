@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AR-V-LOT-10200",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AR",
+  "domain": "Venue",
+  "subdomain": "Limitations on the Number of Venue Changes and Contractual Choices of Venue",
+  "text": "Only one order for a change of venue will be granted to the same party in the same action (A.C.A.",
+  "confidence_scores": {
+    "actionable": 0.82,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:40.242021",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:21.412864",
+  "summary": "Only one order for a change of venue will be granted to the same party in the same action (A.C.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 97,
+  "original_char_count": 97,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-PJ-2610",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Noticeor ma\nshall be given suchby ord\nperson by personalclass m\nservice without theaddres\nstate or by publication.applic\nIn the event such noticefor ap\nshall be by publication,therea\nnotice shall also bethe co\nmailed by registeredaddres\nor certified mail toto the \nsuch person at his \nlast known addressID ST\n[addressed to the \nperson's last knownGuard\naddress or in lieuaccept\nthereof, by personaltestam\nservice].court \n guardi\nID ST \u00a7 63-2517submi\n to the \nof the\nprocee\nto the \nthat m\nby any\nperson\nany pr\nbe del\nguardi\nhim b\nat his \nin the \nto his \nknown\n \nID ST\n\nal\nsentatives.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 98
+  },
+  "extracted_date": "2025-11-05T02:38:31.306133",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 435,
+      "offset_end": 436,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:08.469497",
+  "summary": "Noticeor ma shall be given suchby ord person by personalclass m service without theaddres state or by publication.applic In the event such noticefor ap shall be by publication,therea notice shall also bethe co mailed by registeredaddres or certified mail toto the such person at his last known addressID ST [addressed to the person's last knownGuard address or in lieuaccept thereof, by personaltestam service].court guardi ID ST \u00a7 63-2517submi to the of the procee to the that m by any person any pr be del guardi him b at his in the to his known",
+  "summary_method": "sumy",
+  "summary_char_count": 547,
+  "original_char_count": 582,
+  "compression_ratio": 0.94
+}

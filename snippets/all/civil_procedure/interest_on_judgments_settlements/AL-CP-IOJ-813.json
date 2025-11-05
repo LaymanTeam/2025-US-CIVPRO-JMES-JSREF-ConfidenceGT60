@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-813",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "INDIANA\n \nIN ST 24-4.6-1-10\nMoney judgments\n \nIN ST 24-4.6-1-10\nDate of accrual\n \nIN ST 34-13-1-6\nJudgments against\nstate; interest rate;\nappropriation to pa\njudgment\n \nIN ST 34-13-3-18\nfor payment of cla\njudgment; interest\n \n\n(a) A claim or suit\nsettled by, or a\n1judgment rendered\nagainst, a government\nentity shall be paid\n3by the governmental\nentity not later than\none hundred eighty\n(180) days after the\ndate of settlement or\njudgment, unless there\nyis an appeal, in which\ncase not later than\none hundred eighty\n Time(180) days after a final\nim ordecision is rendered.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 93
+  },
+  "extracted_date": "2025-11-05T02:38:29.758691",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.065492",
+  "summary": "(a) A claim or suit settled by, or a 1judgment rendered against, a government entity shall be paid 3by the governmental entity not later than one hundred eighty (180) days after the date of settlement or judgment, unless there yis an appeal, in which case not later than one hundred eighty Time(180) days after a final im ordecision is rendered.",
+  "summary_method": "sumy",
+  "summary_char_count": 345,
+  "original_char_count": 573,
+  "compression_ratio": 0.6
+}

@@ -1,0 +1,83 @@
+{
+  "snippet_id": "AL-CP-S-5415",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 77,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Attachment of wit\nfor nonattendance\n \nOK ST T. 12 \u00a7 394\nPunishment for\ncontempt--Liabilit\nparty injured\n \nOK ST T. 12 \u00a7 399\nWitness privileged\n \nOK ST T. 12 \u00a7 400\nWitness may dema\nfees each day--\nException\n \nOK ST T. 12 \u00a7 200\nSubpoena\n \nOK ST T. 28 \u00a7 81\nWitness fees\n \n\nnessthings in possession,\ncustody, or control, or\nto permit inspection\nof premises; clerk\nissues subpoena, signed\ny tobut otherwise blank;\nparty shall fill it in\nbefore service; attorney\nmay issue and sign\nsubpoena on behalf\nof court; detailed\ninstructions on service\nnd \nOK ST T. 12 \u00a7 2004.1\n \n4.1\n\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 102
+  },
+  "extracted_date": "2025-11-05T02:38:34.143458",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 50,
+      "offset_end": 51,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 118,
+      "offset_end": 119,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 157,
+      "offset_end": 158,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 220,
+      "offset_end": 221,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 249,
+      "offset_end": 250,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 554,
+      "offset_end": 555,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:41:03.804861",
+  "summary": "nessthings in possession, custody, or control, or to permit inspection of premises; clerk issues subpoena, signed y tobut otherwise blank; party shall fill it in before service; attorney may issue and sign subpoena on behalf of court; detailed instructions on service nd",
+  "summary_method": "sumy",
+  "summary_char_count": 270,
+  "original_char_count": 579,
+  "compression_ratio": 0.47
+}

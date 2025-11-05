@@ -1,0 +1,33 @@
+{
+  "snippet_id": "VT-A-TFN-7722",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "VT",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "The arbitrators shall appoint a time and place for the hearing and serve the parties with not less than 5 days\u2019 notice of the hearing (12 V.S.A.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:37.116804",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:40.134571",
+  "summary": "The arbitrators shall appoint a time and place for the hearing and serve the parties with not less than 5 days\u2019 notice of the hearing (12 V.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 144,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-JOP-2273",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 95,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "pursuant to this section\nand it appears at any\ntime before or during\nthe trial that there is or\nmay be a cross issue\nbetween the insurer\nand the insured or any\nissue between any other\nperson and the insurer\ninvolving the question\nof the insurer's liability\nif judgment should be\nrendered against the\ninsured, the court may,\nupon motion of any\ndefendant in the action,\ncause the person who\nmay be liable upon\nsuch cross issue to be\nmade a party defendant\nto the action and all the\nissues involved in the\ncontroversy determined\nin the trial of the action\nor any 3rd party may be\nimpleaded as provided\nin s. 803.05.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "should",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 113
+  },
+  "extracted_date": "2025-11-05T02:38:30.615324",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:02.028933",
+  "summary": "pursuant to this section and it appears at any time before or during the trial that there is or may be a cross issue between the insurer and the insured or any issue between any other person and the insurer involving the question of the insurer's liability if judgment should be rendered against the insured, the court may, upon motion of any defendant in the action, cause the person who may be liable upon such cross issue to be made a party defendant to the action and all the issues involved in the controversy determined in the trial of the action or any 3rd party may be impleaded as provided in s. 803.05.",
+  "summary_method": "sumy",
+  "summary_char_count": 612,
+  "original_char_count": 612,
+  "compression_ratio": 1.0
+}

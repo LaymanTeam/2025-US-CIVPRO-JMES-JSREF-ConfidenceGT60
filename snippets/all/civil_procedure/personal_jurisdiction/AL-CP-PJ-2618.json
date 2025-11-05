@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2618",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The provisions of\nthis subsection shall\napply retroactively,\nand for the benefit of\nany dependent child,\nwhether born before\nor after the effective\ndate of this act, and\nregardless of the past or\ncurrent marital status of\nthe parents of the child.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:31.306990",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:08.603692",
+  "summary": "The provisions of this subsection shall apply retroactively, and for the benefit of any dependent child, whether born before or after the effective date of this act, and regardless of the past or current marital status of the parents of the child.",
+  "summary_method": "sumy",
+  "summary_char_count": 247,
+  "original_char_count": 247,
+  "compression_ratio": 1.0
+}

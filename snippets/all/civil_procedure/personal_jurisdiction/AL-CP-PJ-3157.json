@@ -1,0 +1,112 @@
+{
+  "snippet_id": "AL-CP-PJ-3157",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 106,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "NORTH CAROLI\n \nNC ST \u00a7 1-75.3\nJurisdictional\nrequirements for\njudgments against\npersons, status and\nthings\n \nNC ST \u00a7 1-75.4\nPersonal jurisdicti\ngrounds for genera\n \nNC ST \u00a7 1-539.2A\nDamages for comp\ntrespass\n \nNC ST \u00a7 28A-26-\nService on persona\nrepresentative of a\nnonresident deced\n \nNC ST \u00a7 33A-2 Sc\nand jurisdiction\n \nNC ST \u00a7 33B-4 Fo\nand effect of recei\nand acceptance by\ncustodial trustee;\njurisdiction\n \nNC ST \u00a7 36C-2-20\nJurisdiction over t\nand beneficiary\n \nNC ST \u00a7 49-17\nJurisdiction over\nnonresident or\nnonpresent person\n\nNAA court of this State\nhaving jurisdiction\nof the subject matter\nhas jurisdiction over\na person served in an\naction pursuant to Rule\n4(i), Rule 4(i1), or Rule\n4(i3) of the Rules of\nCivil Procedure under\nany of the following\non,circumstances: (1)\nllyLocal Presence or\nStatus.--In any action,\nwhether the claim\nuterarises within or without\nthis State, in which\na claim is asserted\n7against a party who\nlwhen service of process\nis made upon such\nentparty: a.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 162
+  },
+  "extracted_date": "2025-11-05T02:38:31.410865",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 115,
+      "offset_end": 116,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 171,
+      "offset_end": 172,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 216,
+      "offset_end": 217,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 291,
+      "offset_end": 292,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 327,
+      "offset_end": 328,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 416,
+      "offset_end": 417,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 471,
+      "offset_end": 472,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n4(i)",
+      "type": "court_rule",
+      "offset_start": 660,
+      "offset_end": 669,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4(i1)",
+      "type": "court_rule",
+      "offset_start": 671,
+      "offset_end": 681,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n4(i3)",
+      "type": "court_rule",
+      "offset_start": 686,
+      "offset_end": 696,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:40:22.273820",
+  "summary": "NC ST \u00a7 33B-4 Fo and effect of recei and acceptance by custodial trustee; jurisdiction",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 987,
+  "compression_ratio": 0.09
+}

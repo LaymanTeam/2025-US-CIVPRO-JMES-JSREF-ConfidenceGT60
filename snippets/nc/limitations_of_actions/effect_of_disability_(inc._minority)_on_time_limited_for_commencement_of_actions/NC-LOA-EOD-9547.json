@@ -1,0 +1,32 @@
+{
+  "snippet_id": "NC-LOA-EOD-9547",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Limitations_of_Actions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NC",
+  "domain": "Limitations of Actions",
+  "subdomain": "Effect of Disability (inc. minority) on Time Limited for Commencement of Actions",
+  "text": "Person may bring his or her action within the time limited, after the disability is removed; however, for the recovery of real property, an action must be brought within 3 years after removal of disability\nN.C. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:39.605519",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:10.753958",
+  "summary": "Person may bring his or her action within the time limited, after the disability is removed; however, for the recovery of real property, an action must be brought within 3 years after removal of disability N.C. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 221,
+  "original_char_count": 221,
+  "compression_ratio": 1.0
+}

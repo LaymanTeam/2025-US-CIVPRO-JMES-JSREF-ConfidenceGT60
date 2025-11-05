@@ -1,0 +1,33 @@
+{
+  "snippet_id": "OK-CA-CMC-8002",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "OK",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "If there exist a sufficient number of cases to justify consolidation and if the cases are at a comparable stage in the litigation, the Judicial Panel on Multidistrict Litigation may transfer civil actions involving one or more common questions of fact pending in different district courts to any district court for consolidated or coordinated proceedings ( 20 Okl.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:37.576669",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:11.941778",
+  "summary": "If there exist a sufficient number of cases to justify consolidation and if the cases are at a comparable stage in the litigation, the Judicial Panel on Multidistrict Litigation may transfer civil actions involving one or more common questions of fact pending in different district courts to any district court for consolidated or coordinated proceedings ( 20 Okl.",
+  "summary_method": "sumy",
+  "summary_char_count": 364,
+  "original_char_count": 364,
+  "compression_ratio": 1.0
+}

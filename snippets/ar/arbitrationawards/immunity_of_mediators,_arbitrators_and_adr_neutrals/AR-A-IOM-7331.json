@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AR-A-IOM-7331",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "AR",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "No impartial third party administering or participating in dispute resolution shall be held liable for civil damages for any statement or decision made in connection with or arising out of the conduct of the dispute resolution unless the person acted in a manner exhibiting willful or wanton misconduct (A.C.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:37.076948",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:32.760023",
+  "summary": "No impartial third party administering or participating in dispute resolution shall be held liable for civil damages for any statement or decision made in connection with or arising out of the conduct of the dispute resolution unless the person acted in a manner exhibiting willful or wanton misconduct (A.C.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 310,
+  "original_char_count": 310,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,128 @@
+{
+  "snippet_id": "AL-CP-JOP-2162",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 81,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Joinder\n \nTN ST \u00a7 29-38-11\nJoinder of parties\n \nTN ST \u00a7 36-6-220\nNotice and opport\nto be heard\n \nTN ST \u00a7 37-1-170\nJoinder of parent,\nguardian, or perso\nwith whom child\nresides\n \nTN ST \u00a7 66-11-13\nJoinder; interventi\n \nTN ST \u00a7 66-19-20\nJoinder\n \nTN R RCP Rule 1\nAdditional Parties\nbe Brought In\n \nTN R RCP Rule 1\nReal Party in Inter\n \nTN R RCP Rule 1\nPersons to Be Join\nFeasible\n \nTN R RCP Rule 1\nDetermination by \nWhenever Joinder\nFeasible\n \nTN R RCP Rule 1\nPleading Reasons \nNonjoinder\n \nTN R RCP Rule 1\nException of Class\nActions\n \nTN R RCP Rule 2\nPermissive Joinde\n \nTN R RCP Rule\n21 Misjoinder and\nNonjoinder of Par\n \n\nthe disposition of the\naction in the person's\n0absence may (i) as a\npractical matter impair\nor impede the person's\nability to protect that\nunityinterest, or (ii) leave\nany of the persons\nalready parties subject\nto a substantial risk\nof incurring double,\nnmultiple, or otherwise\ninconsistent obligations\nby reasons of the\nclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 169
+  },
+  "extracted_date": "2025-11-05T02:38:30.597757",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 54,
+      "offset_end": 55,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 103,
+      "offset_end": 104,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 184,
+      "offset_end": 185,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 223,
+      "offset_end": 224,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 253,
+      "offset_end": 259,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 304,
+      "offset_end": 310,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 342,
+      "offset_end": 348,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 388,
+      "offset_end": 394,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 450,
+      "offset_end": 456,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 497,
+      "offset_end": 503,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 542,
+      "offset_end": 548,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 578,
+      "offset_end": 585,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:59.868358",
+  "summary": "the disposition of the action in the person's 0absence may (i) as a practical matter impair or impede the person's ability to protect that unityinterest, or (ii) leave any of the persons already parties subject to a substantial risk of incurring double, nmultiple, or otherwise inconsistent obligations by reasons of the claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 338,
+  "original_char_count": 960,
+  "compression_ratio": 0.35
+}

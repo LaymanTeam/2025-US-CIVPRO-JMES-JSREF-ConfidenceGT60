@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-947",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(c) The\nlegal rate of interest\non a money judgment\nfor delinquent real or\npersonal property taxes\nshall be the greater of:\n(1) The sum of the rates\nfixed under \u00a7\u00a7 14-603\nand 14-702 of the Tax-\nProperty Article for\ninterest and penalties;\nor(2) At the rate of 10\npercent per annum.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:29.772864",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 160,
+      "offset_end": 162,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:31.210145",
+  "summary": "(c) The legal rate of interest on a money judgment for delinquent real or personal property taxes shall be the greater of: (1) The sum of the rates fixed under \u00a7\u00a7 14-603 and 14-702 of the Tax- Property Article for interest and penalties; or(2) At the rate of 10 percent per annum.",
+  "summary_method": "sumy",
+  "summary_char_count": 280,
+  "original_char_count": 280,
+  "compression_ratio": 1.0
+}

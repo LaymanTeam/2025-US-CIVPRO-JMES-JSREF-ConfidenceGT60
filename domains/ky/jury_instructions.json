@@ -1,0 +1,12 @@
+{
+  "state": "KY",
+  "domain": "Jury Instructions",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ky/jury_instructions/timing_of_charging_the_jury_with_instructions.json"
+    }
+  ]
+}

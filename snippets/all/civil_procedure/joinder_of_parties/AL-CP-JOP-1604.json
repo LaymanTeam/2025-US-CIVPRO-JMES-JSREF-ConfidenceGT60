@@ -1,0 +1,89 @@
+{
+  "snippet_id": "AL-CP-JOP-1604",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "ARKANSAS\n \nAR ST \u00a7 9-19-205\nNotice--Opportuni\nbe heard--Joinder\n \nAR R RCP Rule 1\nCounterclaim and\nCross-Claim\n \nAR R RCP Rule 1\nParties Plaintiff an\nDefendant\n \nAR R RCP Rule 1\nJoinder of Persons\nNeeded for Just\nAdjudication\n \nAR R RCP Rule 2\nPermissive Joinde\nParties\n \nAR R RCP Rule 2\nMisjoinder and No\nJoinder of Parties\n \nAR R RCP Rule 2\nClass Actions\n\nA person who is\nsubject to service of\nprocess shall be joined\nty toas a party in the action\nif (1) in his absence\ncomplete relief cannot\n3be accorded among\nthose already parties,\nor, (2) he claims an\ninterest relating to the\n7subject of the action\ndand is so situated\nthat the disposition\nof the action in his\n9absence may (i) as\na practical matter,\nimpair or impede his\nability to protect that\ninterest, or, (ii) leave\n0any of the persons\nr ofalready parties subject\nto a substantial risk\nof incurring double,\n1multiple or otherwise\nn-inconsistent obligations\nby reason of his\nclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 166
+  },
+  "extracted_date": "2025-11-05T02:38:30.506896",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 75,
+      "offset_end": 81,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 122,
+      "offset_end": 128,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 171,
+      "offset_end": 177,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 237,
+      "offset_end": 243,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 281,
+      "offset_end": 287,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 336,
+      "offset_end": 342,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:48.348825",
+  "summary": "A person who is subject to service of process shall be joined ty toas a party in the action if (1) in his absence complete relief cannot 3be accorded among those already parties, or, (2) he claims an interest relating to the 7subject of the action dand is so situated that the disposition of the action in his 9absence may (i) as a practical matter, impair or impede his ability to protect that interest, or, (ii) leave 0any of the persons r ofalready parties subject to a substantial risk of incurring double, 1multiple or otherwise n-inconsistent obligations by reason of his claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 595,
+  "original_char_count": 953,
+  "compression_ratio": 0.62
+}

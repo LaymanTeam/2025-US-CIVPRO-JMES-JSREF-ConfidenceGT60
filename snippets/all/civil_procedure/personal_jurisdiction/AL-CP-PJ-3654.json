@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3654",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 164,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "WI ST 801.05\n \nA court of this state\nhaving jurisdiction of\nthe subject matter may,\nwithout a summons\nhaving been served\nupon a person, exercise\njurisdiction in an\naction over a person\nwith respect to any\ncounterclaim asserted\nagainst that person in\nan action which the\nperson has commenced\nin this state and also\nover any person\nwho appears in the\naction and waives\nthe defense of lack of\njurisdiction over his or\nher person as provided\nin s. 802.06(8).",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:31.506091",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:30.032638",
+  "summary": "A court of this state having jurisdiction of the subject matter may, without a summons having been served upon a person, exercise jurisdiction in an action over a person with respect to any counterclaim asserted against that person in an action which the person has commenced in this state and also over any person who appears in the action and waives the defense of lack of jurisdiction over his or her person as provided in s. 802.06(8).",
+  "summary_method": "sumy",
+  "summary_char_count": 439,
+  "original_char_count": 454,
+  "compression_ratio": 0.97
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-SOL-4039",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "MAINE\n \nME ST T. 14 \nPersons under\nmay bring act\ndisability rem\n \nME ST T. 14 \nRights of alien\nin time of war\n \nME ST T. 14 \nLimitation ex\ncases of fraud\n \nME ST T. 14 \nDefendant ou\nState when ac\ncommenced; i\n \nME ST T. 24 \nStatute of lim\n \nME ST T. 24 \ndamnum clau\n \nME ST T. 24 \nStatute of lim\nfor health care\nproviders and\n\n(v) Dates on \nalleged malp\noccurred; (vi\ndescription o\nmalpractice r\neach defenda\ncare provider\nBrief descrip\nalleged injuri\nfee required \ndefendant na\nwaiver of fee\nupon meeting\nqualification\nlimitation for\nof opinion by\nreview panel\nmay be exten\nnot then actio\ncommenced.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 111
+  },
+  "extracted_date": "2025-11-05T02:38:33.003302",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.732432",
+  "summary": "(v) Dates on alleged malp occurred; (vi description o malpractice r each defenda care provider Brief descrip alleged injuri fee required defendant na waiver of fee upon meeting qualification limitation for of opinion by review panel may be exten not then actio commenced.",
+  "summary_method": "sumy",
+  "summary_char_count": 271,
+  "original_char_count": 600,
+  "compression_ratio": 0.45
+}

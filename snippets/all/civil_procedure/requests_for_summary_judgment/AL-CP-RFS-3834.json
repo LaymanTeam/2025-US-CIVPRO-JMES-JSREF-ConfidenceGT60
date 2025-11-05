@@ -1,0 +1,166 @@
+{
+  "snippet_id": "AL-CP-RFS-3834",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Judgment for Failu\nRespond\n \nPA ST RCP Rule\n1035.4 Affidavits\n \nPA ST RCP Rule\n1035.5 Procedure\nWhen Judgment is\nDenied or is Not\nRendered Upon th\nWhole Case\n \nRHODE ISLAND\n \nRI R RCP Rule\n12 Defenses and\nObjections--When\nand How Presente\nPleading or Motio\nMotion for Judgm\non Pleadings\n \nRI R RCP Rule 56\nSummary Judgme\n \nRI R DIST CT CIV\nRule 12 Defenses \nObjections--When\nHow Presented--B\nPleading Or Motio\nMotion For Judgm\nOn Pleadings\n \nRI R DIST CT CIV\nRule 56 Summary\nJudgment\n \nSOUTH CAROLI\n \nSC R RCP Rule\n12 Defenses and\nObjections--When\nHow Presented--B\nPleading or Motio\n\ndelay trial\n \nPA ST RCP Rule\n1035.2\n \nre to\ne\nIn Superior Court\nor District Court,\nat any time after\nthe expiration of\n20 days from the\nd bycommencement of\nn--the action or after\nentservice of a motion for\nsummary judgment by\nthe adverse party\n \nntRI R RCP Rule 56\n \nRI R DIST CT CIV\nAndRule 56\n And \ny\nn--\nent\nNAAt any time after\nthe expiration of\n30 days from the\ncommencement of\n andthe action or after\nyservice of a motion for\nn--\n\ndelay trial\n \nPA ST RCP Rule\n1035.2\n \nAt any time\n \nRI R RCP Rule 56\n \nRI R DIST CT CIV\nRule 56\n \nAt any time\n \nSC R RCP Rule 56\n \n\nPA ST RCP Rule1035.3\n1035.3 \n \nThe motion shall beNo req\nserved at least 10 daysdocum\nbefore the time fixedadditio\nfor the hearing; adverse \nparty prior to the dayRI R R\nof hearing may serve \nopposing affidavitsRI R D\n Rule 5\nRI R RCP Rule 56 \n \nRI R DIST CT CIV\nRule 56\n \nThe motion shall beNo req\nserved at least 10 daysdocum\nbefore the time fixedadditio\nfor the hearing; adverse \nparty may serveSC R \nopposing affidavits not \n\nuirement of\nentation in\nn to affidavits\nCP Rule 56\nIST CT CIV\n6\nuirement of\nentation in\nn to affidavits\nRCP Rule 56",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 314
+  },
+  "extracted_date": "2025-11-05T02:38:32.790826",
+  "citations": [
+    {
+      "text": "Rule\n1035",
+      "type": "court_rule",
+      "offset_start": 39,
+      "offset_end": 48,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n1035",
+      "type": "court_rule",
+      "offset_start": 74,
+      "offset_end": 83,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 184,
+      "offset_end": 191,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 298,
+      "offset_end": 305,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 12",
+      "type": "court_rule",
+      "offset_start": 340,
+      "offset_end": 347,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 459,
+      "offset_end": 466,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 510,
+      "offset_end": 517,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n1035",
+      "type": "court_rule",
+      "offset_start": 608,
+      "offset_end": 617,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 841,
+      "offset_end": 848,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n1035",
+      "type": "court_rule",
+      "offset_start": 1044,
+      "offset_end": 1053,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1081,
+      "offset_end": 1088,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1108,
+      "offset_end": 1115,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1141,
+      "offset_end": 1148,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 1371,
+      "offset_end": 1377,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1387,
+      "offset_end": 1394,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1415,
+      "offset_end": 1422,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1625,
+      "offset_end": 1632,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1690,
+      "offset_end": 1697,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 18,
+  "last_updated": "2025-11-05T02:40:33.189232",
+  "summary": "The motion shall beNo req served at least 10 daysdocum before the time fixedadditio for the hearing; adverse party may serveSC R opposing affidavits not",
+  "summary_method": "sumy",
+  "summary_char_count": 152,
+  "original_char_count": 1697,
+  "compression_ratio": 0.09
+}

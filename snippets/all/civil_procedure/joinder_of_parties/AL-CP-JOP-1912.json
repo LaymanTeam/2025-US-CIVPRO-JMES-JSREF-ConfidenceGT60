@@ -1,0 +1,75 @@
+{
+  "snippet_id": "AL-CP-JOP-1912",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 50,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "MONTANA\n \nMT ST 25-5-203\nDefendants--adver\nclaims to real prop\n \nMT ST 25-5-204\nJoinder of state as\ndefendant in action\naffecting title to\nproperty\n \nMT ST 40-7-105\nNotice--opportuni\nbe heard--joinder\n \nMT R RCP Rule 1\nCounterclaim and\ncrossclaim\n \nMT R RCP Rule\n17 Plaintiff and\nDefendant; Capaci\nPublic Officers\n \nMT R RCP Rule 1\nRequired Joinder o\nParties\n \nMT R RCP Rule 2\nPermissive Joinde\nParties\n \nMT R RCP Rule 2\nMisjoinder and No\nJoinder of Parties\n\nA person who is\nsubject to service\nof process shall be\nsejoined as a party in\nertythe action if (1) in\nthe person's absence\ncomplete relief cannot\nbe accorded among\nsthose already parties,\nor (2) the person claims\nan interest relating to\nthe subject of the action\nand is so situated that\nty tothe disposition of the\naction in the person's\nabsence may (i) as a\n3practical matter impair\nor impede the person's\nability to protect that\ninterest or (ii) leave\nany of the persons\nalready parties subject\nty;to a substantial risk\nof incurring double,\nmultiple, or otherwise\n9inconsistent obligations\nfby reason of the\nclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 182
+  },
+  "extracted_date": "2025-11-05T02:38:30.558414",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 212,
+      "offset_end": 218,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n17",
+      "type": "court_rule",
+      "offset_start": 258,
+      "offset_end": 265,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 325,
+      "offset_end": 331,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 370,
+      "offset_end": 376,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 414,
+      "offset_end": 420,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:53.899351",
+  "summary": "MT R RCP Rule 17 Plaintiff and Defendant; Capaci Public Officers",
+  "summary_method": "sumy",
+  "summary_char_count": 64,
+  "original_char_count": 1087,
+  "compression_ratio": 0.06
+}

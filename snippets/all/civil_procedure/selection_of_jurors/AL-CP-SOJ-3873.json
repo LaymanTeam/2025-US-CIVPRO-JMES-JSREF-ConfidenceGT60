@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOJ-3873",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "In federal\ncause the alternate juror was \nules of civil procedure regardin\n be a juror, the jury pool, place\nof jury service, exemptions fr\nNumber of\nPeremptory\nChallenges\nWhen the Court has\ndetermined the total\nnumber of jurors,\nincluding alternates,\nto be impaneled, the\nparties proceed to\nstrike the jury until\nthey reach the number\n\ns: Civil Procedure\nermit the parties or their attor\nermit the parties or their attorn\nstions it considers proper.\"",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:32.885502",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:33.897551",
+  "summary": "In federal cause the alternate juror was ules of civil procedure regardin be a juror, the jury pool, place of jury service, exemptions fr Number of Peremptory Challenges When the Court has determined the total number of jurors, including alternates, to be impaneled, the parties proceed to strike the jury until they reach the number",
+  "summary_method": "sumy",
+  "summary_char_count": 333,
+  "original_char_count": 451,
+  "compression_ratio": 0.74
+}

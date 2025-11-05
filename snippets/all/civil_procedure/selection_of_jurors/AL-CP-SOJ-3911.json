@@ -1,0 +1,198 @@
+{
+  "snippet_id": "AL-CP-SOJ-3911",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "TN R RCP Rule 4\nExamination of Ju\n \nTN R RCP Rule 4\nAdditional Jurors\n \nTN R RCP Rule\n47.03 Procedures \nExercising Peremp\nChallenges\n \nTEXAS\n \nTX GOVT \u00a7 62.02\nAlternate Jurors\n \nTX R RCP Rule 2\n\u201cChallenge for Ca\nDefined\n \nTX R RCP Rule 2\nChallenge for Cau\n \nTX R RCP Rule 2\nCertain Questions \nTo Be Asked\n \nTX R RCP Rule 2\nMaking Perempto\nChallenges\n \nTX R RCP Rule 2\nNumber of Peremp\nChallenges\n \nTX R RCP Rule 5\nEmpaneling the Ju\n \nUTAH\n \nUT R RCP Rule 4\nJurors\n \n\n7.01\nrors\n7.02\nfor\ntory\nIn examining a juror,\nhe shall not be asked a\n0question the answer to\nwhich may show that\nhe has been convicted\n28of an offense which\nuse\u201ddisqualifies him\n \nTX R RCP Rule 230\n29 \nse\n30\nNot\n32\nry\n33\ntory\n04.2\nry\nThe court may permit\nthe parties or their\n7attorneys to conduct\nthe examination or\nmay itself conduct the\nexamination\n \nUT R RCP Rule 47\n \n\nthe trial court shall in\nits discretion divide the\naggregate number of\nchallenges between the\nparties on the same side\nwhich shall not exceed\n8 challenges\n \nTN ST \u00a7 22-3-104\n \n6 peremptory\nchallenges per side; in\nmultiple party cases,\nthe trial judge may\nequalize the number of\nperemptory challenges\nso that no litigant or\nside is given unfair\nadvantage as a result\nof the alignment of\nthe litigants and the\naward of peremptory\nchallenges to each\nlitigant or side\n \nTX R RCP Rule 233\n \nIn justice courts,\neach side gets three\nperemptory challenges\n \nTX R RCP Rule 504.2\n \n3 peremptory\nchallenges per side,\nunless there is a\nsubstantial controversy\namongst the parties on\none side, in which case\nthe court shall allow\nas many additional\nperemptory challenges\nas is just\n \nUT R RCP Rule 47\n \n\nTN R RCP Rule 47.03\n \nNoneUp to \n may b\n \nTX G\n \nEach side, beginningAltern\nwith the plaintiff,impan\nshall indicate on \nthe list of jurors itsUT R \nperemptory challenge \nto one juror at a time\nin regular turn until all\nperemptory challenges\nare exhausted or\nwaived\n \nUT R RCP Rule 47\n \n\n4 alternate jurors\ne impaneled\nOVT \u00a7 62.020\nate jurors may be\neled\nRCP Rule 47",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "litigant",
+      "plaintiff",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 363
+  },
+  "extracted_date": "2025-11-05T02:38:32.900386",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 15,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 45,
+      "offset_end": 51,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n47",
+      "type": "court_rule",
+      "offset_start": 81,
+      "offset_end": 88,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 151,
+      "offset_end": 152,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 187,
+      "offset_end": 193,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 231,
+      "offset_end": 237,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 267,
+      "offset_end": 273,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 316,
+      "offset_end": 322,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 361,
+      "offset_end": 367,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 407,
+      "offset_end": 413,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 450,
+      "offset_end": 456,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 230",
+      "type": "court_rule",
+      "offset_start": 657,
+      "offset_end": 665,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 831,
+      "offset_end": 838,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1005,
+      "offset_end": 1006,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 233",
+      "type": "court_rule",
+      "offset_start": 1317,
+      "offset_end": 1325,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 504",
+      "type": "court_rule",
+      "offset_start": 1401,
+      "offset_end": 1409,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1622,
+      "offset_end": 1629,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1642,
+      "offset_end": 1649,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1909,
+      "offset_end": 1916,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1955,
+      "offset_end": 1956,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1991,
+      "offset_end": 1998,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 21,
+  "last_updated": "2025-11-05T02:40:34.518220",
+  "summary": "7.01 rors 7.02 for tory In examining a juror, he shall not be asked a 0question the answer to which may show that he has been convicted 28of an offense which use\u201ddisqualifies him",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 1998,
+  "compression_ratio": 0.09
+}

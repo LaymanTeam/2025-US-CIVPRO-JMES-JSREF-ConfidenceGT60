@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-840",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(e) (1) Except as\notherwise provided\nin this subsection, on\nand after July 1, 1996,\nthe rate of interest on\njudgments rendered\nby courts of this state\npursuant to the code of\ncivil procedure shall\nbe at a rate per annum:\n(A) Which shall change\neffective July 1 of each\nyear for both judgments\nrendered prior to such\nJuly 1 and judgments",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 62
+  },
+  "extracted_date": "2025-11-05T02:38:29.762622",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:28.702444",
+  "summary": "(e) (1) Except as otherwise provided in this subsection, on and after July 1, 1996, the rate of interest on judgments rendered by courts of this state pursuant to the code of civil procedure shall be at a rate per annum: (A) Which shall change effective July 1 of each year for both judgments rendered prior to such July 1 and judgments",
+  "summary_method": "sumy",
+  "summary_char_count": 336,
+  "original_char_count": 336,
+  "compression_ratio": 1.0
+}

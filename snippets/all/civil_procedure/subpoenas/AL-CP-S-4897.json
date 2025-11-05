@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-S-4897",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "FL ST \u00a7 92.142\n \nCompensation shall\nbe paid to the witness\nby the party in whose\nbehalf the witness is\nsummoned, and the\nprevailing party may\ntax the same as costs\nagainst the prevailing\nparty's adversary; but\nno person shall be\ncompelled to attend\ncourt as a witness\nin any civil cause\nunless the party in\nwhose behalf the\nperson is summoned\nshall first pay the\nperson the amount of\ncompensation to which\nhe or she would be\nentitled for mileage and\nper diem for 1 day, or\nthe same is deposited\nwith the executive\nofficer of said court,\nand the person shall\nnot be compelled\nto attend thereafter\nunless paid in advance.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "would",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 113
+  },
+  "extracted_date": "2025-11-05T02:38:34.067534",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:53.792874",
+  "summary": "Compensation shall be paid to the witness by the party in whose behalf the witness is summoned, and the prevailing party may tax the same as costs against the prevailing party's adversary; but no person shall be compelled to attend court as a witness in any civil cause unless the party in whose behalf the person is summoned shall first pay the person the amount of compensation to which he or she would be entitled for mileage and per diem for 1 day, or the same is deposited with the executive officer of said court, and the person shall not be compelled to attend thereafter unless paid in advance.",
+  "summary_method": "sumy",
+  "summary_char_count": 602,
+  "original_char_count": 619,
+  "compression_ratio": 0.97
+}

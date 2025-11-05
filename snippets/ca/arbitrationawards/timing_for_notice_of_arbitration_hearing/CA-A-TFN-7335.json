@@ -1,0 +1,42 @@
+{
+  "snippet_id": "CA-A-TFN-7335",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "The arbitrator shall appoint time and place of hearing and provide 7 days\u2019 notice unless, if amount exceeds $50,000 (subject to exceptions), and party notifies arbitrator, arbitrator shall appoint time and place not less than 60 days before hearing (Cal Code Civ Proc \u00a7 1282.2)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:37.077609",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 268,
+      "offset_end": 269,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:06.246010",
+  "summary": "The arbitrator shall appoint time and place of hearing and provide 7 days\u2019 notice unless, if amount exceeds $50,000 (subject to exceptions), and party notifies arbitrator, arbitrator shall appoint time and place not less than 60 days before hearing (Cal Code Civ Proc \u00a7 1282.2)",
+  "summary_method": "sumy",
+  "summary_char_count": 277,
+  "original_char_count": 277,
+  "compression_ratio": 1.0
+}

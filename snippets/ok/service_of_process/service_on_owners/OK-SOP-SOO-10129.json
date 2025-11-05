@@ -1,0 +1,31 @@
+{
+  "snippet_id": "OK-SOP-SOO-10129",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OK",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "text": "A notice of lis pendens is not effective unless followed by publication or service on defendant(s) within 120 days after filing\n12 Okl.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:40.119075",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:12.019074",
+  "summary": "A notice of lis pendens is not effective unless followed by publication or service on defendant(s) within 120 days after filing 12 Okl.",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 135,
+  "compression_ratio": 1.0
+}

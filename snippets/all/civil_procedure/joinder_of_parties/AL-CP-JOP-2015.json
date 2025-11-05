@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-JOP-2015",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "ND R RCP Rule 20\n \n\nany party or of its ownof all \ninitiative at any stageaction\nof the action and onclass i\nsuch terms as are just.or so c\nAny claim against athat jo\nparty may be severedmemb\nand proceeded withor not\nseparately.requir\n is imp\nND R RCP Rule 21and (2\n questi\nfact co\nclass.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:30.575326",
+  "citations": [
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 21a",
+      "type": "court_rule",
+      "offset_start": 252,
+      "offset_end": 260,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:56.652940",
+  "summary": "any party or of its ownof all initiative at any stageaction of the action and onclass i such terms as are just.or so c Any claim against athat jo party may be severedmemb and proceeded withor not separately.requir is imp ND R RCP Rule 21and (2 questi fact co class.",
+  "summary_method": "sumy",
+  "summary_char_count": 265,
+  "original_char_count": 288,
+  "compression_ratio": 0.92
+}

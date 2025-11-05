@@ -1,0 +1,92 @@
+{
+  "snippet_id": "AL-CP-JOC-1528",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "MT R RCP Rule 1\nJoinder of claims\n \nNEBRASKA\n \nNE ST \u00a7 25-701\nJoinder of claims\n \nNE ST \u00a7 25-705\nJoinder; procedure\nmisjoinder\n \nNE ST \u00a7 76-721\nJoinder of causes o\naction on appeal\n \nNEVADA\n \nNV ST 41.085\nHeirs and persona\nrepresentatives ma\nmaintain action\n \nNV ST RCP RUL\nJoinder of Claims\n \nNEW HAMPSHIR\n \nNone\n \n\nclaim may join as many\n8claims as the party has\nagainst the opposing\nparty\n \nMT R RCP Rule 18(a)\n \nA party asserting a\nclaim may join as many\nclaims as the party has\nagainst the opposing\nparty\n \ns;NE ST \u00a7 25-701\n \nf\nA party asserting a\nclaim may join as many\nclaims as the party has\nlagainst the opposing\nyparty\n \nNV ST RCP RULE 18\nE 18 \nENone\n \n\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nMT R RCP Rule 18(b)\n \nNone\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 197
+  },
+  "extracted_date": "2025-11-05T02:38:30.455719",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 15,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 53,
+      "offset_end": 54,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 88,
+      "offset_end": 89,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 135,
+      "offset_end": 136,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18(a)",
+      "type": "court_rule",
+      "offset_start": 403,
+      "offset_end": 413,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 520,
+      "offset_end": 521,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18(b)",
+      "type": "court_rule",
+      "offset_start": 923,
+      "offset_end": 933,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:35.354487",
+  "summary": "one cognizable only after another claim has been prosecuted to a conclusion, the two claims may be joined in a single action; however, the court may grant relief in that action only in accordance with the relative substantive rights of the parties",
+  "summary_method": "sumy",
+  "summary_char_count": 247,
+  "original_char_count": 1088,
+  "compression_ratio": 0.23
+}

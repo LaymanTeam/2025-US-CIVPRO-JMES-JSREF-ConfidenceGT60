@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2824",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The bases of personal\njurisdiction set forth\nin subsection 1 or in\nany other law of this\nState may not be used\nto acquire personal\njurisdiction for a\ntribunal of the State to\nmodify a child support\norder of another state\nunless the requirements\nof section 3253 are\nmet, or, in the case of a\nforeign support order,\nunless the requirements\nof section 3261 are\nmet.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 66
+  },
+  "extracted_date": "2025-11-05T02:38:31.342062",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:13.831835",
+  "summary": "The bases of personal jurisdiction set forth in subsection 1 or in any other law of this State may not be used to acquire personal jurisdiction for a tribunal of the State to modify a child support order of another state unless the requirements of section 3253 are met, or, in the case of a foreign support order, unless the requirements of section 3261 are met.",
+  "summary_method": "sumy",
+  "summary_char_count": 362,
+  "original_char_count": 362,
+  "compression_ratio": 1.0
+}

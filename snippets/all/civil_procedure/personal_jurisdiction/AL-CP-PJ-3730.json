@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-3730",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 175,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 127\n \nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal of\nthe state may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian\nor conservator if:\n(a) the individual is\npersonally served\nwith summons within\nthe Territory; (b) the\nindividual submits to\nthe jurisdiction of this\nterritory by consent,\nby entering a general\nappearance, or by filing\na responsive document\nof having the effect of\nwaiving any contest to\npersonal jurisdiction;\n(c) the individual\nresided with the child\nin the Territory; (d)\nthe individual resided",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:31.521649",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:31.099621",
+  "summary": "In a proceeding to establish, enforce, or modify a support order or to determine parentage, a tribunal of the state may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if: (a) the individual is personally served with summons within the Territory; (b) the individual submits to the jurisdiction of this territory by consent, by entering a general appearance, or by filing a responsive document of having the effect of waiving any contest to personal jurisdiction; (c) the individual resided with the child in the Territory; (d) the individual resided",
+  "summary_method": "sumy",
+  "summary_char_count": 606,
+  "original_char_count": 614,
+  "compression_ratio": 0.99
+}

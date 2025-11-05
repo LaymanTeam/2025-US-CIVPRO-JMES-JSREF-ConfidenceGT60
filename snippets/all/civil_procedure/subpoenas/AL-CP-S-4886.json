@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4886",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Every subpoena for\ntestimony before the\ncourt shall be issued by\ntnessan attorney of record\nin an action or by the\nclerk under the seal\n.410of the court.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:34.065655",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.610204",
+  "summary": "Every subpoena for testimony before the court shall be issued by tnessan attorney of record in an action or by the clerk under the seal .410of the court.",
+  "summary_method": "sumy",
+  "summary_char_count": 153,
+  "original_char_count": 153,
+  "compression_ratio": 1.0
+}

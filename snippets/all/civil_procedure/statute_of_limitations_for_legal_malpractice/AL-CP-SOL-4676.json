@@ -1,0 +1,134 @@
+{
+  "snippet_id": "AL-CP-SOL-4676",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "TN ST \u00a7 28-1\nTolling; absen\nstate\n \nTN ST \u00a7 28-1\nDisaster; dead\nextensions\n \nTN ST \u00a7 28-3\nTorts; persons\n \nTEXAS\n \nTX CIV PRA\n\u00a7 16.001 Effe\nDisability\n \nTX CIV PRA\n\u00a7 16.003 Two\nLimitations P\n \nTX CIV PRA\n\u00a7 16.063 Tem\nAbsence From\n \nTX CIV PRA\n\u00a7 16.072 Satu\nSunday, or Ho\n \nUTAH\n \nUT ST \u00a7 78B\nEffect of abse\nstate\n \nUT ST \u00a7 78B\nEffect of war\n \nUT ST \u00a7 78B\nEffect of disab\nMinority or m\nincompetence\n \nUT ST \u00a7 78B\nAll disabilitie\nremoved\n \nUT ST \u00a7 78B\nEffect of injun\nprohibition\n \n\n-111\nce from\n-116\nline\n-104\nNone\n \nC & REM\nct of\nC & REM\n-Year\neriod\nC & REM\nporary\n State\nC & REM\nrday,\nliday\nNone\n \n-2-104\nnce from\n-2-107\n-2-108\nility--\nental\n-2-110\ns must be\n-2-112\nction or\n\nAction for p\ninjury must \ncommenced\nthan two yea\nday the caus\naccrues.\u201d\n \nTX CIV PR\n\u00a7 16.003\n \nAction for r\notherwise sp\nlaw may be \nwithin four \n \nUT ST \u00a7 78\n \n\nersonalNone\nbe \n \u201cnot later\nrs after the\ne of action\nAC & REM\nelief notNone\necified by \ncommenced\nyears.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 188
+  },
+  "extracted_date": "2025-11-05T02:38:33.868444",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 42,
+      "offset_end": 43,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 83,
+      "offset_end": 84,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 126,
+      "offset_end": 127,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 164,
+      "offset_end": 165,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 204,
+      "offset_end": 205,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 243,
+      "offset_end": 244,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 286,
+      "offset_end": 287,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 321,
+      "offset_end": 322,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 349,
+      "offset_end": 350,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 406,
+      "offset_end": 407,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 444,
+      "offset_end": 445,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 761,
+      "offset_end": 762,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 831,
+      "offset_end": 832,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:40:50.427202",
+  "summary": "Action for p injury must commenced than two yea day the caus accrues.\u201d",
+  "summary_method": "sumy",
+  "summary_char_count": 70,
+  "original_char_count": 943,
+  "compression_ratio": 0.07
+}

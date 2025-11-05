@@ -1,0 +1,13 @@
+{
+  "state": "NY",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ny/arbitrationawards/timing_for_notice_of_arbitration_hearing/NY-A-TFN-7576.json"
+    }
+  ]
+}

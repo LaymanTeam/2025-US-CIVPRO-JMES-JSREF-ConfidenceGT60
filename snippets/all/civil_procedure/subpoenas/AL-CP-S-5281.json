@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-S-5281",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "It\nsshall state the name of\nthe court and the title\nof the action and shall\ncommand each person\nto whom it is directed\n\nNone\n \nExcept as provided in\nsection 2A:81-21 of\nthis Title, a witness\nshall be privileged\nfrom arrest in all civil\nactions, and no other,\nduring necessary\nattendance at court or\nother place, required by\nsubpoena previously\nduly served, and\nduring his going to and\nreturning therefrom,\nallowing 1 day for\n\nIn civil causes theIf a pe\nparty prevailing shallsumm\nbe entitled to tax forattend\nthe travel of witnessesattend\nresiding out of themay b\nstate to the line of thethe pu\nstate only, unless thehe wa\ncourt specially ordersor refu\notherwise.having\n excuse\nNH ST \u00a7 516:18shall b\n party \nall dam\nthereb\n \nNH ST\n \nEvery\nand no\nwhom\nbeen s\nappea\nto giv\nmay b\nneglec\nto app\nor to g\nby atta\nbefore\nif, on \nsuch p\nreason\nperson\nof a vi\nbe ord\n \nNH ST\n \nWitnesses attending inAny p\nown county receive $2shall b\nper day; for attendingin con\nfrom foreign county, $2Super\nper day plus $2.00 forby rea\nevery 30 miles of traveldisobe\n judgm\nNJ ST 22A:1-4proces\n shall, \ncontem\ncivil i\nbefore\ntheref\nclerk o\n\nrson so\noned neglects to\n or to give his\nance so long as\ne necessary for\nrpose for which\ns summoned,\nses to testify,\n no reasonable\n therefor, he\ne liable to the\naggrieved for\nages sustained\ny.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 237
+  },
+  "extracted_date": "2025-11-05T02:38:34.123894",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 684,
+      "offset_end": 685,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:01.257525",
+  "summary": "Except as provided in section 2A:81-21 of this Title, a witness shall be privileged from arrest in all civil actions, and no other, during necessary attendance at court or other place, required by subpoena previously duly served, and during his going to and returning therefrom, allowing 1 day for",
+  "summary_method": "sumy",
+  "summary_char_count": 297,
+  "original_char_count": 1310,
+  "compression_ratio": 0.23
+}

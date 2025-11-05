@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-3372",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 127,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 5421\n \nIn a proceeding to\nestablish, enforce\nor modify a support\norder or to determine\nparentage, a tribunal of\nthis State may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian\nor conservator if any\nof the following apply:\n(1) The individual is\npersonally served with\na writ of summons,\ncomplaint or other\nappropriate pleading\nwithin this State.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:31.447027",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:25.362468",
+  "summary": "In a proceeding to establish, enforce or modify a support order or to determine parentage, a tribunal of this State may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if any of the following apply: (1) The individual is personally served with a writ of summons, complaint or other appropriate pleading within this State.",
+  "summary_method": "sumy",
+  "summary_char_count": 378,
+  "original_char_count": 387,
+  "compression_ratio": 0.98
+}

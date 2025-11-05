@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SCF-041",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "24-19month\n date u\nThe judicial authorityexecu\nmay at any time allow \nany claim or answer,CT R \nsetoff or counterclaimSec.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:29.020789",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:09.990182",
+  "summary": "24-19month date u The judicial authorityexecu may at any time allow any claim or answer,CT R setoff or counterclaimSec.",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 122,
+  "compression_ratio": 0.98
+}

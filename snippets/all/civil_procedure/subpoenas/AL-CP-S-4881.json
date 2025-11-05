@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-4881",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "(2)\nWhen information\nsubject to a subpoena\nis withheld on a claim\nthat it is privileged or\nsubject to protection\nas trial preparation\nmaterials, the claim\nshall be made expressly\nand shall be supported\n\n54.1DC C\n  \nFailur\nwithou\nexcuse\nsubpo\nthat pe\ndeeme\nof the\nadequ\nfailure\nwhen \npurpo\nnon-p\nor pro\nnot wi\nprovid\nof sub\n(A).",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:34.064561",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.491439",
+  "summary": "(2) When information subject to a subpoena is withheld on a claim that it is privileged or subject to protection as trial preparation materials, the claim shall be made expressly and shall be supported",
+  "summary_method": "sumy",
+  "summary_char_count": 201,
+  "original_char_count": 327,
+  "compression_ratio": 0.61
+}

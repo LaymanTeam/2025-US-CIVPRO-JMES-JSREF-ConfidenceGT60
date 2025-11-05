@@ -1,0 +1,43 @@
+{
+  "snippet_id": "TX-A-ADR-7234",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TX",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "A party may request mediation in writing, or orally during a prehearing or hearing\n(1 TAC \u00a7 155.351)\nThe chief administrative law judge shall develop and implement a policy to encourage the use of alternative dispute resolution \n(Tex.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:36.765439",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 90,
+      "offset_end": 91,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:21.289730",
+  "summary": "The chief administrative law judge shall develop and implement a policy to encourage the use of alternative dispute resolution (Tex.",
+  "summary_method": "sumy",
+  "summary_char_count": 132,
+  "original_char_count": 234,
+  "compression_ratio": 0.56
+}

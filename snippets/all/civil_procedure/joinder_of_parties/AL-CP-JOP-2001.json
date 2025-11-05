@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2001",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "All persons\nmay be joined in one\naction as defendants\nif there is asserted\nagainst them jointly,\nseverally, or in the\nalternative, any right to\nrelief in respect of or\narising out of the same\ntransaction, occurrence,\nor series of transactions\nor occurrences and if\nany question of law\nor fact common to all\nparties will arise in the\naction.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:30.573763",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:56.384817",
+  "summary": "All persons may be joined in one action as defendants if there is asserted against them jointly, severally, or in the alternative, any right to relief in respect of or arising out of the same transaction, occurrence, or series of transactions or occurrences and if any question of law or fact common to all parties will arise in the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 340,
+  "original_char_count": 340,
+  "compression_ratio": 1.0
+}

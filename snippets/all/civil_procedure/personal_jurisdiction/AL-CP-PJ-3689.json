@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-PJ-3689",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 169,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 1330\n \n(a) The district courts\nshall have original\njurisdiction of all civil\nactions where the\nmatter in controversy\nexceeds the sum or\nvalue of $75,000,\nexclusive of interest\nand costs, and is\nbetween--(1) citizens\nof different States; (2)\ncitizens of a State and\ncitizens or subjects\nof a foreign state; (3)\ncitizens of different\nStates and in which\ncitizens or subjects\nof a foreign state are\nadditional parties; and\n(4) a foreign state,\ndefined in section\n1603(a) of this title, as\nplaintiff and citizens of\na State or of different\nStates.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 92
+  },
+  "extracted_date": "2025-11-05T02:38:31.511402",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:30.486377",
+  "summary": "(a) The district courts shall have original jurisdiction of all civil actions where the matter in controversy exceeds the sum or value of $75,000, exclusive of interest and costs, and is between--(1) citizens of different States; (2) citizens of a State and citizens or subjects of a foreign state; (3) citizens of different States and in which citizens or subjects of a foreign state are additional parties; and (4) a foreign state, defined in section 1603(a) of this title, as plaintiff and citizens of a State or of different States.",
+  "summary_method": "sumy",
+  "summary_char_count": 536,
+  "original_char_count": 545,
+  "compression_ratio": 0.98
+}

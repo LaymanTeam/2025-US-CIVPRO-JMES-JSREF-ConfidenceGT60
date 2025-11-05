@@ -1,0 +1,81 @@
+{
+  "snippet_id": "AL-CP-SOL-4429",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Statute of limitatio\ncontracts for sale\n \nAR ST \u00a7 4-2A-50\nStatute of limitatio\n(Leases)\n \nAR ST \u00a7 4-3-118\nStatute of limitatio\n(Negotiable\nInstruments)\n \nAR ST \u00a7 4-4-111\nStatute of limitatio\n(Bank Deposits an\nCollections)\n \nAR ST \u00a7 4-5-115\nStatute of limitatio\n(Letters of Credit)\n \nCALIFORNIA\n \nCA CIV PRO \u00a7 33\nFour years; written\ncontract; exception\nbook account; acc\nstated based upon\naccount in writing\n\nns in\n6\nns\nns\nns\nd\nns\n2 years\n \n7Unwritten lease for real\nproperty: 2 years\n; \nount\n;\n\n4 years\n \nWritten lease for real\nproperty: 4 years\n \n\nyears after the demand.some \nIf no demand foryears\npayment is made to \nthe maker, an action\nto enforce the note\nis barred if neither\nprincipal nor interest on\nthe note has been paid\nfor a continuous period\nof 10 years;\n \n3)Unaccepted drafts:\nan action to enforce the\nobligation of a party\nto an unaccepted draft\nto pay the draft must\nbe commenced within\n3 years after dishonor\nof the draft or 10 years\nafter the date of the\ndraft, whichever period\nexpires first;\n \n4)Certified checks,\nteller's checks, cashier's\nchecks, traveler's\nchecks: within 3\nyears of demand for\npayment;\n \n5)Certificate of deposit:\nwithin 5 years of\ndemand for payment;\n \n6)Accepted drafts: 5\nyears if payable at a\ndefinite time, or 6 years\nif obligation is payable\non demand;\n \n7)Conversion, Breach\nof Warranty, and other\nArticle 3 actions: 3\nyears AR ST \u00a7 4-3-118\n \nNo differences to time4 year\nperiods.",
+  "confidence_scores": {
+    "actionable": 0.69,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 241
+  },
+  "extracted_date": "2025-11-05T02:38:33.586583",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 48,
+      "offset_end": 49,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 96,
+      "offset_end": 97,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 160,
+      "offset_end": 161,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 230,
+      "offset_end": 231,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 307,
+      "offset_end": 308,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1378,
+      "offset_end": 1379,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:44.766483",
+  "summary": "7)Conversion, Breach of Warranty, and other Article 3 actions: 3 years AR ST \u00a7 4-3-118",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 1427,
+  "compression_ratio": 0.06
+}

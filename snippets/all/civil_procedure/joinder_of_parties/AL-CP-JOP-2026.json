@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-JOP-2026",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 66,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "23If he has not been so\njoined, the court shall\norder that he be made\n75a party upon timely\nt,assertion of the defense\nnof failure to join a\nparty as provided in\nRule 12(B)(7).",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:30.577516",
+  "citations": [
+    {
+      "text": "Rule 12(B)",
+      "type": "court_rule",
+      "offset_start": 162,
+      "offset_end": 172,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:56.860562",
+  "summary": "23If he has not been so joined, the court shall order that he be made 75a party upon timely t,assertion of the defense nof failure to join a party as provided in Rule 12(B)(7).",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 176,
+  "compression_ratio": 1.0
+}

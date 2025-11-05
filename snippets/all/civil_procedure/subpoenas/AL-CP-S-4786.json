@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-4786",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When\ninformation subject to\na subpoena is withheld\non a claim that it is\nprivileged or subject\nto protection as trial\npreparation materials,\nthe claim shall be\nmade expressly and\nshall be supported\nby a description\nof the nature of\nthe documents,\ncommunications, or\nthings not produced\nthat is sufficient to\nenable the demanding\nparty to contest the\nclaim.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:34.044733",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.067471",
+  "summary": "When information subject to a subpoena is withheld on a claim that it is privileged or subject to protection as trial preparation materials, the claim shall be made expressly and shall be supported by a description of the nature of the documents, communications, or things not produced that is sufficient to enable the demanding party to contest the claim.",
+  "summary_method": "sumy",
+  "summary_char_count": 356,
+  "original_char_count": 356,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "IL-JI-QOW-9124",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IL",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "Ct., R 243)\nA petit juror in any court is entitled to take notes in connection with and solely for the purpose of assisting him/her in the performance of his/her duties as juror (705 ILCS 315/1)",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:39.169981",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:55.895747",
+  "summary": "Ct., R 243) A petit juror in any court is entitled to take notes in connection with and solely for the purpose of assisting him/her in the performance of his/her duties as juror (705 ILCS 315/1)",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 194,
+  "compression_ratio": 1.0
+}

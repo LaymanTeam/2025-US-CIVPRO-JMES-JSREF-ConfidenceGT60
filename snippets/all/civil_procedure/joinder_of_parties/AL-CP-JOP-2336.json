@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-JOP-2336",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "When a person\nwho should join as a\n.V, \u00a7plaintiff refuses to do\nrtiesso, he may be made a\ndefendant.",
+  "confidence_scores": {
+    "actionable": 0.91,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "should",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:30.624147",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7plaintiff', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 39,
+      "offset_end": 49,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:03.243684",
+  "summary": "When a person who should join as a .V, \u00a7plaintiff refuses to do rtiesso, he may be made a defendant.",
+  "summary_method": "sumy",
+  "summary_char_count": 100,
+  "original_char_count": 100,
+  "compression_ratio": 1.0
+}

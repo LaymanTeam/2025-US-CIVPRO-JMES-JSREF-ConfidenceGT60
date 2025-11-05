@@ -1,0 +1,87 @@
+{
+  "snippet_id": "AL-CP-SCF-052",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "ILLINOIS\n \nIL R S CT Rule 28\nCommencement o\nAction-Representa\nof Corporations\n \nIL R S CT Rule 28\nDepositions, Disco\nand Motions\n \n\nNone\n \n2\nf\ntion\n7\nvery\n\nAn action on a\nsmall claim may be\ncommenced by paying\nto the clerk of the\ncourt the required\nfiling fee and filing\na short and simple\ncomplaint setting forth\n(1) plaintiff's name,\nresidence address, and\ntelephone number, (2)\ndefendant's name and\nplace of residence, or\nplace of business or\nregular employment,\nand (3) the nature and\namount of the plaintiff's\nclaim, giving dates\nand other relevant\ninformation; if the\nclaim is based upon a\nwritten instrument, a\ncopy thereof or of so\nmuch of it as is relevant\nmust be copied in or\nattached to the original\nand all copies of the\ncomplaint, unless the\nplaintiff attaches to the\ncomplaint an affidavit\nstating facts showing\nthat the instrument is\nunavailable to him\n\nentered by the court as\nprovided in Rule 55,\nI.R.C.P; if an answer is\nfiled by the defendant,\nthe court shall set\nthe matter for trial or\nmediation, by notice\nmailed to each party\n \nID ST \u00a7 1-2303\n \nNo formal pleading\nother than the said\nclaim and notice shall\nbe necessary to define\nthe issue between the\nparties\n \nID ST \u00a7 1-2309\n \nExcept as providedNone\nin sections 2-619 and \n2-1001 of the Code of\nCivil Procedure, no\nmotion shall be filed\nin small claims cases,\nwithout prior leave of\ncourt\n \nIL R S CT Rule 287",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 247
+  },
+  "extracted_date": "2025-11-05T02:38:29.025202",
+  "citations": [
+    {
+      "text": "Rule 28",
+      "type": "court_rule",
+      "offset_start": 21,
+      "offset_end": 28,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 28",
+      "type": "court_rule",
+      "offset_start": 90,
+      "offset_end": 97,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 55",
+      "type": "court_rule",
+      "offset_start": 906,
+      "offset_end": 913,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1058,
+      "offset_end": 1059,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1192,
+      "offset_end": 1193,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 287",
+      "type": "court_rule",
+      "offset_start": 1377,
+      "offset_end": 1385,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:10.355031",
+  "summary": "An action on a small claim may be commenced by paying to the clerk of the court the required filing fee and filing a short and simple complaint setting forth (1) plaintiff's name, residence address, and telephone number, (2) defendant's name and place of residence, or place of business or regular employment, and (3) the nature and amount of the plaintiff's claim, giving dates and other relevant information; if the claim is based upon a written instrument, a copy thereof or of so much of it as is relevant must be copied in or attached to the original and all copies of the complaint, unless the plaintiff attaches to the complaint an affidavit stating facts showing that the instrument is unavailable to him",
+  "summary_method": "sumy",
+  "summary_char_count": 712,
+  "original_char_count": 1385,
+  "compression_ratio": 0.51
+}

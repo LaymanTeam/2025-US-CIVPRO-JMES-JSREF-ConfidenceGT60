@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5604",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 100,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Upon such timely\nmotion, the court\nmay quash, modify or\nsustain the subpoena.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 13
+  },
+  "extracted_date": "2025-11-05T02:38:34.172327",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.299949",
+  "summary": "Upon such timely motion, the court may quash, modify or sustain the subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 77,
+  "original_char_count": 77,
+  "compression_ratio": 1.0
+}

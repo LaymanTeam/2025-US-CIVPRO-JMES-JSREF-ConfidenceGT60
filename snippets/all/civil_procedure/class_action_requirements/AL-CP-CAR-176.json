@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-CAR-176",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "The prerequisites for\na member or members\nto sue or be sued on\nfbehalf of the class\nare: the class is so\nnumerous that joinder\nssof all members is\nimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nKS ST 60-223\n \nThe prerequisites for\na member or members\nClassto sue or be sued on\nes,behalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\nimpracticable; there\n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nKS ST 60-223\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\n\nFor any class certifiedThe cl\nunder subsection (b)defens\n(1) or (b)(2), the courtclass m\nmay direct appropriatevolunt\nnotice to the class.or com\nFor any class certifiedonly w\nunder subsection (b)approv\n(3), the court must \ndirect to class membersKS ST\nthe best notice that \nis practicable under\nthe circumstances,\nincluding individual\nnotice to all members\nwho can be identified\nthrough reasonable\neffort.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "may",
+      "must",
+      "can"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 251
+  },
+  "extracted_date": "2025-11-05T02:38:29.197176",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:37.563176",
+  "summary": "For any class certifiedThe cl under subsection (b)defens (1) or (b)(2), the courtclass m may direct appropriatevolunt notice to the class.or com For any class certifiedonly w under subsection (b)approv (3), the court must direct to class membersKS ST the best notice that is practicable under the circumstances, including individual notice to all members who can be identified through reasonable effort.",
+  "summary_method": "sumy",
+  "summary_char_count": 403,
+  "original_char_count": 1502,
+  "compression_ratio": 0.27
+}

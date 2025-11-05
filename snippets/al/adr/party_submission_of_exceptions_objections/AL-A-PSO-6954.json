@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-A-PSO-6954",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AL",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "Final decision shall not be made until an opportunity is afforded to each party adversely affected by the proposed order to file exceptions and present briefs and oral argument to the official not having heard the case or read the record\n(Code of Ala. \u00a7 41-22-15)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:36.734919",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 252,
+      "offset_end": 253,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:05.533666",
+  "summary": "Final decision shall not be made until an opportunity is afforded to each party adversely affected by the proposed order to file exceptions and present briefs and oral argument to the official not having heard the case or read the record (Code of Ala. \u00a7 41-22-15)",
+  "summary_method": "sumy",
+  "summary_char_count": 263,
+  "original_char_count": 263,
+  "compression_ratio": 1.0
+}

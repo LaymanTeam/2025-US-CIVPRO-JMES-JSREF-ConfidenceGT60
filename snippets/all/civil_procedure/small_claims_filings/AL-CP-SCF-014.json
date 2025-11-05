@@ -1,0 +1,91 @@
+{
+  "snippet_id": "AL-CP-SCF-014",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "The fee for serving the\n\nA small claim action is\ncommenced by filing\na complaint on the\nform provided by the\nAlaska court system;\ncomplaint is a short,\nplain written statement\nshowing the nature of\nthe claim for relief,\nsigned by the plaintiff;\ncomplaint shall contain\na statement that the\nplaintiff elects to have\nthe claim treated as\na small claim and\nwaives the right to\njury trial and the right\nto proceed formally;\nplaintiff's mailing\naddress shall be shown\non the complaint;\nwhen the complaint\nis based upon a\nwritten document, the\ndocument or a copy of\nit shall be attached to\nthe complaint\n \nAK R DIST CT RCP\nRule 10\n \nService of summons\nand complaint\n \nAZ ST \u00a7 22-513\n \n\nanswer and send a copysaid b\nof it to the plaintiff; \nsaid claim shall be inAL R \nthe form applicable \nto a complaint and\nit shall be called a\ncounterclaim\n \nAL R SM CL Rule C\n \nA defendant who doesEither\nnot wish to contestappea\nthe claim may defaultan ord\nby failing to file anrelieve\nanswer or may file andefaul\nanswer agreeing withon app\nthe complaintgovern\n for ap\nAK R DIST CT RCPof the\nRule 10to the \n excep\ncourt \nnovo i\nin the \nwere n\n \nAK R\nRule 1\n \nIf counterclaim exceedsNo ap\njurisdictional amount, \ncase is no longerAZ ST\nsubject to small claims \nprocedure\n \nAZ ST \u00a7 22-517\n \n\nond\nSM CL Rule M\n party may\nl a judgment or\ner refusing to\n any party from a\nt. The procedure\neal shall be\ned by the rules\npeal of judgments\n district court\nsuperior court,\nt that the superior\nshall grant trial de\nf the proceedings\ndistrict court\not of record\n DIST CT RCP\n8 Appeal\npeals allowed\n \u00a7 22-519",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 289
+  },
+  "extracted_date": "2025-11-05T02:38:29.011688",
+  "citations": [
+    {
+      "text": "Rule 10",
+      "type": "court_rule",
+      "offset_start": 617,
+      "offset_end": 624,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 668,
+      "offset_end": 669,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 10t",
+      "type": "court_rule",
+      "offset_start": 1073,
+      "offset_end": 1081,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1131,
+      "offset_end": 1137,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1259,
+      "offset_end": 1260,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1568,
+      "offset_end": 1569,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:41:10.332074",
+  "summary": "If counterclaim exceedsNo ap jurisdictional amount, case is no longerAZ ST subject to small claims procedure",
+  "summary_method": "sumy",
+  "summary_char_count": 108,
+  "original_char_count": 1576,
+  "compression_ratio": 0.07
+}

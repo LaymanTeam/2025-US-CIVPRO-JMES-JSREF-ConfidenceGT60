@@ -1,0 +1,31 @@
+{
+  "snippet_id": "VT-A-PSO-7258",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VT",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "No decision until an opportunity is afforded to each party adversely affected to file exceptions\n(3 V.S.A.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:36.768194",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:59.618543",
+  "summary": "No decision until an opportunity is afforded to each party adversely affected to file exceptions",
+  "summary_method": "sumy",
+  "summary_char_count": 96,
+  "original_char_count": 106,
+  "compression_ratio": 0.91
+}

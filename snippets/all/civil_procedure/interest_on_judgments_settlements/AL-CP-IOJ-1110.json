@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-1110",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "This statute shall be\ninapplicable where the\nparty to be charged\npays the money into\ncourt in accordance\nwith the rules of the\nsuperior court.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:29.792969",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.514029",
+  "summary": "This statute shall be inapplicable where the party to be charged pays the money into court in accordance with the rules of the superior court.",
+  "summary_method": "sumy",
+  "summary_char_count": 142,
+  "original_char_count": 142,
+  "compression_ratio": 1.0
+}

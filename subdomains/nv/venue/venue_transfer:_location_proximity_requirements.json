@@ -1,0 +1,13 @@
+{
+  "state": "NV",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nv/venue/venue_transfer:_location_proximity_requirements/NV-V-VTL-10342.json"
+    }
+  ]
+}

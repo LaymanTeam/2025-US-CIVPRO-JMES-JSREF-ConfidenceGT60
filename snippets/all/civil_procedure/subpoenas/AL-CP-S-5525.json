@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5525",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Such officer shall file\nsuch copy as one of the\nfpublic records of the\nssaction or proceeding.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:34.159489",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:05.526426",
+  "summary": "Such officer shall file such copy as one of the fpublic records of the ssaction or proceeding.",
+  "summary_method": "sumy",
+  "summary_char_count": 94,
+  "original_char_count": 94,
+  "compression_ratio": 1.0
+}

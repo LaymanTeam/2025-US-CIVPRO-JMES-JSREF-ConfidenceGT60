@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4248",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "No\nclaim must in\n2-21theory of liab\nitationis basis of ca\nsaction, list of\nivilcare provider\nactionshealth care fa\nwhom notice\nare being sen\n2-22screening cer\nruptcyof merit.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:33.041486",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:41.761707",
+  "summary": "No claim must in 2-21theory of liab itationis basis of ca saction, list of ivilcare provider actionshealth care fa whom notice are being sen 2-22screening cer ruptcyof merit.",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 174,
+  "compression_ratio": 1.0
+}

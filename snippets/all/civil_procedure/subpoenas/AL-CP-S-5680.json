@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5680",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A person\ncommanded to produce\nand permit inspection,\ncopying, testing, or\nsampling of designated\nelectronically stored\ninformation, books,\npapers, documents\nor tangible things, or\ninspection of premises\nneed not appear in\nperson at the place\nof production or\ninspection unless\n\nsubpo\ndeeme\ncourt\n \nWY R\n \nIf the person'sFailur\nattendance iswithou\ncommanded, the feesexcuse\nshall be tendered tosubpo\nthat person for onethat pe\nday's attendance anddeeme\nthe mileage allowedthe co\nby law.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 71
+  },
+  "extracted_date": "2025-11-05T02:38:34.184708",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.602631",
+  "summary": "If the person'sFailur attendance iswithou commanded, the feesexcuse shall be tendered tosubpo that person for onethat pe day's attendance anddeeme the mileage allowedthe co by law.",
+  "summary_method": "sumy",
+  "summary_char_count": 180,
+  "original_char_count": 485,
+  "compression_ratio": 0.37
+}

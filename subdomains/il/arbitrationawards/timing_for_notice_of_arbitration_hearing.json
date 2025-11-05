@@ -1,0 +1,13 @@
+{
+  "state": "IL",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/il/arbitrationawards/timing_for_notice_of_arbitration_hearing/IL-A-TFN-7418.json"
+    }
+  ]
+}

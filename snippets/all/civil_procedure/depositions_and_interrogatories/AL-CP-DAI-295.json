@@ -1,0 +1,113 @@
+{
+  "snippet_id": "AL-CP-DAI-295",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "MISSISSIPPI\n \nMS R RCP Rule 3\nDepositions Upon\nExamination\n \nMS R RCP Rule 3\nDepositions Upon\nWritten Questions\n \nMS R RCP Rule 3\nUse Of Deposition\nCourt Proceedings\n \nMS R RCP Rule 3\nInterrogatories To\nParties\n \nMISSOURI\n \nMO R RCP Rule 5\nInterrogatories to\nParties\n\ncer;\nttend\nena;\nke\npare\nling,\nLeave of court must\nbe obtained only if the\n0plaintiff seeks to take\n Orala deposition prior to\nthe expiration of 30\ndays after service of the\n1summons\n \nMS R RCP Rule 30\n \n2\ns In\n3\nLeave of court must\nbe obtained if the\n7.01plaintiff seeks to take\na deposition prior to\nthe expiration of 30\n\nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nMS R RCP Rule 31\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\n\nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in court \nproceedings is notMS R\nspecified \n \nMS R RCP Rule 32\n \nForm of presentationNo lim\nof nonstenographicprescr\ntestimony in court \nproceedings is notMO R\nspecified \n\nre than 30\nt leave of court\n RCP Rule 33\nit on number is\nibed\n RCP Rule 57.07",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 242
+  },
+  "extracted_date": "2025-11-05T02:38:29.306980",
+  "citations": [
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 23,
+      "offset_end": 29,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 70,
+      "offset_end": 76,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 123,
+      "offset_end": 129,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 177,
+      "offset_end": 183,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 233,
+      "offset_end": 239,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 461,
+      "offset_end": 468,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 961,
+      "offset_end": 968,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 1203,
+      "offset_end": 1210,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 1353,
+      "offset_end": 1360,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 57",
+      "type": "court_rule",
+      "offset_start": 1387,
+      "offset_end": 1394,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:39:15.860385",
+  "summary": "cer; ttend ena; ke pare ling, Leave of court must be obtained only if the 0plaintiff seeks to take Orala deposition prior to the expiration of 30 days after service of the 1summons",
+  "summary_method": "sumy",
+  "summary_char_count": 180,
+  "original_char_count": 1397,
+  "compression_ratio": 0.13
+}

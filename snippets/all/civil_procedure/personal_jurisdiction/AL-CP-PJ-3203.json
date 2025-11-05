@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3203",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 110,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "sale, or other security\ninstrument executed\nby the defendant or\nhis predecessor to\nwhose obligation\nthe defendant has\nsucceeded and the\ndeficiency is claimed\neither: a.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:31.419636",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:21.181225",
+  "summary": "sale, or other security instrument executed by the defendant or his predecessor to whose obligation the defendant has succeeded and the deficiency is claimed either: a.",
+  "summary_method": "sumy",
+  "summary_char_count": 168,
+  "original_char_count": 168,
+  "compression_ratio": 1.0
+}

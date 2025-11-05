@@ -1,0 +1,73 @@
+{
+  "snippet_id": "AL-CP-S-5659",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 108,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "WY R RCP Rule 45\n \n\ncontem\n \nWI ST\n \nIf any witness isDisob\nsubpoenaed, attendssubpo\nand is not examined byto be s\neither party, the costsfor ref\nof the witness shallfees o\nbe paid by the partyrefusa\nordering the subpoena,witnes\nunless the adversea depo\nparty confesses thelawful\nmatter or otherwisemay b\nrenders unnecessarya cont\nthe examination of thecourt \nwitness.requir\n or test\nWY ST \u00a7 1-21-103witnes\n  \nSubpoena shall beWY S\naccompanied by \nfees for one day'sWhen\nattendance and mileageto atte\nallowed by law.to a su\n court \nWY R RCP Rule 45whom\n is requ\n$10 per day for witnessan atta\nfee, $5 for half-day, andsheriff\nmileage at rate set incomm\nWY ST \u00a7 9-3-103 forarrest \ntravelperson\n the co\nWY ST \u00a7 1-14-102and pl\n attach\ntestim\nfor the\nattach\nimmed\nthe wi\ncourt \nmay b\nthe wi\nbond w\nhis ap\nsum s\non the\nattach\nis fixe\nit shal\n\npt by the court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 150
+  },
+  "extracted_date": "2025-11-05T02:38:34.182094",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 390,
+      "offset_end": 391,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45w",
+      "type": "court_rule",
+      "offset_start": 541,
+      "offset_end": 549,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 659,
+      "offset_end": 660,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 707,
+      "offset_end": 708,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:41:08.228464",
+  "summary": "If any witness isDisob subpoenaed, attendssubpo and is not examined byto be s either party, the costsfor ref of the witness shallfees o be paid by the partyrefusa ordering the subpoena,witnes unless the adversea depo party confesses thelawful matter or otherwisemay b renders unnecessarya cont the examination of thecourt witness.requir or test WY ST \u00a7 1-21-103witnes",
+  "summary_method": "sumy",
+  "summary_char_count": 367,
+  "original_char_count": 854,
+  "compression_ratio": 0.43
+}

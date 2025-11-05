@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-JOP-1659",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "DE R CH CT Rule 20\n \n\nMisjoinder of parties(a) Re\nis not ground forAction\ndismissal of an action.memb\nParties may be droppedmay s\nor added by order ofrepres\nthe Court on motionon beh\nof any party or of itsif (1) t\nown initiative at anynumer\nstage of the action andof all \non such terms as areimpra\njust.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:30.516604",
+  "citations": [
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 11,
+      "offset_end": 18,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:49.364983",
+  "summary": "Misjoinder of parties(a) Re is not ground forAction dismissal of an action.memb Parties may be droppedmay s or added by order ofrepres the Court on motionon beh of any party or of itsif (1) t own initiative at anynumer stage of the action andof all on such terms as areimpra just.",
+  "summary_method": "sumy",
+  "summary_char_count": 280,
+  "original_char_count": 303,
+  "compression_ratio": 0.92
+}

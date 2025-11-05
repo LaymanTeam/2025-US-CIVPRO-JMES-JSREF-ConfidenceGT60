@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-T-TR-6944",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "\u00a7 427occurr\n\namount awarded\nneconomic\nes for any\n to a patient\nction under\nbchapter may\nceed $75,000;\nmount may not\n $250,000 per\nence",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:36.640718",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:32.464625",
+  "summary": "amount awarded neconomic es for any to a patient ction under bchapter may ceed $75,000; mount may not $250,000 per ence",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 134,
+  "compression_ratio": 0.89
+}

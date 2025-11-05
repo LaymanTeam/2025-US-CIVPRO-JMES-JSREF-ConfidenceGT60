@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-JOP-2327",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 101,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "GU ST SUPER\nCT RCP Rule 20\nPermissive Joinde\nParties\n \nGU ST SUPER\nCT RCP Rule 21\nMisjoinder and No\nJoinder of Parties\n \nGU ST SUPER CT\nRCP Rule 23 Clas\nActions\n \n\nr of\nn-\ns\n\npractic\ndispos\ninteres\nmemb\nto the \nor sub\nimpair\nability\ninteres\noppos\nhas ac\nto act \ngenera\nto the \nmakin\nfinal i\nor cor\ndeclar\nrespec\nas a w\ncourt \nquesti\nfact co\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\nmatter\nthe fin\n(A) th\nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nthe de\nor und\nof con\nthe lit\nthe cla\nparticu\ndifficu\n\nal matter be\nitive of the\nts of the other\ners not parties\nadjudications\nstantially\n or impede their\n to protect their\nt; or (2) the party\ning the class\nted or refused\non grounds\nlly applicable\nclass, thereby\ng appropriate\nnjunctive relief\nresponding\natory relief with\nt to the class\nhole; or (3) the\nfinds that the\nons of law or\nmmon to the\ners of the class\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 207
+  },
+  "extracted_date": "2025-11-05T02:38:30.623356",
+  "citations": [
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 19,
+      "offset_end": 26,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 21",
+      "type": "court_rule",
+      "offset_start": 74,
+      "offset_end": 81,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 140,
+      "offset_end": 147,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:03.104650",
+  "summary": "practic dispos interes memb to the or sub impair ability interes oppos has ac to act genera to the makin final i or cor declar respec as a w court questi fact co memb predom questi indivi and th is sup availa the fai adjudi contro matter the fin (A) th memb indivi the pr defens action and na litigat the co comm agains of the the de or und of con the lit the cla particu difficu",
+  "summary_method": "sumy",
+  "summary_char_count": 379,
+  "original_char_count": 1051,
+  "compression_ratio": 0.36
+}

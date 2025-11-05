@@ -1,0 +1,35 @@
+{
+  "snippet_id": "ND-JI-TOC-9275",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "ND",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The court may instruct the jury at any time after trial begins and before the jury is discharged; immediately after the jury is sworn the court may give instructions to the jury on duties and conduct, law and procedure \n (N.D.R.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:39.184579",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:59.104866",
+  "summary": "The court may instruct the jury at any time after trial begins and before the jury is discharged; immediately after the jury is sworn the court may give instructions to the jury on duties and conduct, law and procedure",
+  "summary_method": "sumy",
+  "summary_char_count": 218,
+  "original_char_count": 228,
+  "compression_ratio": 0.96
+}

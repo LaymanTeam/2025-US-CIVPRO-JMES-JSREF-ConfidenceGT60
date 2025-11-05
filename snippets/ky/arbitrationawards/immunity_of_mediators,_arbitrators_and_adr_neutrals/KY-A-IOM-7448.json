@@ -1,0 +1,31 @@
+{
+  "snippet_id": "KY-A-IOM-7448",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "KY",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "Because an arbitrator's role is functionally equivalent to a judge's role, courts of appeals have uniformly extended judicial and quasi-judicial immunity to arbitrators\nHigdon v. Constr.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:37.090862",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:02.584172",
+  "summary": "Because an arbitrator's role is functionally equivalent to a judge's role, courts of appeals have uniformly extended judicial and quasi-judicial immunity to arbitrators Higdon v. Constr.",
+  "summary_method": "sumy",
+  "summary_char_count": 186,
+  "original_char_count": 186,
+  "compression_ratio": 1.0
+}

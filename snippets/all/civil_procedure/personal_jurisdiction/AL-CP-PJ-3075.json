@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3075",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A principalCusto\nwho is not a residentdesign\nof this state who entersunder \ninto a contract with asubjec\nsales representativejurisdi\nsubject to this chapterwith r\nshall be considered tomatter\nbe doing business incustod\nthis state for purposes \nof the exercise ofNH ST\npersonal jurisdiction \nover the principal.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:31.393238",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:18.826102",
+  "summary": "A principalCusto who is not a residentdesign of this state who entersunder into a contract with asubjec sales representativejurisdi subject to this chapterwith r shall be considered tomatter be doing business incustod this state for purposes of the exercise ofNH ST personal jurisdiction over the principal.",
+  "summary_method": "sumy",
+  "summary_char_count": 307,
+  "original_char_count": 310,
+  "compression_ratio": 0.99
+}

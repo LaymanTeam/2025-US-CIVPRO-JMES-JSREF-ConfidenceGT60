@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AR-J-COV-8437",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AR",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "Examination may be conducted by the parties, or their attorneys, or by the court, which may be supplemented by the parties (ARCP Rule 47)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:38.152612",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 129,
+      "offset_end": 136,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:34.243267",
+  "summary": "Examination may be conducted by the parties, or their attorneys, or by the court, which may be supplemented by the parties (ARCP Rule 47)",
+  "summary_method": "sumy",
+  "summary_char_count": 137,
+  "original_char_count": 137,
+  "compression_ratio": 1.0
+}

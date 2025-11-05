@@ -1,0 +1,56 @@
+{
+  "snippet_id": "AL-CP-JOC-1531",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "or\nine]\nA party asserting a\nclaim may join as many\nCPclaims as the party has\nr ofagainst the opposing\niesparty\n \nNM R DIST CT RCP\nRule 1-018\n \n\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nNJ R SUPER TAX\nSURR CTS CIV R.\n4:27-2\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nNM R DIST CT RCP\nRule 1-018\n \n\n agains\nby or \n \nNJ R S\nSURR\n4:28-2\n \nNJ R S\nSURR\n4:28-3\n \nNoneNone\n  \n\nt fiduciaries and\nagainst spouses\nUPER TAX\n CTS CIV R.\nUPER TAX\n CTS CIV R.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 161
+  },
+  "extracted_date": "2025-11-05T02:38:30.456798",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 130,
+      "offset_end": 136,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 721,
+      "offset_end": 727,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:47.281302",
+  "summary": "one cognizable only after another claim has been prosecuted to a conclusion, the two claims may be joined in a single action; however, the court may grant relief in that action only in accordance with the relative substantive rights of the parties",
+  "summary_method": "sumy",
+  "summary_char_count": 247,
+  "original_char_count": 882,
+  "compression_ratio": 0.28
+}

@@ -1,0 +1,149 @@
+{
+  "snippet_id": "AL-CP-RFS-3836",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "for summary judgm\n \nSD ST \u00a7 15-6-56(\nForm of affidavits\nsummary judgmen\nFurther testimony-\nDefense required\n \nSD ST \u00a7 15-6-56(\nOpposing summar\njudgment when\naffidavits are\nunavailable\n \nSD ST \u00a7 15-6-56(\nSummary judgmen\naffidavits made in\nfaith\n \nTENNESSEE\n \nTN ST \u00a7 25-3-135\nMotions for summ\njudgment; parties\n \nTN R RCP Rule 1\nWhen Presented\n \nTN R RCP Rule 1\nHow Presented\n \nTN R RCP Rule 1\nMotion for Judgm\non the Pleadings\n \nTN R RCP Rule 1\nPreliminary Hearin\n \nTN R RCP Rule 1\nMotion for More\nDefinite Statemen\n \nTN R RCP Rule 1\nMotion to Strike\n \nTN R RCP Rule 1\nConsolidation of\nDefenses\n \nTN R RCP Rule 1\nWaiver of Defense\n \n\nent\ne)\n for\nt--\n-\nf)\ny\ng)\nt\n bad\nAt any time after\nthe expiration of\n30 days from the\narycommencement of\nthe action or after\nservice of a motion for\n2.01summary judgment by\nthe adverse party\n \n2.02TN R RCP Rule 56.01\n \n2.03\nent\n2.04\ngs\n2.05\nt\n2.06\n2.07\n2.08\ns\n\nAt any time\n \nTN R RCP Rule 56.02\n \n\nAny party opposing theA sep\nmotion for summarystatem\njudgment must, notmateri\nlater than 5 days beforewhich\nthe hearing, serve andconten\nfile a responsegenuin\n  \nTN R RCP Rule 56.03TN R \n  \n\narate concise\nent of the\nal facts as to\n the moving party\nds there is no\ne issue for trial\nRCP Rule 56.03",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 226
+  },
+  "extracted_date": "2025-11-05T02:38:32.792549",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 26,
+      "offset_end": 27,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 116,
+      "offset_end": 117,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 192,
+      "offset_end": 193,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 264,
+      "offset_end": 265,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 321,
+      "offset_end": 327,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 354,
+      "offset_end": 360,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 386,
+      "offset_end": 392,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 438,
+      "offset_end": 444,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 475,
+      "offset_end": 481,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 527,
+      "offset_end": 533,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 562,
+      "offset_end": 568,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 606,
+      "offset_end": 612,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 840,
+      "offset_end": 847,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 918,
+      "offset_end": 925,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1103,
+      "offset_end": 1110,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1218,
+      "offset_end": 1225,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:40:33.233692",
+  "summary": "Any party opposing theA sep motion for summarystatem judgment must, notmateri later than 5 days beforewhich the hearing, serve andconten file a responsegenuin",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 1228,
+  "compression_ratio": 0.13
+}

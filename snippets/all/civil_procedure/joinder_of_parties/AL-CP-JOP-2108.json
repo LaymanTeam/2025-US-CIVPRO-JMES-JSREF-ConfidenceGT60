@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-JOP-2108",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(d)party \nWhen a plaintiff joinscause \ntwo or more defendantsjointly\nand the evidence doesliable \nnot justify a recoveryparty \nagainst all of them,cause \nthe court shall enter \na nonsuit or direct aPA ST\nverdict in favor of any1706.1\ndefendant not shown to \nbe liable either jointly,Where\nseverally or separately,recove\nand the action shallsough\n\n on behalf\nmembers in\n action only\nhe class is so\nous that joinder\nmembers is\ncticable; (2) there\nestions of law\nt common to the\n(3) the claims\nenses of the\nentative parties\nical of the claims\nenses of the class;\n representative\n will fairly and\nately assert and\nt the interests\n class under the\na set forth in Rule\nand (5) a class\n provides a fair\nficient method\njudication of the\nversy under the\na set forth in Rule\n RCP Rule 1702\nefendant or\nnal defendant\nnly join as an\nnal defendant\nrson, whether\n a party to the\n, who may be\nlely liable on\nintiff's cause\non; or (2) liable\no the joining\non the plaintiff's\nof action, or (3)\n or severally\nwith the joining\non the plaintiff's\nof action.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 182
+  },
+  "extracted_date": "2025-11-05T02:38:30.588049",
+  "citations": [
+    {
+      "text": "Rule 1702",
+      "type": "court_rule",
+      "offset_start": 770,
+      "offset_end": 779,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:58.456136",
+  "summary": "(d)party When a plaintiff joinscause two or more defendantsjointly and the evidence doesliable not justify a recoveryparty against all of them,cause the court shall enter a nonsuit or direct aPA ST verdict in favor of any1706.1 defendant not shown to be liable either jointly,Where severally or separately,recove and the action shallsough",
+  "summary_method": "sumy",
+  "summary_char_count": 338,
+  "original_char_count": 1037,
+  "compression_ratio": 0.33
+}

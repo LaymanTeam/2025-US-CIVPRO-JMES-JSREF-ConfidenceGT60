@@ -1,0 +1,108 @@
+{
+  "snippet_id": "AL-CP-JOC-1544",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "and contract claim\nseparate trial in\ndiscretion of court\ncounterclaims\n \nVA ST \u00a7 8.01-281\nPleading in alterna\nseparate trial on m\nof party\n \nWASHINGTON\n \nWA R SUPER CT\nCIV CR 18 Joinde\nClaims and Remed\n \nWEST VIRGINIA\n \nWV ST \u00a7 55-8-9\nAction by assignee\nown name; defens\nand setoff; joinder\nclaims\n \nWV R RCP Rule 1\nJoinder of Claims \nRemedies\n \nWV R RCP Rule 7\nExtraordinary Wri\n \n\ns;with a contract claim\nprovided that all claims\n;so joined arise out of\nthe same transaction or\noccurrence\n \ntive;VA ST \u00a7 8.01-272\notion \nA party may plead\nalternative facts and\ntheories of recovery\nagainst alternative\nparties, provided\nthat any claims so\njoined arise out of the\nsame transaction or\noccurrence\n \nVA ST \u00a7 8.01-281\n \nA party asserting a\nclaim may join as many\nclaims as the party has\nr ofagainst the opposing\niesparty\n \nWA R SUPER CT CIV\nCR 18\n \nA party asserting a\nclaim may join as many\nclaims as the party has\n inagainst the opposing\nesparty\n of \nWV R RCP Rule 18\n \n8\nand\n1.B\nts\n\nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nWA R SUPER CT CIV\nCR 18\n \nWhenever a claim is\none cognizable only\nafter another claim\nhas been prosecuted\nto a conclusion, the\ntwo claims may be\njoined in a single\naction; however, the\ncourt may grant relief\nin that action only in\naccordance with the\nrelative substantive\nrights of the parties\n \nWV R RCP Rule 18\n\nNoneNone\n  \nNoneAn as\n claims\nindivi\npayab\nassign\n \nWV S\n \n\nsignee may join\n payable to him\ndually with those\nle to him as such\nee\nT \u00a7 55-8-9",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 306
+  },
+  "extracted_date": "2025-11-05T02:38:30.461638",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 79,
+      "offset_end": 80,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 226,
+      "offset_end": 227,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 309,
+      "offset_end": 315,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 355,
+      "offset_end": 361,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 504,
+      "offset_end": 505,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 703,
+      "offset_end": 704,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 958,
+      "offset_end": 965,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 1557,
+      "offset_end": 1564,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1699,
+      "offset_end": 1700,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:47.537778",
+  "summary": "tive;VA ST \u00a7 8.01-272 otion A party may plead alternative facts and theories of recovery against alternative parties, provided that any claims so joined arise out of the same transaction or occurrence",
+  "summary_method": "sumy",
+  "summary_char_count": 200,
+  "original_char_count": 1707,
+  "compression_ratio": 0.12
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "IL-V-GFC-10250",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IL",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "Ct., R 187)\nA change of venue in any civil action may be had when the court determines that any party may not receive a fair trial in the court in which the action is pending because the inhabitants of the county are prejudiced against the party, or his or her attorney, or the adverse party has an undue influence over the minds of the inhabitants (735 ILCS 5/2-1001.5)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 69
+  },
+  "extracted_date": "2025-11-05T02:38:40.246938",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.636814",
+  "summary": "Ct., R 187) A change of venue in any civil action may be had when the court determines that any party may not receive a fair trial in the court in which the action is pending because the inhabitants of the county are prejudiced against the party, or his or her attorney, or the adverse party has an undue influence over the minds of the inhabitants (735 ILCS 5/2-1001.5)",
+  "summary_method": "sumy",
+  "summary_char_count": 370,
+  "original_char_count": 370,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4496",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "However,\nperson against\n such judgment\nree was or shall\ndered, was, or\ne at the time\n institution of\ntion, a resident\n state, such\n, founded on such\nent or decree,\ne commenced\n three years\nfter the rendition\nf, and not after.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:33.617990",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.965990",
+  "summary": "However, person against such judgment ree was or shall dered, was, or e at the time institution of tion, a resident state, such , founded on such ent or decree, e commenced three years fter the rendition f, and not after.",
+  "summary_method": "sumy",
+  "summary_char_count": 221,
+  "original_char_count": 225,
+  "compression_ratio": 0.98
+}

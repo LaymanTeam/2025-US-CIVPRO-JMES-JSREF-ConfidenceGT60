@@ -1,0 +1,41 @@
+{
+  "snippet_id": "KS-A-IOM-7443",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "\u00a7 5-436\nNo neutral person, staff member, or member of a governing board of an approved program may be held liable for civil damages for any statement or decision made in the process of dispute resolution unless such person acts, or fails to act, in a manner constituting gross negligence with malicious purpose or in a manner exhibiting willful disregard of the rights, safety or property of any party to the process of dispute resolution (K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:37.090220",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:22.675682",
+  "summary": "\u00a7 5-436 No neutral person, staff member, or member of a governing board of an approved program may be held liable for civil damages for any statement or decision made in the process of dispute resolution unless such person acts, or fails to act, in a manner constituting gross negligence with malicious purpose or in a manner exhibiting willful disregard of the rights, safety or property of any party to the process of dispute resolution (K.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 446,
+  "original_char_count": 446,
+  "compression_ratio": 1.0
+}

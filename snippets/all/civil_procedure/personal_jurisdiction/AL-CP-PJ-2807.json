@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-2807",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "ME ST T. 14 \u00a7 704-A\n \n\nchild's care, protection,\ntraining and personal\nrelationships; C.\nAll courts having\njurisdiction under\nparagraph A or B have\ndeclined to exercise\njurisdiction on the\nground that a court of\nthis State is the more\nappropriate forum to\ndetermine the custody\nof the child under\nsection 1751 or 1752;\nor D. No court of any\nother state would have\njurisdiction under the\ncriteria specified in\nparagraph A, B or C. 2.",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 76
+  },
+  "extracted_date": "2025-11-05T02:38:31.339510",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 12,
+      "offset_end": 13,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:13.536355",
+  "summary": "child's care, protection, training and personal relationships; C. All courts having jurisdiction under paragraph A or B have declined to exercise jurisdiction on the ground that a court of this State is the more appropriate forum to determine the custody of the child under section 1751 or 1752; or D. No court of any other state would have jurisdiction under the criteria specified in paragraph A, B or C. 2.",
+  "summary_method": "sumy",
+  "summary_char_count": 409,
+  "original_char_count": 432,
+  "compression_ratio": 0.95
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-PJ-2893",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(b) A court\nof another state does\nnot have jurisdiction\nunder subdivision (a),\nor a court of the home\nstate of the child has\ndeclined to exercise\njurisdiction on the\nground that this state\nis the more appropriate\nforum under section\n207 or 208, and the\ncourt finds both of the\nfollowing: (i) The child\nand the child's parents,\nor the child and at least\n1 parent or a person\nacting as a parent,\nhave a significant\nconnection with this\n\nPartnerships, and Otherto the \nBusiness Entities.may b\nThe existence ofinteres\nany of the following \nrelationships shallMI ST\nconstitute a sufficient \nbasis of jurisdictionConse\nto enable the courtsaccept\nof record of this statea cons\nto exercise limitedperson\npersonal jurisdiction\u2026court's\nto enable such courtsa proc\nto render personalto the \njudgments\u2026arisingbe ins\nout of the act or actsinteres\nwhich create any of theNotice\nfollowing relationships:shall b\n(1) The transaction ofthe co\nany business withinmailed\nthe state.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 153
+  },
+  "extracted_date": "2025-11-05T02:38:31.356299",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:16.509680",
+  "summary": "Partnerships, and Otherto the Business Entities.may b The existence ofinteres any of the following relationships shallMI ST constitute a sufficient basis of jurisdictionConse to enable the courtsaccept of record of this statea cons to exercise limitedperson personal jurisdiction\u2026court's to enable such courtsa proc to render personalto the judgments\u2026arisingbe ins out of the act or actsinteres which create any of theNotice following relationships:shall b (1) The transaction ofthe co any business withinmailed the state.",
+  "summary_method": "sumy",
+  "summary_char_count": 522,
+  "original_char_count": 961,
+  "compression_ratio": 0.54
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-PJ-3102",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 96,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "d.\nA designation by a\ncorporation pursuant\nto subsection b. of\nthis section or by a\nperson pursuant to\nsubsection c. of this\nsection shall expose\n\nin this State and the\nchild may have been\nconceived by that act\nof intercourse; (7)\nthere is any other basis\nconsistent with the\nconstitutions of this\nState and the United\nStates for the exercise\nof personal jurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 64
+  },
+  "extracted_date": "2025-11-05T02:38:31.397891",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:22.177839",
+  "summary": "d. A designation by a corporation pursuant to subsection b. of this section or by a person pursuant to subsection c. of this section shall expose",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 368,
+  "compression_ratio": 0.39
+}

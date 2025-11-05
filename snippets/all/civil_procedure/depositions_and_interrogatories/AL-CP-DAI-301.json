@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-DAI-301",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "l\n\nmay serve redirect\nquestions upon all other\nparties; within 10 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nNJ R SUPER TAX\nSURR CTS CIV R.\n4:15-1\n \n\nSURR CTS CIV R.malpr\n4:16-1medic\n and th\nliabili\neither \npharm\ngiving\ntort cl\nshall b\nthe int\nprescr\nForms\nof Ap\napprop\nhowev\nparty \n10 sup\nquesti\nsubpa\nof cou\n \nNJ R S\nSURR\n4:17-1\n \n\nactice other than\nal malpractice,\nose products\nty cases\ninvolving\naceuticals or\n rise to a toxic\naim, the parties\ne limited to\nerrogatories\nibed by\n A, B and C\npendix II, as\nriate, provided,\ner, that each\nmay propound\nplemental\nons, without\nrts, without leave\nrt\nUPER TAX\n CTS CIV R.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 123
+  },
+  "extracted_date": "2025-11-05T02:38:29.310897",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:15.989530",
+  "summary": "actice other than al malpractice, ose products ty cases involving aceuticals or rise to a toxic aim, the parties e limited to errogatories ibed by A, B and C pendix II, as riate, provided, er, that each may propound plemental ons, without rts, without leave rt",
+  "summary_method": "sumy",
+  "summary_char_count": 260,
+  "original_char_count": 684,
+  "compression_ratio": 0.38
+}

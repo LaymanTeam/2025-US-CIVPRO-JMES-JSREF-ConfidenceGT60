@@ -1,0 +1,33 @@
+{
+  "snippet_id": "NC-J-NOP-8773",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NC",
+  "domain": "Juries",
+  "subdomain": "Number of Peremptory challenges",
+  "text": "Section 9-19) \nEach party shall be entitled to 2 additional challenges as to each alternate juror (N.C. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:38.184168",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:48.436035",
+  "summary": "Section 9-19) Each party shall be entitled to 2 additional challenges as to each alternate juror (N.C. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 113,
+  "original_char_count": 114,
+  "compression_ratio": 0.99
+}

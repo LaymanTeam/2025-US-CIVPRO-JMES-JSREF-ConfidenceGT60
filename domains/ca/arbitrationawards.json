@@ -1,0 +1,18 @@
+{
+  "state": "CA",
+  "domain": "ArbitrationAwards",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ca/arbitrationawards/arbitration_awards.json"
+    },
+    {
+      "$ref": "../../subdomains/ca/arbitrationawards/statutes_and_regulations.json"
+    },
+    {
+      "$ref": "../../subdomains/ca/arbitrationawards/timing_for_notice_of_arbitration_hearing.json"
+    }
+  ]
+}

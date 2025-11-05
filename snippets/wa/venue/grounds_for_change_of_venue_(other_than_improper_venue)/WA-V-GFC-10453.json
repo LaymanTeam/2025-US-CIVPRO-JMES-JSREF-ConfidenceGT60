@@ -1,0 +1,35 @@
+{
+  "snippet_id": "WA-V-GFC-10453",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WA",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court may, on motion, change the place of trial when it appears: (1) that there is reason to believe that an impartial trial cannot be had therein; or, (2) that the convenience of witnesses or the ends of justice would be forwarded by the change; or, (3) that from any cause the judge is disqualified (Rev.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:40.267042",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:15.697152",
+  "summary": "The court may, on motion, change the place of trial when it appears: (1) that there is reason to believe that an impartial trial cannot be had therein; or, (2) that the convenience of witnesses or the ends of justice would be forwarded by the change; or, (3) that from any cause the judge is disqualified (Rev.",
+  "summary_method": "sumy",
+  "summary_char_count": 310,
+  "original_char_count": 310,
+  "compression_ratio": 1.0
+}

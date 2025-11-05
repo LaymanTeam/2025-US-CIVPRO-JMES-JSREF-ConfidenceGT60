@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-1812",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(b) Leave any of the\npersons already parties\nsubject to a substantial\n1risk of incurring\nmultiple or inconsistent\nobligations.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:30.541452",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.983600",
+  "summary": "(b) Leave any of the persons already parties subject to a substantial 1risk of incurring multiple or inconsistent obligations.",
+  "summary_method": "sumy",
+  "summary_char_count": 126,
+  "original_char_count": 126,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-4894",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "signed and sealed but\notherwise in blank,\nboth as to the title of\nthe action and the name\nof the person to whom\nit is directed, and the\nsubpoena shall be filled\nin before service by\nthe attorney or party.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:34.066906",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.736370",
+  "summary": "signed and sealed but otherwise in blank, both as to the title of the action and the name of the person to whom it is directed, and the subpoena shall be filled in before service by the attorney or party.",
+  "summary_method": "sumy",
+  "summary_char_count": 204,
+  "original_char_count": 204,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-S-5613",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "WEST VIRGINIA\n \nWV ST \u00a7 50-5-4\nSubpoenas\n \nWV ST \u00a7 57-5-3\nProduction of\nwritings--By party\n \nWV ST \u00a7 57-5-4\nProduction of\nwritings--By perso\nother than party\n \n\nA magistrate,\nmagistrate court\nclerk, magistrate\ncourt deputy clerk or\nmagistrate assistant\nshall, upon the request\nof any party, issue a\nsubpoena compelling\nthe attendance and\ntestimony of a witness\nor a subpoena duces\nntecum compelling the\nproduction of some\nwriting or other object.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 70
+  },
+  "extracted_date": "2025-11-05T02:38:34.174284",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 22,
+      "offset_end": 23,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 49,
+      "offset_end": 50,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 99,
+      "offset_end": 100,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:07.432900",
+  "summary": "A magistrate, magistrate court clerk, magistrate court deputy clerk or magistrate assistant shall, upon the request of any party, issue a subpoena compelling the attendance and testimony of a witness or a subpoena duces ntecum compelling the production of some writing or other object.",
+  "summary_method": "sumy",
+  "summary_char_count": 285,
+  "original_char_count": 446,
+  "compression_ratio": 0.64
+}

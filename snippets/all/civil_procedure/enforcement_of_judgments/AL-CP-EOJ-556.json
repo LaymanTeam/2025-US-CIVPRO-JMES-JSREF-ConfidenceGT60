@@ -1,0 +1,71 @@
+{
+  "snippet_id": "AL-CP-EOJ-556",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "NEW HAMPSHIR\n \nNH ST \u00a7 508:5\nSpecialties\n \nNH ST \u00a7 524:1-c E\nof Judgment\n \n\ne:\nit\n on\ney\nit\n at\nn:\nired;\nf\nturn\ng\n or\nty;\ner\nue\n to\ntice\nn:\norm;\nEMoney may be taken\non execution, and\npaid to the creditor;\nbank notes and other\nevidences of debt,\nntryissued by any moneyed\ncorporation and\ncirculated as money,\nmay be taken on\n\nUpon a general verdict\nof a jury, or upon\na decision by the\ncourt, that a party\nshall recover only\na sum certain or\ncosts or that all relief\nshall be denied, the\nclerk, unless the court\n\n20 yearsAction\n judgm\nNH ST \u00a7 508:5broug\n after c\naccrue\n \nNH ST\n \n\ns of debt upon\nents may be\nht within 20 years\nause of action\ns, and not after\n \u00a7 508:5",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 133
+  },
+  "extracted_date": "2025-11-05T02:38:29.534467",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 49,
+      "offset_end": 50,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 540,
+      "offset_end": 541,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 659,
+      "offset_end": 660,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:21.805381",
+  "summary": "e: it on ey it at n: ired; f turn g or ty; er ue to tice n: orm; EMoney may be taken on execution, and paid to the creditor; bank notes and other evidences of debt, ntryissued by any moneyed corporation and circulated as money, may be taken on",
+  "summary_method": "sumy",
+  "summary_char_count": 243,
+  "original_char_count": 666,
+  "compression_ratio": 0.36
+}

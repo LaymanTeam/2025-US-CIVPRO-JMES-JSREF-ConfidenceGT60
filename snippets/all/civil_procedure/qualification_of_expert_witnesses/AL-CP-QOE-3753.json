@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-QOE-3753",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "9:2794\nPhysicians, dentist\noptometrists, and\n\n \ny;\nsal\n of\nces\nNone\n \nf\nic\nsting\nity\n of\nnal\n 604\n 702\nrts\nNone\n \nt\ns\ns,\n\ndevoted at least 50% of\nhis or her professional\ntime within two\nyears of the alleged\noccurrence to actual\nclinical practice in the\nsame profession as the\ndefendant\n \nKS ST 60-3412\n \nNone\n \nYes: expert must\nhave been \u201cpracticing\nmedicine\u201d at the\ntime he or she gives\ntestimony or at\nthe time the claim\narose.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:32.702506",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:31.483897",
+  "summary": "devoted at least 50% of his or her professional time within two years of the alleged occurrence to actual clinical practice in the same profession as the defendant",
+  "summary_method": "sumy",
+  "summary_char_count": 163,
+  "original_char_count": 429,
+  "compression_ratio": 0.38
+}

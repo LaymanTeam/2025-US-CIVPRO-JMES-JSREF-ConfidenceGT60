@@ -1,0 +1,76 @@
+{
+  "snippet_id": "AL-CP-SOJ-3882",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "Upon completion\nn;of the judge's initial\ns;examination, counsel\nfor each party shall\nhave the right to\n5examine, by oral and\ntion;direct questioning,\nany of the prospective\njurors\n \nCA CIV PRO \u00a7 222.5\nime; \nnge\n7\nse;\n8\neral\n9\nlied\n0\nse;\n1\nnges;\ny\n1.5\nnges\n\n6 peremptory\nchallenges; if there are\nmore than two parties,\nthe court shall, for the\npurpose of allotting\nperemptory challenges,\ndivide the parties into\ntwo or more sides\naccording to their\nrespective interests\nin the issues; each\nside shall be entitled\nto eight peremptory\nchallenges; if there\nare several parties on\na side, the court shall\ndivide the challenges\namong them as nearly\nequally as possible; if\nthere are more than two\nsides, the court shall\ngrant such additional\nperemptory challenges\nto a side; provided\nthat the peremptory\nchallenges of one side\nshall not exceed the\naggregate number of\nperemptory challenges\nof all other sides; if any\nparty on a side does\nnot use his or her full\nshare of peremptory\nchallenges, the unused\nchallenges may be used\nby the other party or\nparties on the same side\n \nCA CIV PRO \u00a7 231\n \n\n \nPeremptory challengesOne o\nshall be taken or passedjurors\nby the sides alternately,impan\ncommencing with the \nplaintiffCA C\n  \nCA CIV PRO \u00a7 231\n \n\nr more alternate\n may be\neled\nIV PRO \u00a7 234",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 222
+  },
+  "extracted_date": "2025-11-05T02:38:32.887688",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 193,
+      "offset_end": 194,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1082,
+      "offset_end": 1083,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1231,
+      "offset_end": 1232,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1277,
+      "offset_end": 1278,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:34.022906",
+  "summary": "Upon completion n;of the judge's initial s;examination, counsel for each party shall have the right to 5examine, by oral and tion;direct questioning, any of the prospective jurors",
+  "summary_method": "sumy",
+  "summary_char_count": 179,
+  "original_char_count": 1282,
+  "compression_ratio": 0.14
+}

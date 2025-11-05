@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-S-5278",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 63,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "ue of \nksNH ST \u00a7 516:2\n \nue ofAny justice or judge\ncesmay issue such writs\nfor witnesses, in\ncases pending before\nglecthimself or any other\njustice or judge, in\nany case in any court,\nnaltyin all matters before\nthe general court,\nor before auditors,\nreferees, arbitrators or\ncommissioners.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:34.123239",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:01.229533",
+  "summary": "ue ofAny justice or judge cesmay issue such writs for witnesses, in cases pending before glecthimself or any other justice or judge, in any case in any court, naltyin all matters before the general court, or before auditors, referees, arbitrators or commissioners.",
+  "summary_method": "sumy",
+  "summary_char_count": 264,
+  "original_char_count": 289,
+  "compression_ratio": 0.91
+}

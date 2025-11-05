@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5275",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NV ST J CTS RCP\nRULE 45\n \nNV ST RCP RULE 45\n\nthat is sufficient to\nenable the demanding\nparty to contest the\nclaim.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:34.122693",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.169049",
+  "summary": "that is sufficient to enable the demanding party to contest the claim.",
+  "summary_method": "sumy",
+  "summary_char_count": 70,
+  "original_char_count": 115,
+  "compression_ratio": 0.61
+}

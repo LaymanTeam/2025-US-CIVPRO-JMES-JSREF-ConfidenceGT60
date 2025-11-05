@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-IOJ-1419",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 109,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "If a final order,\njudgment or decree\nbe rendered which\ndoes not provide for\ninterest, the final order,\njudgment or decree\nawarded or jury verdict\nshall bear interest at\nthe judgment rate of\ninterest as provided for\nin \u00a7 6.1-330.54 from its\ndate of entry or from\nthe date that the jury\nverdict was rendered.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 55
+  },
+  "extracted_date": "2025-11-05T02:38:29.833341",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 218,
+      "offset_end": 219,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:44.135999",
+  "summary": "If a final order, judgment or decree be rendered which does not provide for interest, the final order, judgment or decree awarded or jury verdict shall bear interest at the judgment rate of interest as provided for in \u00a7 6.1-330.54 from its date of entry or from the date that the jury verdict was rendered.",
+  "summary_method": "sumy",
+  "summary_char_count": 306,
+  "original_char_count": 306,
+  "compression_ratio": 1.0
+}

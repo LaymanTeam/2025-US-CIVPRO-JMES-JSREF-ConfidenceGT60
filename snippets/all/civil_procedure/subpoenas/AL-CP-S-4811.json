@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-4811",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "rds \nd byCA CIV PRO \u00a7 1985\ncy \nTo require attendance\n85.5before a court, or at the\nancetrial of an issue therein\nor proceeding pending\ntherein, it is obtainable\nefrom the clerk of the\ncourt in which the\naction or proceeding\n85.6is pending, or if there\nds;is no clerk then from a\njudge or justice of such\nncourt.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:34.050774",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 20,
+      "offset_end": 21,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:52.458002",
+  "summary": "rds d byCA CIV PRO \u00a7 1985 cy To require attendance 85.5before a court, or at the ancetrial of an issue therein or proceeding pending therein, it is obtainable efrom the clerk of the court in which the action or proceeding 85.6is pending, or if there ds;is no clerk then from a judge or justice of such ncourt.",
+  "summary_method": "sumy",
+  "summary_char_count": 309,
+  "original_char_count": 311,
+  "compression_ratio": 0.99
+}

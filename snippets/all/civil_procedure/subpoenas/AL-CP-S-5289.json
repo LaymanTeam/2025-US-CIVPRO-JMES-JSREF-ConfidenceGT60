@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5289",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 64,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NJ ST 2A:81-17\n \n\nsum n\nas a fi\nby the\nwith t\n \nNJ ST\n \nIf any\nlawful\nhave b\nto test\neviden\nany ca\npendin\nand to\nhave b\ntender\nof suc\nif he i\nthe co\nhe is t\nthe co\nappea\nthe co\nproces\nlawful\nexcuse\nhe sha\noffens\naggrie\nsum n\n$50, to\nand ad\ncourt \nwas su\nattend\nthe ag\ndamag\nto the \nby the\neviden\nrecove\naction\nand c.\nfor co\ncourt \nproces\n \nNJ ST\n \nThe sa\n1:2-4 \nfailure\n\not exceeding $50\nne, to be imposed\n court, together\nhe costs incurred.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:34.125220",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.417898",
+  "summary": "If any lawful have b to test eviden any ca pendin and to have b tender of suc if he i the co he is t the co appea the co proces lawful excuse he sha offens aggrie sum n $50, to and ad court was su attend the ag damag to the by the eviden recove action and c. for co court proces",
+  "summary_method": "sumy",
+  "summary_char_count": 278,
+  "original_char_count": 441,
+  "compression_ratio": 0.63
+}

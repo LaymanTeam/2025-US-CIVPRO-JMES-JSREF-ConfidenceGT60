@@ -1,0 +1,33 @@
+{
+  "snippet_id": "UT-A-ADR-7248",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "UT",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "An agency may use an alternative dispute resolution procedure to resolve any dispute, issue, or controversy involving any of the agency\u2019s operations\n(Utah Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.85,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:36.766998",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:24.984373",
+  "summary": "An agency may use an alternative dispute resolution procedure to resolve any dispute, issue, or controversy involving any of the agency\u2019s operations (Utah Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 164,
+  "compression_ratio": 1.0
+}

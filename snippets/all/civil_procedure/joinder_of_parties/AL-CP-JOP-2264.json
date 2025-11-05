@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-JOP-2264",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 94,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "For purposes of this\nsection, a person's right\nto recover for loss of\nconsortium shall be\ndeemed a derivative\nright.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:30.614126",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:01.822871",
+  "summary": "For purposes of this section, a person's right to recover for loss of consortium shall be deemed a derivative right.",
+  "summary_method": "sumy",
+  "summary_char_count": 116,
+  "original_char_count": 116,
+  "compression_ratio": 1.0
+}

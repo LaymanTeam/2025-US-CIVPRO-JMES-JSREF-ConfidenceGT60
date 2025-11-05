@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-S-5331",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Where a\nstipulation would serve\nthe same purpose as\nproduction of the book,\ndocument or other\nthing and the subpoena\nis required because\nthe parties will not\nstipulate, the judge may\nimpose terms on any\nparty, including the cost\nof production of the\nbook or document, and\nrequire such cost to be\npaid as an additional\nfee to the library,\ndepartment or officer.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would",
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "judge",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:34.131624",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.307260",
+  "summary": "Where a stipulation would serve the same purpose as production of the book, document or other thing and the subpoena is required because the parties will not stipulate, the judge may impose terms on any party, including the cost of production of the book or document, and require such cost to be paid as an additional fee to the library, department or officer.",
+  "summary_method": "sumy",
+  "summary_char_count": 360,
+  "original_char_count": 360,
+  "compression_ratio": 1.0
+}

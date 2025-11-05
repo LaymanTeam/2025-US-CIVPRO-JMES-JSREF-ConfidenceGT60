@@ -1,0 +1,35 @@
+{
+  "snippet_id": "TN-V-VTL-10418",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "The change of venue in a court of record shall be made to the nearest adjoining county free from the like exception, whether in the same judicial district or out of it; upon an order for a special venire of jurors, the jury selection shall be made from the nearest adjoining county free from the like exception (Tenn. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:40.263709",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:21.241411",
+  "summary": "The change of venue in a court of record shall be made to the nearest adjoining county free from the like exception, whether in the same judicial district or out of it; upon an order for a special venire of jurors, the jury selection shall be made from the nearest adjoining county free from the like exception (Tenn. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 327,
+  "original_char_count": 327,
+  "compression_ratio": 1.0
+}

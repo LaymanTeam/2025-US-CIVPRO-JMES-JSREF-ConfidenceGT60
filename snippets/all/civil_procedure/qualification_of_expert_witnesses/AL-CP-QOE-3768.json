@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-QOE-3768",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "No; under Medical\nMalpractice Act,\n\nNone\n \nYes; if the defendant is\na general practitioner,\nthe expert must\nhave devoted a\nmajority of his or her\nprofessional time in\nthe year immediately\npreceding the alleged\noccurrence to active\nclinical practice\nand/or teaching;\nif the defendant\nis a specialist,\nclinical practice\nand/or teaching,\ncombined with other\nrequirements, may\nqualify the expert to\ntestify\n \nNJ ST 2A:53A-41\n \nNone\n \n\ntribes related to\nraising a child; and (2)\nExtensive knowledge\nof the social values and\ncultural influences of\nIndian tribes\n \nNV ST 128.093\n \nNoneNone\n  \nNoneNone\n  \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 91
+  },
+  "extracted_date": "2025-11-05T02:38:32.707377",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:31.833490",
+  "summary": "Yes; if the defendant is a general practitioner, the expert must have devoted a majority of his or her professional time in the year immediately preceding the alleged occurrence to active clinical practice and/or teaching; if the defendant is a specialist, clinical practice and/or teaching, combined with other requirements, may qualify the expert to testify",
+  "summary_method": "sumy",
+  "summary_char_count": 359,
+  "original_char_count": 606,
+  "compression_ratio": 0.59
+}

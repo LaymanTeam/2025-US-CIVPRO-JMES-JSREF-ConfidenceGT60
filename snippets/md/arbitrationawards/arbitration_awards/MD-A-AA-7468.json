@@ -1,0 +1,35 @@
+{
+  "snippet_id": "MD-A-AA-7468",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "MD",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "The arbitration award shall be made within the time set by the agreement; or if the agreement does not set a time, a party may petition the court to set the time(Md.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:37.092950",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:18.243039",
+  "summary": "The arbitration award shall be made within the time set by the agreement; or if the agreement does not set a time, a party may petition the court to set the time(Md.",
+  "summary_method": "sumy",
+  "summary_char_count": 165,
+  "original_char_count": 165,
+  "compression_ratio": 1.0
+}

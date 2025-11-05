@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1031",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 49,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The action must be\ncommenced within\ntwo years of a written\nnotice of claim for\ninterest to begin to\naccrue from the time\nof the notice of claim.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:29.782859",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.164418",
+  "summary": "The action must be commenced within two years of a written notice of claim for interest to begin to accrue from the time of the notice of claim.",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 144,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1306",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "G. If exemplary or\npunitive damages are\nawarded in an action\nfor personal injury\nor injury to personal\nrights including, but\nnot limited to, injury\nresulting from bodily\nrestraint, personal\ninsult, defamation,\ninvasion of privacy,\ninjury to personal\nrelations, or detriment\ndue to an act or\nomission of another,\nthe interest on that\naward shall begin\nto accrue from the\nearlier of the date the\njudgment is rendered\nas expressly stated in\nthe judgment, or the\ndate the judgment is",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:29.818094",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.810540",
+  "summary": "G. If exemplary or punitive damages are awarded in an action for personal injury or injury to personal rights including, but not limited to, injury resulting from bodily restraint, personal insult, defamation, invasion of privacy, injury to personal relations, or detriment due to an act or omission of another, the interest on that award shall begin to accrue from the earlier of the date the judgment is rendered as expressly stated in the judgment, or the date the judgment is",
+  "summary_method": "sumy",
+  "summary_char_count": 479,
+  "original_char_count": 479,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-T-TR-6915",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "\u00a7\n1303.509\n \nNone\n \nule\nctice\n5\nnt\ners\nment\n\nNone\n \nNone\n \n\nClaimant in a medicalNone\nprofessional liability \naction is precluded\nfrom recovering\ndamages for past\nmedical expenses\nor past lost earnings\nincurred to the time of\ntrial to the extent that\nthe loss is covered by a\ncollateral source\n \n40 PA ST \u00a7 1303.508\n \nIn a medicalNone\nmalpractice action, \nthe defendant may\nintroduce evidence of\npayment by a collateral\nsource and the court\nmay reduce the award\nof damages accordingly\n \nRI ST \u00a7 9-19-34.1",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:36.632636",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 305,
+      "offset_end": 306,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 493,
+      "offset_end": 494,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:31.886748",
+  "summary": "In a medicalNone malpractice action, the defendant may introduce evidence of payment by a collateral source and the court may reduce the award of damages accordingly",
+  "summary_method": "sumy",
+  "summary_char_count": 165,
+  "original_char_count": 504,
+  "compression_ratio": 0.33
+}

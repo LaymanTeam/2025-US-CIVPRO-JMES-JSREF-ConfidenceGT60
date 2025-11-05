@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3031",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Employing\none or more individuals\nto perform service\nwithin this state shall\nconstitute sufficient\ncontact with this state\nfor the exercise of\npersonal jurisdiction\nover such employer\nin any action under\nsections 48-655 to 48-\n655.02.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:31.386552",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.907771",
+  "summary": "Employing one or more individuals to perform service within this state shall constitute sufficient contact with this state for the exercise of personal jurisdiction over such employer in any action under sections 48-655 to 48- 655.02.",
+  "summary_method": "sumy",
+  "summary_char_count": 234,
+  "original_char_count": 234,
+  "compression_ratio": 1.0
+}

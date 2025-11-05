@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4135",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "5-4\nlpractice\n care\nlified\nal\nct must\n to medical\nission\n\nalpracticeMinor unde\nth careyears of ag\nst be filedmalpractice\n years afterhave until h\nf act ofninth birthd\nclaim.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:33.020810",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:39.248935",
+  "summary": "alpracticeMinor unde th careyears of ag st be filedmalpractice years afterhave until h f act ofninth birthd claim.",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 173,
+  "compression_ratio": 0.66
+}

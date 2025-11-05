@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-SCF-116",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "799, at the\nions;time of issuance of\na summons or other\nncesprocess in a proceeding\nnot commenced by a\nwer;summons, the plaintiff\nrossshall pay to the clerk of\ncourt a fee of $22; if a\ncounterclaim or cross\nallcomplaint is filed under\ns. 799.02(1), the person\nfiling the same shall\nealpay a fee equal to the\ndifference between the\n\nMust pay fees and\nprovide clerk with\nconcise statement of\naction; statement may\nbe oral or written\n \nWV ST \u00a7 50-4-1\n \nThe summons shall\nstate the nature of the\ndemand substantially\nin the terms of one or\nmore of the provisions\nof s. 799.01, and,\nexcept as provided\nin ss.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "must",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 109
+  },
+  "extracted_date": "2025-11-05T02:38:29.064747",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 439,
+      "offset_end": 440,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:12.723457",
+  "summary": "799, at the ions;time of issuance of a summons or other ncesprocess in a proceeding not commenced by a wer;summons, the plaintiff rossshall pay to the clerk of court a fee of $22; if a counterclaim or cross allcomplaint is filed under s. 799.02(1), the person filing the same shall ealpay a fee equal to the difference between the",
+  "summary_method": "sumy",
+  "summary_char_count": 330,
+  "original_char_count": 603,
+  "compression_ratio": 0.55
+}

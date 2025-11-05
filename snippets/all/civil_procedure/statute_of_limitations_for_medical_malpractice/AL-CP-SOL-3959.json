@@ -1,0 +1,115 @@
+{
+  "snippet_id": "AL-CP-SOL-3959",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "DISTRICT O\nCOLUMBIA\n \nDC CODE \u00a71\nLimitation of \nbringing actio\n \nDC CODE \u00a71\nDisability of p\n \nDC CODE \u00a71\nAbsence or\nconcealment o\ndefendant\n \nDC CODE \u00a71\nActions staye\nor statute\n \nDC CODE \u00a71\nNotice of inte\nfile suit\n \nDC CODE \u00a71\nExtension of s\nlimitations\n \nFLORIDA\n \nFL ST \u00a7 95.03\nComputation \n \nFL ST \u00a7 95.05\nlimitations tol\n\nunintentional\nwithin the bo\nthe patient fo\nsurgery; (2) A\nexplosion or \noriginating in\nsubstance use\ntreatment occ\nin the course\ntreatment; or\nsurgical proc\nperformed on\npatient or the\norgan, limb o\nthe patient\u2019s \n \nDE ST TI 18\n \nFAction based\nmedical malp\nmay not be b\n2-301unless notice\ntime forintention to f\nnsis given to in\ndefendant 90\n2-302more prior to\nlaintiffNotice must \nsufficient inf\n2-303to notify inte\ndefendant of \nffor claim and\ninjuries suffe\nextent of loss\n2-304Additional cl\nd by courtmay be adde\naction comm\nNotice may b\n6-2802intended defe\nntion tolast known a\nlisted with ap\nlicensing aut\n6-2803 \ntatute ofDC CODE \u00a7\n \nClaimant mu\npresuit inves\n1to determine \nof timeare reasonabl\nto believe tha\n1 Whenprospective d\nledwas negligen\n\nly left\ndy of\nllowing\nn\nfire\n a\nd in\nurred\n of\n (3) A\nedure was\n the wrong\n wrong\nr part of\nbody\u201d\n \u00a7 6853\n onAction for a\nracticeand battery \nroughtbe commenc\n ofone year fro\nile suitof cause of a\ntendedAction for w\n days oranother limi\n filing.not specially\ncontainmay not be \normationafter the exp\nndedthree years f\nlegal basisaccrual of th\n type ofmaintain the\nred and \n sustained.DC CODE \u00a7\naims \nd after\nenced.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 255
+  },
+  "extracted_date": "2025-11-05T02:38:32.983581",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a71', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 30,
+      "offset_end": 32,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a71', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 73,
+      "offset_end": 75,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a71', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 102,
+      "offset_end": 104,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a71', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 150,
+      "offset_end": 152,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a71', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 188,
+      "offset_end": 190,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a71', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 226,
+      "offset_end": 228,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 274,
+      "offset_end": 275,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 303,
+      "offset_end": 304,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 965,
+      "offset_end": 966,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1182,
+      "offset_end": 1183,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1475,
+      "offset_end": 1476,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:40:35.250783",
+  "summary": "FAction based medical malp may not be b 2-301unless notice time forintention to f nsis given to in defendant 90 2-302more prior to laintiffNotice must sufficient inf 2-303to notify inte defendant of ffor claim and injuries suffe extent of loss 2-304Additional cl d by courtmay be adde action comm Notice may b 6-2802intended defe ntion tolast known a listed with ap licensing aut 6-2803 tatute ofDC CODE \u00a7",
+  "summary_method": "sumy",
+  "summary_char_count": 405,
+  "original_char_count": 1497,
+  "compression_ratio": 0.27
+}

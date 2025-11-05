@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-S-5514",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "SC R RCP Rule 45\n \nClerks of courts,\njudges, magistrates,\na)notaries public,\nreferees, and any\nessesother public officer or\nagency so empowered\nby \u00a7 1\u201326\u201319.1 or\notherwise authorized\nby law in any matter\npending before them,\nb)upon application of\nany person having a\ncause or any matter\nncepending in court or\nbefore such agency,\nc)officer or tribunal, may\naissue a subpoena for a\nwitness or witnesses,\nf)or for the production\nof books, papers,\nmptdocuments or tangible\nthings designated\ng)therein pursuant to the\nteprovisions of \u00a7 15\u20136\u2013\nena45(b).",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "agency",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 87
+  },
+  "extracted_date": "2025-11-05T02:38:34.157994",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 147,
+      "offset_end": 148,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 530,
+      "offset_end": 531,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:05.361152",
+  "summary": "Clerks of courts, judges, magistrates, a)notaries public, referees, and any essesother public officer or agency so empowered by \u00a7 1\u201326\u201319.1 or otherwise authorized by law in any matter pending before them, b)upon application of any person having a cause or any matter ncepending in court or before such agency, c)officer or tribunal, may aissue a subpoena for a witness or witnesses, f)or for the production of books, papers, mptdocuments or tangible things designated g)therein pursuant to the teprovisions of \u00a7 15\u20136\u2013 ena45(b).",
+  "summary_method": "sumy",
+  "summary_char_count": 528,
+  "original_char_count": 547,
+  "compression_ratio": 0.97
+}

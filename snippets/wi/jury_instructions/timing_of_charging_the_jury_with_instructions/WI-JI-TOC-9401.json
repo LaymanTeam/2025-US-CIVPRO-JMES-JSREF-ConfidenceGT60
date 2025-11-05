@@ -1,0 +1,35 @@
+{
+  "snippet_id": "WI-JI-TOC-9401",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WI",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The court shall instruct the jury before or after closing arguments; after the jury retires, the court may reinstruct the jury\n(Wis. Stat.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:39.197681",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:16.349466",
+  "summary": "The court shall instruct the jury before or after closing arguments; after the jury retires, the court may reinstruct the jury (Wis. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 138,
+  "compression_ratio": 1.0
+}

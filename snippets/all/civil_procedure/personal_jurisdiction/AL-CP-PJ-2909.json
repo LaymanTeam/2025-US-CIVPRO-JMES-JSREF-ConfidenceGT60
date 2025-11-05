@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2909",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 69,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "In\nn, a trustee who,\n 28 days after\nt of a written\nd by a trust\n or beneficiary,\n register a trust\nuired by the trust\nent is subject\noval and denial\npensation or to\nrge as the court\nirect.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:31.358775",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:15.446287",
+  "summary": "In n, a trustee who, 28 days after t of a written d by a trust or beneficiary, register a trust uired by the trust ent is subject oval and denial pensation or to rge as the court irect.",
+  "summary_method": "sumy",
+  "summary_char_count": 185,
+  "original_char_count": 188,
+  "compression_ratio": 0.98
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "NJ-J-JS&-8737",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "Juries shall consist of 6 persons unless the court orders a jury of 12 persons for good cause shown (N.J. Stat.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:38.181427",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:35.812700",
+  "summary": "Juries shall consist of 6 persons unless the court orders a jury of 12 persons for good cause shown (N.J. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 111,
+  "compression_ratio": 1.0
+}

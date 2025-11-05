@@ -1,0 +1,58 @@
+{
+  "snippet_id": "AL-CP-EOJ-495",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "A judgment, order, or\ndecree becomes a lien\non real property in any\ncounty when a certified\ncopy of it is recorded in\nthe official records or\njudgment lien record of\nthe county, whichever\nis maintained at the\ntime of recordation,\nprovided that the\njudgment, order,\nor decree contains\nthe address of the\nperson who has a lien\nas a result of such\njudgment, order, or\ndecree or a separate\naffidavit is recorded\nsimultaneously with\nthe judgment, order,\nor decree stating\nthe address of the\nperson who has a lien\nas a result of such\njudgment, order, or\ndecree; a judgment,\norder, or decree does\nnot become a lien on\nreal property unless\nthe address of the\nperson who has a lien\nas a result of such\njudgment, order, or\ndecree is contained in\nthe judgment, order, or\ndecree or an affidavit\nwith such address\nis simultaneously\nrecorded with the\njudgment, order, or\ndecree\n \nFL ST \u00a7 55.10\n \n\nNo judgment, order,A judg\nor decree of any courtbe ext\nshall be a lien upon realadditio\nor personal propertyyears \nwithin the state aftera certi\nthe expiration of 20the jud\nyears from the dateor dec\nof the entry of suchexpira\njudgment, order, oror the\ndecreethe ex\n by sim\nFL ST \u00a7 55.081record\n with t\nof the\na lien \njudgm\ndecree\nshall b\nthe da\ncopy o\norder,\nrereco\nor ext\nnot be\nthe aff\nthe cu\nis sim\nrecord\n \nFL ST\n \n\nment may\nended for an\nnal period of 10\nby rerecording\nfied copy of\ngment, order,\nree prior to the\ntion of the lien\n expiration of\ntended lien and\nultaneously\ning an affidavit\nhe current address\n person who has\nas a result of the\nent, order, or\n; the extension\ne effective from\nte the certified\nf the judgment,\n or decree is\nrded; the lien\nended lien will\n extended unless\nidavit with\nrrent address\nultaneously\ned\n \u00a7 55.10",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "will"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 316
+  },
+  "extracted_date": "2025-11-05T02:38:29.510310",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 872,
+      "offset_end": 873,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1162,
+      "offset_end": 1163,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1717,
+      "offset_end": 1718,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:20.284543",
+  "summary": "No judgment, order,A judg or decree of any courtbe ext shall be a lien upon realadditio or personal propertyyears within the state aftera certi the expiration of 20the jud years from the dateor dec of the entry of suchexpira judgment, order, oror the decreethe ex by sim FL ST \u00a7 55.081record with t of the a lien judgm decree shall b the da copy o order, rereco or ext not be the aff the cu is sim record",
+  "summary_method": "sumy",
+  "summary_char_count": 404,
+  "original_char_count": 1724,
+  "compression_ratio": 0.23
+}

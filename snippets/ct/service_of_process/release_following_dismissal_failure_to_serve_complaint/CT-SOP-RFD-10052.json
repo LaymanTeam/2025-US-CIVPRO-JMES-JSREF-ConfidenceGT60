@@ -1,0 +1,32 @@
+{
+  "snippet_id": "CT-SOP-RFD-10052",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CT",
+  "domain": "Service of Process",
+  "subdomain": "Release Following Dismissal/Failure to Serve Complaint",
+  "text": "Claimants, as the case may be, shall execute and deliver a release within 60 days from the date a written request for a release of such encumbrance\nConn. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:40.111061",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:06.565893",
+  "summary": "Claimants, as the case may be, shall execute and deliver a release within 60 days from the date a written request for a release of such encumbrance Conn. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 164,
+  "compression_ratio": 1.0
+}

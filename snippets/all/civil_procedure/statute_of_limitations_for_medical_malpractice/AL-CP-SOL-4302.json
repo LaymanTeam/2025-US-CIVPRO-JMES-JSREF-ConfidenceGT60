@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4302",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "\u00a7 1\n \n\nmittee andforeign obje\n receiptcontinuous t\nnion asfor same inj\ntatuteor condition\nxpertrise to act, o\nt receivedor neglect, i\ne withinclaim must b\nromwithin two y\nplainttreatment.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:33.048325",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:42.572185",
+  "summary": "mittee andforeign obje receiptcontinuous t nion asfor same inj tatuteor condition xpertrise to act, o t receivedor neglect, i e withinclaim must b romwithin two y plainttreatment.",
+  "summary_method": "sumy",
+  "summary_char_count": 179,
+  "original_char_count": 187,
+  "compression_ratio": 0.96
+}

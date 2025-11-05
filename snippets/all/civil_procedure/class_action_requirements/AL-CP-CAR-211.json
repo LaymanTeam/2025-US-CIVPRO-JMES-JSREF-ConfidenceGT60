@@ -1,0 +1,88 @@
+{
+  "snippet_id": "AL-CP-CAR-211",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "lders\nThe prerequisites for\na member or members\nCPto sue or be sued on\nr Ofbehalf of the class\norare: the class is so\nnumerous that joinder\nof all members is\nCPimpracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\n byare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nNM R DIST CT RCP\nRule 1-023\n \nThe prerequisites for\na member or members\nto sue or be sued on\nlassbehalf of the class\nare: the class is so\nnumerous that joinder\nrderof all members is\nonimpracticable; there\nare questions of law\nor fact common to\nsthe class; the claims\nor defenses of the\nrepresentative parties\nionare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nNM R DIST CT RCP\nRule 1-023\n \nAmong the matters\nwhich the court shall\nconsider in determining\nwhether the action\nmay proceed as a class\naction are: the interest\nof members of the\nclass in individually\ncontrolling the\nprosecution or defense\nof separate actions;\nthe impracticability\nor inefficiency\nof prosecuting or\ndefending separate\nactions; the extent\nand nature of any\nlitigation concerning\nthe controversy already\n\nThe court shall directA clas\nto the members of thenot be\nclass the best noticecompr\npracticable underthe ap\nthe circumstances,court,\nconsistent with thepropo\ndue process of law,compr\nincluding individualgiven \nnotice to all membersthe cla\nwho can be identifiedas the\nthrough reasonable \neffortNM R\n Rule 1\nNM R DIST CT RCP \nRule 1-023\n \nReasonable notice ofA clas\nthe commencementnot be\nof a class action shalldiscon\nbe given to the classcompr\nin such manner as thethe ap\ncourt directscourt;\n propo\nNY CPLR \u00a7 904discon\n compr\ngiven \nof the\nmanne\ndirects\n \nNY C\n \n\ns action shall\n dismissed or\nomised without\nproval of the\n and notice of the\nsed dismissal or\nomise shall be\nto all members of\nss in the manner\n court directs\n DIST CT RCP\n-023\ns action shall\n dismissed,\ntinued, or\nomised without\nproval of the\n notice of the\nsed dismissal,\ntinuance, or\nomise shall be\nto all members\n class in such\nr as the court\nPLR Rule 908",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "will",
+      "shall",
+      "may",
+      "shall",
+      "can",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 429
+  },
+  "extracted_date": "2025-11-05T02:38:29.210651",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 451,
+      "offset_end": 457,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1218,
+      "offset_end": 1224,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1920,
+      "offset_end": 1926,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1945,
+      "offset_end": 1951,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2128,
+      "offset_end": 2129,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 908",
+      "type": "court_rule",
+      "offset_start": 2536,
+      "offset_end": 2544,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:10.821925",
+  "summary": "Reasonable notice ofA clas the commencementnot be of a class action shalldiscon be given to the classcompr in such manner as thethe ap court directscourt; propo NY CPLR \u00a7 904discon compr given of the manne directs",
+  "summary_method": "sumy",
+  "summary_char_count": 213,
+  "original_char_count": 2544,
+  "compression_ratio": 0.08
+}

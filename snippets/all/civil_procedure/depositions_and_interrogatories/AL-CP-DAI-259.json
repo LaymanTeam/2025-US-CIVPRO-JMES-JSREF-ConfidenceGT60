@@ -1,0 +1,79 @@
+{
+  "snippet_id": "AL-CP-DAI-259",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "Whether c\n0 through 33 of the Federal Ru\n Written Questions, Rule 32 U\n federal and state statutes and r\nhis table does not address other\nons, stipulations regarding dis\nr property, physical and menta\nDepositions Upon\nOral Examination -\nWhen Depositions\nMay Be Taken\nLeave of court must\nbe obtained if the\n30plaintiff seeks to take\norala deposition prior\nto the expiration of\n30 days after service\n31of the summons and\ncomplaint\n \nAL ST RCP Rule 30\n32 \n in\nto\nLeave of court must\nbe obtained if a party\n0seeks discovery from\n Oralany source before the\nparties have met and\n\n0020 SURVEYS 3\nTORY SURVEYS: Civil Law\nepositions and Interrogatories\nhomson Reuters August 2023\nby depositions upon oral exa\nontained in statutes or in court\nles of Civil Procedure: Rule 30\nse of Depositions in Court Proc\nules of civil procedure regardi\n discovery rules, such as depos\ncovery, requests for production\nl examinations, requests for ad\nDepositions Upon\nWritten Questions\n- Time for Serving\nCross Questions,\nRedirect Questions,\nRecross Questions\nWithin 15 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\nparties; within 10 days\nafter being served with\ncross questions, a party\nmay serve redirect\nquestions upon all other\nparties; within 5 days\nafter being served with\nredirect questions, a\nparty may serve recross\nquestions upon all other\nparties\n \nAL ST RCP Rule 31\n \nWithin 30 days after\nthe notice and written\nquestions are served, a\nparty may serve cross\nquestions upon all other\n\ns: Civil Procedure\nmination or written questions\n rules, the procedures adopted b\n Depositions Upon Oral Exam\needings, and Rule 33 Interroga\nng the taking of depositions an\nitions before action or pending\n of documents or things or pe\nmission, and sanctions.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must",
+      "must",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 296
+  },
+  "extracted_date": "2025-11-05T02:38:29.295456",
+  "citations": [
+    {
+      "text": "Rule 32",
+      "type": "court_rule",
+      "offset_start": 61,
+      "offset_end": 68,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 441,
+      "offset_end": 448,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 30",
+      "type": "court_rule",
+      "offset_start": 757,
+      "offset_end": 764,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 31",
+      "type": "court_rule",
+      "offset_start": 1404,
+      "offset_end": 1411,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 33",
+      "type": "court_rule",
+      "offset_start": 1653,
+      "offset_end": 1660,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:14.975892",
+  "summary": "s: Civil Procedure mination or written questions rules, the procedures adopted b Depositions Upon Oral Exam eedings, and Rule 33 Interroga ng the taking of depositions an itions before action or pending of documents or things or pe mission, and sanctions.",
+  "summary_method": "sumy",
+  "summary_char_count": 255,
+  "original_char_count": 1788,
+  "compression_ratio": 0.14
+}

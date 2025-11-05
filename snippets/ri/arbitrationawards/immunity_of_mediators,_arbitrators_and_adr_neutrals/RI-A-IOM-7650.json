@@ -1,0 +1,33 @@
+{
+  "snippet_id": "RI-A-IOM-7650",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "RI",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "The arbitrator shall have immunity to the same extent as a trial judge with respect to actions of the arbitrator in the arbitration proceeding (RI Super.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:37.110724",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:50.606547",
+  "summary": "The arbitrator shall have immunity to the same extent as a trial judge with respect to actions of the arbitrator in the arbitration proceeding (RI Super.",
+  "summary_method": "sumy",
+  "summary_char_count": 153,
+  "original_char_count": 153,
+  "compression_ratio": 1.0
+}

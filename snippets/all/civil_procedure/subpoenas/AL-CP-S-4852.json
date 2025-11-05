@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-4852",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "CT ST \u00a7 52-161b\n \nPro se litigants\nseeking to compel the\nattendance of necessary\nwitnesses in connection\nwith the hearing of any\ncivil matter, including\nmatters scheduled\non short calendar or\nspecial proceeding\nlists or for trial, shall\nfile an application to\nhave the clerk of the\ncourt issue subpoenas\nfor that purpose.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:34.058815",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:53.073088",
+  "summary": "Pro se litigants seeking to compel the attendance of necessary witnesses in connection with the hearing of any civil matter, including matters scheduled on short calendar or special proceeding lists or for trial, shall file an application to have the clerk of the court issue subpoenas for that purpose.",
+  "summary_method": "sumy",
+  "summary_char_count": 303,
+  "original_char_count": 321,
+  "compression_ratio": 0.94
+}

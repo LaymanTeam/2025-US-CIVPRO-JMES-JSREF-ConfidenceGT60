@@ -1,0 +1,35 @@
+{
+  "snippet_id": "WV-CA-CMC-8084",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "WV",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "When two or more actions arising out of the same transaction or occurrence are pending before different courts or before a court and a magistrate, the court in which the first such action was commenced shall order all the actions transferred to it or any other court in which any such action is pending; the court to which the actions are transferred may order a joint hearing or trial of any or all of the matters in issue in any of the actions and it may order all the actions consolidated (W. Va. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 95
+  },
+  "extracted_date": "2025-11-05T02:38:37.585564",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:16.947442",
+  "summary": "When two or more actions arising out of the same transaction or occurrence are pending before different courts or before a court and a magistrate, the court in which the first such action was commenced shall order all the actions transferred to it or any other court in which any such action is pending; the court to which the actions are transferred may order a joint hearing or trial of any or all of the matters in issue in any of the actions and it may order all the actions consolidated (W. Va. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 507,
+  "original_char_count": 507,
+  "compression_ratio": 1.0
+}

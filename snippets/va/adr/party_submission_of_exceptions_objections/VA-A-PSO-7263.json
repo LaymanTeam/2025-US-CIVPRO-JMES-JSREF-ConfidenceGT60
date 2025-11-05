@@ -1,0 +1,33 @@
+{
+  "snippet_id": "VA-A-PSO-7263",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VA",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "Where hearing officers or subordinate presiding officers make recommendations or decisions, the agency shall receive and act on exceptions thereto\n(Va. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.91,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:36.768831",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:14.677730",
+  "summary": "Where hearing officers or subordinate presiding officers make recommendations or decisions, the agency shall receive and act on exceptions thereto (Va. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 161,
+  "original_char_count": 161,
+  "compression_ratio": 1.0
+}

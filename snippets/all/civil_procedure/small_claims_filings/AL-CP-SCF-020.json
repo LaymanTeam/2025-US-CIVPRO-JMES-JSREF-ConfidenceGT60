@@ -1,0 +1,66 @@
+{
+  "snippet_id": "AL-CP-SCF-020",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "506 and by paying the\nappropriate docket fee\n \nCO ST SM CL CTS\nRule 502\n \n\nclaims court shall13-6-4\ncontain a certificationC.R.C\nby the plaintiff that \nthe plaintiff has notCO ST\nfiled any more thanRule 5\ntwo claims during that \nmonth and eighteen\nclaims in that year\nin the small claims\ncourt of that county;\nlimitation imposed by\nsubsection (1) of this\nsection shall not apply\nto a state-supported\ninstitution of higher\neducation which files\nclaims to recover loans\nor other outstanding\nobligations due to such\ninstitution; except\nthat no such state-\nsupported institution\nof higher education\nshall file more than\na total of thirty such\nclaims per month in all\nsmall claims courts in\nColorado\n \nCO ST \u00a7 13-6-411\n \nThere shall be a claim\nand a response which\nmay or may not include\na counterclaim; no\nother pleadings shall\nbe allowed; there shall\nbe no motions allowed\nexcept as contemplated\nby these rules\n \nCO ST SM CL CTS\nRule 505\n \nClaims and responses,\nwith or without a\ncounterclaim, in the\nsmall claims court shall\nbe filed in the manner\nand form prescribed\nby Forms appended\nto these rules, and\nshall be signed by the\n\n10, C.R.S., and\n.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 198
+  },
+  "extracted_date": "2025-11-05T02:38:29.017386",
+  "citations": [
+    {
+      "text": "Rule 502",
+      "type": "court_rule",
+      "offset_start": 63,
+      "offset_end": 71,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 703,
+      "offset_end": 704,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 505",
+      "type": "court_rule",
+      "offset_start": 926,
+      "offset_end": 934,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:09.298532",
+  "summary": "Claims and responses, with or without a counterclaim, in the small claims court shall be filed in the manner and form prescribed by Forms appended to these rules, and shall be signed by the",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 1147,
+  "compression_ratio": 0.16
+}

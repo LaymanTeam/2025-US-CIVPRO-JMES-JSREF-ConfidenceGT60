@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-927",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "On petition of the\nnonprevailing party\nand on a showing of\ngood cause, the trial\ncourt may order that\ninterest awarded by\nthis section be fully\nor partially waived.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:29.771119",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:30.734134",
+  "summary": "On petition of the nonprevailing party and on a showing of good cause, the trial court may order that interest awarded by this section be fully or partially waived.",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 164,
+  "compression_ratio": 1.0
+}

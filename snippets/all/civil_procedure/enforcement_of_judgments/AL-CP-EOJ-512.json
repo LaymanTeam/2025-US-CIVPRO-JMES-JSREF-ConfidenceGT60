@@ -1,0 +1,69 @@
+{
+  "snippet_id": "AL-CP-EOJ-512",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "In either\ncase, the execution\nshall embrace the\nFormdamages assessed for\nstthe detention and costs;\nthe court may, upon\nsatisfactory proof that\nthe property recovered\nsuehas perished, or that,\ntionwithout the fault of the\ndefendant, it is out of\nhis power to produce\nit, order the plaintiff\nyto receive the assessed\nvalue in lieu of the\nproperty\n \nnKY ST \u00a7 426.300\n \n or\nsold\non\nonal\nr and\nue;\n\nobject of the action\nindorsed thereon, on\nthe person holding\nor controlling his\nproperty; property shall\nbe liable to levy and\nsale under execution\nin the following order:\nfirst, personalty;\nsecond, land\n \nKY ST \u00a7 426.130\n \n\nno execution may haveexecu\nbeen previously issued \nwithin a year and a dayKY ST\n  \nKY ST \u00a7 426.035\n \n\ntion thereon\n \u00a7 413.090",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 126
+  },
+  "extracted_date": "2025-11-05T02:38:29.519035",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 355,
+      "offset_end": 356,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 607,
+      "offset_end": 608,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 709,
+      "offset_end": 710,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 736,
+      "offset_end": 737,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:20.763746",
+  "summary": "In either case, the execution shall embrace the Formdamages assessed for stthe detention and costs; the court may, upon satisfactory proof that the property recovered suehas perished, or that, tionwithout the fault of the defendant, it is out of his power to produce it, order the plaintiff yto receive the assessed value in lieu of the property",
+  "summary_method": "sumy",
+  "summary_char_count": 345,
+  "original_char_count": 745,
+  "compression_ratio": 0.46
+}

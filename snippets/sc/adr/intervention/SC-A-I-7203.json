@@ -1,0 +1,44 @@
+{
+  "snippet_id": "SC-A-I-7203",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "SC",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "A party that will be aggrieved or adversely affected by the final order and is not adequately represented by existing parties may file a motion to intervene; motion for intervention shall be filed as early in the proceedings as possible\n(Rule 20, SCALC)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "will",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:36.761983",
+  "citations": [
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 238,
+      "offset_end": 245,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:13.301309",
+  "summary": "A party that will be aggrieved or adversely affected by the final order and is not adequately represented by existing parties may file a motion to intervene; motion for intervention shall be filed as early in the proceedings as possible (Rule 20, SCALC)",
+  "summary_method": "sumy",
+  "summary_char_count": 253,
+  "original_char_count": 253,
+  "compression_ratio": 1.0
+}

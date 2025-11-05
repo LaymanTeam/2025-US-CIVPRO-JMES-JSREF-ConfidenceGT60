@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-S-5110",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 46,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The court may\nrequire a party and a\nrepresentative of an\ninsurance carrier for a\n\nExcept as provided\nin subrule (I)(5), a\nhospital may comply\nwith a subpoena\ncalling for production\nof medical records\nbelonging to the\nhospital in the manner\nprovided in this\nsubrule: The hospital\nmay deliver or mail to\nthe clerk of the court\nin which the action\nis pending, without\ncost to the parties, a\ncomplete and accurate\ncopy of the original\nrecord.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:34.097552",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:58.404871",
+  "summary": "Except as provided in subrule (I)(5), a hospital may comply with a subpoena calling for production of medical records belonging to the hospital in the manner provided in this subrule: The hospital may deliver or mail to the clerk of the court in which the action is pending, without cost to the parties, a complete and accurate copy of the original record.",
+  "summary_method": "sumy",
+  "summary_char_count": 356,
+  "original_char_count": 438,
+  "compression_ratio": 0.81
+}

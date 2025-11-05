@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-734",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "CO ST \u00a7 13-62.1-109\n \nIn the case of a debt\narising out of services\nprovided at a hospital,\nprejudgment and\npostjudgment interest\nshall be no more\nthan five per cent per\nyear.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:29.747823",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:26.305354",
+  "summary": "In the case of a debt arising out of services provided at a hospital, prejudgment and postjudgment interest shall be no more than five per cent per year.",
+  "summary_method": "sumy",
+  "summary_char_count": 153,
+  "original_char_count": 175,
+  "compression_ratio": 0.87
+}

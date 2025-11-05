@@ -1,0 +1,107 @@
+{
+  "snippet_id": "AL-CP-PJ-2407",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "ARIZONA\n \nAZ ST \u00a7 14-7652\nScope and jurisdic\n \nAZ ST \u00a7 14-9104\nForm and effect of\nreceipt and accept\nby custodial truste\njurisdiction\n \nAZ ST \u00a7 25-1009\nAppearance and li\nimmunity\n \nAZ ST \u00a7 25-1031\nInitial child custod\njurisdiction\n \nAZ ST \u00a7 25-1221\nBases for jurisdict\nover nonresident\n \nAZ ST \u00a7 25-1222\nDuration of person\njurisdiction\n \nAZ ST \u00a7 25-1254\nLimited immunity\npetitioner\n \nAZ ST \u00a7 28-4306\nJurisdiction; servic\nof process; arbitra\nvenue\n \nAZ ST \u00a7 33-1408\nJurisdiction and se\nof process; recove\nof attorney fees; tr\ndamages\n \nAZ ST RCP Rule\n4.2(a) Service of\nProcess Outside\nArizona\n \n\nA court of this state\nmay exercise personal\njurisdiction over\ntionparties, whether found\nwithin or outside the\nstate, to the maximum\nextent permitted by\nancethe Constitution of\ne;this state and the\nConstitution of the\nUnited States.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 134
+  },
+  "extracted_date": "2025-11-05T02:38:31.268636",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 16,
+      "offset_end": 17,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 53,
+      "offset_end": 54,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 142,
+      "offset_end": 143,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 187,
+      "offset_end": 188,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 294,
+      "offset_end": 295,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 344,
+      "offset_end": 345,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 390,
+      "offset_end": 391,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 455,
+      "offset_end": 456,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n4",
+      "type": "court_rule",
+      "offset_start": 545,
+      "offset_end": 551,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:04.920615",
+  "summary": "Jurisdiction and se of process; recove of attorney fees; tr damages",
+  "summary_method": "sumy",
+  "summary_char_count": 67,
+  "original_char_count": 827,
+  "compression_ratio": 0.08
+}

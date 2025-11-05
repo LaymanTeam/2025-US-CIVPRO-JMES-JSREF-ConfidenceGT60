@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2624",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Notice of\noceeding shall be\nred to the trustee,\niled to him by\nry first class mail\naddress as listed\nregistration or\nreafter reported\ncourt and to his\ns as then known\npetitioner.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:31.307840",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:08.707505",
+  "summary": "Notice of oceeding shall be red to the trustee, iled to him by ry first class mail address as listed registration or reafter reported court and to his s as then known petitioner.",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 178,
+  "compression_ratio": 1.0
+}

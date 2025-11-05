@@ -1,0 +1,35 @@
+{
+  "snippet_id": "WY-JI-TOC-9409",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "WY",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "Before argument of the cause is begun, the court shall give the instructions to the jury; may instruct the jury at any time before the jury is discharged (WY R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:39.198844",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.015957",
+  "summary": "Before argument of the cause is begun, the court shall give the instructions to the jury; may instruct the jury at any time before the jury is discharged (WY R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 165,
+  "original_char_count": 165,
+  "compression_ratio": 1.0
+}

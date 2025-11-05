@@ -1,0 +1,13 @@
+{
+  "state": "GU",
+  "domain": "Jury Instructions",
+  "subdomain": "Statutes & Regulations",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/gu/jury_instructions/statutes_and_regulations/GU-JI-S&R-9095.json"
+    }
+  ]
+}

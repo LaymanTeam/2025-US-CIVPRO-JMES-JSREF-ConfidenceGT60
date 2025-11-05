@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-JOP-2346",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "App.V, \u00a7\ntion may be\nined as a\nction if the\nuisites of \u00a7\nre satisfied, and\nition: (a) The\nution of separate\ns by or against\ndual members\n class would\n a risk of: (1)\nistent or varying\ncations with\nt to individual\ners of the class\n would establish\npatible standards\nduct for the party\ning the class, or\njudications with\nt to individual",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 64
+  },
+  "extracted_date": "2025-11-05T02:38:30.625118",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 55,
+      "offset_end": 56,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:03.390142",
+  "summary": "App.V, \u00a7 tion may be ined as a ction if the uisites of \u00a7 re satisfied, and ition: (a) The ution of separate s by or against dual members class would a risk of: (1) istent or varying cations with t to individual ers of the class would establish patible standards duct for the party ing the class, or judications with t to individual",
+  "summary_method": "sumy",
+  "summary_char_count": 331,
+  "original_char_count": 334,
+  "compression_ratio": 0.99
+}

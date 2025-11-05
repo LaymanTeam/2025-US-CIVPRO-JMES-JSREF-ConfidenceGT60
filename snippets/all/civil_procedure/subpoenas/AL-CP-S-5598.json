@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-S-5598",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 99,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "VT R RCP Rule 45\n \nA judge or clerk of\na district court may\nissue a subpoena duces\ntecum pursuant to\nsuedthe terms of Rule\ncum4:9 of the Rules of\nthe Supreme Court\nof Virginia except\nerthat such subpoena\nmay be directed to a\nparty to the case as\n:9Awell as to a person\non-who is not a party.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:34.171571",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:07.209953",
+  "summary": "A judge or clerk of a district court may issue a subpoena duces tecum pursuant to suedthe terms of Rule cum4:9 of the Rules of the Supreme Court of Virginia except erthat such subpoena may be directed to a party to the case as :9Awell as to a person on-who is not a party.",
+  "summary_method": "sumy",
+  "summary_char_count": 272,
+  "original_char_count": 291,
+  "compression_ratio": 0.93
+}

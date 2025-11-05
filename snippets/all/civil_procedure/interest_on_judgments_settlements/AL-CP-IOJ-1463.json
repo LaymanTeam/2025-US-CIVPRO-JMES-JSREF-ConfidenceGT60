@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-IOJ-1463",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 116,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "WY ST \u00a7 1-39-118\n \nNone\n \n\nor provision of lawrailroa\nfor a different rate,for da\nsettlements shall bearand liv\ninterest at the rate ofinjure\nseven percent (7%) perunpaid\nannum.shall d\n the rat\nWY ST \u00a7 40-14-106annum\n wheth\nby cou\norder.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:29.839807",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 200,
+      "offset_end": 201,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:45.403712",
+  "summary": "or provision of lawrailroa for a different rate,for da settlements shall bearand liv interest at the rate ofinjure seven percent (7%) perunpaid annum.shall d the rat WY ST \u00a7 40-14-106annum wheth by cou order.",
+  "summary_method": "sumy",
+  "summary_char_count": 208,
+  "original_char_count": 237,
+  "compression_ratio": 0.88
+}

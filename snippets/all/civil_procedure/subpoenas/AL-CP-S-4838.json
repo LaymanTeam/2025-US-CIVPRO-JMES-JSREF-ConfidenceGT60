@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4838",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Subpoenas\nfor attendance at a\ndeposition, hearing or\ntrial shall be issued\neither by the clerk of\nthe court in which\nthe case is docketed,\nor by one of counsel\nwhose appearance has\nbeen entered in the\nparticular case in which\nthe subpoena is sought.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "counsel",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:34.056683",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.867219",
+  "summary": "Subpoenas for attendance at a deposition, hearing or trial shall be issued either by the clerk of the court in which the case is docketed, or by one of counsel whose appearance has been entered in the particular case in which the subpoena is sought.",
+  "summary_method": "sumy",
+  "summary_char_count": 249,
+  "original_char_count": 249,
+  "compression_ratio": 1.0
+}

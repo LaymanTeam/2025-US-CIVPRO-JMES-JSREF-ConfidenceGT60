@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-R-PD-6595",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "OK ST T. 78 \nDamages\n \n\n\u00a7 88\n\ndamages aw\n1. defendan\nintentionall\nmalice tow\nor 2. an ins\nintentionall\nmalice brea\nduty to dea\nact in good\nits insured;\na separate p\nconducted \nhas made s\nand awarde\ndamages, m\npunitive da\namount not\nthe greatest\nHundred T\nDollars ($5\nb. twice the\nof actual da\nawarded; o\nincreased f\nbenefit deri\ndefendant o\nas a direct r\nconduct cau\ninjury to th\nand other p\nentities; tria\nshall reduc\nfor punitive\nawarded pu\nto the prov\nsubparagra\nthis paragra\namount it f\ndefendant o\nhas previou\na result of a\ndamage ver\nentered in a\nof this state\nsame condu\ndefendant o\nany award \ndamages un\nsubsection \nin any man\nthan as req\nsubsection \nand reversi\nC. 1. defen\n\narded; B.\nt has acted\ny and with\nards others;\nurer has\ny and with\nched its\nl fairly and\n faith with\n the jury, in\nroceeding\nafter the jury\nuch finding\nd actual\nay award\nmages in an\n to exceed\n of: a.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 172
+  },
+  "extracted_date": "2025-11-05T02:38:36.102597",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 24,
+      "offset_end": 25,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:25.463501",
+  "summary": "damages aw 1. defendan intentionall malice tow or 2. an ins intentionall malice brea duty to dea act in good its insured; a separate p conducted has made s and awarde damages, m punitive da amount not the greatest Hundred T Dollars ($5 b. twice the of actual da awarded; o increased f benefit deri defendant o as a direct r conduct cau injury to th and other p entities; tria shall reduc for punitive awarded pu to the prov subparagra this paragra amount it f defendant o has previou a result of a damage ver entered in a of this state same condu defendant o any award damages un subsection in any man than as req subsection and reversi C. 1. defen",
+  "summary_method": "sumy",
+  "summary_char_count": 648,
+  "original_char_count": 883,
+  "compression_ratio": 0.73
+}

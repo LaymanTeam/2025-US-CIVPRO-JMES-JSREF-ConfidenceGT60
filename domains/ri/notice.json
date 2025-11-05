@@ -1,0 +1,12 @@
+{
+  "state": "RI",
+  "domain": "Notice",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ri/notice/special_considerations_for_rules_affecting_small_business_special_considerations_for_rules_affecting_small_business.json"
+    }
+  ]
+}

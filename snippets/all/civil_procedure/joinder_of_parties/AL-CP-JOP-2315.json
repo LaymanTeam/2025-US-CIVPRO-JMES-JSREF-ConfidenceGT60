@@ -1,0 +1,70 @@
+{
+  "snippet_id": "AL-CP-JOP-2315",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 100,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "\u00a7 39205\nNotice; Opportuni\nBe Heard; Joinder\n \nGU ST SUPER\nCT RCP Rule 13\nCounterclaim and\nCross-Claim\n \nGU ST SUPER\nCT RCP Rule 17\nParties Plaintiff an\nDefendant; Capaci\n \nGU ST SUPER CT\nRCP Rule 19 Join\nof Persons Needed\nJust Adjudication\n\nA person who is\nsubject to service of\nprocess and whose\nojoinder will not deprive\nthe court of jurisdiction\ntionover the subject matter\nof the action shall be\njoined as a party in\nthe action if (1) in\nitedthe person's absence\nated:complete relief cannot\nnbe accorded among\narcelthose already parties,\nonor (2) the person claims\nfan interest relating to\nartiesthe subject of the action\nand is so situated that\nthe disposition of the\naction in the person's\nabsence may (i) as a\npractical matter impair\nor impede the person's\nability to protect that\ninterest, or (ii) leave\nany of the persons\ne ofalready parties subject\n andto a substantial risk\nof incurring double,\nmultiple, or otherwise\ninconsistent obligations\nty toby reason of the\nclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 166
+  },
+  "extracted_date": "2025-11-05T02:38:30.621750",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 13",
+      "type": "court_rule",
+      "offset_start": 65,
+      "offset_end": 72,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 17",
+      "type": "court_rule",
+      "offset_start": 123,
+      "offset_end": 130,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 191,
+      "offset_end": 198,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:02.838069",
+  "summary": "A person who is subject to service of process and whose ojoinder will not deprive the court of jurisdiction tionover the subject matter of the action shall be joined as a party in the action if (1) in itedthe person's absence ated:complete relief cannot nbe accorded among arcelthose already parties, onor (2) the person claims fan interest relating to artiesthe subject of the action and is so situated that the disposition of the action in the person's absence may (i) as a practical matter impair or impede the person's ability to protect that interest, or (ii) leave any of the persons e ofalready parties subject andto a substantial risk of incurring double, multiple, or otherwise inconsistent obligations ty toby reason of the claimed interest.",
+  "summary_method": "sumy",
+  "summary_char_count": 751,
+  "original_char_count": 993,
+  "compression_ratio": 0.76
+}

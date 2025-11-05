@@ -1,0 +1,41 @@
+{
+  "snippet_id": "TX-A-I-7238",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TX",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "Motions for party status shall be filed no later than 20 days prior to the date the case is set for hearing\n(1 TAC \u00a7 155.305)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:36.765787",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 115,
+      "offset_end": 116,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:04.080194",
+  "summary": "Motions for party status shall be filed no later than 20 days prior to the date the case is set for hearing",
+  "summary_method": "sumy",
+  "summary_char_count": 107,
+  "original_char_count": 125,
+  "compression_ratio": 0.86
+}

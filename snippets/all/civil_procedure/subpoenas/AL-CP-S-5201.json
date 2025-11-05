@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-S-5201",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "of witness to prote\nfrom harassment\n \nMT ST 26-2-402\nWitness protected \narrest when attend\ngoing, and returnin\n \nMT ST 26-2-501\nWitnesses in court\nof record and befo\ncertain court office\n \nMT ST 26-2-502\nWitnesses in court\nof record--civil ac\n \nMT ST 26-2-506\nFees paid by party\nsubpoenaing--\nexceptions\n \nMT ST 26-2-507\nDemand for advan\npayment of witnes\nfees in civil action\n \nMT ST 26-2-509\nCertificate of clerk\nto witness to obtai\npayment\n \nMT ST 26-2-515\nState employees--\ncompensation for\ntime spent answer\nsubpoena\n \nMT R RCP Rule 4\nSubpoena\n \n\nctionsubpoena, signed but\notherwise in blank, to a\nparty requesting it, who\nshall complete it before\nfromservice.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 106
+  },
+  "extracted_date": "2025-11-05T02:38:34.111865",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 533,
+      "offset_end": 539,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:59.792439",
+  "summary": "Demand for advan payment of witnes fees in civil action",
+  "summary_method": "sumy",
+  "summary_char_count": 55,
+  "original_char_count": 665,
+  "compression_ratio": 0.08
+}

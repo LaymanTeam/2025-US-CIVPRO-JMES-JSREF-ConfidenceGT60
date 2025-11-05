@@ -1,0 +1,147 @@
+{
+  "snippet_id": "AL-CP-CAR-226",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "Actions Conducte\n \nTN R RCP Rule 2\nOrders in Conduct\nActions\n \nTN R RCP Rule\n23.05 Dismissal o\nCompromise\n \nTN R RCP Rule 2\nDerivative Actions\nShareholders\n \nTN R RCP Rule 2\nActions Relating\nto Unincorporated\nAssociations\n \nTN R RCP Rule 2\nDisposition of Res\nFunds\n \nTEXAS\n \nTX BUS & COM \n17.501 Consumer\nProtection Divisio\nParticipation in Cl\nAction\n \nTX BUS & COM \n321.109 Certificat\nas Class Action\nProhibited\n \nTX CIV PRAC\n& REM \u00a7 26.001\nAdoption of Rules\nSupreme Court\n \nTX CIV PRAC\n& REM \u00a7 26.002\nMandatory Guidel\n \nTX CIV PRAC\n& REM \u00a7 26.003\nAttorney's Fees\n \nTX CIV PRAC &\nREM \u00a7 26.051 Sta\nAgency With Excl\nor Primary Jurisdi\n\nd\n3.04\n of\nr\n3.06\n by\n3.07\n3.08\nidual\nThe prerequisites for\na member or members\n\u00a7to sue or be sued on\nbehalf of the class\nnare: the class is so\nassnumerous that joinder\nof all members is\nimpracticable; there\n\u00a7are questions of law\nionor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\n byand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \ninesTX R RCP Rule 42\n \nte\nusive\nction\n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nTX R RCP Rule 42\n \n\nThe court must direct toThe co\nclass members the bestapprov\nnotice practicable underdismis\nthe circumstances,compr\nincluding individualclaims\nnotice to all membersdefens\nwho can be identifiedclass\nthrough reasonable \neffortTX R \n  \nTX R RCP Rule 42\n \n\nurt must\ne any settlement,\nsal, or\nomise of the\n, issues, or\nes of a certified\nRCP Rule 42",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "must",
+      "can",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "attorney",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 313
+  },
+  "extracted_date": "2025-11-05T02:38:29.219483",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 28,
+      "offset_end": 34,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n23",
+      "type": "court_rule",
+      "offset_start": 72,
+      "offset_end": 79,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 117,
+      "offset_end": 123,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 167,
+      "offset_end": 173,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 233,
+      "offset_end": 239,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 433,
+      "offset_end": 434,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 494,
+      "offset_end": 495,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 540,
+      "offset_end": 541,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 585,
+      "offset_end": 586,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7to', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 715,
+      "offset_end": 718,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7are', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 843,
+      "offset_end": 847,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 42",
+      "type": "court_rule",
+      "offset_start": 1113,
+      "offset_end": 1120,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 42",
+      "type": "court_rule",
+      "offset_start": 1457,
+      "offset_end": 1464,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 42",
+      "type": "court_rule",
+      "offset_start": 1709,
+      "offset_end": 1716,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 42",
+      "type": "court_rule",
+      "offset_start": 1803,
+      "offset_end": 1810,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 15,
+  "last_updated": "2025-11-05T02:39:14.157910",
+  "summary": "urt must e any settlement, sal, or omise of the , issues, or es of a certified RCP Rule 42",
+  "summary_method": "sumy",
+  "summary_char_count": 90,
+  "original_char_count": 1810,
+  "compression_ratio": 0.05
+}

@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-1648",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If two or more persons\nare joined as plaintiffs\nin an action, there shall\nbe only one entry fee,\none jury fee, if claimed\nfor jury trial, and such\nother costs as may by\nrule be prescribed.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:30.514950",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:49.151720",
+  "summary": "If two or more persons are joined as plaintiffs in an action, there shall be only one entry fee, one jury fee, if claimed for jury trial, and such other costs as may by rule be prescribed.",
+  "summary_method": "sumy",
+  "summary_char_count": 188,
+  "original_char_count": 188,
+  "compression_ratio": 1.0
+}

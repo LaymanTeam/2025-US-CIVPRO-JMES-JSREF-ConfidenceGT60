@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-1252",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 86,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Except\nas otherwise provided\nin this section, interest\non all judgments\nentered in the courts\nof this state before\nJanuary 1, 2006, must\nremain at the rate per\nannum which was\nlegally prescribed at\nthe time the judgments\nwere entered, and\nsuch interest may not\nbe compounded in\nany manner or form.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:29.809199",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:40.618179",
+  "summary": "Except as otherwise provided in this section, interest on all judgments entered in the courts of this state before January 1, 2006, must remain at the rate per annum which was legally prescribed at the time the judgments were entered, and such interest may not be compounded in any manner or form.",
+  "summary_method": "sumy",
+  "summary_char_count": 297,
+  "original_char_count": 297,
+  "compression_ratio": 1.0
+}

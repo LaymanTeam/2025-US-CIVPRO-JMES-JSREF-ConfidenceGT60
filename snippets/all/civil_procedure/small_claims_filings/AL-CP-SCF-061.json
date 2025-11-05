@@ -1,0 +1,138 @@
+{
+  "snippet_id": "AL-CP-SCF-061",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "KY ST \u00a7 24A.170\nand costs for civil \n \nKY ST \u00a7 24A.250\nLimitation on num\nof claims filed by \nduring calendar ye\nexception\n \nKY ST \u00a7 24A.260\nCommencement o\naction\n \nKY ST \u00a7 24A.270\nFiling fee\n \nKY ST \u00a7 24A.290\nCounterclaim; not\n \nKY ST \u00a7 24A.300\nPleadings; forms;\npretrial discovery \npermitted\n \nKY ST \u00a7 24A.340\nAppeal\n \nKY ST RCP Rule \nDistrict civil fees a\ncosts\n \n\nfees by rule\n Fees \ncasesKY ST \u00a7 24A.170\n \nThe filing fee in the\nbersmall claims division\npartyof the District Court\nar;shall be the same as the\nfiling fee for claims of\n$500 or less filed in the\nDistrict Court, except\nfwhere personal service\nis not required pursuant\nto KRS 24A.280(2),\nthe sheriff's fee and\nmileage cost shall not\nbe charged\n \niceKY ST \u00a7 24A.270\n \nWhere case or\ncontroversy does not\nnotexceed $2,500, fee is\n$30\n \nKY ST RCP Rule 3.03\n \n3.03\nnd\n\nthan twenty-five (25)\nclaims in any one (1)\ncalendar year in the\nsmall claims division\nof any District Court\nin the Commonwealth;\nany business engaged\nin trade or commerce\nshall be entitled to the\nmaximum number of\nclaims allowed under\nthis section for each\nestablished location\nin the district that has\nbeen engaged in trade\nor commerce for at\nleast six (6) months;\nany party who files a\nclaim in the division\nshall sign an affidavit\nwith the clerk at the\ntime of filing the claim\nstating that he has not\nbrought more than\nthe maximum number\nof claims allowed\nunder subsection\n(1) of this section;\nif any party files a\nclaim in excess of the\nmaximum number\nof claims allowed,\nthat claim shall be\ndismissed without\nprejudice at the cost of\nthe plaintiff; limitation\non the number of\nclaims and the other\nrequirements of this\nsection shall not apply\nto claims brought by\ncity, county, or urban-\ncounty governments\n \nKY ST \u00a7 24A.250\n \nThe plaintiff shall\ncommence an action\nin the small claims\ndivision by filing\na claim on a form\nprovided by the clerk\n \n\nbe filed with the clerk,by the\nand a copy deliveredsmall \nto the plaintiff at leastmay a\nfive (5) days prior toten (1\nthe time of the hearingjudgm\n Court \nKY ST \u00a7 24A.290circuit\n divisio\nNo formal pleadings \nother than the claimKY ST\nand notice, and the \ncounterclaim and\nnotice, if appropriate,\nshall be required in\nthe division; all forms\nprovided in KRS\n24A.200 to 24A.360\nshall be of a simplified,\nnontechnical form\n \nKY ST \u00a7 24A.300\n \n\n judgment of the\nclaims division\nppeal within\n0) days of the\nent to the Circuit\nin the judicial\n where such\nn is located.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 431
+  },
+  "extracted_date": "2025-11-05T02:38:29.031829",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 45,
+      "offset_end": 46,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 130,
+      "offset_end": 131,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 170,
+      "offset_end": 171,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 199,
+      "offset_end": 200,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 235,
+      "offset_end": 236,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 301,
+      "offset_end": 302,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 398,
+      "offset_end": 399,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 721,
+      "offset_end": 722,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 809,
+      "offset_end": 815,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1751,
+      "offset_end": 1752,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2045,
+      "offset_end": 2046,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2312,
+      "offset_end": 2313,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:39:11.339832",
+  "summary": "be filed with the clerk,by the and a copy deliveredsmall to the plaintiff at leastmay a five (5) days prior toten (1 the time of the hearingjudgm Court KY ST \u00a7 24A.290circuit divisio No formal pleadings other than the claimKY ST and notice, and the counterclaim and notice, if appropriate, shall be required in the division; all forms provided in KRS 24A.200 to 24A.360 shall be of a simplified, nontechnical form",
+  "summary_method": "sumy",
+  "summary_char_count": 413,
+  "original_char_count": 2446,
+  "compression_ratio": 0.17
+}

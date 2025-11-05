@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-4949",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "IL ST CH 735 \u00a7\n5/2-1101\n \nThe court, upon motion\nmade promptly and in\nany event at or before\nthe time specified\nin the subpoena for\ncompliance therewith,\nmay: (1) quash or\nmodify the subpoena\nif it is unreasonable\nand oppressive or (2)\ncondition denial of\nthe motion upon the\nadvancement by the\nperson in whose behalf\nthe subpoena is issued\nof the reasonable cost\nof producing the books,\npapers, documents, or\ntangible things.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:34.076143",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.634005",
+  "summary": "The court, upon motion made promptly and in any event at or before the time specified in the subpoena for compliance therewith, may: (1) quash or modify the subpoena if it is unreasonable and oppressive or (2) condition denial of the motion upon the advancement by the person in whose behalf the subpoena is issued of the reasonable cost of producing the books, papers, documents, or tangible things.",
+  "summary_method": "sumy",
+  "summary_char_count": 400,
+  "original_char_count": 426,
+  "compression_ratio": 0.94
+}

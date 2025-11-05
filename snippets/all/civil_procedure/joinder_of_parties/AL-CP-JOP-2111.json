@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-JOP-2111",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(e) In an\naction to adjudicate\ntitle to or an interest\nin real or personal\nproperty (1) persons\nwhose claims are not\nadverse to each other\nmay join as plaintiffs;\n(2) any person whose\nclaim is adverse to that\nof the plaintiff may be\njoined as a defendant.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:30.588464",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.557006",
+  "summary": "(e) In an action to adjudicate title to or an interest in real or personal property (1) persons whose claims are not adverse to each other may join as plaintiffs; (2) any person whose claim is adverse to that of the plaintiff may be joined as a defendant.",
+  "summary_method": "sumy",
+  "summary_char_count": 255,
+  "original_char_count": 255,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4802",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Any\nperson subpoenaed\nfor examination at the\ntrial or hearing shall\nremain in attendance\nuntil excused by the\nparty causing him to\nbe subpoenaed or, after\ngiving testimony, by\nthe court; person to\nwhom subpoena is\ndirected may object\nwithin 10 days after\nservice or within time\nspecified in subpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:34.048605",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.270614",
+  "summary": "Any person subpoenaed for examination at the trial or hearing shall remain in attendance until excused by the party causing him to be subpoenaed or, after giving testimony, by the court; person to whom subpoena is directed may object within 10 days after service or within time specified in subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 300,
+  "original_char_count": 300,
+  "compression_ratio": 1.0
+}

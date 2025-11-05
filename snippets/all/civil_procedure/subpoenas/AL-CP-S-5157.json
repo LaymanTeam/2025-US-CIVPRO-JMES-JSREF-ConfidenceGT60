@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5157",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The person to\nwhom the subpoena\nis directed may,\nwithin ten days after\nthe service thereof\nor on or before the\ntime specified in\nthe subpoena for\ncompliance, if such\ntime is less than ten\ndays after service,\nserve upon the party\nserving the subpoena\nwritten objection to\ninspection or copying\nof any or all of the\ndesignated materials,\nor to inspection of\nthe premises.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:34.104655",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.153626",
+  "summary": "The person to whom the subpoena is directed may, within ten days after the service thereof or on or before the time specified in the subpoena for compliance, if such time is less than ten days after service, serve upon the party serving the subpoena written objection to inspection or copying of any or all of the designated materials, or to inspection of the premises.",
+  "summary_method": "sumy",
+  "summary_char_count": 369,
+  "original_char_count": 369,
+  "compression_ratio": 1.0
+}

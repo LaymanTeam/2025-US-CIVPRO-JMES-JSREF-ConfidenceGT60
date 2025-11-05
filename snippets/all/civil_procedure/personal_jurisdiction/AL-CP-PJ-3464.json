@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-PJ-3464",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 139,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "TN ST \u00a7 20-2-214\n \nIn addition to other\nacts that may constitute\n03doing business, a\nnonresident does\nbusiness in this state\nif the nonresident: (1)\ncontracts by mail or\notherwise with a Texas\n\njurisdiction under\nsubdivision (a)(1) or\n(2) have declined to\nexercise jurisdiction on\nthe ground that a court\nof this state is the more\nappropriate forum to\ndetermine the custody\nof the child under \u00a7\n36-6-221 or 26-6-222;\nor (4) No court of any\nother state would have\njurisdiction under the\ncriteria specified in\nsubdivision (a)(1), (2),\nor (3).",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 91
+  },
+  "extracted_date": "2025-11-05T02:38:31.470214",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 393,
+      "offset_end": 394,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:26.782696",
+  "summary": "In addition to other acts that may constitute 03doing business, a nonresident does business in this state if the nonresident: (1) contracts by mail or otherwise with a Texas",
+  "summary_method": "sumy",
+  "summary_char_count": 173,
+  "original_char_count": 540,
+  "compression_ratio": 0.32
+}

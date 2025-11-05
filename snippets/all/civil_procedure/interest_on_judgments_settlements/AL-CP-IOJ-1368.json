@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-IOJ-1368",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "RI ST \u00a7 9-32.1-10\n\nNoneSubse\n not ap\nfiled o\n1, 198\ninjury\ndeath \nlicens\nhospit\nhealth\norgani\nprofes\ncorpor\nhealth\ndentis\nhygien\non pro\nneglig\nmedic\naction\nverdic\na deci\npecun\nthere s\nthe cle\nthe am\ninteres\ntwelve\nper an\nfrom t\nnotice\nby the\nor her\nto the \nliabili\nthe me\nhealth\nthe fil\naction\noccurs\n \nRI ST\n \n\nction (a) shall\nply in any action\nn or after January\n7, for personal\n or wrongful\nfiled against a\ned physician,\nal, clinic,\n maintenance\nzation,\nsional service\nation providing\n care services,\nt, or dental\nist based\nfessional\nence.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 98
+  },
+  "extracted_date": "2025-11-05T02:38:29.826321",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:43.058023",
+  "summary": "ction (a) shall ply in any action n or after January 7, for personal or wrongful filed against a ed physician, al, clinic, maintenance zation, sional service ation providing care services, t, or dental ist based fessional ence.",
+  "summary_method": "sumy",
+  "summary_char_count": 227,
+  "original_char_count": 542,
+  "compression_ratio": 0.42
+}

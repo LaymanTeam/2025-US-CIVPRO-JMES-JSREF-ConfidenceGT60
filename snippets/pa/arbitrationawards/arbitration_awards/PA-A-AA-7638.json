@@ -1,0 +1,42 @@
+{
+  "snippet_id": "PA-A-AA-7638",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "PA",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "\u00a7 7321.20)\nAn arbitrator may award punitive damages or other exemplary relief and may award reasonable attorney's fees and other reasonable expenses of arbitration (42 Pa.C.S.",
+  "confidence_scores": {
+    "actionable": 0.85,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:37.109540",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:24.425819",
+  "summary": "\u00a7 7321.20) An arbitrator may award punitive damages or other exemplary relief and may award reasonable attorney's fees and other reasonable expenses of arbitration (42 Pa.C.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 175,
+  "original_char_count": 175,
+  "compression_ratio": 1.0
+}

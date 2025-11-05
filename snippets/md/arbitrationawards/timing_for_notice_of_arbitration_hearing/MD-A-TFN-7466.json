@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MD-A-TFN-7466",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "MD",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "Unless the agreement provides otherwise, the arbitrators shall appoint a time and place for the hearing and serve the parties with not less than 5 days\u2019 notice of the hearing (Md.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:37.092697",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:35.110780",
+  "summary": "Unless the agreement provides otherwise, the arbitrators shall appoint a time and place for the hearing and serve the parties with not less than 5 days\u2019 notice of the hearing (Md.",
+  "summary_method": "sumy",
+  "summary_char_count": 179,
+  "original_char_count": 179,
+  "compression_ratio": 1.0
+}

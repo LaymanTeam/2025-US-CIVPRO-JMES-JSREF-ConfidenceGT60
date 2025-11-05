@@ -1,0 +1,118 @@
+{
+  "snippet_id": "AL-CP-EOJ-505",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "IOWA\n \nIA ST \u00a7 614.1 Per\n \nIA ST \u00a7 615.1\nExecution on certa\njudgments prohibi\n \nIA ST \u00a7 615.1A\nExecution on\njudgment--claim f\nrent\n \nIA ST \u00a7 615.2 Rev\nof certain judgmen\nprohibited\n \nIA ST \u00a7 615.3 Fut\njudgments withou\nforeclosure\n \nIA ST \u00a7 615.4 Cha\ninapplicable in cer\nsituations\n \n\n to\norm\nent\nheriff\nt\nt\nued\nbody\nce to\nThe execution must\nintelligently refer to\niodthe judgment, stating\nthe time when and\nplace at which it was\ninrendered, the names\ntedof the parties to the\naction as well as to the\njudgment, its amount,\nand the amount still to\norbe collected thereon,\nif for money; if not,\nit must state what\nivalspecific act is required\ntsto be performed; if it is\nagainst the property of\nthe judgment debtor, it\nureshall require the sheriff\ntto satisfy the judgment\nand interest out of\nproperty of the debtor\nptersubject to execution\ntain \nIA ST \u00a7 626.12\n \n\nThe clerk shall enter\non the judgment docket\nthe date of its issuance\nand to what county\nand officer issued, the\nreturn of the officer,\nwith the date thereof;\nthe dates and amount\nof all moneys received\nor paid out of the office\nthereon; which entries\nshall be made at the\ntime each act is done\n \nIA ST \u00a7 626.8\n \n\n20 yearsJudgm\n upon r\nIA ST \u00a7 614.1years\n  \nIA ST\n \nNo rev\njudgm\nmay f\nstipula\njudgm\nforce \nsubjec\n \nIA ST\n \n\nent lien is lien\neal estate for 10\n \u00a7 624.23\nival of\nent, but creditor\nile written\ntion asking that\nent continue in\nagainst property\nt to foreclosure\n \u00a7 615.2",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must",
+      "must",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 265
+  },
+  "extracted_date": "2025-11-05T02:38:29.516338",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 33,
+      "offset_end": 34,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 86,
+      "offset_end": 87,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 139,
+      "offset_end": 140,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 189,
+      "offset_end": 190,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 238,
+      "offset_end": 239,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 851,
+      "offset_end": 852,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1166,
+      "offset_end": 1167,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1205,
+      "offset_end": 1206,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1323,
+      "offset_end": 1324,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1438,
+      "offset_end": 1439,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:20.629818",
+  "summary": "to orm ent heriff t t ued body ce to The execution must intelligently refer to iodthe judgment, stating the time when and place at which it was inrendered, the names tedof the parties to the action as well as to the judgment, its amount, and the amount still to orbe collected thereon, if for money; if not, it must state what ivalspecific act is required tsto be performed; if it is against the property of the judgment debtor, it ureshall require the sheriff tto satisfy the judgment and interest out of property of the debtor ptersubject to execution tain",
+  "summary_method": "sumy",
+  "summary_char_count": 558,
+  "original_char_count": 1445,
+  "compression_ratio": 0.39
+}

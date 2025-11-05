@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1039",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 50,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "For the purposes of\nclause (2), the amount\nof settlement offer\nmust be allocated\nbetween past and\nfuture damages in\nthe same proportion\nas determined by\nthe trier of fact.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:29.783730",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.321958",
+  "summary": "For the purposes of clause (2), the amount of settlement offer must be allocated between past and future damages in the same proportion as determined by the trier of fact.",
+  "summary_method": "sumy",
+  "summary_char_count": 171,
+  "original_char_count": 171,
+  "compression_ratio": 1.0
+}

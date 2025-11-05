@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2560",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Substantial evidence\nis available in this\nstate concerning the\nchild's care, protection,\ntraining, and personal\nrelationships; (c)\nAll courts having\njurisdiction under\nparagraph (a) or\nparagraph (b) have\ndeclined to exercise\njurisdiction on the\ngrounds that a court\nof this state is the\nmore appropriate\nforum to determine\nthe custody of the\nchild under s.61.520\nor s. 61.521; or (d) No\ncourt of any other state\nwould have jurisdiction\nunder the criteria\nspecified in paragraph\n(a), paragraph (b),\nor paragraph (c).",
+  "confidence_scores": {
+    "actionable": 0.72,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:31.296467",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:07.490802",
+  "summary": "Substantial evidence is available in this state concerning the child's care, protection, training, and personal relationships; (c) All courts having jurisdiction under paragraph (a) or paragraph (b) have declined to exercise jurisdiction on the grounds that a court of this state is the more appropriate forum to determine the custody of the child under s.61.520 or s. 61.521; or (d) No court of any other state would have jurisdiction under the criteria specified in paragraph (a), paragraph (b), or paragraph (c).",
+  "summary_method": "sumy",
+  "summary_char_count": 515,
+  "original_char_count": 515,
+  "compression_ratio": 1.0
+}

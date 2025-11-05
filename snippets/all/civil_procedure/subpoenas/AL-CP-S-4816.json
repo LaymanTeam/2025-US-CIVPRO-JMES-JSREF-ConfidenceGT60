@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-S-4816",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "CA CIV PRO \u00a7 1985.3\n \nCA CIV PRO \u00a7 1985.6\n \nA person failing to\nappear pursuant to a\nsubpoena or a court\norder also forfeits to\nthe party aggrieved\nthe sum of $500, and\nall damages that he or\nshe may sustain by the\nfailure of the person\nto appear pursuant to\nthe subpoena or court\norder, which forfeiture\nand damages may be\nrecovered in a civil\naction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:34.051527",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 11,
+      "offset_end": 12,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 33,
+      "offset_end": 34,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:52.521730",
+  "summary": "A person failing to appear pursuant to a subpoena or a court order also forfeits to the party aggrieved the sum of $500, and all damages that he or she may sustain by the failure of the person to appear pursuant to the subpoena or court order, which forfeiture and damages may be recovered in a civil action.",
+  "summary_method": "sumy",
+  "summary_char_count": 308,
+  "original_char_count": 352,
+  "compression_ratio": 0.88
+}

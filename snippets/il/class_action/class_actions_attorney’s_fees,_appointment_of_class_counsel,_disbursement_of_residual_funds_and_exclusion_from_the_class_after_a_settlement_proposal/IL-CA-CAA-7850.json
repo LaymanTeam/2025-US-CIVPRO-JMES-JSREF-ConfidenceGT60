@@ -1,0 +1,38 @@
+{
+  "snippet_id": "IL-CA-CAA-7850",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "IL",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Residual Funds: An order approving a proposed settlement that results in the creation of a common fund for the benefit of the class must provide for the distribution of any residual funds to one or more eligible organizations, except that up to 50% of the residual funds may be distributed to one or more other nonprofit charitable organizations or other organizations that serve the public good if the court finds there is good cause to approve such a distribution as part of a settlement; a judgment in favor of the plaintiff in a class action that results in the creation of a common fund for the benefit of the class must provide for the distribution of any residual funds to one or more eligible organizations (735 ILCS 5/2-807)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 128
+  },
+  "extracted_date": "2025-11-05T02:38:37.559381",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.179015",
+  "summary": "Residual Funds: An order approving a proposed settlement that results in the creation of a common fund for the benefit of the class must provide for the distribution of any residual funds to one or more eligible organizations, except that up to 50% of the residual funds may be distributed to one or more other nonprofit charitable organizations or other organizations that serve the public good if the court finds there is good cause to approve such a distribution as part of a settlement; a judgment in favor of the plaintiff in a class action that results in the creation of a common fund for the benefit of the class must provide for the distribution of any residual funds to one or more eligible organizations (735 ILCS 5/2-807)",
+  "summary_method": "sumy",
+  "summary_char_count": 733,
+  "original_char_count": 733,
+  "compression_ratio": 1.0
+}

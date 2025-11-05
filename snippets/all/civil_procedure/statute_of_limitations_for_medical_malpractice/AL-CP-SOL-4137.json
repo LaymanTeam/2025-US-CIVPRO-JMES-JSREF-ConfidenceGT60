@@ -1,0 +1,63 @@
+{
+  "snippet_id": "AL-CP-SOL-4137",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "NEW YORK\n \nNY CPLR \u00a7 2\nMethod of com\nperiods of lim\ngenerally\n \nNY CPLR \u00a7 2\nof commence\naction; deman\narbitration\n \nNY CPLR \u00a7 2\nDefendant's a\n\naddressed to \nof commissio\nsigned by pa\nor her attorne\ncomplaint ma\nin any state c\n \nNM ST \u00a7 41-\n \nMalpractice a\nagainst quali\nhealth care p\nmay not be fi\nin any court p\nto submission\napplication to\nreview comm\nand issuance\ndecision.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:33.021362",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 19,
+      "offset_end": 20,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 72,
+      "offset_end": 73,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 124,
+      "offset_end": 125,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 234,
+      "offset_end": 235,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:39.291683",
+  "summary": "Malpractice a against quali health care p may not be fi in any court p to submission application to review comm and issuance decision.",
+  "summary_method": "sumy",
+  "summary_char_count": 134,
+  "original_char_count": 376,
+  "compression_ratio": 0.36
+}

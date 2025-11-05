@@ -1,0 +1,35 @@
+{
+  "snippet_id": "VA-V-GFC-10445",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VA",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "The court, upon motion by any party and for good cause shown, may transfer the action to any fair and convenient forum; good cause includes an agreement of the parties, the avoidance of substantial inconvenience to the parties or the witnesses, or complying with the law of any other state or the United States (Va. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:40.266290",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:25.149401",
+  "summary": "The court, upon motion by any party and for good cause shown, may transfer the action to any fair and convenient forum; good cause includes an agreement of the parties, the avoidance of substantial inconvenience to the parties or the witnesses, or complying with the law of any other state or the United States (Va. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 325,
+  "original_char_count": 325,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-858",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "KS ST 26-511\n \nNotwithstanding any\nlaw to the contrary,\nand regardless of the\nntlegal rate of interest, in\nany case brought by a\nultedbusiness development\ncorporation to obtain\nthe collection or\nrepayment of a\nntsdefaulted loan, as\npart of a successful\njudgment against the\ndebtor or guarantor the\nbusiness development\ncorporation shall be\nentitled to an award\nof interest thereon\nat the rate of interest\nprovided in the loan\ndocuments executed by\n\nNone\n \n\nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:29.764462",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.114270",
+  "summary": "Notwithstanding any law to the contrary, and regardless of the ntlegal rate of interest, in any case brought by a ultedbusiness development corporation to obtain the collection or repayment of a ntsdefaulted loan, as part of a successful judgment against the debtor or guarantor the business development corporation shall be entitled to an award of interest thereon at the rate of interest provided in the loan documents executed by",
+  "summary_method": "sumy",
+  "summary_char_count": 432,
+  "original_char_count": 465,
+  "compression_ratio": 0.93
+}

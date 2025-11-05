@@ -1,0 +1,39 @@
+{
+  "snippet_id": "NY-SOP-SOO-10116",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "text": "A notice of lis pendens is only effective if a summons is served on the defendant(s) within 30 days of filing the notice\nNY CLS CPLR \u00a7 6512",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:40.118150",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 133,
+      "offset_end": 134,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:23.737735",
+  "summary": "A notice of lis pendens is only effective if a summons is served on the defendant(s) within 30 days of filing the notice",
+  "summary_method": "sumy",
+  "summary_char_count": 120,
+  "original_char_count": 139,
+  "compression_ratio": 0.86
+}

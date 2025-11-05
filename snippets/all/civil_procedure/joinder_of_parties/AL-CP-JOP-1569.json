@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-JOP-1569",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Permissive joinder\nparties\n \nAL ST RCP Rule\n21 Misjoinder and\nnonjoinder of part\n \nAL ST RCP Rule \nClass actions\n \n\n ofinconsistent obligations\nby reason of the\nclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:30.500204",
+  "citations": [
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 39,
+      "offset_end": 46,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:47.138687",
+  "summary": "AL ST RCP Rule 21 Misjoinder and nonjoinder of part",
+  "summary_method": "sumy",
+  "summary_char_count": 51,
+  "original_char_count": 178,
+  "compression_ratio": 0.29
+}

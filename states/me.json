@@ -1,0 +1,34 @@
+{
+  "state": "ME",
+  "state_code": "ME",
+  "domain_count": 8,
+  "subdomain_count": 15,
+  "total_snippets": 16,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/me/adr.json"
+    },
+    {
+      "$ref": "../domains/me/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/me/class_action.json"
+    },
+    {
+      "$ref": "../domains/me/juries.json"
+    },
+    {
+      "$ref": "../domains/me/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/me/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/me/notice.json"
+    },
+    {
+      "$ref": "../domains/me/venue.json"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-PJ-3472",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 140,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "TX FAMILY \u00a7 6.305\n \nThe court may also\nexercise personal\njurisdiction over a\nperson on whom\nservice of citation\nis required or over\nthe person's personal\nrepresentative, although\nthe person is not a\nresident or domiciliary\nof this state, if: (1) the\nperson is personally\nserved with citation\nin this state; (2) the\nperson submits to the\njurisdiction of this\nstate by consent, by\nentering a general\nappearance, or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\npersonal jurisdiction;\n(3) the child resides in\n\nthe United StatesTX PR\nand holds all state141.00\nand federal permits \nnecessary to operate\nthe winery, including\nthe federal winemaker's\nand blender's basic\npermit; (3) holds a\nTexas sales tax permit;\n(4) expressly submits\nto personal jurisdiction\nin Texas state and\nfederal courts and\nexpressly submits to\nvenue in Travis County,\nTexas, as proper venue\nfor any proceedings\nthat may be initiated\nby or against the\ncommission; and (5)\ndoes not directly or\nindirectly have any\nfinancial interest in a\nTexas wholesaler or\nretailer as those terms\nare used in Section\n102.01.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 181
+  },
+  "extracted_date": "2025-11-05T02:38:31.473282",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:26.893845",
+  "summary": "the United StatesTX PR and holds all state141.00 and federal permits necessary to operate the winery, including the federal winemaker's and blender's basic permit; (3) holds a Texas sales tax permit; (4) expressly submits to personal jurisdiction in Texas state and federal courts and expressly submits to venue in Travis County, Texas, as proper venue for any proceedings that may be initiated by or against the commission; and (5) does not directly or indirectly have any financial interest in a Texas wholesaler or retailer as those terms are used in Section 102.01.",
+  "summary_method": "sumy",
+  "summary_char_count": 569,
+  "original_char_count": 1108,
+  "compression_ratio": 0.51
+}

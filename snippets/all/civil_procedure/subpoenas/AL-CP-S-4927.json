@@ -1,0 +1,64 @@
+{
+  "snippet_id": "AL-CP-S-4927",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Privilege from arre\n \nID ST \u00a7 9-1601\nWitnesses' fees in\ndistrict court\n \nID R RCP Rule 45\nSubpoenas\n \n\nstID ST \u00a7 9-709\n \nAt the request of\nany party subpoenas\nfor attendance at a\nhearing or trial shall be\nissued as provided by\nRule 45(a), and such\nsubpoenas for a hearing\nor trial in a district\ncourt or magistrates\ndivision may be served\nat any place within the\nstate.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:34.072850",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 28,
+      "offset_end": 29,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 82,
+      "offset_end": 89,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 111,
+      "offset_end": 112,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45(a)",
+      "type": "court_rule",
+      "offset_start": 227,
+      "offset_end": 237,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:54.306229",
+  "summary": "At the request of any party subpoenas for attendance at a hearing or trial shall be issued as provided by Rule 45(a), and such subpoenas for a hearing or trial in a district court or magistrates division may be served at any place within the state.",
+  "summary_method": "sumy",
+  "summary_char_count": 248,
+  "original_char_count": 369,
+  "compression_ratio": 0.67
+}

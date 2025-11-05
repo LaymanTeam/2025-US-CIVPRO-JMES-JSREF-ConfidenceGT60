@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-4915",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "GA ST \u00a7 24-13-4\n \nWhenever a subpoena\nduces tecum is served\nupon the custodian\nof medical records or\nother qualified witness\nfrom a medical facility,\nin an action or other\nproceeding on a claim\nfor personal injuries\nin which the custodian\nor the custodian's\nemployer is neither a\nparty to the action or\nproceeding nor is it\nalleged that the claim\narose at the medical\nfacility, and such\nsubpoena requires the\nproduction in court,\nor before an officer,\nboard, commission,\nor tribunal, of all or\n\ncheck, certified check,\nor the check of an\nattorney or law firm.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party",
+      "attorney",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 97
+  },
+  "extracted_date": "2025-11-05T02:38:34.070219",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.102295",
+  "summary": "Whenever a subpoena duces tecum is served upon the custodian of medical records or other qualified witness from a medical facility, in an action or other proceeding on a claim for personal injuries in which the custodian or the custodian's employer is neither a party to the action or proceeding nor is it alleged that the claim arose at the medical facility, and such subpoena requires the production in court, or before an officer, board, commission, or tribunal, of all or",
+  "summary_method": "sumy",
+  "summary_char_count": 475,
+  "original_char_count": 559,
+  "compression_ratio": 0.85
+}

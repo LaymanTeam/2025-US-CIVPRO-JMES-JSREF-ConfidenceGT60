@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-1304",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "C.\nThe postjudgment\ninterest authorized\n\nthe amount shall be\nadded to the amount of\nthe judgment rendered\npursuant to the trial of\nthe action, and the total\namount of the resulting\njudgment shall become\nthe amount upon which\npostjudgment interest\nis computed pursuant\nto subsection B of this\nsection.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:29.817729",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.760711",
+  "summary": "the amount shall be added to the amount of the judgment rendered pursuant to the trial of the action, and the total amount of the resulting judgment shall become the amount upon which postjudgment interest is computed pursuant to subsection B of this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 259,
+  "original_char_count": 300,
+  "compression_ratio": 0.86
+}

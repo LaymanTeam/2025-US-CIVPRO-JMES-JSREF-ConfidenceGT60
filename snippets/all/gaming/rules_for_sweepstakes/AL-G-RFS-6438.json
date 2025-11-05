@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-G-RFS-6438",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "NEVADA\n \nNone\n \nNEW\nHAMPSHIRE\n \nNone\n \nNEW JERSEY\n \nNJ ST 33:1-43.2\nProviding of\nservices, items\nor equipment\nto retailers to\nenhance or\nprotect products;\nconditions;\nlicensee\nentertainment\n \n\nact\nact\nor o\npro\n \nNE\n \nAn\nwh\nTel\nand\nPro\nsha\na c\nnot\ntho\nfor\nAtt\nact\nnam\nsta\nrec\nciv\nciv\n \nNE\n \nNoneNo\n  \nNoneNo\n  \nNoneNo\n  \n\n, may seek\nual damages\nther remedies\nvided by law\n ST \u00a7 86-233\ny person\no violates the\nemarketing\n Prize\nmotions Act\nll be subject to\nivil penalty of\n more than two\nusand dollars\n each violation;\norney General,\ning in the\ne of the\nte, may seek\novery of such\nil penalties in a\nil action\n ST \u00a7 86-235\nneNone\n \nneNone\n \nneNone\n \n\nNoneN\n  \nNoneN\n  \nNoneA\n b\ns\np\nl\nn\nt\no\np\na\ns\nb\no\ns\nw\n\none\none\nlcoholic\neverages:\nweepstakes\nermitted;\nicensee shall\not condition\nhe provision\nf sweepstakes\nrizes on an\ngreement to\nell the alcoholic\neverage products\nf a manufacturer,\nupplier or\nholesaler;",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 163
+  },
+  "extracted_date": "2025-11-05T02:38:35.966953",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 375,
+      "offset_end": 376,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 611,
+      "offset_end": 612,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:22.443095",
+  "summary": "Providing of services, items or equipment to retailers to enhance or protect products; conditions; licensee entertainment",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 902,
+  "compression_ratio": 0.13
+}

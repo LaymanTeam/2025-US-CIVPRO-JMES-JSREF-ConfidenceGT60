@@ -1,0 +1,35 @@
+{
+  "snippet_id": "TN-JI-WII-9340",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "TN",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "If any party requests or the judge elects that the instructions be reduced to writing, the judge shall give the jury copies of the written instructions for use during deliberations (Tenn. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:39.190905",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:52.964780",
+  "summary": "If any party requests or the judge elects that the instructions be reduced to writing, the judge shall give the jury copies of the written instructions for use during deliberations (Tenn. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 195,
+  "original_char_count": 195,
+  "compression_ratio": 1.0
+}

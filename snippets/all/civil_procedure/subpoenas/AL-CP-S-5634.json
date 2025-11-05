@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-S-5634",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 104,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nsubpoena commanding\nattendance at a trial\nor hearing shall issue\nfrom the court for the\ncircuit in which the\n\nthe documents,\ncommunications, or\nthings not produced\nthat is sufficient to\nenable the demanding\nparty to contest the\nclaim.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:34.177771",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.766580",
+  "summary": "the documents, communications, or things not produced that is sufficient to enable the demanding party to contest the claim.",
+  "summary_method": "sumy",
+  "summary_char_count": 124,
+  "original_char_count": 236,
+  "compression_ratio": 0.53
+}

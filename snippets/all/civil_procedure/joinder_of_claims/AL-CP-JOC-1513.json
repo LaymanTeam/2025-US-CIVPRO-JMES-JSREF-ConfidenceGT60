@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-JOC-1513",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "Provisions RegardingProvi\nJurisdiction andJoind\nVenueCourt\nTypes\nWhere several claimsNone\nhave been joined, the \nsuit may be brought in\nany county in which\nany one of the claims\nproperly could have\nbeen brought\n \nAL ST RCP Rule 82\n \nAL R RCP Rule 82\n \nTo calculate theNone\namount in controversy \nfor purposes\nof establishing\njurisdiction, a party\nmay aggregate properly\njoined claims\n \nAK R ADMIN Rule 45\n \n\nsclaim, or third-\nrty.\"",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "could",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 69
+  },
+  "extracted_date": "2025-11-05T02:38:30.448734",
+  "citations": [
+    {
+      "text": "Rule 82",
+      "type": "court_rule",
+      "offset_start": 223,
+      "offset_end": 230,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 82",
+      "type": "court_rule",
+      "offset_start": 242,
+      "offset_end": 249,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 397,
+      "offset_end": 404,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:36.810345",
+  "summary": "To calculate theNone amount in controversy for purposes of establishing jurisdiction, a party may aggregate properly joined claims",
+  "summary_method": "sumy",
+  "summary_char_count": 130,
+  "original_char_count": 431,
+  "compression_ratio": 0.3
+}

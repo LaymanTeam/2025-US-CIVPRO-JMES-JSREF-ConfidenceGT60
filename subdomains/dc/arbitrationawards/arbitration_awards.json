@@ -1,0 +1,13 @@
+{
+  "state": "DC",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/dc/arbitrationawards/arbitration_awards/DC-A-AA-7372.json"
+    }
+  ]
+}

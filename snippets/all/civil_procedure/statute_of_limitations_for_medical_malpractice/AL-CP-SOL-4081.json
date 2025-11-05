@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4081",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": ".682\ng fromTort claim a\nrovider\u2019scertain healt\nnegligenceproviders fo\nommencedwrongful de\nantfrom render\nwrittensurgical, or \nntion toprofessional\nat leastmay not be \nys priorunless it is f\naction.two (2) year\nce is notdate that alle\nt noticeomission, or\n\ngainstIf claimant\nh careunder six (6\nr injuries orage at time\nath arisingaction accr\ning medical,limitation p\notherbe extended\n servicescommence\ncommencedaction with\niled withinyears after \ns fromof minor at\nged act,age of six (\n neglecthaving died\n\n is minor\n) years of\n cause of\nued, then\neriod shall\n to allow\nment of\nin two (2)\nthe earlier\ntaining the\n6) years or\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 99
+  },
+  "extracted_date": "2025-11-05T02:38:33.011028",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:37.886492",
+  "summary": "gainstIf claimant h careunder six (6 r injuries orage at time ath arisingaction accr ing medical,limitation p otherbe extended servicescommence commencedaction with iled withinyears after s fromof minor at ged act,age of six ( neglecthaving died",
+  "summary_method": "sumy",
+  "summary_char_count": 245,
+  "original_char_count": 625,
+  "compression_ratio": 0.39
+}

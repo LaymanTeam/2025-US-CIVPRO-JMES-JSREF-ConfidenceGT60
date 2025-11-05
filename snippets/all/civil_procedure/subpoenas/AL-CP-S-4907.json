@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-4907",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Theexceed\npayment of fees shall \nnot be demanded as aGA ST\ncondition precedent to \nattendance; but, when a\nwitness resides outside\nthe county where the\ntestimony is to be\ngiven, service of the\nsubpoena, to be valid,\nmust be accompanied\nby tender of the fee for\none day's attendance\nplus mileage of 20\u00a2\nper mile for traveling\nexpenses for going\nfrom and returning\nto his or her place of\nresidence by the nearest\npractical route.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 75
+  },
+  "extracted_date": "2025-11-05T02:38:34.069007",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.986637",
+  "summary": "Theexceed payment of fees shall not be demanded as aGA ST condition precedent to attendance; but, when a witness resides outside the county where the testimony is to be given, service of the subpoena, to be valid, must be accompanied by tender of the fee for one day's attendance plus mileage of 20\u00a2 per mile for traveling expenses for going from and returning to his or her place of residence by the nearest practical route.",
+  "summary_method": "sumy",
+  "summary_char_count": 425,
+  "original_char_count": 427,
+  "compression_ratio": 1.0
+}

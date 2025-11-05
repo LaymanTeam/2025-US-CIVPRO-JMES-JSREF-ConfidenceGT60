@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-QOE-3756",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "Such an\n may be called to\n \u00a7 406.091\nto determine\nity must be\nmed by an\n qualified\nxaminer\nod or tissue\nes for inherited\nteristics.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:32.702987",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 27,
+      "offset_end": 28,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:31.566097",
+  "summary": "Such an may be called to \u00a7 406.091 to determine ity must be med by an qualified xaminer od or tissue es for inherited teristics.",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 131,
+  "compression_ratio": 0.98
+}

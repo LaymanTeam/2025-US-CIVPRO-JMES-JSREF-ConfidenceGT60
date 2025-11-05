@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NH-N-PNR-9837",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NH",
+  "domain": "Notice",
+  "subdomain": "Public Notice Requirements before an agency\u2019s intended: Comment Period Closing",
+  "text": "Must give notice of cut-off date for the submission of written testimony(RSA 541-A:6; RSA 541-A:11)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:39.793534",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:47.484564",
+  "summary": "Must give notice of cut-off date for the submission of written testimony(RSA 541-A:6; RSA 541-A:11)",
+  "summary_method": "sumy",
+  "summary_char_count": 99,
+  "original_char_count": 99,
+  "compression_ratio": 1.0
+}

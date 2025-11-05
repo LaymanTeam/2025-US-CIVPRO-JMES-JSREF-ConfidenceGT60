@@ -1,0 +1,66 @@
+{
+  "snippet_id": "AL-T-TR-6902",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "NE ST \u00a7 44-2832\nClaims; paid;\nprocedure; limitati\n \nNEVADA\n \nNV ST 41A.035\nLimitation on\namount of award f\nnoneconomic dam\n \nNV ST 42.005\nExemplary and\npunitive damages:\ngeneral; limitation\non amount of awa\ndetermination in\nsubsequent procee\n \nNV ST 42.021\nActions based on\nprofessional neglig\nof providers of hea\ncare: Introduction\nof certain evidence\nrelating to collater\nbenefits; restrictio\non source of collat\nbenefits; payment \nfuture damages by\nperiodic payments\n \nNV ST 41.141 Wh\ncomparative neglig\nnot bar to recovery\njury instructions;\nliability of multipl\ndefendants\n \nNV ST 42.385\nApproval of transf\nof structured settle\npayment rights\n \nNEW HAMPSHIR\n \nNH ST \u00a7 408-\nG:3 Approval of\nTransfers of Struct\nSettlement Payme\nRights\n \n\non\nIn an action for injury\nor death against a\nprovider of health care\nbased on professional\nornegligence, the court\nagesmay order that future\ndamages be paid\nin whole in part by\nperiodic payments\n Inrather than lump-sum\nsif the award equals or\nrd;exceeds $50,000 in\nfuture damages\nding \nNV ST 42.021\n \nence\nlth\nal\nns\neral\nof\nen\nence\n;\ne\ners\nment\nEIn the event of a\njudgment for the\nplaintiff, if the award\nfor future damages\nuredexceeds $50,000,\nntthe court may, at the\nrequest of either party,\norder that the future\n\nIn an action for the\nbreach of an obligation\nnot arising from\ncontract, where it\nproven by clear and\nconvincing evidence\nthat the defendant\nhas been guilty of\noppression, fraud or\nmalice, express or\nimplied, the plaintiff\nmay recover punitive\ndamages\n \nNV ST 42.005\n \nNo punitive damages\nshall be awarded in any\naction, unless otherwise\nprovided by statute\n \nNH ST \u00a7 507:16\n \n\nIn an action forIn an a\ninjury or deathinjury\nagainst a provideragains\nof health care basedof hea\nupon professionalupon p\nnegligence, theneglig\ndefendant mayplainti\nintroduce evidencenonec\nof payment from abut su\ncollateral sourcenot ex\n  \nNV ST 42.021NV ST\n  \nNoneIn any\n person\nnonec\nfor pa\nmay b\nbut m\n$875,0\n \n\nction for\n or death\nt a provider\nlth care based\nrofessional\nence, injured\nff may recover\nonomic damages\nch an award may\nceed $350,000\n 41A.035\n action for\nal injury\nonomic damages\nin and suffering\ne awarded\nay not exceed\n00",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 356
+  },
+  "extracted_date": "2025-11-05T02:38:36.627490",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 671,
+      "offset_end": 672,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1624,
+      "offset_end": 1625,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:31.599055",
+  "summary": "In an action forIn an a injury or deathinjury against a provideragains of health care basedof hea upon professionalupon p negligence, theneglig defendant mayplainti introduce evidencenonec of payment from abut su collateral sourcenot ex",
+  "summary_method": "sumy",
+  "summary_char_count": 236,
+  "original_char_count": 2174,
+  "compression_ratio": 0.11
+}

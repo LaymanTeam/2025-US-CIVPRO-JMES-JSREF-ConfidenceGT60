@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-5516",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 88,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "SD ST \u00a7 19-5-3\n \n\nAt the time of serviceFailur\nof a subpoena, therewithou\nshall be tendered toexcuse\nor on behalf of thesubpo\nperson therein namedhim m\nthe fees for one day'scontem\nattendance and thewhere\nmileage allowed byis pen\nlaw.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:34.158297",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:05.398946",
+  "summary": "At the time of serviceFailur of a subpoena, therewithou shall be tendered toexcuse or on behalf of thesubpo person therein namedhim m the fees for one day'scontem attendance and thewhere mileage allowed byis pen law.",
+  "summary_method": "sumy",
+  "summary_char_count": 216,
+  "original_char_count": 234,
+  "compression_ratio": 0.92
+}

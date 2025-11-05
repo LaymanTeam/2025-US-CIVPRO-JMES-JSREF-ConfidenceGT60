@@ -1,0 +1,64 @@
+{
+  "snippet_id": "AL-CP-JOP-2246",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 92,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Parties Plaintiff an\nDefendant; Capaci\n \nWV R RCP Rule 1\nJoinder of Persons\nNeeded for Just\nAdjudication\n \nWV R RCP Rule 2\nPermissive Joinde\nParties\n \nWV R RCP Rule\n21 Misjoinder and\nNonjoinder of Par\n \nWV R RCP Rule 2\nClass Actions\n \n\ndplaintiff but refuses to\ntydo so, the person may\nbe made a defendant,\n9or, in a proper case, an\ninvoluntary plaintiff.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:30.611282",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 50,
+      "offset_end": 56,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 116,
+      "offset_end": 122,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 160,
+      "offset_end": 167,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 212,
+      "offset_end": 218,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:01.457796",
+  "summary": "dplaintiff but refuses to tydo so, the person may be made a defendant, 9or, in a proper case, an involuntary plaintiff.",
+  "summary_method": "sumy",
+  "summary_char_count": 119,
+  "original_char_count": 355,
+  "compression_ratio": 0.34
+}

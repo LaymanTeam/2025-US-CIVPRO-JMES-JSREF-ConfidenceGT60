@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-887",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "shall ascertain, on the\nfirst business day of\nOctober of each year,\nthe Federal Reserve\nBoard of Governors\napproved \u201cdiscount\nrate\u201d published daily in\nthe Wall Street Journal.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:29.767144",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:29.641401",
+  "summary": "shall ascertain, on the first business day of October of each year, the Federal Reserve Board of Governors approved \u201cdiscount rate\u201d published daily in the Wall Street Journal.",
+  "summary_method": "sumy",
+  "summary_char_count": 175,
+  "original_char_count": 175,
+  "compression_ratio": 1.0
+}

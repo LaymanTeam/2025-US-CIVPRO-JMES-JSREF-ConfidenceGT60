@@ -1,0 +1,33 @@
+{
+  "snippet_id": "KS-A-PSO-7055",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "Any party, within 15 days after service of a final order, may file a petition for reconsideration stating the specific grounds upon which relief is requested\n(K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:36.747059",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:22.694477",
+  "summary": "Any party, within 15 days after service of a final order, may file a petition for reconsideration stating the specific grounds upon which relief is requested",
+  "summary_method": "sumy",
+  "summary_char_count": 157,
+  "original_char_count": 165,
+  "compression_ratio": 0.95
+}

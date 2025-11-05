@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-5574",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 96,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "UT R RCP Rule 45\n \nIn the trial of actions\nat law, and on motion\n3and due notice thereof\nyinggiven, supreme,\nsuperior and district\ncourts may require\n4the parties to produce\nlbooks or writings in\ntheir possession or\npower, which contain\n1evidence pertinent to\nksthe issue or relative\nenato the action, and\nif the party fails to\ncomply with the order,\n2the court may render\nnas;judgment against\nsuch party by nonsuit\nor default.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:34.167817",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:06.844088",
+  "summary": "In the trial of actions at law, and on motion 3and due notice thereof yinggiven, supreme, superior and district courts may require 4the parties to produce lbooks or writings in their possession or power, which contain 1evidence pertinent to ksthe issue or relative enato the action, and if the party fails to comply with the order, 2the court may render nas;judgment against such party by nonsuit or default.",
+  "summary_method": "sumy",
+  "summary_char_count": 408,
+  "original_char_count": 427,
+  "compression_ratio": 0.96
+}

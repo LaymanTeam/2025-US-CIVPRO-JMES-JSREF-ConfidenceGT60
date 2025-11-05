@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-PJ-3054",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 91,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Personal service of\nvicesummons upon a party\nignoutside this state is\nsufficient to confer\npliersupon a court of this\nstate jurisdiction over\nthe party so served if\nthe service is made\nby delivering a copy\nof the summons,\ntogether with a copy\nof the complaint, to\nthe party served in\nthe manner provided\nctionby statute or rule of\ncourt for service upon\na person of like kind\nwithin this state.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 70
+  },
+  "extracted_date": "2025-11-05T02:38:31.389500",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:18.430097",
+  "summary": "Personal service of vicesummons upon a party ignoutside this state is sufficient to confer pliersupon a court of this state jurisdiction over the party so served if the service is made by delivering a copy of the summons, together with a copy of the complaint, to the party served in the manner provided ctionby statute or rule of court for service upon a person of like kind within this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 394,
+  "original_char_count": 394,
+  "compression_ratio": 1.0
+}

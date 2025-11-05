@@ -1,0 +1,39 @@
+{
+  "snippet_id": "SD-J-JS&-8866",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "SD",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "Codified Laws \u00a7 15-6-48)\n10 of 12 jurors concurring may render a verdict (S.D.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:38.191901",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 14,
+      "offset_end": 15,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:36.692209",
+  "summary": "Codified Laws \u00a7 15-6-48) 10 of 12 jurors concurring may render a verdict (S.D.",
+  "summary_method": "sumy",
+  "summary_char_count": 78,
+  "original_char_count": 78,
+  "compression_ratio": 1.0
+}

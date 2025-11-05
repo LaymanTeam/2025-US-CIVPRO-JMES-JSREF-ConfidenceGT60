@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-PJ-2858",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 66,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "MA ST 223A \u00a7 3\n \nThe existence of\nany of the following\nrelationships between\n;an individual and the\nivestate shall constitute\norneya sufficient basis\nof jurisdiction to\nenable the courts of\nrecord of this state\nto exercise general\n\nin the commonwealth\nand provided prenatal\nexpenses or support\nfor the child; (5) the\nchild resides in the\ncommonwealth as\na result of the acts\nor directives of the\nindividual; (6) the\nindividual engaged\nin sexual intercourse\nin the commonwealth\nand the child may have\nbeen conceived by that\nact of intercourse; (7)\nthe individual asserted\nparentage under the\nprovisions of chapter\nforty-six or chapter two\nhundred and nine C; or\n(8) there is any other\nbasis consistent with\nthe constitutions of the\ncommonwealth and the\nUnited States for the\nexercise of personal\njurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 132
+  },
+  "extracted_date": "2025-11-05T02:38:31.350645",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 11,
+      "offset_end": 12,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:16.464540",
+  "summary": "The existence of any of the following relationships between ;an individual and the ivestate shall constitute orneya sufficient basis of jurisdiction to enable the courts of record of this state to exercise general",
+  "summary_method": "sumy",
+  "summary_char_count": 213,
+  "original_char_count": 808,
+  "compression_ratio": 0.26
+}

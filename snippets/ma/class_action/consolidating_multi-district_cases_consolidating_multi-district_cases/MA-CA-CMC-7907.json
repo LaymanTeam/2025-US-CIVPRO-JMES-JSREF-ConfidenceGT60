@@ -1,0 +1,35 @@
+{
+  "snippet_id": "MA-CA-CMC-7907",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "MA",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "Whenever cross actions between the same parties or two or more actions arising out of or connected with the same accident, event, or transaction are pending in more than one division of the same department of the trial court, the court may, upon motion of any party, order the consolidation of such actions for the purpose of trial together in any division of said department of the trial court (ALM GL ch.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:37.566890",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:41.265841",
+  "summary": "Whenever cross actions between the same parties or two or more actions arising out of or connected with the same accident, event, or transaction are pending in more than one division of the same department of the trial court, the court may, upon motion of any party, order the consolidation of such actions for the purpose of trial together in any division of said department of the trial court (ALM GL ch.",
+  "summary_method": "sumy",
+  "summary_char_count": 406,
+  "original_char_count": 406,
+  "compression_ratio": 1.0
+}

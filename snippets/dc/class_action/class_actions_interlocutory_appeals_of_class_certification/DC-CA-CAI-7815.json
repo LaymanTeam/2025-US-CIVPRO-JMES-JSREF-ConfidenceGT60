@@ -1,0 +1,41 @@
+{
+  "snippet_id": "DC-CA-CAI-7815",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "DC",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Interlocutory Appeals of Class Certification",
+  "text": "The Court of Appeals may permit an appeal from an order of the Superior Court granting or denying class action certification if application is made to it within 10 days after entry of the order (D.C. SCR-Civil Rule 23)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:37.554116",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 210,
+      "offset_end": 217,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:06.899608",
+  "summary": "The Court of Appeals may permit an appeal from an order of the Superior Court granting or denying class action certification if application is made to it within 10 days after entry of the order (D.C. SCR-Civil Rule 23)",
+  "summary_method": "sumy",
+  "summary_char_count": 218,
+  "original_char_count": 218,
+  "compression_ratio": 1.0
+}

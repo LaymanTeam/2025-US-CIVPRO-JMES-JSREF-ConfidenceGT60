@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MN-A-PSO-7103",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MN",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "No final decision until an opportunity has been afforded to each party adversely affected to file exceptions\n(Minn. Stat.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:36.751842",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:03.305225",
+  "summary": "No final decision until an opportunity has been afforded to each party adversely affected to file exceptions (Minn. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 121,
+  "compression_ratio": 1.0
+}

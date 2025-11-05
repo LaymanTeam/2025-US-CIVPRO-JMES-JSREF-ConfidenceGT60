@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5255",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 25-1231\n person who\nen, in good\nserved with a\nena to attend as a\ns before a court,\n commissioner,\nr or other person,\nse where the\ndience of\ntness may\nished as a\npt, is exonerated\nrrest in a civil\n while going to\nce of attendance,\narily remaining\nand returning\nrom.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:34.120044",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:00.766331",
+  "summary": "\u00a7 25-1231 person who en, in good served with a ena to attend as a s before a court, commissioner, r or other person, se where the dience of tness may ished as a pt, is exonerated rrest in a civil while going to ce of attendance, arily remaining and returning rom.",
+  "summary_method": "sumy",
+  "summary_char_count": 263,
+  "original_char_count": 266,
+  "compression_ratio": 0.99
+}

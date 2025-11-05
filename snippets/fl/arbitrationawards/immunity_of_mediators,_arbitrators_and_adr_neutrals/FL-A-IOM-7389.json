@@ -1,0 +1,31 @@
+{
+  "snippet_id": "FL-A-IOM-7389",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "Arbitrators, mediators and trainees have judicial immunity in the same manner and to the same extent as a judge (Fla. Stat.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:37.084319",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:37.607799",
+  "summary": "Arbitrators, mediators and trainees have judicial immunity in the same manner and to the same extent as a judge (Fla. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 123,
+  "original_char_count": 123,
+  "compression_ratio": 1.0
+}

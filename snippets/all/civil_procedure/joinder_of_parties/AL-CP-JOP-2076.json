@@ -1,0 +1,75 @@
+{
+  "snippet_id": "AL-CP-JOP-2076",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "OREGON\n \nOR ST \u00a7 30.520\nJoinder of defenda\n \nOR ST \u00a7 88.020 S\nto quiet title, joind\nforeclosure suit\n \nOR ST \u00a7 109.754\nNotice; opportunit\nbe heard; joinder\n \nOR ST \u00a7 223.630\nJoinder of parties\n \nOR ST \u00a7 656.236\nCompromise and\nrelease of claim\nmatters; approval \nboard or director;\n\nA person who is\nsubject to service\nof process shall be\nntsjoined as a party in\nthe action if (1) in\nuitthat person's absence\ner ofcomplete relief cannot\nbe accorded among\nthose already parties, or\n(2) that person claims\ny toan interest relating to\nthe subject of the action\nand is so situated that\nthe disposition in that\nperson's absence may\n(a) as a practical matter\nimpair or impede the\nperson's ability to\nprotect that interest\nbyor (b) leave any of\nthe persons already\n\nAll persons may join in\none action as plaintiffs\nif they assert any\nright to relief jointly,\nseverally, or in the\nalternative in respect\nto or arising out of\nthe same transaction,\noccurrence, or series\nof transactions or\noccurrences and if any\nquestion of law or fact\ncommon to all these\npersons will arise in\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 190
+  },
+  "extracted_date": "2025-11-05T02:38:30.583558",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 51,
+      "offset_end": 52,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 109,
+      "offset_end": 110,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 164,
+      "offset_end": 165,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 201,
+      "offset_end": 202,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:57.732727",
+  "summary": "All persons may join in one action as plaintiffs if they assert any right to relief jointly, severally, or in the alternative in respect to or arising out of the same transaction, occurrence, or series of transactions or occurrences and if any question of law or fact common to all these persons will arise in the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 321,
+  "original_char_count": 1078,
+  "compression_ratio": 0.3
+}

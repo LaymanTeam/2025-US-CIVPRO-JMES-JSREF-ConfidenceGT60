@@ -1,0 +1,49 @@
+{
+  "snippet_id": "KY-J-JS&-8599",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KY",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "\u00a7 248\nThe parties may stipulate that the jury consist of number less than that provided by law and that a verdict of majority is sufficient (Ky. CR Rule 48)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:38.168287",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 48",
+      "type": "court_rule",
+      "offset_start": 148,
+      "offset_end": 155,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:56.309260",
+  "summary": "\u00a7 248 The parties may stipulate that the jury consist of number less than that provided by law and that a verdict of majority is sufficient (Ky. CR Rule 48)",
+  "summary_method": "sumy",
+  "summary_char_count": 156,
+  "original_char_count": 156,
+  "compression_ratio": 1.0
+}

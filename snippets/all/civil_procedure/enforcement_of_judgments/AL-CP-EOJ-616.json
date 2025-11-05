@@ -1,0 +1,58 @@
+{
+  "snippet_id": "AL-CP-EOJ-616",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 58,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "; effe\nof issuing and filin\nexecution\n \nWV ST \u00a7 38-3-8\nNotation of execut\n\nent\nThe persons entitled\nto the benefit of\nffectany decree or order\ners;requiring the payment\nof money shall be\ndeemed judgment\ncreditors, although the\nrmoney may be required\n;to be paid into a court\nor a bank or other place\nof deposit; in such\ncase an execution on\nthe decree or order\nshall make such recital\nthereof, and of the\nparties to it, as may be\nnecessary to designate\nents;the case; and if a time\nybe specified in the\n ordecree or order within\nwhich the payment is to\nbe made, the execution\nshall not issue until the\nts ofexpiration of that time\nng; \nyWV ST \u00a7 38-3-2\n to \nien\nl\nna\nless\nct\ng\nions\n\nThe clerk of every\ncounty court shall\nkeep in his office, in\na well-bound book, a\njudgment docket, in\nwhich he shall docket\nwithout delay any\njudgment rendered\nby any justice of the\npeace or court of this\nState or by any court\nof the United States\nwithin this State, upon\nthe delivery to him\nof an authenticated\nabstract thereof for\nthat purpose, and the\npayment or tender of\nhis fee therefor.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 201
+  },
+  "extracted_date": "2025-11-05T02:38:29.555286",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 46,
+      "offset_end": 47,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 643,
+      "offset_end": 644,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:23.572971",
+  "summary": "ent The persons entitled to the benefit of ffectany decree or order ers;requiring the payment of money shall be deemed judgment creditors, although the rmoney may be required ;to be paid into a court or a bank or other place of deposit; in such case an execution on the decree or order shall make such recital thereof, and of the parties to it, as may be necessary to designate ents;the case; and if a time ybe specified in the ordecree or order within which the payment is to be made, the execution shall not issue until the ts ofexpiration of that time ng; yWV ST \u00a7 38-3-2 to ien l na less ct g ions",
+  "summary_method": "sumy",
+  "summary_char_count": 601,
+  "original_char_count": 1075,
+  "compression_ratio": 0.56
+}

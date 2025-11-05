@@ -1,0 +1,99 @@
+{
+  "snippet_id": "AL-CP-SOL-4111",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "NEBRASKA\n \nNE ST \u00a7 25-2\nTolling of stat\nlimitation; wh\n \nNE ST \u00a7 25-2\nActions again\nabsconding or\ndebtor\n \nNE ST \u00a7 25-2\nActions on pr\nnegligence\n \nNE ST \u00a7 44-2\nClaim for bod\nor death; petit\nor complaint; \ndamages\n \nNE ST \u00a7 44-2\nAction to reco\ndamages; limi\naction\n \nNE ST \u00a7 44-2\nMedical revie\npanels; review\nprocedure; wa\n \nNE ST \u00a7 44-2\nRequest for re\nof a claim; fil\nstatute of limi\npanel report; a\nas evidence; p\nimmunity\n \nNEVADA\n \nNV ST 11.250\nDisabilities pr\nrunning of sta\n \nNV ST 11.280\ndisability prev\nrunning of sta\n\nMalpractice p\nor complaint\n13include dolla\nutes ofor figure in d\nenshall ask for \ndamages bas\n14circumstance\nst \n absentNE ST \u00a7 44-\n \nAction again\n22care provider\nofessionalnot be comm\nin state court\nto presentatio\n822proposed com\nily injuryto medical re\nionpanel and iss\nfile;of panel\u2019s op\nalthough clai\nmay affirmat\n828waive panel \nverand proceed \ntation offiling action \n \nNE ST \u00a7 44-\n840 \nw\n claims;\niver\n844\nview\ned; toll\ntations;\ndmissible\nanelist;\nAction for m\nmalpractice m\nfiled with an\neventingsupporting al\ntutein action or c\ndismiss actio\n Legalprejudice.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 187
+  },
+  "extracted_date": "2025-11-05T02:38:33.016552",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 63,
+      "offset_end": 64,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 113,
+      "offset_end": 114,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 153,
+      "offset_end": 154,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 221,
+      "offset_end": 222,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 272,
+      "offset_end": 273,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 330,
+      "offset_end": 331,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 652,
+      "offset_end": 653,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 908,
+      "offset_end": 909,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:43.415802",
+  "summary": "Action again 22care provider ofessionalnot be comm in state court to presentatio 822proposed com ily injuryto medical re ionpanel and iss file;of panel\u2019s op although clai may affirmat 828waive panel verand proceed tation offiling action",
+  "summary_method": "sumy",
+  "summary_char_count": 236,
+  "original_char_count": 1093,
+  "compression_ratio": 0.22
+}

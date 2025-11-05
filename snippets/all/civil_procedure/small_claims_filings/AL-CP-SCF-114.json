@@ -1,0 +1,47 @@
+{
+  "snippet_id": "AL-CP-SCF-114",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "WA ST 12.36.020\nAppeal--Procedure\nNotice filing--Fee-\nBond or undertaki\nService--Costs of\nrecord preparation\n \nWA ST 12.40.020\nAction--\nCommencement--\n \nWA ST 12.40.027\nRemoval to superi\ncourt--Restrictions\nSimultaneous\nmaintenance of\nclaims--Joinder of\nclaims on appeal\n \nWA ST 12.40.050\nRequisites of claim\n \nWA ST 12.40.090\nInformal pleadings\n \n\nplus any surcharge\nauthorized by RCW\n--7.75.035 shall be paid\n-when the claim is\nng--filed; any party filing\na counterclaim, cross-\nclaim, or third-party\nclaim in such action\nshall pay to the court\na filing fee of $35\nFeeplus any surcharge\nauthorized by RCW\n7.75.035\nor \n--WA ST 12.40.020\n \n\nshall be commenced\nby the plaintiff filing\na claim, in the form\nprescribed by RCW\n12.40.050, in the small\nclaims department\n \nWA ST 12.40.020\n \nA claim filed in\nthe small claims\ndepartment shall\ncontain: (1) name and\naddress of the plaintiff;\n(2) a statement, in\nbrief and concise\nform, of the nature and\namount of the claim\nand when the claim\naccrued; and (3) the\nname and residence of\nthe defendant, if known\nto the plaintiff, for the\npurpose of serving the\nnotice of claim on the\ndefendant\n \nWA ST 12.40.050\n \n\nother than the claimor dec\nand notice, shall notclaims\nbe necessary to defineappell\nthe issue between thenotice\npartiesthe dis\n the sta\nWA ST 12.40.090court \n the req\nundert\na copy\nappea\nof rec\ndays a\nis rend\nmade\n \nWA S\n \nNo de\nparty \nremov\ncase f\ncourt \nright b\nclaim \nor oth\nrelief \nthe jur\nsmall \nclaims\nor oth\nfor rel\ndefend\ndefend\nof the\nsmall \nmay b\nsimult\nsuperi\nsepara\nby suc\nthird p\nsuch a\naction\nthe jur\nsmall \nhear th\nclaims\nof the\ncourt \npreclu\nsuperi\nbroug\n\nision in a small\n action, an\nant shall file a\n of appeal in\ntrict court, pay\ntutory superior\nfiling fee, post\nuired bond or\naking, and serve\n of the notice of\nl on all parties\nord within thirty\nfter the judgment\nered or decision\nT 12.36.020\nfendant or third\ndefendant may\ne a small claims\nrom small claims\nas a matter of\ny merely filing a\nor counterclaim\ner request for\nthat is beyond\nisdiction of the\nclaims court;\n, counterclaims,\ner requests\nief filed by a\nant or third party\nant in excess\n jurisdiction of\nclaims court\ne maintained\naneously in\nor court as a\nte action brought\nh defendant or\narty defendant;\n superior court\n does not affect\nisdiction of the\nclaims court to\ne original small\n case; decision\n small claims\nshall have no\nsive effect on a\nor court action\nht pursuant to",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 418
+  },
+  "extracted_date": "2025-11-05T02:38:29.063884",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:12.690302",
+  "summary": "other than the claimor dec and notice, shall notclaims be necessary to defineappell the issue between thenotice partiesthe dis the sta WA ST 12.40.090court the req undert a copy appea of rec days a is rend made",
+  "summary_method": "sumy",
+  "summary_char_count": 210,
+  "original_char_count": 2412,
+  "compression_ratio": 0.09
+}

@@ -1,0 +1,205 @@
+{
+  "snippet_id": "AL-CP-SOJ-3905",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "Including Model V\nDire Questions\n \nNEW MEXICO\n \nNM ST \u00a7 38-5-14\nExercising challen\nto jurors\n \nNM R DIST CT R\nRule 1-047 Jurors\n \nNEW YORK\n \nNY CPLR \u00a7 4106\nAlternate jurors\n \nNY CPLR Rule 41\nJudge present at\nexamination of jur\n \nNY CPLR \u00a7 4108\nChallenges genera\n \nNY CPLR \u00a7 4109\nPeremptory challe\n \nNY CPLR \u00a7 4110\nChallenges for cau\n \nNORTH CAROLI\n \nNC ST \u00a7 9-18\nAlternate jurors\n \nNC ST \u00a7 9-19\nPeremptory challe\nin civil cases\n \nNC ST \u00a7 9-20 Civ\ncases having sever\nplaintiffs or severa\ndefendants; challe\napportioned; discr\nof judge\n \nNC ST RCP \u00a7 1A-\nRule 47 Jurors\n \n\noir\nThe court may permit\nthe parties or their\nattorneys to conduct\ngesthe examination of\nprospective jurors or\nmay itself conduct the\nCPexamination\n \nNM R DIST CT RCP\nRule 1-047\n \nThe judge must\nbe present for the\nexamination of the\njurors\n \n07NY CPLR Rule 4107\n \nors\nlly\nnges\nse\nNAThe examination\nof jurors shall be\nconducted from a\nsitting position behind\nthe counsel table except\nas otherwise permitted\nngesby the court\n \nNC R SUPER AND\nilDIST CTS Rule 12\nal \nl\nnges\netion\n1,\n\nAPPLICATION R.\n1:8-3\n \n5 peremptory\nchallenges per party,\nbut if there are multiple\nparties with adverse\ninterests, the court shall\nallow each party on\nthat side of the suit 5\nperemptory challenges\n \nNM ST \u00a7 38-5-14\n \n3 peremptory\nchallenges per side,\nbut where a side has\ntwo or more parties, the\ncourt may allocate that\nside's combined total of\nperemptory challenges\namong those parties in\nsuch manner as may be\nappropriate\n \nNY CPLR \u00a7 4109\n \n8 peremptory\nchallenges among the\nparties\n \nNC ST \u00a7 9-19\n \nIf there are antagonistic\ninterests between\nthe defendants, the\ncourt may apportion\namong the defendants\nthe challenges or\nincrease the number\nof challenges up to 6\nfor each defendant or\nclass of defendants\nrepresenting the same\ninterest\n \n\nThe opposingUp to \nparties shall exercisemay b\nperemptory challenges \nalternatelyNM R\n Rule 1\nNM ST \u00a7 38-5-14 \n \nNone1 or 2\n may b\n \nNY C\n \nNoneOne o\n jurors\nimpan\n \nNC ST\n \n\n6 alternate jurors\ne impaneled\n DIST CT RCP\n-047\n alternate jurors\ne impaneled\nPLR \u00a7 4106\nr more alternate\n may be\neled\n \u00a7 9-18",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "must",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "defendant",
+      "party",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 362
+  },
+  "extracted_date": "2025-11-05T02:38:32.895794",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 54,
+      "offset_end": 55,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 110,
+      "offset_end": 116,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 149,
+      "offset_end": 150,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 41",
+      "type": "court_rule",
+      "offset_start": 183,
+      "offset_end": 190,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 237,
+      "offset_end": 238,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 272,
+      "offset_end": 273,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 307,
+      "offset_end": 308,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 356,
+      "offset_end": 357,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 388,
+      "offset_end": 389,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 436,
+      "offset_end": 437,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 546,
+      "offset_end": 547,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 552,
+      "offset_end": 559,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 737,
+      "offset_end": 743,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 4107",
+      "type": "court_rule",
+      "offset_start": 822,
+      "offset_end": 831,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 12",
+      "type": "court_rule",
+      "offset_start": 1021,
+      "offset_end": 1028,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1256,
+      "offset_end": 1257,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1486,
+      "offset_end": 1487,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1545,
+      "offset_end": 1546,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 1882,
+      "offset_end": 1888,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1895,
+      "offset_end": 1896,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2053,
+      "offset_end": 2054,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2091,
+      "offset_end": 2092,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 22,
+  "last_updated": "2025-11-05T02:40:34.402994",
+  "summary": "ors lly nges se NAThe examination of jurors shall be conducted from a sitting position behind the counsel table except as otherwise permitted ngesby the court",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 2097,
+  "compression_ratio": 0.08
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1105",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "On\nor before the first day\nof December in each\nyear, the state treasurer\nshall determine the\nrate and transmit\nit to the director of\nthe administrative\noffice of the courts.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:29.792548",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.400934",
+  "summary": "On or before the first day of December in each year, the state treasurer shall determine the rate and transmit it to the director of the administrative office of the courts.",
+  "summary_method": "sumy",
+  "summary_char_count": 173,
+  "original_char_count": 173,
+  "compression_ratio": 1.0
+}

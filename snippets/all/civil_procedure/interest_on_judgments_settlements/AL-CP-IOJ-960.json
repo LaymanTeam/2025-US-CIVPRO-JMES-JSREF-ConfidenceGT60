@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-960",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "If the date of\nthe breach or demand\nis not established, such\ninterest shall be added\nby the clerk of the court\nfrom the date of the\ncommencement of the\naction.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:29.774527",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:31.544540",
+  "summary": "If the date of the breach or demand is not established, such interest shall be added by the clerk of the court from the date of the commencement of the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 159,
+  "original_char_count": 159,
+  "compression_ratio": 1.0
+}

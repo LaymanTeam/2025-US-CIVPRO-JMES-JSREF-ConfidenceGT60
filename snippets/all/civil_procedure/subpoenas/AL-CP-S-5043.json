@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5043",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "1354\n52 \n53\ns\n54\ncum\n57\nwith\n\ncompelled to\nmake subsequent\nappearances until paid\nby summoning party,\nwhen witness resides\nout of parish\n \nLA R.S.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:34.089302",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.651784",
+  "summary": "compelled to make subsequent appearances until paid by summoning party, when witness resides out of parish",
+  "summary_method": "sumy",
+  "summary_char_count": 106,
+  "original_char_count": 146,
+  "compression_ratio": 0.73
+}

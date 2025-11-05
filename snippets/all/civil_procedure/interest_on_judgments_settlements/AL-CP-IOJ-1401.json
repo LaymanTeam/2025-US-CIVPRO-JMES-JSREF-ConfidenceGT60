@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1401",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 107,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(b) The postjudgment\ninterest rate in effect\nat the time of the\njudgment shall remain\nthe interest rate for\nthe duration of the\njudgment.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:29.830901",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:43.656420",
+  "summary": "(b) The postjudgment interest rate in effect at the time of the judgment shall remain the interest rate for the duration of the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 137,
+  "original_char_count": 137,
+  "compression_ratio": 1.0
+}

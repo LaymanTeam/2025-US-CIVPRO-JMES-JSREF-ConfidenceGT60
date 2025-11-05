@@ -1,0 +1,83 @@
+{
+  "snippet_id": "AL-T-TR-6920",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "3, \u00a7 66 Limitation\nof liability for\nnoneconomic dam\n \nTX CIV PRAC\n& REM \u00a7 26.003\nAttorney's Fees\n \nTX CIV PRAC\n& REM \u00a7 33.001\nProportionate\nResponsibility\n \nTX CIV PRAC &\nREM \u00a7 33.012 Am\nof Recovery\n \nTX CIV PRAC &\nREM \u00a7 33.013 Am\nof Liability\n \nTX CIV PRAC\n& REM \u00a7 41.001\nDefinitions\n \nTX CIV PRAC\n& REM \u00a7 41.003\nStandards for Reco\nof Exemplary Dam\n \n\nduring the period of\ntime the claimant will\n2sustain those costs and\nrdslosses.",
+  "confidence_scores": {
+    "actionable": 0.69,
+    "modal_verb_strength": 0.6,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "will"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:36.635576",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 3,
+      "offset_end": 4,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 72,
+      "offset_end": 73,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 117,
+      "offset_end": 118,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 175,
+      "offset_end": 176,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 219,
+      "offset_end": 220,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 264,
+      "offset_end": 265,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 305,
+      "offset_end": 306,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:32.011988",
+  "summary": "during the period of time the claimant will 2sustain those costs and rdslosses.",
+  "summary_method": "sumy",
+  "summary_char_count": 79,
+  "original_char_count": 432,
+  "compression_ratio": 0.18
+}

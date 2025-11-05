@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2110",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "secondarily liable or\nwhether their liabilities\narise from the same\nor separate acts or\nundertakings; but\nwhere the liability of\nany defendant is solely\njoint, the plaintiff shall\njoin all other persons\njointly liable with such\ndefendant.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:30.588344",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.527177",
+  "summary": "secondarily liable or whether their liabilities arise from the same or separate acts or undertakings; but where the liability of any defendant is solely joint, the plaintiff shall join all other persons jointly liable with such defendant.",
+  "summary_method": "sumy",
+  "summary_char_count": 238,
+  "original_char_count": 238,
+  "compression_ratio": 1.0
+}

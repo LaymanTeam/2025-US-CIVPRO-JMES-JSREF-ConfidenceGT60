@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-1946",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "NEW JERSEY\n \nNJ ST 2A:34-69\nNotice; opportunit\nbe heard; joinder\n \n\nA person who is\nsubject to service\nof process shall be\ny tojoined as a party to\nthe action if (1) in\nthe person's absence\ncomplete relief cannot\n\n(a) Joinder by Parties.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:30.565130",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:54.976927",
+  "summary": "A person who is subject to service of process shall be y tojoined as a party to the action if (1) in the person's absence complete relief cannot",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 237,
+  "compression_ratio": 0.61
+}

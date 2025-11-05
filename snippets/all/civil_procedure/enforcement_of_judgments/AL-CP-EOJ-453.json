@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-EOJ-453",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "eclosure and repossession or re\nts owed as government obligatio\n companies, motor vehicle coll\neditors, collection of debts in\n the Uniform Foreign Money C\nStatute of LimitationsRenew\nWithin 20 years,When\nactions upon ahas be\njudgment or decree ofof 10 \nany court of this state,not be\nof the United States ordecide\nof any state or territoryand lis\nof the United Stateshas be\nmust be commencedcontin\n enforc\nAL ST \u00a7 6-2-32of ten\n  \nAL ST\n \nA judg\nrevive\n20 yea\n \nAL ST\n \nNo ex\nissue o\non wh\nhas no\nwithin\nentry \nrevive\nmotio\n\ndgments through\nplevin of secured\nns such as taxes,\nection processes,\n bankruptcy, and\nlaims Act.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 106
+  },
+  "extracted_date": "2025-11-05T02:38:29.497802",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 413,
+      "offset_end": 414,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:19.350784",
+  "summary": "dgments through plevin of secured ns such as taxes, ection processes, bankruptcy, and laims Act.",
+  "summary_method": "sumy",
+  "summary_char_count": 96,
+  "original_char_count": 622,
+  "compression_ratio": 0.15
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-PJ-2711",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Causing tortious\ninjury in this\nCommonwealth by an\nact or omission outside\ntionthis Commonwealth\nif he regularly does\nor solicits business,\nmitedor engages in any\nother persistent\ncourse of conduct, or\nderives substantial\nyrevenue from goods\nused or consumed or\nservices rendered in\nthis Commonwealth,\nonprovided that the\ntortious injury\noccurring in this\nCommonwealth arises\nalout of the doing or\nsoliciting of business or\na persistent course of\nconduct or derivation\nof substantial\n\n \n(1) Except as otherwise\nprovided in KRS\n403.828, a court of\nthis state shall have\njurisdiction to make\nan initial child custody\ndetermination only\nif: (a) This state is\nthe home state of the\nchild on the date of\nthe commencement\nof the proceeding, or\nwas the home state of\nthe child within six\n(6) months before the\ncommencement of the\nproceeding and the\nchild is absent from\nthis state but a parent\nor person acting as a\nparent continues to\nlive in this state; or\n(b) A court of another\nstate does not have\njurisdiction under\nparagraph (a) of this\nsubsection, or a court\nof the home state of the\nchild has declined to\nexercise jurisdiction\non the ground that\nthis state is the more\nappropriate forum\nunder KRS 403.834 or\n403.836; and 1.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 208
+  },
+  "extracted_date": "2025-11-05T02:38:31.322986",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:11.373201",
+  "summary": "Causing tortious injury in this Commonwealth by an act or omission outside tionthis Commonwealth if he regularly does or solicits business, mitedor engages in any other persistent course of conduct, or derives substantial yrevenue from goods used or consumed or services rendered in this Commonwealth, onprovided that the tortious injury occurring in this Commonwealth arises alout of the doing or soliciting of business or a persistent course of conduct or derivation of substantial",
+  "summary_method": "sumy",
+  "summary_char_count": 483,
+  "original_char_count": 1224,
+  "compression_ratio": 0.39
+}

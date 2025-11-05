@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4006",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "In\ndavit and\nt must be\n0 days of\nint and\nes not have\nith answer\nding until\n receiving\nidavit and\nPlaintiff\ny have\nmination\nof records\nuired to\nailed to\nrds within\nceipt of\naffidavit\neport\n within\nceipt\nquested\nts not\n delay in\nords do",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:32.996814",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:36.279725",
+  "summary": "In davit and t must be 0 days of int and es not have ith answer ding until receiving idavit and Plaintiff y have mination of records uired to ailed to rds within ceipt of affidavit eport within ceipt quested ts not delay in ords do",
+  "summary_method": "sumy",
+  "summary_char_count": 231,
+  "original_char_count": 234,
+  "compression_ratio": 0.99
+}

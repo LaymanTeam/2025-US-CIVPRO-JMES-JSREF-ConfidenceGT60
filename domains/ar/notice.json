@@ -1,0 +1,12 @@
+{
+  "state": "AR",
+  "domain": "Notice",
+  "subdomain_count": 1,
+  "total_snippets": 1,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ar/notice/public_notice_requirements_before_an_agency\u2019s_intended:_hearing.json"
+    }
+  ]
+}

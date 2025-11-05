@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5060",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The witness\nshall utilize a common\ncarrier at the most\neconomical rate\nreasonably available.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:34.090737",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:57.110197",
+  "summary": "The witness shall utilize a common carrier at the most economical rate reasonably available.",
+  "summary_method": "sumy",
+  "summary_char_count": 92,
+  "original_char_count": 92,
+  "compression_ratio": 1.0
+}

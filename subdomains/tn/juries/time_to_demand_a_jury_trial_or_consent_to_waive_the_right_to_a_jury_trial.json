@@ -1,0 +1,16 @@
+{
+  "state": "TN",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tn/juries/time_to_demand_a_jury_trial_or_consent_to_waive_the_right_to_a_jury_trial/TN-J-TTD-8896.json"
+    },
+    {
+      "$ref": "../../snippets/tn/juries/time_to_demand_a_jury_trial_or_consent_to_waive_the_right_to_a_jury_trial/TN-J-TTD-8897.json"
+    }
+  ]
+}

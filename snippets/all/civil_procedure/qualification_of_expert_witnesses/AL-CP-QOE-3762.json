@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-QOE-3762",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "\u00a7 1912(e), in a child\nin need of protection\nor services matter, the\nstandard of proof is\nclear and convincing\nevidence\n \nMN ST JUV PROT\nRule 49.03\n \nNoneGenet\n determ\nshall b\nan exp\nan exa\ntests; \n\nic tests to\nine paternity\ne performed by\nert qualified as\nminer of genetic\nsuch an expert",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 53
+  },
+  "extracted_date": "2025-11-05T02:38:32.705081",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 49",
+      "type": "court_rule",
+      "offset_start": 136,
+      "offset_end": 143,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:31.715839",
+  "summary": "ic tests to ine paternity e performed by ert qualified as miner of genetic such an expert",
+  "summary_method": "sumy",
+  "summary_char_count": 89,
+  "original_char_count": 287,
+  "compression_ratio": 0.31
+}

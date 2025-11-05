@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-T-PL-6817",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "\u00a7 83\nBody fluid and tis\nlimited civil immu\n\n belt\n of\nity\nrcise\nes\nd\ns\n\"\n of\nr\n;\nnic\n0\nNo political\nsubdivision may\n20bring or maintain an\naction at law or in\nrmsequity against any\nfirearms or ammunition\nmanufacturer or\n16dealer for damages,\natabatement, or\ninjunctive relief\nrelating to or resulting\n9from to either the\nlawful design or\nmanufacture of\n33firearms or ammunition\nsueor the lawful marketing\nnityor sale of firearms or\n\nNone\n \n\nNoneA pers\n in goo\naccord\nthe ter\nsubch\nthe an\nlaws o\nor a fo\nshall n\ndamag\naction\nprosec\ncrimin\nthe pe\n \n20 Pa.\n \n\non who acts\nd faith in\nance with\nms of this\napter or with\natomical gift\nf another state\nreign country\not be liable for\nes in any civil\n or subject to\nution in any\nal proceeding for\nrson's act\nC.S.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 142
+  },
+  "extracted_date": "2025-11-05T02:38:36.388763",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:29.885281",
+  "summary": "NoneA pers in goo accord the ter subch the an laws o or a fo shall n damag action prosec crimin the pe",
+  "summary_method": "sumy",
+  "summary_char_count": 102,
+  "original_char_count": 755,
+  "compression_ratio": 0.14
+}

@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-SOL-4297",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 57,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "ed onClaim, in co\n law, ortort, against\n injurycare provide\npersonfrom profes\naused byservices or h\nrongfulprovided or \npleadingsshould have\nify amountprovided mu\nbut mayfiled within \nprayeryears from d\nlief andalleged act, \n damagesor neglect ex\nurt\u2019sthat if claim\n limits.health care p\nmalpractice \nleaving a fo\nin body of p\nst healthtime for filin\n mayshall be calc\nencedfrom date pl\n todiscovers pr\ntiff\u2019sof foreign o\nplaintdiscovers fa\nicalwould reaso\n\nd onNone\nfounded \negligence\n in Title 31,\n1 must be\n within one\nte claimant\nge of\n \u00a7 5298\nntract orLimitations\n a healthshall be tol\nr arisingany time th\nsionalcare provid\nealth careactual know\nwhichof act, omis\n beenneglect or k\nst beof facts tha\ntwo (2)reasonably\nate ofomission o\nomissionon which m\nceptclaim is ba\n againstfailed to di\nrovider forfact to patie\narises fromshall have, \nreign objectof, until his\natient, thensixth birthd\ng claimmalpractice\nulatedthe standar\naintiffperiod.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 143
+  },
+  "extracted_date": "2025-11-05T02:38:33.047788",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 541,
+      "offset_end": 542,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:42.504325",
+  "summary": "ed onClaim, in co law, ortort, against injurycare provide personfrom profes aused byservices or h rongfulprovided or pleadingsshould have ify amountprovided mu but mayfiled within prayeryears from d lief andalleged act, damagesor neglect ex urt\u2019sthat if claim limits.health care p malpractice leaving a fo in body of p st healthtime for filin mayshall be calc encedfrom date pl todiscovers pr tiff\u2019sof foreign o plaintdiscovers fa icalwould reaso",
+  "summary_method": "sumy",
+  "summary_char_count": 446,
+  "original_char_count": 948,
+  "compression_ratio": 0.47
+}

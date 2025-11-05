@@ -1,0 +1,35 @@
+{
+  "snippet_id": "OR-J-COV-8826",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OR",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The jurors shall be examined as to their qualifications, first by the court, then by the plaintiff, and then by the defendant (ORCP 57)",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:38.188391",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:43.045249",
+  "summary": "The jurors shall be examined as to their qualifications, first by the court, then by the plaintiff, and then by the defendant (ORCP 57)",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 135,
+  "compression_ratio": 1.0
+}

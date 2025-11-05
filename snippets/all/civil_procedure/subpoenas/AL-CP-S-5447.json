@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-5447",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 80,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OR ST \u00a7 44.090\n \nNo person connected\nwith, employed by or\nengaged in any medium\nof communication\nto the public shall\nbe required by a\nlegislative, executive\nor judicial officer or\nbody, or any other\nauthority having power\nto compel testimony\n\nenforcement unit\nincurred in reimbursing\nthe officer as provided\nin subsection (1) of\nthis section for each\nday that the officer is\nrequired to remain in\nattendance pursuant\nto the subpoena.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:34.148311",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:04.331743",
+  "summary": "No person connected with, employed by or engaged in any medium of communication to the public shall be required by a legislative, executive or judicial officer or body, or any other authority having power to compel testimony",
+  "summary_method": "sumy",
+  "summary_char_count": 224,
+  "original_char_count": 433,
+  "compression_ratio": 0.52
+}

@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-T-TR-6904",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "NJ ST 2A:15-5.15\nnew claims for pu\ndamages created\n \nNJ ST 2A:15-5.16\nnot to be informed\ncap on damages\n \nNJ ST 2A:15-5.17\nRecord referred fo\ncriminal investigat\n \nNJ ST 2A:15-97\nPersonal injury or\nwrongful death\nactions; benefits\nfrom sources other\nthan joint tortfeaso\ndisclosure; deduct\nfrom plaintiff's aw\n \nNJ ST 2A:16-66 C\nor administrative\napproval of transfe\n \nNJ ST 2A:53A-25\nLiability of accoun\nto third parties;\ndefinitions\n \nNJ ST 17:28-1.1\nAutomobile liabili\npolicy for bodily i\nor death; amount o\ncoverage; uninsure\nand underinsured\nmotorist coverage\n \nNJ ST 39:6A-1.1\nShort title; Autom\nInsurance Cost\nReduction Act;\nlegislative finding\ndeclarations\n \nNJ ST 59:9-2 Inte\nand limitations on\njudgments\n \nNEW MEXICO\n \nNM ST \u00a7 39-1A-4\nApproval of transf\n\n No\nnitive\n Jury\n of\nr\nion\nr;\nion\nard\nourt\nr\ntant\nty\nnjury\nf\nd\nobile\ns and\nrest\nCourt approval\nrequired for transfer of\nstructured settlement\nerspayment rights\n\nNone\n \n\nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 148
+  },
+  "extracted_date": "2025-11-05T02:38:36.628340",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 735,
+      "offset_end": 736,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:31.639099",
+  "summary": "Personal injury or wrongful death actions; benefits from sources other than joint tortfeaso disclosure; deduct from plaintiff's aw",
+  "summary_method": "sumy",
+  "summary_char_count": 130,
+  "original_char_count": 942,
+  "compression_ratio": 0.14
+}

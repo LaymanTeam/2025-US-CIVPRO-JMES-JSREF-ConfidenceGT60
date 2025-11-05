@@ -1,0 +1,21 @@
+{
+  "state": "KY",
+  "domain": "ArbitrationAwards",
+  "subdomain_count": 4,
+  "total_snippets": 4,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ky/arbitrationawards/arbitration_awards.json"
+    },
+    {
+      "$ref": "../../subdomains/ky/arbitrationawards/immunity_of_mediators,_arbitrators_and_adr_neutrals.json"
+    },
+    {
+      "$ref": "../../subdomains/ky/arbitrationawards/statutes_and_regulations.json"
+    },
+    {
+      "$ref": "../../subdomains/ky/arbitrationawards/timing_for_notice_of_arbitration_hearing.json"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4646",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "n or \nropertyNC ST \u00a7 1-\nates \nstances\ninjury, loss,\nmage not\nrent to the\nhe time\n and the\ndefect or\niscovered\nasonably\nd by\n two or\nfter the\nf the last\nfendant\no the cause\nit must\ned within\nm the date\n made:\nthing herein\nstrued to\ntatute of\n any such\nhree years.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:33.862542",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 19,
+      "offset_end": 20,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:49.473874",
+  "summary": "n or ropertyNC ST \u00a7 1- ates stances injury, loss, mage not rent to the he time and the defect or iscovered asonably d by two or fter the f the last fendant o the cause it must ed within m the date made: thing herein strued to tatute of any such hree years.",
+  "summary_method": "sumy",
+  "summary_char_count": 256,
+  "original_char_count": 262,
+  "compression_ratio": 0.98
+}

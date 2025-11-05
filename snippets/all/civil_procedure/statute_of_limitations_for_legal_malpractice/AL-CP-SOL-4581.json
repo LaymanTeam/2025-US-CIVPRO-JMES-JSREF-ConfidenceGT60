@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4581",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 7,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "12-301\nfNone\nf an \nofessional\n not\nedical\n based\nor tort, is\nhich shall\n from the\novery of\n action\ntime the\nion should\niscovered.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "should"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:33.846591",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:47.986698",
+  "summary": "12-301 fNone f an ofessional not edical based or tort, is hich shall from the overy of action time the ion should iscovered.",
+  "summary_method": "sumy",
+  "summary_char_count": 124,
+  "original_char_count": 129,
+  "compression_ratio": 0.96
+}

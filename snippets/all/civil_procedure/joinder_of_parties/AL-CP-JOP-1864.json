@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-JOP-1864",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "In any action\nin which persons not\nasserting any right to\nrecover jointly join\nas plaintiffs, and in\nwhich the relief sought\nis not wholly equitable,\nthe entry fee shall be\nan amount equal to\nthe aggregate of the\nentry fees which would\nhave been required had\nseparate actions been\nbrought.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "would"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:30.549997",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:53.163091",
+  "summary": "In any action in which persons not asserting any right to recover jointly join as plaintiffs, and in which the relief sought is not wholly equitable, the entry fee shall be an amount equal to the aggregate of the entry fees which would have been required had separate actions been brought.",
+  "summary_method": "sumy",
+  "summary_char_count": 289,
+  "original_char_count": 289,
+  "compression_ratio": 1.0
+}

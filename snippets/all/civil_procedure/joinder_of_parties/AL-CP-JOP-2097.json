@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-JOP-2097",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Change of Parties\n \nPA ST RCP Rule\n2252 Right to Join\nAdditional Defend\n \n\ningsaction must be joined\non the same side as\nplaintiffs or defendants.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:30.586589",
+  "citations": [
+    {
+      "text": "Rule\n2252",
+      "type": "court_rule",
+      "offset_start": 30,
+      "offset_end": 39,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:58.167460",
+  "summary": "PA ST RCP Rule 2252 Right to Join Additional Defend",
+  "summary_method": "sumy",
+  "summary_char_count": 51,
+  "original_char_count": 146,
+  "compression_ratio": 0.35
+}

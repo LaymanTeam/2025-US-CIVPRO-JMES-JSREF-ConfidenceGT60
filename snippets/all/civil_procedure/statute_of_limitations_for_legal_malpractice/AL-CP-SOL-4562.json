@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-SOL-4562",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "This table does \nimitationTolling of L\nlicable toPeriod Spe\nracticeLegal Mal\nAction\nst attorney-None\neglect or \n duty\u201d must\ned within\n-8\natute of\npplicable\ninst legal\nider for act\n or failure\no claim.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:33.840590",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:47.547908",
+  "summary": "This table does imitationTolling of L licable toPeriod Spe racticeLegal Mal Action st attorney-None eglect or duty\u201d must ed within -8 atute of pplicable inst legal ider for act or failure o claim.",
+  "summary_method": "sumy",
+  "summary_char_count": 196,
+  "original_char_count": 200,
+  "compression_ratio": 0.98
+}

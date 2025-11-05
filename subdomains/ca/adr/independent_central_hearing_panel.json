@@ -1,0 +1,13 @@
+{
+  "state": "CA",
+  "domain": "ADR",
+  "subdomain": "Independent Central Hearing Panel",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ca/adr/independent_central_hearing_panel/CA-A-ICH-6981.json"
+    }
+  ]
+}

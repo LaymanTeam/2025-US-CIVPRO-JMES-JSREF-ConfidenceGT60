@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4487",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "on a judgement:\nrs\ns upon\nents or decrees\nrts of record of\nited States or\n or of any other\nf the United\n, shall, except as\nise provided,\nmenced only\n six years\ns to recover back\n based upon any\nl interpretation\nate or federal\n differing\nr overruling a\nus interpretation",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:33.613235",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:45.790635",
+  "summary": "on a judgement: rs s upon ents or decrees rts of record of ited States or or of any other f the United , shall, except as ise provided, menced only six years s to recover back based upon any l interpretation ate or federal differing r overruling a us interpretation",
+  "summary_method": "sumy",
+  "summary_char_count": 265,
+  "original_char_count": 269,
+  "compression_ratio": 0.99
+}

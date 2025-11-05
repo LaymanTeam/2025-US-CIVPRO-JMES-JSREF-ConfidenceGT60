@@ -1,0 +1,34 @@
+{
+  "snippet_id": "SC-A-AA-7657",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "SC",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "An award shall be made within the time fixed by the agreement or, if not so fixed, within such time as the court orders on application of a party (S.C. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:37.111305",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:13.251184",
+  "summary": "An award shall be made within the time fixed by the agreement or, if not so fixed, within such time as the court orders on application of a party (S.C. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 161,
+  "original_char_count": 161,
+  "compression_ratio": 1.0
+}

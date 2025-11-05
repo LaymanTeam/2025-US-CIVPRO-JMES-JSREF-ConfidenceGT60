@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-PJ-2561",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(2) Subsection (1)\nis the exclusive\njurisdictional basis\nfor making a child\ncustody determination\nby a court of this\n\nof the complaint in the\naction to the defendant\nat the address of\nthe defendant then\nrecorded with the\ndivision, or the\nDepartment of Legal\nAffairs.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 45
+  },
+  "extracted_date": "2025-11-05T02:38:31.296580",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:07.507621",
+  "summary": "(2) Subsection (1) is the exclusive jurisdictional basis for making a child custody determination by a court of this",
+  "summary_method": "sumy",
+  "summary_char_count": 116,
+  "original_char_count": 266,
+  "compression_ratio": 0.44
+}

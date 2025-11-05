@@ -1,0 +1,111 @@
+{
+  "snippet_id": "AL-CP-SOL-3935",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "AR ST \u00a7 16-5\nInjunctions\n \nAR ST \u00a7 16-5\nImproper act o\n \nAR ST \u00a7 16-1\nLimitations\n \nAR ST \u00a7 16-1\nClaim for gen\ndamages\n \nAR ST \u00a7 16-1\nFalse and unre\npleadings\n \nAR ST \u00a7 16-1\nTolling of the\nlimitations\n \n\n6-119establish reas\ncause for fili\nthrough affid\n6-120expert in sam\nf partyof medical pr\nas each defen\n14-203Affidavit mu\nsigned under\nstate specific\n14-205The expert's \neralwith the appl\nstandard of c\nissue; (B) Th\n14-209qualification\nasonableexpert's opin\nhow the appl\nstandard of c\n14-212been breache\n statute ofThe expert's \nto how the br\napplicable sta\ncare resulted\nor death.\u201d\n \nAR ST \u00a7 16-\n \nPleading in a\nmedical injur\nnot specify th\nof damages c\nbut only cont\ngeneral alleg\ndamages and\ndamages are \nminimum or \njurisdictional\nthe court\n \nAR ST \u00a7 16-\n \n\nonableinvolves dis\nngforeign obje\navit ofperson\u2019s bod\ne typeobject is not\nacticeor could not\ndant.have been d\nst bewithin limit\n oath andthen action m\nally: \u201c(A)commenced\nfamiliarity(1) year from\nicableof date of di\nare indate object r\ne expert'sshould have\ns; (C) Thediscovered\nion as to \nicableAR ST \u00a7 16\nare has \nd; and (D)\nopinion as\neach of the\nndard of\n in injury\n114-209\nction for\ny must\ne amount\nlaimed,\nain a\nation of\n state that\nwithin any\nmaximum\n limits of\n114-205\n\ncovery ofno medical\nct in injureddiscovered\ny andnot reasona\n discoveredbeen discov\n reasonablyto claimant\niscoveredbirthday th\nation periodmay be com\nust beby the earli\n within oneyears after \n the earlierof injury or\nscovery orreasonably\neasonablybeen discov\n beenclaimant\u2019s \nbirthday\n \n-114-203AR ST \u00a7 16\n \nStatute of l\nmay be toll\n(90) days if\nserves writ\nintention to\ninjury actio\nthirty (30) \nexpiration o\nlimitation p\nWritten not\nserved by c\nreturn recei\nupon defen\nto have cau\nand notice \n\u201c(A) The p\nname, date\npresent add\nat the time \nat issue, an\nsecurity nu\nThe date or\ntreatment in\nand a summ\nthe alleged\nconduct; an\nnames and \nof the know\ncare provid\nto the alleg\nPlaintiff mu\nauthorizatio\nmedical rec\nenabling de\nto obtain pe\nmedical rec\nand release\n\n injury is\n or could\nbly have\nered prior\n\u2019s eleventh\nen action\nmenced\ner of two\ndiscovery\n after injury\n should have\nered or\nnineteenth\n-114-203\nimitations\ned for ninety\n plaintiff\nten notice of\n file medical\nn within\ndays prior to\nf applicable\neriod.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "could",
+      "must",
+      "may",
+      "could",
+      "should"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 385
+  },
+  "extracted_date": "2025-11-05T02:38:32.976560",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 33,
+      "offset_end": 34,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 63,
+      "offset_end": 64,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 90,
+      "offset_end": 91,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 127,
+      "offset_end": 128,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 167,
+      "offset_end": 168,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 595,
+      "offset_end": 596,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 757,
+      "offset_end": 758,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1068,
+      "offset_end": 1069,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1547,
+      "offset_end": 1548,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:34.902398",
+  "summary": "Statute of l may be toll (90) days if serves writ intention to injury actio thirty (30) expiration o limitation p Written not served by c return recei upon defen to have cau and notice \u201c(A) The p name, date present add at the time at issue, an security nu The date or treatment in and a summ the alleged conduct; an names and of the know care provid to the alleg Plaintiff mu authorizatio medical rec enabling de to obtain pe medical rec and release",
+  "summary_method": "sumy",
+  "summary_char_count": 449,
+  "original_char_count": 2260,
+  "compression_ratio": 0.2
+}

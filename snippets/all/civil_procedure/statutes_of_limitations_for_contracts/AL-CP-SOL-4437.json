@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-SOL-4437",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "DE ST TI 6 \u00a7 \n2A-506action\n detaile\nthe mu\nin the \nand cr\n\ned after the\ntion of 20 years\nhe date the\nent was entered\n action based\nuch a judgment\ne instituted after\npiration of 25\nfrom the date the\nent was entered,\nt that there shall\ntime limitation\n issuance of\nxecution or the\ntion of such\n if the judgment\nndered in an\n to recover\nes for personal\n caused by sexual\nt where the party\n at fault for such\n was convicted of\ntion of section\n or 53a-70a.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 88
+  },
+  "extracted_date": "2025-11-05T02:38:33.590964",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 11,
+      "offset_end": 12,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:44.917612",
+  "summary": "ed after the tion of 20 years he date the ent was entered action based uch a judgment e instituted after piration of 25 from the date the ent was entered, t that there shall time limitation issuance of xecution or the tion of such if the judgment ndered in an to recover es for personal caused by sexual t where the party at fault for such was convicted of tion of section or 53a-70a.",
+  "summary_method": "sumy",
+  "summary_char_count": 384,
+  "original_char_count": 451,
+  "compression_ratio": 0.85
+}

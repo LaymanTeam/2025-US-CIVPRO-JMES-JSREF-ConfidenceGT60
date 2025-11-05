@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-RFS-3828",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "An\nopposing party has 30\ndays after service of a\nbrief to serve and file\nan answer brief and\nsupporting documents.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:32.788035",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:33.090217",
+  "summary": "An opposing party has 30 days after service of a brief to serve and file an answer brief and supporting documents.",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 114,
+  "compression_ratio": 1.0
+}

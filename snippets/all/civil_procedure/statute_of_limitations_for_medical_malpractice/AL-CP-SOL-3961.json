@@ -1,0 +1,72 @@
+{
+  "snippet_id": "AL-CP-SOL-3961",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "FL ST \u00a7 95.11\nLimitations ot\nfor the recove\nproperty\n \nFL ST \u00a7 766.1\nMedical negli\ncases; reasona\ninvestigation \nbefore filing\n \nFL ST \u00a7 766.1\nNotice before\naction for med\nnegligence; pr\nscreening peri\noffers for adm\nof liability and\narbitration; in\ndiscovery; rev\n \nFL ST \u00a7 766.2\nPresuit invest\nof medical ne\nclaims and de\nprospective pa\n \n\nand that defe\nher thannegligence ca\nry of realclaimant\u2019s in\nClaimant mu\nsupport for g\n04file medical n\ngenceaction throug\nbleverified writt\nrequiredopinion from\nexpert provid\nof serving no\n06intent to file \n filingDefendant or\nicalrequired to c\nesuitsimilar inves\nod;and provide c\nissionwith expert o\n forshowing lack\nformalgrounds for m\niewnegligence ac\n \n03FL ST \u00a7 766\nigation \ngligencePrior to filing\nfenses bynegligence co\nrtiesclaimant mus\npotential defe\nof intent to fi\ncertified mai\nreceipt reque\nNotice must \nif available, \u201c\nof all known\ncare provider\nthe claimant \ninjuries comp\nof subsequen\nthe alleged a\nnegligence, a\nhealth care p\nduring the 2-\nprior to the a\nact of neglige\ntreated or eva\nthe claimant,\ncopies of all \nmedical reco\nupon by the e\nsigning the a\nAfter receipt\npotential defe\ndefendants\u2019 i\nhave 90 days\nreview of spe\n\nndant\u2019sof incident o\nusedincident rea\njury.should have\nst providediscovered.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "should"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 205
+  },
+  "extracted_date": "2025-11-05T02:38:32.984942",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 61,
+      "offset_end": 62,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 135,
+      "offset_end": 136,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 273,
+      "offset_end": 274,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 707,
+      "offset_end": 708,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:35.282175",
+  "summary": "igation gligencePrior to filing fenses bynegligence co rtiesclaimant mus potential defe of intent to fi certified mai receipt reque Notice must if available, \u201c of all known care provider the claimant injuries comp of subsequen the alleged a negligence, a health care p during the 2- prior to the a act of neglige treated or eva the claimant, copies of all medical reco upon by the e signing the a After receipt potential defe defendants\u2019 i have 90 days review of spe",
+  "summary_method": "sumy",
+  "summary_char_count": 466,
+  "original_char_count": 1261,
+  "compression_ratio": 0.37
+}

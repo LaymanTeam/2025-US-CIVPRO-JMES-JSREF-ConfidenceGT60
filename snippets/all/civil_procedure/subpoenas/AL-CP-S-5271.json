@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5271",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "50.205\ne by any person\nt adequate\n to obey a\nena served upon\nrson may be\nd a contempt of\nurt from which\nbpoena issued.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:34.122121",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.063386",
+  "summary": "50.205 e by any person t adequate to obey a ena served upon rson may be d a contempt of urt from which bpoena issued.",
+  "summary_method": "sumy",
+  "summary_char_count": 117,
+  "original_char_count": 118,
+  "compression_ratio": 0.99
+}

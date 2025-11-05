@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-5000",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "On timely\nmotion, the court by\nwhich a subpoena was\nissued shall quash or\nmodify the subpoena\nif it: (i) Fails to allow\nreasonable time for\ncompliance; (ii)\nrequires a resident of\nthis state who is not\na party or an officer\nof a party to travel\nto a place more than\n100 miles from the\nplace where that person\nresides, is employed\nor regularly transacts\nbusiness in person or\nrequires a nonresident\nwho is not a party or\nan officer of a party to\ntravel to a place more\nthan 100 miles from\nthe place where the\nnonresident was served\nwith the subpoena, is\nemployed or regularly\ntransacts business,\nexcept that, subject\nto the provisions\nof subsection (c)\n(3)(B)(iii), such a\nnonparty may in\norder to attend trial be\n\n \nUnless the personal\nattendance of a\ncustodian of the\nbusiness records\nand the production\nof original business\nrecords are required\nunder subsection\n(d), it is sufficient\ncompliance with a\nsubpoena of business\nrecords if a custodian\nof the business records\ndelivers to the clerk\nof the court by mail\nor otherwise a true\nand correct copy of all\nthe records described\nin the subpoena and\nmails a copy of the\naffidavit accompanying\nthe records to the\nparty or attorney\nrequesting them within\n14 days after receipt\nof the subpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 219
+  },
+  "extracted_date": "2025-11-05T02:38:34.083471",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:55.322545",
+  "summary": "On timely motion, the court by which a subpoena was issued shall quash or modify the subpoena if it: (i) Fails to allow reasonable time for compliance; (ii) requires a resident of this state who is not a party or an officer of a party to travel to a place more than 100 miles from the place where that person resides, is employed or regularly transacts business in person or requires a nonresident who is not a party or an officer of a party to travel to a place more than 100 miles from the place where the nonresident was served with the subpoena, is employed or regularly transacts business, except that, subject to the provisions of subsection (c) (3)(B)(iii), such a nonparty may in order to attend trial be",
+  "summary_method": "sumy",
+  "summary_char_count": 712,
+  "original_char_count": 1242,
+  "compression_ratio": 0.57
+}

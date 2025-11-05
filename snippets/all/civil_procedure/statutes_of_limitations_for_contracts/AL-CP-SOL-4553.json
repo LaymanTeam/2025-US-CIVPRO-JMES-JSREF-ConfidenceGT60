@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4553",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "WI ST 402.725\n \n\nAnd whether so\n or not, no action\nt a person who\nave resided in\nate during the ten\nnext preceding\nction shall be\nht upon any such\nent or decree\ned more than\nars before the\nencement of such\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:33.638991",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:47.359731",
+  "summary": "And whether so or not, no action t a person who ave resided in ate during the ten next preceding ction shall be ht upon any such ent or decree ed more than ars before the encement of such .",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 207,
+  "compression_ratio": 0.91
+}

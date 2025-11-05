@@ -1,0 +1,32 @@
+{
+  "snippet_id": "PA-V-VTL-10396",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "PA",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "Change of venue can be made to any other county where the action could originally have been brought\nPa. R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "can",
+      "could"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:40.261175",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:12.685483",
+  "summary": "Change of venue can be made to any other county where the action could originally have been brought Pa. R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 110,
+  "original_char_count": 110,
+  "compression_ratio": 1.0
+}

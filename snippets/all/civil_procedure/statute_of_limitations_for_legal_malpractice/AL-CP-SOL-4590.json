@@ -1,0 +1,71 @@
+{
+  "snippet_id": "AL-CP-SOL-4590",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "IL ST CH 735\n5/13-216 Stay\n \nINDIANA\n \nIN ST 34-11-2\nProfessional s\nrelated action\n \nIN ST 34-11-4\nTolling of tim\nnonresident\n \nIN ST 34-11-5\nConcealing ca\naction\n \nIN ST 34-11-6\nAccrual of act\n \nIOWA\n \nIA ST \u00a7 614.1\n \nIA ST \u00a7 614.6\nNonresident o\nunknown defe\n \nIA ST \u00a7 614.8\nand persons w\nmental illness\n \nIA ST \u00a7 614.1\nInjunction\n \nKANSAS\n \n\n \u00a7\n of action\nNone\n \n-3\nervices\ns\n-1\ne while\n-1\nuse of\n-1\nion\nNone\n \n Period\nr\nndant\n Minors\nith\n3\nNone\n \n\nwithin 2 yea\nthe time the\n\u201cknew or re\nshould have\nthe injury fo\ndamages are\nIn any event\nagainst attor\nattorney em\nnot be comm\nmore than 6\ndate of occu\nact or omiss\n \nIL ST CH 7\n5/13-214.3\n \nAction for d\nagainst \u201coth\nbased on co\nor tort arisin\nprofessional\nrendered or \nbe rendered\nbe commenc\nfiled within \nyears from d\nomission, or\nissue.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 150
+  },
+  "extracted_date": "2025-11-05T02:38:33.849764",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 209,
+      "offset_end": 210,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 225,
+      "offset_end": 226,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 268,
+      "offset_end": 269,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 313,
+      "offset_end": 314,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 345,
+      "offset_end": 346,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:48.191143",
+  "summary": "within 2 yea the time the \u201cknew or re should have the injury fo damages are In any event against attor attorney em not be comm more than 6 date of occu act or omiss",
+  "summary_method": "sumy",
+  "summary_char_count": 164,
+  "original_char_count": 790,
+  "compression_ratio": 0.21
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "MN-N-SCF-9790",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "MN",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Where compliance costs exceed $25,000, a business\u00a0with fewer than 50 full-time employees may file a written statement seeking exemption from rules (Minn. Stat.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:39.789990",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:18.795709",
+  "summary": "Where compliance costs exceed $25,000, a business\u00a0with fewer than 50 full-time employees may file a written statement seeking exemption from rules (Minn. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 159,
+  "original_char_count": 159,
+  "compression_ratio": 1.0
+}

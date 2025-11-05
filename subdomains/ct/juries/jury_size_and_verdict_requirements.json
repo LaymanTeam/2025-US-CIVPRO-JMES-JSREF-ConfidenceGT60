@@ -1,0 +1,16 @@
+{
+  "state": "CT",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ct/juries/jury_size_and_verdict_requirements/CT-J-JS&-8470.json"
+    },
+    {
+      "$ref": "../../snippets/ct/juries/jury_size_and_verdict_requirements/CT-J-JS&-8472.json"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "snippet_id": "AL-CP-SOL-4432",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/15 - Statutes of Limitations for Contracts.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statutes of Limitations for Contracts",
+  "text": "Statute of limitatio\n(Leases)\n \nCOLORADO\n \nCO ST \u00a7 13-80-10\nGeneral limitation\nactions--three year\n \nCO ST \u00a7 13-80-10\nGeneral limitation\nactions--six years\n \nCO ST CTY CT R\nRule 358 ENTRY \nSATISFACTION O\nJUDGMENT\n \nCO ST \u00a7 4-2-725\nStatute of limitatio\ncontracts for sale\n \nCO ST \u00a7 4-2.5-50\nStatute of limitatio\n(Leases)\n \nCO ST \u00a7 4-3-118\nStatute of limitatio\n(Negotiable\nInstruments)\n \nCO ST \u00a7 4-4-111\nStatute of limitatio\n(Bank Deposits an\nCollections)\n \nCO ST \u00a7 4-5-115\nStatute of limitatio\n(Letters of Credit)\n \nCONNECTICUT\n \nCT ST \u00a7 52-576\nActions for accoun\non simple or impli\ncontracts\n \nCT ST \u00a7 52-581 A\non oral contract to\nbrought within thr\nyears\n \n\nns\n3 years\n \n1\n of\ns\n3.5\n of\nCP\nAND\nF\nns in\n6\nns\nns\nns\nd\nns\n3 years\n \nt or\ned\nction\n be\nee\n\n3 years\n \n6 years\n \n\nContracts for sale: 3All ac\nyearsa liqui\n or an u\nLease: 3 yearsdeterm\n of mo\nperson\naction\nthe en\nrights \ninstrum\nthe pa\neviden\nand al\nreplev\nposses\nproper\nunder \nsecuri\nyears\n \nJudge\nshall, \nfrom t\njudgm\njudgm\nenter a\nin the \n(Rule \nthe jud\npursua\n354(h\n \nNo differences to timeAction\nperiods.6 year\n  \nPayme\nremun\nemplo\n \nAction\nNo ex\nenforc\nfor mo\nrender\n\ntions to recover\ndated debt\nnliquidated,\ninable amount\nney due to the\n bringing the\n, all actions for\nforcement of\nset forth in any\nent securing\nyment of or\ncing any debt,\nl actions of\nin to recover the\nsion of personal\nty encumbered\nany instrument\nng any debt: 6\nments: The clerk\nafter 6 years\nhe entry of final\nent, satisfy the\nent and shall\n full satisfaction\njudgment record\n379(c)) unless\ngment is revived\nnt to Rule\n).",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 279
+  },
+  "extracted_date": "2025-11-05T02:38:33.588909",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 49,
+      "offset_end": 50,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 107,
+      "offset_end": 108,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 358",
+      "type": "court_rule",
+      "offset_start": 173,
+      "offset_end": 181,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 221,
+      "offset_end": 222,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 279,
+      "offset_end": 280,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 328,
+      "offset_end": 329,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 392,
+      "offset_end": 393,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 462,
+      "offset_end": 463,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 535,
+      "offset_end": 536,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 600,
+      "offset_end": 601,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:44.849304",
+  "summary": "Contracts for sale: 3All ac yearsa liqui or an u Lease: 3 yearsdeterm of mo person action the en rights instrum the pa eviden and al replev posses proper under securi years",
+  "summary_method": "sumy",
+  "summary_char_count": 172,
+  "original_char_count": 1556,
+  "compression_ratio": 0.11
+}

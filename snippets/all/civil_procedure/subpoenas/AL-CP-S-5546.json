@@ -1,0 +1,85 @@
+{
+  "snippet_id": "AL-CP-S-5546",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 92,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "TEXAS\n \nTX CIV PRAC &\nREM \u00a7 22.001 Wi\nFees\n \nTX CIV PRAC\n& REM \u00a7 22.002\nDistance for Subp\n \nTX CIV PRAC &\nREM \u00a7 22.003 Fee\nWitnesses Summo\nby a State Agency\n \nTX CIV PRAC\n& REM \u00a7 22.004\nFee for Production\nor Certification of\nDocuments\n \nTX CIV PRAC\n& REM \u00a7 22.011\nPrivilege from Arr\n \nTX R RCP Rule 1\nForm\n \nTX R RCP Rule 1\nRequired Actions\n\npromptly and in any\nevent at or before\nthe time specified\nin the subpoena for\ncompliance therewith,\nmay: (1) quash or\nmodify the subpoena\nif it is unreasonable\nand oppressive; or (2)\ncondition denial of\nthe motion upon the\nadvancement by the\nperson in whose behalf\nthe subpoena is issued\nof the reasonable costs\nof producing the books,\npapers, documents,\nelectronically stored\ninformation or tangible\nthings.",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 137
+  },
+  "extracted_date": "2025-11-05T02:38:34.163297",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 26,
+      "offset_end": 27,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 63,
+      "offset_end": 64,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 110,
+      "offset_end": 111,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 177,
+      "offset_end": 178,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 255,
+      "offset_end": 256,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 294,
+      "offset_end": 300,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 317,
+      "offset_end": 323,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:41:05.893370",
+  "summary": "promptly and in any event at or before the time specified in the subpoena for compliance therewith, may: (1) quash or modify the subpoena if it is unreasonable and oppressive; or (2) condition denial of the motion upon the advancement by the person in whose behalf the subpoena is issued of the reasonable costs of producing the books, papers, documents, electronically stored information or tangible things.",
+  "summary_method": "sumy",
+  "summary_char_count": 408,
+  "original_char_count": 750,
+  "compression_ratio": 0.54
+}

@@ -1,0 +1,44 @@
+{
+  "snippet_id": "PA-A-PSO-7190",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "PA",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "A participant desiring to appeal shall, within 30 days after the service file exceptions to the proposed report (1 Pa. Code \u00a7 35.211)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:36.760496",
+  "citations": [
+    {
+      "text": "FullLawCitation('1 Pa. Code \u00a7 35.211', groups={'title': '1', 'reporter': 'Pa. Code', 'section': '35.211'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 113,
+      "offset_end": 132,
+      "method": "eyecite",
+      "metadata": {
+        "title": "1",
+        "reporter": "Pa. Code",
+        "section": "35.211"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:24.592626",
+  "summary": "A participant desiring to appeal shall, within 30 days after the service file exceptions to the proposed report (1 Pa. Code \u00a7 35.211)",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 133,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,18 @@
+{
+  "state": "CT",
+  "domain": "ArbitrationAwards",
+  "subdomain_count": 3,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/ct/arbitrationawards/arbitration_awards.json"
+    },
+    {
+      "$ref": "../../subdomains/ct/arbitrationawards/immunity_of_mediators,_arbitrators_and_adr_neutrals.json"
+    },
+    {
+      "$ref": "../../subdomains/ct/arbitrationawards/timing_for_notice_of_arbitration_hearing.json"
+    }
+  ]
+}

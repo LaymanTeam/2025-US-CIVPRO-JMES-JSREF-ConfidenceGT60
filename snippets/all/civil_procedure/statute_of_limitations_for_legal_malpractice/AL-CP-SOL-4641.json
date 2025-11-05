@@ -1,0 +1,100 @@
+{
+  "snippet_id": "AL-CP-SOL-4641",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "When comme\nof action staye\nprevented\n \nNEW YORK\n \nNY CPLR \u00a7 2\nMethod of com\nperiods of lim\ngenerally\n \nNY CPLR \u00a7 2\nof commence\naction; deman\narbitration\n \nNY CPLR \u00a7 2\nDefendant's a\nfrom state or r\nunder false na\n \nNY CPLR \u00a7 2\nInfancy, insan\n \nNY CPLR \u00a7 2\n \nNY CPLR \u00a7 2\nActions to be\ncommenced w\nthree years: fo\npayment of m\ncollected on e\nfor penalty cre\nby statute; to \nchattel; for inj\nproperty; for p\ninjury; for ma\nother than me\ndental or podi\nmalpractice; t\nmarriage on th\nof fraud\n \nNORTH CAR\n \nNC ST \u00a7 1-15\nruns from acc\naction\n \nNC ST \u00a7 1-17\nDisabilities\n \n\nncement\nd or\nNone\n \n03\nputing\nitation\n04 Stay\nment of\nd for\n07\nbsence\nesidence\nme\n08\nity\n09 War\n14\nithin\nr non-\noney\nxecution;\nated\nrecover\nury to\nersonal\nlpractice\ndical,\natric\no annul a\ne ground\nOLINANone\n \n Statute\nrual of\n\nAction for d\nbased on ma\nother than m\ndental, or po\nmalpractice,\neither contra\ntheory must\nwithin three\n \nNY CPLR \u00a7\n \nExcept whe\nprovided by\na cause of a\nmalpractice \nof the perfor\nor failure to\nprofessional\nshall be dee\naccrue at the\n\namagesNone\nlpractice, \nedical,\ndiatric\n founded on\nct or tort\n be brought\n years.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "shall"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 212
+  },
+  "extracted_date": "2025-11-05T02:38:33.861353",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 58,
+      "offset_end": 59,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 111,
+      "offset_end": 112,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 163,
+      "offset_end": 164,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 222,
+      "offset_end": 223,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 251,
+      "offset_end": 252,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 265,
+      "offset_end": 266,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 507,
+      "offset_end": 508,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 543,
+      "offset_end": 544,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 907,
+      "offset_end": 908,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:40:49.352423",
+  "summary": "03 puting itation 04 Stay ment of d for 07 bsence esidence me 08 ity 09 War 14 ithin r non- oney xecution; ated recover ury to ersonal lpractice dical, atric o annul a e ground OLINANone",
+  "summary_method": "sumy",
+  "summary_char_count": 186,
+  "original_char_count": 1110,
+  "compression_ratio": 0.17
+}

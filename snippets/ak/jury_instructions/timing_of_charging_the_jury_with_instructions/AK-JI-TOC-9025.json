@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AK-JI-TOC-9025",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AK",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The court shall instruct the jury following close of evidence, before or after closing arguments, and may give the jury such instructions as it deems necessary at any stage of the trial (Alaska R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:39.158372",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:54.952863",
+  "summary": "The court shall instruct the jury following close of evidence, before or after closing arguments, and may give the jury such instructions as it deems necessary at any stage of the trial (Alaska R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 201,
+  "original_char_count": 201,
+  "compression_ratio": 1.0
+}

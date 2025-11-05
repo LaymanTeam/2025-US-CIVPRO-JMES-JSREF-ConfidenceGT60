@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-4913",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 23,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Except as otherwise\nprovided, the clerks\nfshall issue to any\nprosecuting officer, and\nto any party plaintiff\nanceor defendant, in any\ncause, civil or criminal,\npending before such\ncumcourts, or to the counsel\ns,of the party, writs of\nsubpoena for witnesses,\nin blank, so that the\nes;names of the witnesses\nanto be summoned may\nbe inserted after the\nissuing of the writs.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 62
+  },
+  "extracted_date": "2025-11-05T02:38:34.069935",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:54.086177",
+  "summary": "Except as otherwise provided, the clerks fshall issue to any prosecuting officer, and to any party plaintiff anceor defendant, in any cause, civil or criminal, pending before such cumcourts, or to the counsel s,of the party, writs of subpoena for witnesses, in blank, so that the es;names of the witnesses anto be summoned may be inserted after the issuing of the writs.",
+  "summary_method": "sumy",
+  "summary_char_count": 370,
+  "original_char_count": 370,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "LA-A-I-7067",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "LA",
+  "domain": "ADR",
+  "subdomain": "Intervention",
+  "text": "A non-party seeking to intervene shall file a motion stating the specific grounds for the intervention\n(LAC 1:III.703)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:36.748519",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:08.068539",
+  "summary": "A non-party seeking to intervene shall file a motion stating the specific grounds for the intervention",
+  "summary_method": "sumy",
+  "summary_char_count": 102,
+  "original_char_count": 118,
+  "compression_ratio": 0.86
+}

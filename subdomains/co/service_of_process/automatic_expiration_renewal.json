@@ -1,0 +1,13 @@
+{
+  "state": "CO",
+  "domain": "Service of Process",
+  "subdomain": "Automatic Expiration/Renewal",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/co/service_of_process/automatic_expiration_renewal/CO-SOP-AE-10046.json"
+    }
+  ]
+}

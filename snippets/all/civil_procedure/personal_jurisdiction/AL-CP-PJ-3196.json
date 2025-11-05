@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3196",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 109,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "this State from the\ndefendant through a\ncarrier without regard\nto where delivery to\nthe carrier occurred.",
+  "confidence_scores": {
+    "actionable": 0.67,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.9,
+    "modal_verbs": [],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:31.418415",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:21.038837",
+  "summary": "this State from the defendant through a carrier without regard to where delivery to the carrier occurred.",
+  "summary_method": "sumy",
+  "summary_char_count": 105,
+  "original_char_count": 105,
+  "compression_ratio": 1.0
+}

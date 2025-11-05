@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5291",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 64,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "For each\ne forfeit to the\nved party a\not exceeding\n be ascertained\njudged by the\nin which he\nbpoenaed to\n; and b.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:34.125431",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:01.446548",
+  "summary": "For each e forfeit to the ved party a ot exceeding be ascertained judged by the in which he bpoenaed to ; and b.",
+  "summary_method": "sumy",
+  "summary_char_count": 112,
+  "original_char_count": 113,
+  "compression_ratio": 0.99
+}

@@ -1,0 +1,19 @@
+{
+  "state": "GU",
+  "state_code": "GU",
+  "domain_count": 3,
+  "subdomain_count": 4,
+  "total_snippets": 4,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/gu/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/gu/class_action.json"
+    },
+    {
+      "$ref": "../domains/gu/jury_instructions.json"
+    }
+  ]
+}

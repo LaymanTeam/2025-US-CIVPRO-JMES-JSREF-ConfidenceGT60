@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-EOJ-666",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 64,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "\u00a7 23110\nIndemnity Where\nProperty Claimed \nThird Party, Et seq\n \nPUERTO RICO\n \n32 L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:29.562455",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:24.717066",
+  "summary": "\u00a7 23110 Indemnity Where Property Claimed Third Party, Et seq",
+  "summary_method": "sumy",
+  "summary_char_count": 60,
+  "original_char_count": 89,
+  "compression_ratio": 0.67
+}

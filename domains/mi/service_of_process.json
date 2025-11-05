@@ -1,0 +1,21 @@
+{
+  "state": "MI",
+  "domain": "Service of Process",
+  "subdomain_count": 4,
+  "total_snippets": 4,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/mi/service_of_process/automatic_expiration_renewal.json"
+    },
+    {
+      "$ref": "../../subdomains/mi/service_of_process/bonds__expungement.json"
+    },
+    {
+      "$ref": "../../subdomains/mi/service_of_process/release_following_dismissal_failure_to_serve_complaint.json"
+    },
+    {
+      "$ref": "../../subdomains/mi/service_of_process/service_on_owners.json"
+    }
+  ]
+}

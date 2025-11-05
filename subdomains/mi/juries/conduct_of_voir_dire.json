@@ -1,0 +1,13 @@
+{
+  "state": "MI",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/mi/juries/conduct_of_voir_dire/MI-J-COV-8654.json"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-DAI-273",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "IOWA\n \nIA R 1.509\nInterrogatories to\nparties\n \nIA R 1.701 Depos\nupon oral examina\n \nIA R 1.702 Depos\nin small claims\n \nIA R 1.703 Depos\nnotice to parties in\ndefault\n \nIA R 1.704 Use of\ndepositions\n \nIA R 1.705 Effect\nof taking or using\ndepositions\n \nIA R 1.706 Substi\nparties; successive\nactions\n \nIA R 1.707 Notice\noral deposition\n \nIA R 1.708 Condu\noral deposition\n \nIA R 1.709 Readin\nand signing depos\n \nIA R 1.710\nDepositions on wr\ninterrogatories\n \nIA R 1.711 Answe\ninterrogatories\n \nIA R 1.712\nCertification and\nreturn; copies\n \nIA R 1.713 Before\nwhom taken\n \nIA R 1.714 Letters\nrogatory\n \n\nLeave of court must\nbe obtained if the\nplaintiff seeks to take\na deposition prior to\nthe expiration of 10\ndays after the date for\nitionsmotion or answer\ntion \nIA R 1.701\nitions \nition\ntuted\n for\nct of\ng\nitions\nitten\nrs to\n\nOther parties\nmay thereafter\nserve successive\ninterrogatories on\neach other, but only\nas follows: cross-\ninterrogatories within\n10 days after the notice;\nredirect interrogatories\nwithin 5 days after\nthe latter service; and\nrecross interrogatories\nwithin 3 days thereafter\n \nIA R 1.710\n \n\nForm of presentationNo mo\nof nonstenographicwithou\ntestimony in court \nproceedings is notIA R 1\nspecified \n \nIA R 1.704\n \n\nre than 30\nt leave of court\n.509",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 211
+  },
+  "extracted_date": "2025-11-05T02:38:29.301875",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:15.380602",
+  "summary": "Leave of court must be obtained if the plaintiff seeks to take a deposition prior to the expiration of 10 days after the date for itionsmotion or answer tion",
+  "summary_method": "sumy",
+  "summary_char_count": 157,
+  "original_char_count": 1263,
+  "compression_ratio": 0.12
+}

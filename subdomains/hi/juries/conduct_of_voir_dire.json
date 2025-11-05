@@ -1,0 +1,13 @@
+{
+  "state": "HI",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/hi/juries/conduct_of_voir_dire/HI-J-COV-8525.json"
+    }
+  ]
+}

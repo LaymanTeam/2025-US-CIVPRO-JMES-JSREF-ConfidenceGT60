@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5005",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "KS ST 60-245\n \n\nonly part thereof, the\naffiant shall so state in\nthe affidavit and shall\nsend only those records\nof which the affiant has\ncustody.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:34.084333",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:55.413308",
+  "summary": "only part thereof, the affiant shall so state in the affidavit and shall send only those records of which the affiant has custody.",
+  "summary_method": "sumy",
+  "summary_char_count": 130,
+  "original_char_count": 146,
+  "compression_ratio": 0.89
+}

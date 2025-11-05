@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-4933",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "ID ST \u00a7 9-1303\n \nThe party serving\nthe subpoenas shall\npay the reasonable\ncost of producing or\ncopying the documents,\nelectronically stored\ninformation or tangible\nthings.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:34.073595",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.416207",
+  "summary": "The party serving the subpoenas shall pay the reasonable cost of producing or copying the documents, electronically stored information or tangible things.",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 171,
+  "compression_ratio": 0.9
+}

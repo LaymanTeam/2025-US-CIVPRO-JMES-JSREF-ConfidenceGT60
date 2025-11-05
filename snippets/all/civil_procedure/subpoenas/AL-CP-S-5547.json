@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-5547",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 92,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "TN R RCP Rule 45.07\n \nA subpoena must\ncommand the person to\nwhom it is directed to\ntnessdo either or both of the\nfollowing: (a) attend\nand give testimony at\na deposition, hearing,\nor trial; (b) produce\noenasand permit inspection\nand copying of\ndesignated documents\ns foror tangible things in the\nnedpossession, custody, or\ncontrol of that person.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 58
+  },
+  "extracted_date": "2025-11-05T02:38:34.163453",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:05.913704",
+  "summary": "A subpoena must command the person to whom it is directed to tnessdo either or both of the following: (a) attend and give testimony at a deposition, hearing, or trial; (b) produce oenasand permit inspection and copying of designated documents s foror tangible things in the nedpossession, custody, or control of that person.",
+  "summary_method": "sumy",
+  "summary_char_count": 324,
+  "original_char_count": 346,
+  "compression_ratio": 0.94
+}

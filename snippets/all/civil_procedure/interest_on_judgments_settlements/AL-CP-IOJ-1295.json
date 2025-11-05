@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-1295",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 92,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Except as\notherwise provided\nby this section, all\njudgments of courts\nof record, including\ncosts and attorney\nfees authorized by\nstatute or otherwise\nand allowed by the\ncourt, shall bear interest\nat a rate prescribed\npursuant to this section.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:29.816503",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.621097",
+  "summary": "Except as otherwise provided by this section, all judgments of courts of record, including costs and attorney fees authorized by statute or otherwise and allowed by the court, shall bear interest at a rate prescribed pursuant to this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 242,
+  "original_char_count": 242,
+  "compression_ratio": 1.0
+}

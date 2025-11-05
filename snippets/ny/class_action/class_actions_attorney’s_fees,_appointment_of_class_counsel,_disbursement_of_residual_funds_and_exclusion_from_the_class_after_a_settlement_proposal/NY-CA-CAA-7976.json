@@ -1,0 +1,34 @@
+{
+  "snippet_id": "NY-CA-CAA-7976",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Attorney\u2019s Fees, Appointment of Class Counsel, Disbursement of Residual Funds & Exclusion From the Class After a Settlement Proposal",
+  "text": "Attorney\u2019s Fees: If a judgment in a class action is rendered in favor of the class, the court may award reasonable attorney\u2019s fees to the representatives of the class and/or to any other person that has acted to benefit the class and, if justice requires, allow recovery of the amount awarded from the opponent of the class ( NY CLS CPLR R 909)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:37.574096",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:19.723827",
+  "summary": "Attorney\u2019s Fees: If a judgment in a class action is rendered in favor of the class, the court may award reasonable attorney\u2019s fees to the representatives of the class and/or to any other person that has acted to benefit the class and, if justice requires, allow recovery of the amount awarded from the opponent of the class ( NY CLS CPLR R 909)",
+  "summary_method": "sumy",
+  "summary_char_count": 344,
+  "original_char_count": 344,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5535",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "SD ST \u00a7 15-39-70\n \nThe subpoena is issued\nby a judge or clerk of\n8the court at any time,\nses;and to any county\nwithin the state, on\nrequest of the party\nwishing the process.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:34.161222",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:05.716317",
+  "summary": "The subpoena is issued by a judge or clerk of 8the court at any time, ses;and to any county within the state, on request of the party wishing the process.",
+  "summary_method": "sumy",
+  "summary_char_count": 154,
+  "original_char_count": 173,
+  "compression_ratio": 0.89
+}

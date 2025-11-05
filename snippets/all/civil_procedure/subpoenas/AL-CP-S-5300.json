@@ -1,0 +1,57 @@
+{
+  "snippet_id": "AL-CP-S-5300",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 65,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A person\ncommanded to produce\nand permit inspection,\ncopying, testing or\nsampling may, within\nfourteen (14) days\nafter the date of service\n\nsubpo\n \nNJ R G\nAPPL\n1:9-1\n \nFailur\nadequ\nobey a\nupon a\nbe dee\nof the\nthe su\n \nNJ R G\nAPPL\n1:9-5\n \nPer diem and mileageFailur\nfor witnesseswithou\n excuse\nNM ST \u00a7 38-6-4subpo\n that pe\nWitness fee is samedeeme\nas that for nonsalariedof the\npublic officerswhich\nattending board orissued\ncommittee meeting, percause \nNM ST \u00a7 10-8-4(A)obey e\nand mileage per NMsubpo\nST 10-8-4(D); staterequir\nfund for party to drawto atte\non if party issuingat a pl\nsubpoena is indigentthe lim\n Subpa\nNM R DIST CT RCPof Par\nRule 1-045rule.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 112
+  },
+  "extracted_date": "2025-11-05T02:38:34.126885",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 299,
+      "offset_end": 300,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 458,
+      "offset_end": 459,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 641,
+      "offset_end": 647,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:01.873679",
+  "summary": "A person commanded to produce and permit inspection, copying, testing or sampling may, within fourteen (14) days after the date of service",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 656,
+  "compression_ratio": 0.21
+}

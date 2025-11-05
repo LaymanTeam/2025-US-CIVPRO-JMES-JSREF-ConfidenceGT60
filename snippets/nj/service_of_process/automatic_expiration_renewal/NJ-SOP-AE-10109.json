@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NJ-SOP-AE-10109",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NJ",
+  "domain": "Service of Process",
+  "subdomain": "Automatic Expiration/Renewal",
+  "text": "A notice of lis pendens may remain effect for up to 5 years\nN.J. Stat.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:40.117651",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:20.060080",
+  "summary": "A notice of lis pendens may remain effect for up to 5 years N.J. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 70,
+  "original_char_count": 70,
+  "compression_ratio": 1.0
+}

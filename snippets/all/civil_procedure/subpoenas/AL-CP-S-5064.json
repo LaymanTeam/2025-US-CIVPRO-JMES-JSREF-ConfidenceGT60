@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5064",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "This\nallowance may be\nclaimed by the witness\nfor his department\nif travel is in a\ndepartment vehicle.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:34.090947",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:57.212841",
+  "summary": "This allowance may be claimed by the witness for his department if travel is in a department vehicle.",
+  "summary_method": "sumy",
+  "summary_char_count": 101,
+  "original_char_count": 101,
+  "compression_ratio": 1.0
+}

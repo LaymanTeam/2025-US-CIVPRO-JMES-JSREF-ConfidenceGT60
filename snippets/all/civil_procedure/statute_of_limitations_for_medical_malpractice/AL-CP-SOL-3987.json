@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-3987",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Limi\nst beperiod may\n within twotolled durin\nlaintiffwithin whic\n reasonablyguardian, in\n discoveredhealth care\n event maycommitted \nmmencedgross negli\nx yearscolluded w\n allegedfailing to c\nion whichaction on b\ny or death.injured min\ninor mustmay also o\nithin sixany time pe\nate ofminor\u2019s inj\nngful actallegedly a\nrs under tenalleged wro\n must bringor omission\ne longer of\n\nuse of action\nor to minor\u2019s\nay.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 62
+  },
+  "extracted_date": "2025-11-05T02:38:32.991514",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.949481",
+  "summary": "Limi st beperiod may within twotolled durin laintiffwithin whic reasonablyguardian, in discoveredhealth care event maycommitted mmencedgross negli x yearscolluded w allegedfailing to c ion whichaction on b y or death.injured min inor mustmay also o ithin sixany time pe ate ofminor\u2019s inj ngful actallegedly a rs under tenalleged wro must bringor omission e longer of",
+  "summary_method": "sumy",
+  "summary_char_count": 366,
+  "original_char_count": 406,
+  "compression_ratio": 0.9
+}

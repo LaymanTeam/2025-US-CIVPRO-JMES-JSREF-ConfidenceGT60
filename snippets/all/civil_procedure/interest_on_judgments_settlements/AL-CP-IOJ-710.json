@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-IOJ-710",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "AK ST \u00a7 09.30.070\n \nInterest on any loan,\nindebtedness, judgment\nRateor other obligation shall\n orbe at the rate of ten\nestper cent per annum,\nunless a different rate\nis contracted for in\nwriting, in which event\nany rate of interest\nmay be agreed to.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:29.744817",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:46.870199",
+  "summary": "Interest on any loan, indebtedness, judgment Rateor other obligation shall orbe at the rate of ten estper cent per annum, unless a different rate is contracted for in writing, in which event any rate of interest may be agreed to.",
+  "summary_method": "sumy",
+  "summary_char_count": 229,
+  "original_char_count": 250,
+  "compression_ratio": 0.92
+}

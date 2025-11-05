@@ -1,0 +1,33 @@
+{
+  "snippet_id": "SD-JI-QOW-9331",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "SD",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "Upon retiring for deliberation, the jury may take with them notes of the testimony or other proceedings taken by themselves (S.D.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 21
+  },
+  "extracted_date": "2025-11-05T02:38:39.189937",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:51.747013",
+  "summary": "Upon retiring for deliberation, the jury may take with them notes of the testimony or other proceedings taken by themselves (S.D.",
+  "summary_method": "sumy",
+  "summary_char_count": 129,
+  "original_char_count": 129,
+  "compression_ratio": 1.0
+}

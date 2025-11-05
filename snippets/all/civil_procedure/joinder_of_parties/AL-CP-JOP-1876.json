@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-JOP-1876",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Any claimto the \nagainst a party may beclaims\nsevered and proceededof the\nwith separately.parties\n the cla\nMN ST RCP Rule 21of the\n the rep\nparties\nadequ\ninteres\n \nMN S\n23.01\n \nAn ac\nmainta\n\nmplexity of the\n or the expense of\nion the separate\n of individual\nembers are\nicient in amount\nport separate\ns; (e) whether\nobable that the\nt which may be\nred by individual\nembers will be\nnough in relation\nexpense and\nof administering\ntion to justify\n action; and\nether members\n class have a\ncant interest\ntrolling the\nution or defense\narate actions.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 94
+  },
+  "extracted_date": "2025-11-05T02:38:30.552929",
+  "citations": [
+    {
+      "text": "Rule 21o",
+      "type": "court_rule",
+      "offset_start": 117,
+      "offset_end": 125,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:53.339974",
+  "summary": "mplexity of the or the expense of ion the separate of individual embers are icient in amount port separate s; (e) whether obable that the t which may be red by individual embers will be nough in relation expense and of administering tion to justify action; and ether members class have a cant interest trolling the ution or defense arate actions.",
+  "summary_method": "sumy",
+  "summary_char_count": 346,
+  "original_char_count": 541,
+  "compression_ratio": 0.64
+}

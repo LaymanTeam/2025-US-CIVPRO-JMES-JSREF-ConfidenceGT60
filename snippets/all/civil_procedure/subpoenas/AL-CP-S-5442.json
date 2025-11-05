@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5442",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 80,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A party who\nissues a subpoena may\ncommand the person\nto whom it is issued,\nother than a hospital,\nto produce books,\npapers, documents, or\ntangible things by mail\nor otherwise, at a time\nand place specified in\nthe subpoena, without\ncommanding inspection\nof the originals or a\ndeposition.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:34.147665",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.230896",
+  "summary": "A party who issues a subpoena may command the person to whom it is issued, other than a hospital, to produce books, papers, documents, or tangible things by mail or otherwise, at a time and place specified in the subpoena, without commanding inspection of the originals or a deposition.",
+  "summary_method": "sumy",
+  "summary_char_count": 286,
+  "original_char_count": 286,
+  "compression_ratio": 1.0
+}

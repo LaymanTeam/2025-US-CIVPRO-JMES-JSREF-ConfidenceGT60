@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-IOJ-712",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "AZ ST \u00a7 44-1201\n \nInterest on any\njudgment entered by\n4any court or magistrate\nntson any contract shall\n\nAK ST \u00a7 09.30.070\n \nNone\n \nNone\n \n\nproces\ndefend\nthe de\nwritte\nan inju\nand th\nbe bro\nthe de\ninjury\nearlier\nnotific\nof a na\nlead a\nto beli\nwill b\nthe pe\nthe no\nperson\nor dam\n \nAK ST\n \nNoneNone\n  \nNoneNone\n  \n\ns is served on the\nant or the day\nfendant received\nn notification that\nry has occurred\nat a claim may\nught against\nfendant for that\n, whichever is\n.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 90
+  },
+  "extracted_date": "2025-11-05T02:38:29.745125",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 111,
+      "offset_end": 112,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:46.896542",
+  "summary": "Interest on any judgment entered by 4any court or magistrate ntson any contract shall",
+  "summary_method": "sumy",
+  "summary_char_count": 85,
+  "original_char_count": 461,
+  "compression_ratio": 0.18
+}

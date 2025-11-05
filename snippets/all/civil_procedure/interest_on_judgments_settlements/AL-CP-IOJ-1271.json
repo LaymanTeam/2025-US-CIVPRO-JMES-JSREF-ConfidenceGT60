@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-1271",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 89,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Costs and attorney\nfees allowed by the\ncourt shall bear interest\nfrom the earlier of the\ndate the judgment or\norder is pronounced,\nif expressly stated in\nthe written judgment\nor order awarding the\n\nA.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:29.812969",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:41.164495",
+  "summary": "Costs and attorney fees allowed by the court shall bear interest from the earlier of the date the judgment or order is pronounced, if expressly stated in the written judgment or order awarding the",
+  "summary_method": "sumy",
+  "summary_char_count": 196,
+  "original_char_count": 200,
+  "compression_ratio": 0.98
+}

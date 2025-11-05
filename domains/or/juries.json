@@ -1,0 +1,15 @@
+{
+  "state": "OR",
+  "domain": "Juries",
+  "subdomain_count": 2,
+  "total_snippets": 3,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/or/juries/conduct_of_voir_dire.json"
+    },
+    {
+      "$ref": "../../subdomains/or/juries/jury_size_and_verdict_requirements.json"
+    }
+  ]
+}

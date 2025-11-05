@@ -1,0 +1,87 @@
+{
+  "snippet_id": "AL-CP-QOE-3742",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "Conditions for exp\ntestimony\n \nAR R REV Rule 6\nInterpreters\n \nAR R REV Rule 7\nTestimony By Exp\n \nCALIFORNIA\n \nCA EVID \u00a7 720\nQualification as an\nexpert witness\n \nCA FAM \u00a7 7552 T\nof genetic testing;\nqualifications of\nexperts performing\ntests; specimen us\nin testing; selectio\nfrequencies for use\ncalculating relation\nindex; additional\ntesting\n \nCA FAM \u00a7 7552.5\nGenetic test result\ncopy to parties;\ndeclaration; admit\ninto evidence with\nfoundation; written\nobjections; expert\nwitnesses\n \nCA WEL & INST\n\u00a7 224.6 Testimony\nof qualified\nexpert witnesses;\nqualifications;\nparticipation at\nhearings; written\nreports and\nrecommendations\n \n\nert\n04\n02\nerts\nNone\n \nype\ned\nn of\n in\nship\ns;\ntance\nout\n\nNone\n \n\nIn Indian childIn pat\ncustody proceedings,procee\na \u201cqualified expertor par\nwitness\u201d includessugge\nbut is not limitedtests w\nto, \u201ca social worker,may d\nsociologist, physician,an exp\npsychologist,as an e\ntraditional tribalblood \ntherapist and healer,indepe\ntribal spiritual leader,such a\ntribal historian, orcalled\ntribal elder, provided \nthe individual is notCA FA\nan employee of the \nperson or agency\nrecommending foster\ncare placement or\ntermination of parental\nrights.\u201d In Indian\nChild Welfare Act\ncases, \u201cqualified expert\nwitness\u201d means: \u201ca\nperson qualified to\naddress the issue of\nwhether continued\ncustody by a parent\nor Indian custodian\nis likely to result in\nserious physical or\nemotional damage\nto the child; persons\nmost likely to be\nconsidered such\nexperts are: (A) [a]\nmember of a tribe with\nknowledge of Indian\nfamily organization and\nchild rearing; (B) any\nexpert with substantial\nexperience in Indian\nchild and family\nservices and extensive\nknowledge of the social\n\nernity\ndings, a person\nty upon whose\nstion the genetic\nere ordered\nemand that\nert qualified\nxaminer of\ntypes perform\nndent testing;\nn expert may be\n to testify\nM \u00a7 7552",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "parties",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 285
+  },
+  "extracted_date": "2025-11-05T02:38:32.697379",
+  "citations": [
+    {
+      "text": "Rule 6",
+      "type": "court_rule",
+      "offset_start": 40,
+      "offset_end": 46,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 71,
+      "offset_end": 77,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 118,
+      "offset_end": 119,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 168,
+      "offset_end": 169,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 350,
+      "offset_end": 351,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 499,
+      "offset_end": 500,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1837,
+      "offset_end": 1838,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:31.273704",
+  "summary": "ernity dings, a person ty upon whose stion the genetic ere ordered emand that ert qualified xaminer of types perform ndent testing; n expert may be to testify",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 1843,
+  "compression_ratio": 0.09
+}

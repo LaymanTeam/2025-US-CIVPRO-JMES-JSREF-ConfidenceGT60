@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-4815",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Notice of the bringing\nof that motion shall be\ngiven to the witness\nand deposition officer\nat least five days prior\nto production.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:34.051353",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.509299",
+  "summary": "Notice of the bringing of that motion shall be given to the witness and deposition officer at least five days prior to production.",
+  "summary_method": "sumy",
+  "summary_char_count": 130,
+  "original_char_count": 130,
+  "compression_ratio": 1.0
+}

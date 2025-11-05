@@ -1,0 +1,166 @@
+{
+  "snippet_id": "AL-CP-RFS-3838",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "UT R RCP Rule\n12 Defenses and\nObjections\n \nUT R RCP Rule 5\nSummary Judgme\n \nVERMONT\n \nVT R RCP Rule\n12 Defenses and\nObjections--When\nHow Presented--B\nPleading or Motio\nMotion for Judgm\non The Pleadings\n \nVT R RCP Rule 5\nSummary Judgme\n \nVIRGINIA\n \nVA ST \u00a7 8.01-377\nSummary judgmen\n \nVA ST \u00a7 8.01-696\nSummary judgmen\npro se prisoner civ\naction\n \nVA R S CT Rule 3\nMotion for Summ\nJudgment\n \nWASHINGTON\n \nWA R SUPER CT\nCR 12 Defenses a\nObjections\n \nWA R SUPER CT\nCIV CR 56 Summ\nJudgment\n \nWA R CIV LTD JU\nCRLJ 12 Defenses\nObjections\n \n\nthe expiration of\n20 days from the\ncommencement of\nthe action or after\nservice of a motion for\n6summary judgment by\nntthe adverse party\n \nUT R RCP Rule 56\n \nAt any time after\nthe expiration of\n20 days from the\ncommencement of\n andthe action or after\nyservice of a motion for\nn--summary judgment by\nentthe adverse party\n \nVT R RCP Rule 56\n6 \nnt\nAt any time after the\nparties are at issue,\n.1except in an action\ntfor divorce or for\nannulment of marriage\n \nt;VA R S CT Rule 3:20\nil \n:20\nary\nAfter the expiration\nof the period within\n CIVwhich the defendant\nndis required to appear,\nor after service of a\nmotion for summary\njudgment by the\naryadverse party\n \nWA R SUPER CT CIV\nRISCR 56\n and \nWA R CIV LTD JURIS\nCRLJ 56\n\n \nUT R RCP Rule 56\n \nAt any time\n \nVT R RCP Rule 56\n \nAt any time after the\nparties are at issue,\nexcept in an action\nfor divorce or for\nannulment of marriage\n \nVA R S CT Rule 3:20\n \nAt any time\n \nWA R SUPER CT CIV\nCR 56\n \nWA R CIV LTD JURIS\nCRLJ 56\n \n\n and af\naccord\n \nUT R \n \nThe adverse partyA sep\nmay serve opposingconcis\naffidavits and athe ma\nmemorandum inwhich\nopposition up to 30conten\ndays after the serviceno gen\nof the motion upon thetried\nparty \n VT R \nVT R RCP Rule 56 \n \nNoneNo req\n docum\nadditio\n \nVA R \n \nThe motion shall beNo req\nserved at least 10 daysdocum\nbefore the time fixedadditio\nfor the hearing; adverse \nparty, prior to the dayWA R\nof hearing, may serveCR 56\nopposing affidavits \n WA R\nWA R SUPER CT CIVCRLJ\nCR 56 \n \nWA R CIV LTD JURIS\nCRLJ 56\n \n\nfidavits in\nance with Rule 7\nRCP Rule 56\narate, short, and\ne statement of\nterial facts as to\n the moving party\nds that there is\nuine issue to be\nRCP Rule 56\nuirement of\nentation in\nn to affidavits\nS CT Rule 3:20\nuirement of\nentation in\nn to affidavits\n SUPER CT CIV\n CIV LTD JURIS\n 56",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 440
+  },
+  "extracted_date": "2025-11-05T02:38:32.794590",
+  "citations": [
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 52,
+      "offset_end": 58,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 95,
+      "offset_end": 102,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 213,
+      "offset_end": 219,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 254,
+      "offset_end": 255,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 289,
+      "offset_end": 290,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 355,
+      "offset_end": 361,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 680,
+      "offset_end": 687,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 863,
+      "offset_end": 870,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 999,
+      "offset_end": 1005,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1260,
+      "offset_end": 1267,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1293,
+      "offset_end": 1300,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 1420,
+      "offset_end": 1426,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1723,
+      "offset_end": 1730,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 7",
+      "type": "court_rule",
+      "offset_start": 2045,
+      "offset_end": 2051,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2056,
+      "offset_end": 2063,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2172,
+      "offset_end": 2179,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 2225,
+      "offset_end": 2231,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 18,
+  "last_updated": "2025-11-05T02:40:32.607630",
+  "summary": "t;VA R S CT Rule 3:20 il :20 ary After the expiration of the period within CIVwhich the defendant ndis required to appear, or after service of a motion for summary judgment by the aryadverse party",
+  "summary_method": "sumy",
+  "summary_char_count": 196,
+  "original_char_count": 2307,
+  "compression_ratio": 0.08
+}

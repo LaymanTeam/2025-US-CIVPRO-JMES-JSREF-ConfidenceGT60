@@ -1,0 +1,78 @@
+{
+  "snippet_id": "AL-CP-SCF-115",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "WEST VIRGINIA\n \nWV ST \u00a7 50-2-1 C\njurisdiction\n \nWV ST \u00a7 50-3-1 C\nin civil actions\n \nWV ST \u00a7 50-4-1\nCommencement o\ncivil actions\n \nWV ST \u00a7 50-4-9\nCounterclaim\n \nWV ST \u00a7 50-5-12\nAppeals in civil ca\n \nWISCONSIN\n \nWI ST 799.02\nCounterclaims and\ncross complaints\n \nWI ST 799.05\nSummons\n \nWI ST 799.06 Act\nhow commenced,\npleadings, appeara\n \nWI ST 799.20 Ans\ncounterclaim and c\ncomplaint\n \nWI ST 799.255 Sm\nclaims fees\n \nWI ST 799.30 App\n \n\nCosts for filing begin at\n$30 for action less than\nivil$500 to $40 for action\nthat is not more than\n$2,000\nosts \nWV ST \u00a7 50-3-1\n \nf\nses\nIn actions under this\nchapter, the clerk\nshall collect the fees\nprescribed in s. 814.62\n \nWI ST 799.255\n \nIn a small claims action\nunder ch.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.6,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 128
+  },
+  "extracted_date": "2025-11-05T02:38:29.064442",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 22,
+      "offset_end": 23,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 54,
+      "offset_end": 55,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 90,
+      "offset_end": 91,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 136,
+      "offset_end": 137,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 166,
+      "offset_end": 167,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 554,
+      "offset_end": 555,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:39:12.705366",
+  "summary": "f ses In actions under this chapter, the clerk shall collect the fees prescribed in s. 814.62",
+  "summary_method": "sumy",
+  "summary_char_count": 93,
+  "original_char_count": 711,
+  "compression_ratio": 0.13
+}

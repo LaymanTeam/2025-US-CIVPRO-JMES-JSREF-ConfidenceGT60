@@ -1,0 +1,60 @@
+{
+  "snippet_id": "AL-CP-SOL-4125",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 35,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "NH ST \u00a7 507\n \nIn action for \nmalpractice, \n2 2 years;affidavit of p\nuries tomeets expert\nngfulrequirements\nbehalf ofsection 2A:5\nmust be prov\neach defenda\n21plaintiff with\nfectingof filing of an\ncomplaint by\nwith one add\n22filing period \n ofAffidavit mu\n;that \u201cthere ex\nreasonable pr\nthat the care,\nknowledge e\nor exhibited \n26treatment, pr\nvalwork that is t\n war;of the compl\nationsoutside accep\n\ny must notobject or dis\nmount offacts reason\nmed, butto discovery\nim general \n state thatNH ST \u00a7 50\nwithin \n limits ofAll personal\nexcept for li\nslander, may\n-C:6commenced\nwithin 3 yea\nor omission\nIf the injury\ncausal conn\nact or omiss\nnot discover\nreasonably c\nhave been d\ntime of act o\nthen action m\nbrought with\nfrom time p\ndiscovers or\nshould have\nthe injury an\nconnection t\nomission at \n \nNH ST \u00a7 50\n \nmedicalAction for in\nanthe person c\nerson whowrongful ac\n witnessdefault of an\n underwithin State\n3A-41commenced\nided toyears next a\nnt byof action ha\nin 60 days \nswer toNJ ST 2A:1\n defendant \nitional\nallowed.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "must",
+      "must",
+      "may",
+      "should"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 171
+  },
+  "extracted_date": "2025-11-05T02:38:33.019542",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 493,
+      "offset_end": 494,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 798,
+      "offset_end": 799,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:39.055060",
+  "summary": "medicalAction for in anthe person c erson whowrongful ac witnessdefault of an underwithin State 3A-41commenced ided toyears next a nt byof action ha in 60 days swer toNJ ST 2A:1 defendant itional allowed.",
+  "summary_method": "sumy",
+  "summary_char_count": 204,
+  "original_char_count": 1014,
+  "compression_ratio": 0.2
+}

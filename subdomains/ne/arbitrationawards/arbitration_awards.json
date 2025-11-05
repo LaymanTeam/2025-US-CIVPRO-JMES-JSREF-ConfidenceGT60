@@ -1,0 +1,13 @@
+{
+  "state": "NE",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ne/arbitrationawards/arbitration_awards/NE-A-AA-7526.json"
+    }
+  ]
+}

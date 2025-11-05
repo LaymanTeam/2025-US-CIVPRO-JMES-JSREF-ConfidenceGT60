@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-JOP-2182",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 83,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "TX R RCP Rule 40\n \n\norder of the court onparties\nmotion of any party orthe cla\non its own initiativeof the\nat any stage of thethe rep\naction, before the timeparties\nof submission to theadequ\njury or to the court ifthe int\ntrial is without a jury,class.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:30.600670",
+  "citations": [
+    {
+      "text": "Rule 40",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:00.202293",
+  "summary": "order of the court onparties motion of any party orthe cla on its own initiativeof the at any stage of thethe rep action, before the timeparties of submission to theadequ jury or to the court ifthe int trial is without a jury,class.",
+  "summary_method": "sumy",
+  "summary_char_count": 232,
+  "original_char_count": 252,
+  "compression_ratio": 0.92
+}

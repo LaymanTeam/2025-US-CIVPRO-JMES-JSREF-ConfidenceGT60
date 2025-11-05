@@ -1,0 +1,13 @@
+{
+  "state": "SC",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/sc/arbitrationawards/timing_for_notice_of_arbitration_hearing/SC-A-TFN-7655.json"
+    }
+  ]
+}

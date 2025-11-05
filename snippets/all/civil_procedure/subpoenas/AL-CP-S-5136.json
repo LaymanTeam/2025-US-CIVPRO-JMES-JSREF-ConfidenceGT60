@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5136",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 48,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If subpoena\ndoes not specify form\nof electronically\n\nshall be subject to thelimits \nprovisions of Rule45.03(\n54.04.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:34.101116",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:58.842345",
+  "summary": "If subpoena does not specify form of electronically",
+  "summary_method": "sumy",
+  "summary_char_count": 51,
+  "original_char_count": 115,
+  "compression_ratio": 0.44
+}

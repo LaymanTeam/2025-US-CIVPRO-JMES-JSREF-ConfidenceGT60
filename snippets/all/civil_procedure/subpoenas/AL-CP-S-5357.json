@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5357",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A law-\nenforcement officer\nwho appears as an\nexpert witness shall\nreceive reimbursement\nfor travel expenses\nonly, as provided in\n\nbpoena issued,\nm of $40, to be\nred by motion\ncause, and shall\nther liable to\ntion for the full\nes which may\ntained for the\nf such witness's\nony.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:34.134681",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.853092",
+  "summary": "bpoena issued, m of $40, to be red by motion cause, and shall ther liable to tion for the full es which may tained for the f such witness's ony.",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 274,
+  "compression_ratio": 0.53
+}

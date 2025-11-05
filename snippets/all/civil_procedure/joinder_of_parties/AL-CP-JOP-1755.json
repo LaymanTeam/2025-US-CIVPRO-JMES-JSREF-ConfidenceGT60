@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-JOP-1755",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "They\nmay join any causes\nof action, legal or\nequitable, independent\nor alternative, held by\nany one or more of\nthem which arise out\nof such transaction,\noccurrence or series,\n\nadjudi\ncontro\nmatter\nthe fin\n(a) the\nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nthe de\nor und\nof con\nthe lit\nthe cla\nparticu\nthe dif\nbe enc\nmanag\naction\n \nIN ST\n23\n \nMisjoinder of partiesOne o\nis no ground forof a cl\ndismissal of the action,sued a\nbut parties may beparties\ndropped, or alignedall in a\naccording to their trueboth o\ninterests in the action,occur:\nby order of the courtclass i\non its own motion oror so c\nthat of any party at anythat jo\nstage of the action, onmemb\nsuch terms as are just;or not\nor any claim againstrequir\na party improperlyis imp\njoined may be severed1.261(\nand proceeded withquesti\nseparately.comm\n  \nIA R 1.236IA R 1\n  \n\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 161
+  },
+  "extracted_date": "2025-11-05T02:38:30.533704",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.077159",
+  "summary": "They may join any causes of action, legal or equitable, independent or alternative, held by any one or more of them which arise out of such transaction, occurrence or series,",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 882,
+  "compression_ratio": 0.2
+}

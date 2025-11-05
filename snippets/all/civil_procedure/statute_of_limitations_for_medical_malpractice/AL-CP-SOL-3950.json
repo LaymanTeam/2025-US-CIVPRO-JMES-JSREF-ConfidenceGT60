@@ -1,0 +1,89 @@
+{
+  "snippet_id": "AL-CP-SOL-3950",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "CT ST \u00a7 52-1\n \nComplaint in\nnegligence la\n\u00a7 8116will not be ac\nfants orfor filing by \n disabilityunless accom\naffidavit of m\n\u00a7 8117each defenda\nbsenceby expert wit\nincluding cur\ncurriculum v\n\u00a7 8118witness, alleg\n\u201cthere are rea\ngrounds to be\n\u00a7 8119that there has\nieshealthcare m\nnegligence co\nby each defe\ninvolving a b\n\nitialAction for d\nfor personal\nntor injury to \naction forarising from\ninst healthnegligence, \n arisingwanton misc\nl injury oror malpracti\nth, in tortphysician, s\nased ondentist, podi\ngligencechiropractor\n certificateor sanatoriu\nr party thatbe commenc\nquiry gavetwo years fr\naith beliefof injury, da\nexist fordiscovered, \nplaint.injury reaso\ntence ofshould have\naimantdiscovered e\n attorneyno action m\n writtencommenced\nd bythree years f\n careof act or om\nined inwhich claim\n4c, that \n to beCT ST \u00a7 52\nedical \nailure to\nle written\nll be\nismissal of\n90a\n healthcareAction for d\nwsuitagainst heal\nceptedprovider due\nthe courtpersonal inj\npanied byincluding pe\nerit forinjury result\nnt signeddeath, based\nness,negligence m\nrentcommenced\nitae oftwo years fr\ning thatof occurrenc\nsonableinjury excep\nlieveis unknown \n beenlimitation pe\nedicalcould not re\nmmittedhave been d\nndant\u201dthen action m\nreach ofcommenced\n\namagesAutomatic \n injuryextension o\npropertyof limitatio\npermitted u\nreckless orto clerk of \nonduct,which actio\nce offiled seekin\nurgeon,for persona\natrist,or wrongfu\n, hospitalto allow rea\nm mustinquiry req\ned withinunder subse\nom dateExtension p\nte injuryin addition \nor datetime period\nnablylimitations \n been \nxceptCT ST \u00a7 52\nay be \n more than\nrom date\nission on\n is based\n-584\namagesLimitation \nth caremay be toll\n toup to 90 da\nury,plaintiff sen\nrsonaleach possib\ning ina Notice of\n on medicalto investiga\nust becertified m\n withinreceipt requ\nom datedefendant\u2019s\ne ofplace of bu\nt if injuryNotice mus\nduringnames of p\nriod anddefendants\nasonablyof plaintiff,\niscovereddescription\nay beunder inves\n withinby plaintiff\n\nninety-day\nf statute\nns shall be\npon petition\ncourt in\nn will be\ng damages\nl injury\nl death\nsonable\nuired\nction (a).",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "will"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 310
+  },
+  "extracted_date": "2025-11-05T02:38:32.980996",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 42,
+      "offset_end": 43,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 125,
+      "offset_end": 126,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 191,
+      "offset_end": 192,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 241,
+      "offset_end": 242,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 817,
+      "offset_end": 818,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1553,
+      "offset_end": 1554,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:35.115902",
+  "summary": "itialAction for d for personal ntor injury to action forarising from inst healthnegligence, arisingwanton misc l injury oror malpracti th, in tortphysician, s ased ondentist, podi gligencechiropractor certificateor sanatoriu r party thatbe commenc quiry gavetwo years fr aith beliefof injury, da exist fordiscovered, plaint.injury reaso tence ofshould have aimantdiscovered e attorneyno action m writtencommenced d bythree years f careof act or om ined inwhich claim 4c, that to beCT ST \u00a7 52 edical ailure to le written ll be ismissal of 90a healthcareAction for d wsuitagainst heal ceptedprovider due the courtpersonal inj panied byincluding pe erit forinjury result nt signeddeath, based ness,negligence m rentcommenced itae oftwo years fr ing thatof occurrenc sonableinjury excep lieveis unknown beenlimitation pe edicalcould not re mmittedhave been d ndant\u201dthen action m reach ofcommenced",
+  "summary_method": "sumy",
+  "summary_char_count": 892,
+  "original_char_count": 2068,
+  "compression_ratio": 0.43
+}

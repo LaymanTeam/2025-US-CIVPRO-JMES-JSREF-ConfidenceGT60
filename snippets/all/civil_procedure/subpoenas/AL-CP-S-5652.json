@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5652",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 107,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "court, plus $0.20 per \nmile for travelWI ST\n  \nWI ST 814.67Every\n subpo\nwithou\ncause,\nappea\nto ans\ntouchi\nof suc\nbe liab\ninjure\n$100 d\nsuch f\nas the\nthereb\n\n person obliged\nnd as a witness\nail to do so\nt any reasonable\n, the person\ne liable to the\nved party for all\nes occasioned\nh failure, to\novered in an\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:34.180590",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:08.085684",
+  "summary": "WI ST 814.67Every subpo withou cause, appea to ans touchi of suc be liab injure $100 d such f as the thereb",
+  "summary_method": "sumy",
+  "summary_char_count": 107,
+  "original_char_count": 308,
+  "compression_ratio": 0.35
+}

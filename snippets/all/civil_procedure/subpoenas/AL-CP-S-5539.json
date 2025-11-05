@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-S-5539",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 90,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "SD ST \u00a7 19-5-2\n \nNoneIf any\n cause \nappea\nprodu\nduly s\nso, tha\ncomm\nthe co\nthat pe\nto test\nremain\nuntil w\nor giv\nlaw di\n \nTN ST\n \nThe p\n45 of \nProced\nwhen \nauthor\nrequir\nsubpo\ncase in\nand th\n\n person without\nshall refuse to\nr or to testify or\nce evidence when\nubpoenaed to do\nt person shall be\nitted to jail by\nurt before whom\nrson is bound\nify, therein to\n without bail\nilling to testify\ne evidence as the\nrects.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:34.161996",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:05.759963",
+  "summary": "NoneIf any cause appea produ duly s so, tha comm the co that pe to test remain until w or giv law di",
+  "summary_method": "sumy",
+  "summary_char_count": 100,
+  "original_char_count": 413,
+  "compression_ratio": 0.24
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4251",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 53,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "cilities to \ns of claimWV ST \u00a7 55\nt, and a \ntificate\nening\n merit\ned under\nh care\nlified\ner state\nnce\nlly state\nrience\nle\nare,\nifications,\nion\nach of\nare, and\nion as to\nf standard\nd injury\narate\n\nersonalIf injured p\nng medicalyounger tha\n liabilityyears of ag\nth careof injury, th\nrues asmust be bro\njury andthe later of\nught within,from date o\ntwo yearsbefore min\nor two yearsbirthday.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 72
+  },
+  "extracted_date": "2025-11-05T02:38:33.041969",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 29,
+      "offset_end": 30,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:41.817556",
+  "summary": "ersonalIf injured p ng medicalyounger tha liabilityyears of ag th careof injury, th rues asmust be bro jury andthe later of ught within,from date o two yearsbefore min or two yearsbirthday.",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 386,
+  "compression_ratio": 0.49
+}

@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5166",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The clerk\nshall issue a subpoena\nsigned and sealed, but\notherwise in blank,\nto a party requesting\nit, who shall fill it\nin before service.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:34.106143",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.257399",
+  "summary": "The clerk shall issue a subpoena signed and sealed, but otherwise in blank, to a party requesting it, who shall fill it in before service.",
+  "summary_method": "sumy",
+  "summary_char_count": 138,
+  "original_char_count": 138,
+  "compression_ratio": 1.0
+}

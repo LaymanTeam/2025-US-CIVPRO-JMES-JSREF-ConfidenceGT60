@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-JOP-2036",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 66,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "An action\ne maintained\nass action if\nerequisites\ndivision (A)\ntisfied, and\nition: (1) the\nution of separate\ns by or against\ndual members\n class would\n a risk of (a)\nistent or varying\ncations with\nt to individual\ners of the class\n would establish\npatible standards\nduct for the party\ning the class; or\njudications with\nt to individual\ners of the class\n would as a\nal matter be\nitive of the\nts of the other\ners not parties\nadjudications or",
+  "confidence_scores": {
+    "actionable": 0.66,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "would",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 81
+  },
+  "extracted_date": "2025-11-05T02:38:30.578680",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:57.025837",
+  "summary": "An action e maintained ass action if erequisites division (A) tisfied, and ition: (1) the ution of separate s by or against dual members class would a risk of (a) istent or varying cations with t to individual ers of the class would establish patible standards duct for the party ing the class; or judications with t to individual ers of the class would as a al matter be itive of the ts of the other ers not parties adjudications or",
+  "summary_method": "sumy",
+  "summary_char_count": 433,
+  "original_char_count": 437,
+  "compression_ratio": 0.99
+}

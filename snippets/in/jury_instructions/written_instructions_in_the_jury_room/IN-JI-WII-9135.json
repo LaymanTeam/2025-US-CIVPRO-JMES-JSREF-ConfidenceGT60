@@ -1,0 +1,31 @@
+{
+  "snippet_id": "IN-JI-WII-9135",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IN",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "text": "Jurors shall retain written instructions during deliberations (Ind.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 8
+  },
+  "extracted_date": "2025-11-05T02:38:39.170852",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:57.880291",
+  "summary": "Jurors shall retain written instructions during deliberations (Ind.",
+  "summary_method": "sumy",
+  "summary_char_count": 67,
+  "original_char_count": 67,
+  "compression_ratio": 1.0
+}

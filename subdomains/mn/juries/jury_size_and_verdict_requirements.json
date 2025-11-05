@@ -1,0 +1,16 @@
+{
+  "state": "MN",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/mn/juries/jury_size_and_verdict_requirements/MN-J-JS&-8662.json"
+    },
+    {
+      "$ref": "../../snippets/mn/juries/jury_size_and_verdict_requirements/MN-J-JS&-8664.json"
+    }
+  ]
+}

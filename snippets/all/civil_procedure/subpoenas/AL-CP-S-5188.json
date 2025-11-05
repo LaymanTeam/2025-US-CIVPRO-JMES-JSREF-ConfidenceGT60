@@ -1,0 +1,76 @@
+{
+  "snippet_id": "AL-CP-S-5188",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 54,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MS R RCP Rule 45\n \nIssuance and service\nof subpoena for\n7.09deposition\nng \nMO R RCP Rule 57.09\n \nService of subpoena\n \nure--MO ST 491.110\nilure \nSummons is issued\nby clerk or by notary\npublic of county\n \nenaMO ST 491.090\n's \n,Summons is in\nform of subpoena;\nshall state name of\ncourt, title of action,\nomand contact info of\nattorneys and parties;\nshall also command\nappearance; clerk\nervedmay issue subpoena\nfor production of\ndocumentary evidence\nees \nenMO ST 491.100\n \nsue,\nmay\nail\nty\nnd\n\nLiability for\nnonattendance\n \nMO ST 491.140\n \nSubpoena for\ndeposition must be\nserved not less than\nseven days before\nrequired compliance;\nparty or attorney must\ntake reasonable steps to\navoid imposing undue\nburden or expense;\nsubpoenaed person\nmay object within\n10 days of service or\nwithin time specified\nfor compliance\n \nMO R RCP Rule 57.09\n \nCourt may quash\nsubpoena if it is\nunreasonable and\noppressive, or it may\ncondition denial of\nmotion to quash upon\nadvancement of fees\nfor production\n \nMO ST 491.100\n \n\nIf either party subpoenaWhen\nmore than threeappea\nwitnesses to provesatisfa\nany one fact, or shallassoci\nsubpoena any personthat an\nor persons and notsubpo\nexamine them asbefore\nwitnesses on the trial,shall h\nhe shall pay the costswithou\noccasioned by suchattend\nsurplus or unnecessaryconfor\nwitness or witnesses,subpo\nunless the testimonyin who\nof such unexaminedsubpo\nwitnesses shall beor his \nrendered unnecessarymake \nby admissions of thetestim\nopposite party on thewitnes\ntrial.associ\n shall h\nMO ST 491.370issue a\n compe\nWitness is notof suc\ncompelled to attend \nat greater distanceMO S\nthan 40 miles from \nhome, unless legalIf any\nfees for travel and oneattach\nday's attendance area reas\ntendered to him at timefor no\nof summoningas req\n subpo\nMO ST 491.130be dis\n with o\nWitnesses receive $25payme\nper day and mileageof the\nallowed in MO STin the \n33.095the as\n judge;\nMO ST 491.280to sho\n and su\nfor no\nshall b\nsum a\ncircuit\nreason\nnot ex\nand m\nuntil s\ncosts a\nmanne\n\never it shall\nr to the\nction of the\nate circuit judge\ny person duly\nenaed to appear\n him in a suit\nave failed\nt just cause to\n as a witness in\nmity to such\nena, and the party\nse behalf the\nena was issued,\nattorney, shall\noath that the\nony of such\ns is material, the\nate circuit judge\nave power to\nn attachment to\nl the attendance\nh witness.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "must",
+      "must",
+      "may",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party",
+      "parties",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 393
+  },
+  "extracted_date": "2025-11-05T02:38:34.109391",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 57",
+      "type": "court_rule",
+      "offset_start": 84,
+      "offset_end": 91,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 57",
+      "type": "court_rule",
+      "offset_start": 822,
+      "offset_end": 829,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:59.602690",
+  "summary": "enaMO ST 491.090 's ,Summons is in form of subpoena; shall state name of court, title of action, omand contact info of attorneys and parties; shall also command appearance; clerk ervedmay issue subpoena for production of documentary evidence ees enMO ST 491.100",
+  "summary_method": "sumy",
+  "summary_char_count": 261,
+  "original_char_count": 2320,
+  "compression_ratio": 0.11
+}

@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-4726",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "It also excludes issues \nAuthority to Issue,\nQuash or Modify\nSubpoenas\nWhen any deed,\nwriting or other\n1document which it\nmay be necessary to\nally;use as testimony in\n caseany case may be in\ngthe possession of any\neperson resident in this\nstate who is not a party\nto the case, the clerk of\nks,the court in which the\nycase is pending shall,\n;upon application of the\nparty or his attorney\ndesirous of using such\n\n0020 SURVEYS 17\nTORY SURVEYS: Civil Law\nSubpoenas\nhomson Reuters August 2023\nain time and place to give test\npoena must, among other req\ne and place: attend and testify\non\u2019s possession, custody, or co\nifically the documents or thing\n by the clerk of the court thereo\ned subpoena has been served \nence of a subpoena, in approp\nse, to appear as a witness in ob\nfees must be tendered concurre\nrules of civil procedure regard\nenas, the subpoenaed witness\u2019 \nions.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 155
+  },
+  "extracted_date": "2025-11-05T02:38:34.035586",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.505316",
+  "summary": "It also excludes issues Authority to Issue, Quash or Modify Subpoenas When any deed, writing or other 1document which it may be necessary to ally;use as testimony in caseany case may be in gthe possession of any eperson resident in this state who is not a party to the case, the clerk of ks,the court in which the ycase is pending shall, ;upon application of the party or his attorney desirous of using such",
+  "summary_method": "sumy",
+  "summary_char_count": 407,
+  "original_char_count": 869,
+  "compression_ratio": 0.47
+}

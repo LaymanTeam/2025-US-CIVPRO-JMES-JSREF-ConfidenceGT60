@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1040",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 50,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Except as otherwise\nprovided by contract\nor allowed by law,\npreverdict, preaward,\nor prereport interest\nshall not be awarded\non the following: (1)\njudgments, awards, or\nbenefits in workers\u2019",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:29.783817",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:33.344532",
+  "summary": "Except as otherwise provided by contract or allowed by law, preverdict, preaward, or prereport interest shall not be awarded on the following: (1) judgments, awards, or benefits in workers\u2019",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 189,
+  "compression_ratio": 1.0
+}

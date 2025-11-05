@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-4821",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "IV PRO \u00a7 1993\nrson arrested on\n bench warrant\n pursuant to\nn 1993 fails\near after being\ned on a promise\near, the court\nsue another\nt to bring the\n before the\nor assess a civil",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:34.052680",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:52.578654",
+  "summary": "rson arrested on bench warrant pursuant to n 1993 fails ear after being ed on a promise ear, the court sue another t to bring the before the or assess a civil",
+  "summary_method": "sumy",
+  "summary_char_count": 158,
+  "original_char_count": 175,
+  "compression_ratio": 0.9
+}

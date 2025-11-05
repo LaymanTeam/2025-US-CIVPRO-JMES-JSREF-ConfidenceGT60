@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2901",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(1)\nistering a\nr accepting\nsteeship of a\nred trust or a\naving principal\nistration in state,\nstee submits\nally to the\nction of state\n regarding any\n involving the\notice of a\nding must be\nto the trustee in\nance with section\nt the trustee's\ns as stated in\nistration or as\ned to the court\n the trustee's\ns then known\npetitioner.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 62
+  },
+  "extracted_date": "2025-11-05T02:38:31.357221",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:15.281341",
+  "summary": "(1) istering a r accepting steeship of a red trust or a aving principal istration in state, stee submits ally to the ction of state regarding any involving the otice of a ding must be to the trustee in ance with section t the trustee's s as stated in istration or as ed to the court the trustee's s then known petitioner.",
+  "summary_method": "sumy",
+  "summary_char_count": 321,
+  "original_char_count": 324,
+  "compression_ratio": 0.99
+}

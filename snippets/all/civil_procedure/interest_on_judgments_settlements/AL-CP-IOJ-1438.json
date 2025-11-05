@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-IOJ-1438",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 113,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "WA ST 4.56.115\n \n(a) Except where it is\notherwise provided by\nlaw, every judgment\nnt oror decree for the\npayment of money,\nwhether in an action\nsounding in tort,\ncontract or otherwise,\nentered by any court\nof this state shall bear\ninterest from the date\nthereof, whether it\nbe so stated in the\njudgment or decree or\nnot: Provided, That if\nthe judgment or decree,\nor any part thereof, is\nfor special damages, as\ndefined below, or for\nliquidated damages,\nthe amount of special\nor liquidated damages\nshall bear interest at\nthe rate in effect for\nthe calendar year in\nwhich the right to bring\nthe same shall have\naccrued, as determined\nby the court and that\nestablished rate shall\nremain constant from\nthat date until the date\nof the judgment or\ndecree, notwithstanding\nchanges in the federal\nreserve district\ndiscount rate in\neffect in subsequent\nyears prior to the\ndate of the judgment\nor decree.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 156
+  },
+  "extracted_date": "2025-11-05T02:38:29.836508",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.608136",
+  "summary": "(a) Except where it is otherwise provided by law, every judgment nt oror decree for the payment of money, whether in an action sounding in tort, contract or otherwise, entered by any court of this state shall bear interest from the date thereof, whether it be so stated in the judgment or decree or not: Provided, That if the judgment or decree, or any part thereof, is for special damages, as defined below, or for liquidated damages, the amount of special or liquidated damages shall bear interest at the rate in effect for the calendar year in which the right to bring the same shall have accrued, as determined by the court and that established rate shall remain constant from that date until the date of the judgment or decree, notwithstanding changes in the federal reserve district discount rate in effect in subsequent years prior to the date of the judgment or decree.",
+  "summary_method": "sumy",
+  "summary_char_count": 877,
+  "original_char_count": 894,
+  "compression_ratio": 0.98
+}

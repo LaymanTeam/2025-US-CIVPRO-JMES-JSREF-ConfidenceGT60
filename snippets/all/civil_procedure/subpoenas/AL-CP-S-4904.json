@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-4904",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "GA ST \u00a7 24-13-1\n \nA witness who claims\nmore than is due to\nsuch witness shall\nforfeit all witness\nfees and shall pay to\nthe injured party, in\naddition thereto, four\n\nand effect of judgment\nand execution against\nthe party in whose\nbehalf the witness\nwas summoned, and\nbe collected by the\nsheriff as in other\ncases of execution.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:34.068589",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:53.929134",
+  "summary": "and effect of judgment and execution against the party in whose behalf the witness was summoned, and be collected by the sheriff as in other cases of execution.",
+  "summary_method": "sumy",
+  "summary_char_count": 160,
+  "original_char_count": 326,
+  "compression_ratio": 0.49
+}

@@ -1,0 +1,33 @@
+{
+  "snippet_id": "IA-V-VTL-10269",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Venue",
+  "subdomain": "Venue Transfer: Location/Proximity Requirements",
+  "text": "Unless the change of venue is based on fraud in contract, the court shall order the trial held in a convenient county in the judicial district, or if the ground applies to all such counties, then in another judicial district (Iowa R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:40.248759",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.840353",
+  "summary": "Unless the change of venue is based on fraud in contract, the court shall order the trial held in a convenient county in the judicial district, or if the ground applies to all such counties, then in another judicial district (Iowa R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 238,
+  "original_char_count": 238,
+  "compression_ratio": 1.0
+}

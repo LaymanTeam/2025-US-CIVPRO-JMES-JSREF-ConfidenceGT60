@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-R-PD-6582",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "Hundred T\nDollars ($2\nfor a defen\nnet worth o\nFifty Millio\n($50,000,0\nbut not mo\nOne Hundr\nDollars ($1\n00); or (vi)\npercent (2%\nthe defenda\nworth for a\nwith a net w\nFifty Millio\n($50,000,0\nless; for the\nof determin\ndefendant's\nworth, the a\nof the net w\nshall be det\nin accordan\nGenerally A\nAccounting\nlimitation o\namount of \ndamages sh\ndisclosed to\nof fact, but\napplied by \nany punitiv\nverdict; lim\nthe amount\ndamages im\nnot apply to\nbrought for\nor an injury\nfrom an act\nto act by th\n(i) if the de\nwas convic\nfelony unde\nof this state\nfederal law\ncaused the \ninjury; or (\ndefendant w\nthe influenc\nor under th\nof drugs ot\nlawfully pr\ndrugs admi\n\nhousand\n,500,000.00)\ndant with a\nf more than\nn Dollars\n00.00)\nre than\ned Million\n00,000,000.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 142
+  },
+  "extracted_date": "2025-11-05T02:38:36.094945",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:25.133907",
+  "summary": "Hundred T Dollars ($2 for a defen net worth o Fifty Millio ($50,000,0 but not mo One Hundr Dollars ($1 00); or (vi) percent (2% the defenda worth for a with a net w Fifty Millio ($50,000,0 less; for the of determin defendant's worth, the a of the net w shall be det in accordan Generally A Accounting limitation o amount of damages sh disclosed to of fact, but applied by any punitiv verdict; lim the amount damages im not apply to brought for or an injury from an act to act by th (i) if the de was convic felony unde of this state federal law caused the injury; or ( defendant w the influenc or under th of drugs ot lawfully pr drugs admi",
+  "summary_method": "sumy",
+  "summary_char_count": 640,
+  "original_char_count": 737,
+  "compression_ratio": 0.87
+}

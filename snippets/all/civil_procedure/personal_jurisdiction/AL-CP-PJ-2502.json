@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-PJ-2502",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Personal\njurisdiction of Stat\nElections Enforcem\nCommission over\nnonresidents\n \nCT ST \u00a7 45a-557b\nScope and jurisdic\n \n\n(a) As to a cause of\naction arising from any\nof the acts enumerated\nin this section, a\netarycourt may exercise\ncesspersonal jurisdiction\nover any nonresident\nindividual, foreign\npartnership or foreign\nvoluntary association,\nor over the executor or\nr andadministrator of such\nion.nonresident individual,\nonsforeign partnership\nveor foreign voluntary\nassociation, who in\nnperson or through an\nagent: (1) Transacts\neany business within\nentthe state; (2) commits\na tortious act within\nthe state, except as\nto a cause of action\nfor defamation of\ntioncharacter arising from\nthe act; (3) commits\n\nor 14-13-208; or (d) No\ncourt of any other state\nwould have jurisdiction\nunder the criteria\nspecified in a provision\nof law adopted by\nthat state that is in\nsubstantial conformity\nwith paragraph (a),\n(b), or (c) of this\nsubsection (1).",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 146
+  },
+  "extracted_date": "2025-11-05T02:38:31.286016",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 86,
+      "offset_end": 87,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:06.554891",
+  "summary": "(a) As to a cause of action arising from any of the acts enumerated in this section, a etarycourt may exercise cesspersonal jurisdiction over any nonresident individual, foreign partnership or foreign voluntary association, or over the executor or r andadministrator of such ion.nonresident individual, onsforeign partnership veor foreign voluntary association, who in nperson or through an agent: (1) Transacts eany business within entthe state; (2) commits a tortious act within the state, except as to a cause of action for defamation of tioncharacter arising from the act; (3) commits",
+  "summary_method": "sumy",
+  "summary_char_count": 588,
+  "original_char_count": 944,
+  "compression_ratio": 0.62
+}

@@ -1,0 +1,36 @@
+{
+  "snippet_id": "KS-V-GFC-10274",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "A civil action in the district court may be transferred in the following circumstances: (1) upon a finding that a transfer would better serve the convenience of the parties and witnesses and the interests of justice; (2) where it appears that a fair and impartial trial cannot be had, for reasons other than the disqualification of the judge; or (3) pursuant to an agreement by the parties (K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 68
+  },
+  "extracted_date": "2025-11-05T02:38:40.249296",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:02.471240",
+  "summary": "A civil action in the district court may be transferred in the following circumstances: (1) upon a finding that a transfer would better serve the convenience of the parties and witnesses and the interests of justice; (2) where it appears that a fair and impartial trial cannot be had, for reasons other than the disqualification of the judge; or (3) pursuant to an agreement by the parties (K.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 397,
+  "original_char_count": 397,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,13 @@
+{
+  "state": "DE",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/de/service_of_process/service_on_owners/DE-SOP-SOO-10055.json"
+    }
+  ]
+}

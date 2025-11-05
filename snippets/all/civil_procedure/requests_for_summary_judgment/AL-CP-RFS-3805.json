@@ -1,0 +1,162 @@
+{
+  "snippet_id": "AL-CP-RFS-3805",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 8,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Summary Judgme\n \nHI R DIST CT RC\nRule 12 Defenses \nObjections--When\nHow Presented--B\nPleading or Motio\nMotion For Judgm\non the Pleadings\n \nHI R DIST CT RC\nRule 56 Summary\nJudgment\n \nIDAHO\n \nID R RCP Rule\n12 Defenses and\nobjections: When\nand how presented\nMotion for judgme\non the pleadings;\nConsolidating mot\nWaiving defenses;\nHearings before tr\n \nID R RCP Rule 56\nSummary judgmen\n \nILLINOIS\n \nIL ST CH 735 \u00a7\n5/2-619.1 Combin\nmotions\n \nIL ST CH 735 \u00a7\n5/2-1005 Summar\njudgments\n \nIL R S CT Rule 19\nProceedings Unde\nSections 2-1005,\n2-619 and 2-301(b\n\nntHI R DIST CT RCP\nRule 56\nP \nand\n and\ny\nn--\nent\nP\nAt any time after\nthe expiration of 20\ndays from the service\nof process upon the\nadverse party or that\n;party's appearance\nntin the action or after\nservice of a motion for\nions;summary judgment\nby the adverse party,\nialprovided, a motion for\nsummary judgment\nmust be filed at least\nt60 days before the\ntrial date, or filed\nwithin 7 days from\nthe date of the order\nsetting the case for\ntrial, whichever is\nlater, unless otherwise\nordered by the court\n \nID R RCP Rule 56\n \nAny time after the\nopposite party has\nappeared or after the\nedtime within which he\nor she is required to\nappear has expired\n \nyIL ST CH 735 \u00a7\n5/2-1005\n \n1\nr\n)\n\nAt any time, provided,\na motion for summary\njudgment must be\nfiled at least 60 days\nbefore the trial date,\nor filed within 7 days\nfrom the date of the\norder setting the case\nfor trial, whichever is\nlater, unless otherwise\nordered by the court\n \nID R RCP Rule 56\n \nAt any time\n \nIL ST CH 735 \u00a7\n5/2-1005\n \n\nRule 56\n \nThe motion, affidavitsNo req\nand supporting briefdocum\nshall be served at leastadditio\ntwenty-eight (28) days \nbefore the time fixedID R R\nfor the hearing; if the \nadverse party desires\nto serve opposing\naffidavits the party\nmust do so at least 14\ndays prior to the date\nof the hearing; adverse\nparty shall also serve\nan answering brief at\nleast 14 days prior to\nthe date of the hearing;\nmoving party may\nthereafter serve a reply\nbrief not less than 7\ndays before the date of\nthe hearing\n \nID R RCP Rule 56\n \nThe opposite partyNo req\nmay prior to or at thedocum\ntime of the hearingadditio\non the motion file \ncounteraffidavitsIL ST\n 5/2-10\nIL ST CH 735 \u00a7 \n5/2-1005\n \n\nuirement of\nentation in\nn to affidavits\nCP Rule 56\nuirement of\nentation in\nn to affidavits\n CH 735 \u00a7\n05",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "shall",
+      "must",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 426
+  },
+  "extracted_date": "2025-11-05T02:38:32.775877",
+  "citations": [
+    {
+      "text": "Rule 12",
+      "type": "court_rule",
+      "offset_start": 33,
+      "offset_end": 40,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 155,
+      "offset_end": 162,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 199,
+      "offset_end": 206,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 357,
+      "offset_end": 364,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 407,
+      "offset_end": 408,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 449,
+      "offset_end": 450,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 489,
+      "offset_end": 496,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 569,
+      "offset_end": 576,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1062,
+      "offset_end": 1069,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1212,
+      "offset_end": 1213,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1486,
+      "offset_end": 1493,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1523,
+      "offset_end": 1524,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1537,
+      "offset_end": 1544,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2046,
+      "offset_end": 2053,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2200,
+      "offset_end": 2201,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 2258,
+      "offset_end": 2265,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2314,
+      "offset_end": 2315,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 17,
+  "last_updated": "2025-11-05T02:40:32.684724",
+  "summary": "The opposite partyNo req may prior to or at thedocum time of the hearingadditio on the motion file counteraffidavitsIL ST 5/2-10",
+  "summary_method": "sumy",
+  "summary_char_count": 128,
+  "original_char_count": 2318,
+  "compression_ratio": 0.06
+}

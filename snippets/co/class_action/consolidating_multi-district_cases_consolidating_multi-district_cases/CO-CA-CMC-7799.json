@@ -1,0 +1,33 @@
+{
+  "snippet_id": "CO-CA-CMC-7799",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "CO",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "Actions involving a common question of law or fact pending in different judicial districts may be transferred to any judge for hearing or trial of any or all of the matters (C.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:37.551861",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:33.079875",
+  "summary": "Actions involving a common question of law or fact pending in different judicial districts may be transferred to any judge for hearing or trial of any or all of the matters (C.R.C.P.",
+  "summary_method": "sumy",
+  "summary_char_count": 182,
+  "original_char_count": 182,
+  "compression_ratio": 1.0
+}

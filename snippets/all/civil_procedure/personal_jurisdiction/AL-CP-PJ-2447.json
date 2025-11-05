@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2447",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "If\nthe defendant cannot\nbe personally served\nwith summons in\nthat county, personal\njurisdiction of that\ndefendant in that suit\nmay be obtained by\nservice made on any\nemployee or agent of\nthat defendant working\non or about any well\ninvolved in that suit\nand by the commission\nmailing a copy of\nthe complaint in the\naction to the defendant\nat the address of\nthe defendant then\nrecorded with the\ndirector of the\ncommission.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 74
+  },
+  "extracted_date": "2025-11-05T02:38:31.274452",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:05.649834",
+  "summary": "If the defendant cannot be personally served with summons in that county, personal jurisdiction of that defendant in that suit may be obtained by service made on any employee or agent of that defendant working on or about any well involved in that suit and by the commission mailing a copy of the complaint in the action to the defendant at the address of the defendant then recorded with the director of the commission.",
+  "summary_method": "sumy",
+  "summary_char_count": 420,
+  "original_char_count": 420,
+  "compression_ratio": 1.0
+}

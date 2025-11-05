@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-PJ-3659",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 165,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "WY ST \u00a7 14-2-804\n \n(a) In a proceeding to\nestablish or enforce\na support order or to\ndetermine parentage\nof a child, a tribunal of\nthis state may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator if: (i) The\nindividual is personally\nserved with notice\nwithin the state; (ii)\nThe individual submits\nto the jurisdiction of\nthis state by consent in\na record, by entering a\ngeneral appearance, or\nby filing a responsive\ndocument having the\neffect of waiving any\ncontest to personal\njurisdiction; (iii) The\nindividual resided with\nthe child in this state;\n(iv) The individual\nresided in this state\nand provided prenatal\nexpenses or support\nfor the child; (v) The\nchild resides in this\nstate as a result of the\nacts or directives of\nthe individual; (vi) The\nindividual engaged\nin sexual intercourse\n\nLiquor.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 141
+  },
+  "extracted_date": "2025-11-05T02:38:31.507138",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:30.108764",
+  "summary": "(a) In a proceeding to establish or enforce a support order or to determine parentage of a child, a tribunal of this state may exercise personal jurisdiction over a nonresident individual or the individual's guardian or conservator if: (i) The individual is personally served with notice within the state; (ii) The individual submits to the jurisdiction of this state by consent in a record, by entering a general appearance, or by filing a responsive document having the effect of waiving any contest to personal jurisdiction; (iii) The individual resided with the child in this state; (iv) The individual resided in this state and provided prenatal expenses or support for the child; (v) The child resides in this state as a result of the acts or directives of the individual; (vi) The individual engaged in sexual intercourse",
+  "summary_method": "sumy",
+  "summary_char_count": 828,
+  "original_char_count": 856,
+  "compression_ratio": 0.97
+}

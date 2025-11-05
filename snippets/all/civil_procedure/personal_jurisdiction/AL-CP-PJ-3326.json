@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3326",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 123,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The court has\nal jurisdiction\n trustee that files\nion under this\nn, whether the\n is a resident\nresident of this\nfor the purposes\n proceeding\ng to the trust that\ne instituted by an\nted person.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:31.439930",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:24.469680",
+  "summary": "The court has al jurisdiction trustee that files ion under this n, whether the is a resident resident of this for the purposes proceeding g to the trust that e instituted by an ted person.",
+  "summary_method": "sumy",
+  "summary_char_count": 188,
+  "original_char_count": 191,
+  "compression_ratio": 0.98
+}

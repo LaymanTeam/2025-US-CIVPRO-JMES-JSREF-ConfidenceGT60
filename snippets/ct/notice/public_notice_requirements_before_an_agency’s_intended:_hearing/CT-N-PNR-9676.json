@@ -1,0 +1,31 @@
+{
+  "snippet_id": "CT-N-PNR-9676",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "CT",
+  "domain": "Notice",
+  "subdomain": "Public Notice Requirements before an agency\u2019s intended: Hearing",
+  "text": "Mandatory, if requested within 14 days after notice by 15 persons, by a governmental subdivision or agency or by an association having not less than 15 members(Conn. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.61,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.7,
+    "modal_verbs": [],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:39.779725",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:06.481478",
+  "summary": "Mandatory, if requested within 14 days after notice by 15 persons, by a governmental subdivision or agency or by an association having not less than 15 members(Conn. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 176,
+  "original_char_count": 176,
+  "compression_ratio": 1.0
+}

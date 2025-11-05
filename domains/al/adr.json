@@ -1,0 +1,15 @@
+{
+  "state": "AL",
+  "domain": "ADR",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/al/adr/intervention.json"
+    },
+    {
+      "$ref": "../../subdomains/al/adr/party_submission_of_exceptions_objections.json"
+    }
+  ]
+}

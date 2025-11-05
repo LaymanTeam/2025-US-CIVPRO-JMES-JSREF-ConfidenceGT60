@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1374",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 103,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "For judgments\nentered between July 1,\n2005, and January 14,\n2006, the legal rate of\ninterest shall be the first\nprime rate as published\nin the first edition of\nthe Wall Street Journal\nafter January 1, 2005,\nplus four percentage\npoints.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:29.827133",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.751221",
+  "summary": "For judgments entered between July 1, 2005, and January 14, 2006, the legal rate of interest shall be the first prime rate as published in the first edition of the Wall Street Journal after January 1, 2005, plus four percentage points.",
+  "summary_method": "sumy",
+  "summary_char_count": 235,
+  "original_char_count": 235,
+  "compression_ratio": 1.0
+}

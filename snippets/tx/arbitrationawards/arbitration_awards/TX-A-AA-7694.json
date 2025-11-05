@@ -1,0 +1,34 @@
+{
+  "snippet_id": "TX-A-AA-7694",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "TX",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "The arbitrators shall award attorney's fees as additional sums required to be paid under the award only if the fees are provided for in the agreement to arbitrate or by law for a recovery in a civil action in the district court on a cause of action on which any part of the award is based (Tex.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:37.114617",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:21.255510",
+  "summary": "The arbitrators shall award attorney's fees as additional sums required to be paid under the award only if the fees are provided for in the agreement to arbitrate or by law for a recovery in a civil action in the district court on a cause of action on which any part of the award is based (Tex.",
+  "summary_method": "sumy",
+  "summary_char_count": 294,
+  "original_char_count": 294,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,110 @@
+{
+  "snippet_id": "AL-CP-SOJ-3913",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "In\na particular case,\nthe jurors may be\ngiven a more detailed\nquestionnaire\n \nVT R RCP Rule 47\n \nThe court and counsel\nfor either party shall\n Voirhave the right to\nfexamine the jurors\nurors \nVA ST \u00a7 8.01-358\n \njurors\nm\n be\nThe court may examine\nthe prospective jurors\nto the extent it deems\nappropriate, and shall\ne forpermit the parties or\ntheir attorneys to ask\nreasonable questions\n \nandWA R SUPER CT CIV\nCR 47 Jurors\n \nnges\nnges,\nrder\nes\n\nchallenges per party,\nbut for multiple parties,\nthe court may allow\nadditional peremptory\nchallenges and permit\nthem to be exercised\nseparately or jointly\n \nVT R RCP Rule 47\n \n3 peremptory\nchallenges per side\n \nVA ST \u00a7 8.01-359\n \n3 peremptory\nchallenges per party;\nwhen there is more\nthan one party on\neither side, they shall\njoin in a peremptory\nchallenge before it can\nbe made; if the court\nfinds that there is a\nconflict of interests\nbetween parties on\nthe same side, the\ncourt may allow each\nconflicting party\nup to 3 peremptory\nchallenges\n \nWA ST 4.44.130\n \n\nparties, peremptorymay b\nchallenges shall be \nexercised alternately,VT R \nwith the plaintiff \nexercising the first\nchallenge; where there\nare several plaintiffs\nor several defendants\nthe order of challenges\nshall be determined by\nthe court\n \nVT R RCP Rule 47\n \nThe parties or theirAdditi\ncounsel, beginningbe imp\nwith the plaintiff, shall \nalternately strike offVA ST\none name from the \npanel until the number\nremaining shall be\nreduced to the number\nrequired for a jury\n \nVA ST \u00a7 8.01-359\n \nThe plaintiff andUp to \ndefendant challengemay b\nalternately until the \nperemptory challengesWA R\nare exhaustedCR 47\n  \nWA ST 4.44.210\n \n\ne impaneled\nRCP Rule 47\nonal jurors may\naneled\n \u00a7 8.01-360\n6 alternate jurors\ne impaneled\n SUPER CT CIV\n Jurors",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "can",
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 291
+  },
+  "extracted_date": "2025-11-05T02:38:32.901333",
+  "citations": [
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 87,
+      "offset_end": 94,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 198,
+      "offset_end": 199,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 610,
+      "offset_end": 617,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 661,
+      "offset_end": 662,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1259,
+      "offset_end": 1266,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1487,
+      "offset_end": 1488,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 1654,
+      "offset_end": 1661,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1686,
+      "offset_end": 1687,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 8,
+  "last_updated": "2025-11-05T02:40:37.549370",
+  "summary": "The plaintiff andUp to defendant challengemay b alternately until the peremptory challengesWA R are exhaustedCR 47",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 1749,
+  "compression_ratio": 0.07
+}

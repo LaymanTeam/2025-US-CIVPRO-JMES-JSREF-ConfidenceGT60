@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-EOJ-637",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "\u00a7 200\nMarshal's incapaci\nafter levy on or sa\nrealty\n \n\n4name shall operate\nrealonly on the partnership\nntiesproperty; amount of\nthe debt, damages and\n5costs for which the\n ofjudgment is entered\nshall be endorsed on\nthe execution\n6 \n ofWY ST \u00a7 1-17-308\n \n7\n8\n;\n9\n;\n0\n;\nJudgment entered by\ndistrict court is lien\n1on property located\nin such State in same\nmanner, extent, and\n2conditions as judgment\nof court of general\njurisdiction in the State\n \n28 U.S.C.A.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:29.559239",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 241,
+      "offset_end": 242,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:24.063311",
+  "summary": "4name shall operate realonly on the partnership ntiesproperty; amount of the debt, damages and 5costs for which the ofjudgment is entered shall be endorsed on the execution 6 ofWY ST \u00a7 1-17-308",
+  "summary_method": "sumy",
+  "summary_char_count": 193,
+  "original_char_count": 457,
+  "compression_ratio": 0.42
+}

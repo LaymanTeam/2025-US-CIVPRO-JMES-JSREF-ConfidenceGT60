@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NC-J-NOA-8775",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NC",
+  "domain": "Juries",
+  "subdomain": "Number of Alternate Jurors",
+  "text": "1 or more, as determined by the court (N.C. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 11
+  },
+  "extracted_date": "2025-11-05T02:38:38.184312",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:48.394742",
+  "summary": "1 or more, as determined by the court (N.C. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 54,
+  "original_char_count": 54,
+  "compression_ratio": 1.0
+}

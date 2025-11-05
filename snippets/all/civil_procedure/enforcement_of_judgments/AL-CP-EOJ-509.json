@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-EOJ-509",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "KENTUCKY\n \nKY ST \u00a7 413.090\nAction upon judgm\ncontract or bond;\n\na direction to an officer\nrit ofto seize any nonexempt\nproperty of a judgment\ndebtor and cause it to\nbe sold in satisfaction\nsof the judgment; a\nspecial execution\nor order of sale is a\ndirection to an officer\nfto effect some action\nortwith regard to specified\nly 1,property as the court\nnt;determines necessary in\nadjudicating the rights\nnof parties to an action;\nly 1,executions served\nntunder this section shall\nbe by personal service\nand not by certified\ntmail return receipt\nrequested; if personal\nservice cannot be\nobtained, other forms\nof service of process\nare hereby authorized\n \nleKS ST 60-2401\n \nvy\nd by\notice\nle\nder\nIf a final judgment in\npersonam is rendered\nin any court of record\nent,in this state for an\nascertained sum of\n\nshall be levied upon\nany real or personal\nnonexempt property of\nthe judgment debtor in\nthe manner provided\nfor the service and\nexecution of orders of\nattachment.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 165
+  },
+  "extracted_date": "2025-11-05T02:38:29.517606",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 17,
+      "offset_end": 18,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:20.700568",
+  "summary": "vy d by otice le der If a final judgment in personam is rendered in any court of record ent,in this state for an ascertained sum of",
+  "summary_method": "sumy",
+  "summary_char_count": 131,
+  "original_char_count": 964,
+  "compression_ratio": 0.14
+}

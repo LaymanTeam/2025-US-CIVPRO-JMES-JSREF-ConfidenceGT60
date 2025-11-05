@@ -1,0 +1,52 @@
+{
+  "snippet_id": "CA-DC-MAA-8127",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "Every person who suffers detriment from the unlawful act or omission of another, may recover from the person in fault a compensation therefor in money, which is called damages (Cal Civ Code \u00a7 3281)\nIn any action for injury or damages against a provider of health care services, a superior court shall, at the request of either party, enter a judgment ordering that money damages or its equivalent for future damages of the judgment creditor be paid in whole or in part by periodic payments rather than by a lump\u2013sum payment if the award equals or $50,000 in future damages (Cal Code Civ Proc \u00a7 667.7)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 106
+  },
+  "extracted_date": "2025-11-05T02:38:37.863039",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 190,
+      "offset_end": 191,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 592,
+      "offset_end": 593,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:06.356516",
+  "summary": "Every person who suffers detriment from the unlawful act or omission of another, may recover from the person in fault a compensation therefor in money, which is called damages (Cal Civ Code \u00a7 3281) In any action for injury or damages against a provider of health care services, a superior court shall, at the request of either party, enter a judgment ordering that money damages or its equivalent for future damages of the judgment creditor be paid in whole or in part by periodic payments rather than by a lump\u2013sum payment if the award equals or $50,000 in future damages (Cal Code Civ Proc \u00a7 667.7)",
+  "summary_method": "sumy",
+  "summary_char_count": 600,
+  "original_char_count": 600,
+  "compression_ratio": 1.0
+}

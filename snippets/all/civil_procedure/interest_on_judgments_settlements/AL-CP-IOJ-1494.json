@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-1494",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 121,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "III of this title, on\nsuch difference to\nbe counted from the\ndate of the acquisition\nof said property or\nrights and from said\ndate until the date\nof payment of such\ndifference; Provided,\nThat in such cases in\nwhich the defendant\nor defendants appeal\nthe judgment fixing\nthe compensation,\nand the Supreme\nCourt confirms said\njudgment or reduces\nthe compensation\ngranted, the appellant\nshall not recover\ninterest for the period\nof time comprised\nbetween the date of\nthe filing of the appeal\nand until the judgment\nof the Supreme court\nis final, firm and\nexecutory.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 96
+  },
+  "extracted_date": "2025-11-05T02:38:29.843897",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:46.288575",
+  "summary": "III of this title, on such difference to be counted from the date of the acquisition of said property or rights and from said date until the date of payment of such difference; Provided, That in such cases in which the defendant or defendants appeal the judgment fixing the compensation, and the Supreme Court confirms said judgment or reduces the compensation granted, the appellant shall not recover interest for the period of time comprised between the date of the filing of the appeal and until the judgment of the Supreme court is final, firm and executory.",
+  "summary_method": "sumy",
+  "summary_char_count": 562,
+  "original_char_count": 562,
+  "compression_ratio": 1.0
+}

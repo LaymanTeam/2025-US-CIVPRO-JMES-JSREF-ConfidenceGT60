@@ -1,0 +1,172 @@
+{
+  "snippet_id": "AL-CP-SCF-073",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "MINNESOTA\n \nMN ST \u00a7 357.022\nConciliation court\n \nMN ST \u00a7 491A.01\nEstablishment; pow\njurisdiction\n \nMN ST \u00a7 491A.02\nProcedure\n \nMN ST \u00a7 491A.03\nJudges; administra\nreporter; supplies\n \nMN ST GEN PRA\nRule 503.01 Gene\n \nMN ST GEN PRA\nRule 503.02 Defin\nof Legal Holiday\n \nMN ST GEN PRA\nRule 503.03 Addit\nTime After Servic\nMail or Service La\nDay\n \nMN ST GEN\nPRAC Rule 505\nCommencement o\nAction\n \n\n$65 from plaintiff and\n$65 from defendant\nwhen first paper for\n feethat party is filed\n \nMN ST \u00a7 357.022\ners; \nAdministrator charges\nand collects fee when\nfirst paper is filed by\nparty; party may file for\nfree under rule\n \ntor;MN ST \u00a7 491A.02\n \nC\nrally\nC\nition\nC\nional\ne by\nte in\nf\n\n \nWithin a district court\ndistrict a person shall\nnot file more than the\nfollowing number of\nclaims in the small\nclaims division in 1\nweek: (a) Except as\nprovided in subdivision\n(b), a person shall not\nfile more than 5 claims;\n(b) A person shall\nnot file more than 20\nclaims on behalf of a\ncounty, city, village, or\ntownship\n \nMI ST 600.8407\n \nSupreme Court\npromulgates rules\ngoverning pleading,\npractice, and procedure\nfor conciliation courts\n \nMN ST \u00a7 491A.02\n \nAn action is\ncommenced against\na defendant when a\nstatement of claim\nas required by Rule\n507 is filed with the\ncourt administrator of\nthe conciliation court\nhaving jurisdiction\nand the applicable\nfees are paid to the\nadministrator or the\naffidavit in lieu of\nfiling fees prescribed in\nRule 506 is filed with\nthe administrator\n \nMN ST GEN PRAC\nRule 505\n \n\nEach statementDecisi\nof claim and eachcourt \ncounterclaim shalla conc\nbe made in the formdeterm\napproved by the courtmerits\nand shall contain ato the \nbrief statement of theas in o\namount and nature of \nthe claim, includingMN S\nrelevant dates, and the \nname and address ofAny p\nthe plaintiff and theby an \ndefendantjudgm\n concil\nMN ST GEN PRACcontes\nRule 507remov\n distric\nThe defendant maynovo (\nassert a counterclaim \nwithin jurisdictionMN S\nof conciliation courtRule 5\nwhich the defendant \nhas against the plaintiff,The ju\nwhether or not arisingthe dis\nout of the transactionon rem\nor occurrence which isconcil\nthe subject matter ofany ca\nplaintiff's claimappea\n of Ap\nMN ST GEN PRACcivil c\nRule 509 \n MN S\nRule 5\n \n\nons of the district\non removal from\niliation court\nination on the\n may be appealed\ncourt of appeals\nther civil actions\nT \u00a7 491A.02\nerson aggrieved\norder for\nent entered in\niation court after\nted trial may\ne the cause to\nt court for trial de\nnew trial)\nT GEN PRAC\n21\ndgment of\ntrict court\noval from\niation court in\nuse may be\nled to the Court\npeals as in other\nases\nT GEN PRAC\n25",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 455
+  },
+  "extracted_date": "2025-11-05T02:38:29.039641",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 18,
+      "offset_end": 19,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 55,
+      "offset_end": 56,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 105,
+      "offset_end": 106,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 133,
+      "offset_end": 134,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 503",
+      "type": "court_rule",
+      "offset_start": 197,
+      "offset_end": 205,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 503",
+      "type": "court_rule",
+      "offset_start": 230,
+      "offset_end": 238,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 503",
+      "type": "court_rule",
+      "offset_start": 281,
+      "offset_end": 289,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 505",
+      "type": "court_rule",
+      "offset_start": 357,
+      "offset_end": 365,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 486,
+      "offset_end": 487,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 624,
+      "offset_end": 625,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1126,
+      "offset_end": 1127,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n507",
+      "type": "court_rule",
+      "offset_start": 1222,
+      "offset_end": 1230,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 506",
+      "type": "court_rule",
+      "offset_start": 1423,
+      "offset_end": 1431,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 505",
+      "type": "court_rule",
+      "offset_start": 1481,
+      "offset_end": 1489,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 507r",
+      "type": "court_rule",
+      "offset_start": 1843,
+      "offset_end": 1852,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 509",
+      "type": "court_rule",
+      "offset_start": 2187,
+      "offset_end": 2195,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 2203,
+      "offset_end": 2209,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2334,
+      "offset_end": 2335,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 18,
+  "last_updated": "2025-11-05T02:39:11.566578",
+  "summary": "Each statementDecisi of claim and eachcourt counterclaim shalla conc be made in the formdeterm approved by the courtmerits and shall contain ato the brief statement of theas in o amount and nature of the claim, includingMN S relevant dates, and the name and address ofAny p the plaintiff and theby an defendantjudgm concil MN ST GEN PRACcontes Rule 507remov distric The defendant maynovo ( assert a counterclaim within jurisdictionMN S of conciliation courtRule 5 which the defendant has against the plaintiff,The ju whether or not arisingthe dis out of the transactionon rem or occurrence which isconcil the subject matter ofany ca plaintiff's claimappea of Ap MN ST GEN PRACcivil c Rule 509",
+  "summary_method": "sumy",
+  "summary_char_count": 692,
+  "original_char_count": 2591,
+  "compression_ratio": 0.27
+}

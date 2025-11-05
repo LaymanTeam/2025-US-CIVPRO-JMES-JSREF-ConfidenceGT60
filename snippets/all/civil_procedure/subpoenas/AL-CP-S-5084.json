@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-CP-S-5084",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 42,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MARYLAND\n \nMD CTS & JUD\nPRO \u00a7 7-204 Cou\nappearance fees\n \nMD R RCP CIR\nCT Rule 2-510\nSubpoenas--Court\nProceedings and\nDepositions\n \nMD R RCP CIR\nCT Rule 2-514\nWhen Court May\nRequire Productio\nEvidence\n \nMD R RCP DIST \nRule 3-510 Subpo\n\nor tangible things,\nor permit inspection\nof premises, in the\npossession, custody or\ncontrol of that person at\na time and place therein\nspecified.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 66
+  },
+  "extracted_date": "2025-11-05T02:38:34.093786",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 28,
+      "offset_end": 29,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 74,
+      "offset_end": 80,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 148,
+      "offset_end": 154,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 218,
+      "offset_end": 224,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:57.747057",
+  "summary": "or tangible things, or permit inspection of premises, in the possession, custody or control of that person at a time and place therein specified.",
+  "summary_method": "sumy",
+  "summary_char_count": 145,
+  "original_char_count": 381,
+  "compression_ratio": 0.38
+}

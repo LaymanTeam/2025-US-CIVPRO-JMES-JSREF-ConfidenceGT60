@@ -1,0 +1,152 @@
+{
+  "snippet_id": "AL-G-RFS-6429",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "purchases or sales\npromotion\n \nMD COML\n\u00a7 13-401\nConsumer's\ncomplaint;\ninvestigation\n \nMD COML\n\u00a7 13-402\nConciliation\n \nMD COML \u00a7\n13-403 Cease and\ndesist order\n \nMD COML\n\u00a7 13-404\nArbitration of\ndisputes\n \nMD COML \u00a7\n13-405 Subpoena\npower\n \nMD COML \u00a7\n13-406 Injunction\n \nMD COML \u00a7\n13-407 Aggrieved\nparty may\ninstitute other\nproceedings\nauthorized\n \nMD COML \u00a7\n13-408 Action for\ndamages\n \nMD COML \u00a7\n13-409 Recovery\nof costs by\nAttorney General\n \nMD COML\n\u00a7 13-410\nCivil penalty-\nmerchants\n \nMD COML \u00a7\n13-411 Criminal\npenalties\n \n\nby chance\n \nMD COML \u00a7\n13-305\n \n\nIn addition top\nany action byd\nthe Division or \nAttorney GeneralM\nand any other6\naction otherwise \nauthorized byT\nlaw, any personi\nmay bring ana\naction to recoveru\nfor injury or loss,w\nand if awardedt\ndamages, maya\nseek attorney\u2019so\nfees; if an actions\nis brought ind\nbad faith or isp\nof a frivolous \nnature, the courtM\nmay order the\u00a7\noffending party to \npay to the other\nparty reasonable\nattorney's fees; a\nperson may not\nbring an action\nunder this section\nto recover for\ninjuries sustained\nas a result of\nthe professional\nservices provided\nby a health care\nprovider, as\ndefined in \u00a7\n3-2A-01 of the\nCourts Article\n \nMD COML \u00a7\n13-408\n \n\nrize notification\nocument\nD BUS REG \u00a7\n-503\nime shares: it\ns unlawful for\nny person to\nse sweepstakes\nith the intent\no solicit the\ncquisition\nf time-\nhares without\nisclosing that\nurpose\nD REAL PROP\n 11A-119",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 236
+  },
+  "extracted_date": "2025-11-05T02:38:35.962876",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 39,
+      "offset_end": 40,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 94,
+      "offset_end": 95,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 126,
+      "offset_end": 127,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 168,
+      "offset_end": 169,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 211,
+      "offset_end": 212,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 245,
+      "offset_end": 246,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 275,
+      "offset_end": 276,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 353,
+      "offset_end": 354,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 391,
+      "offset_end": 392,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 448,
+      "offset_end": 449,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 492,
+      "offset_end": 493,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 543,
+      "offset_end": 544,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('the\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 884,
+      "offset_end": 888,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1137,
+      "offset_end": 1138,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1179,
+      "offset_end": 1180,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1227,
+      "offset_end": 1228,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 16,
+  "last_updated": "2025-11-05T02:41:22.261185",
+  "summary": "-503 ime shares: it s unlawful for ny person to se sweepstakes ith the intent o solicit the cquisition f time- hares without isclosing that urpose",
+  "summary_method": "sumy",
+  "summary_char_count": 146,
+  "original_char_count": 1396,
+  "compression_ratio": 0.1
+}

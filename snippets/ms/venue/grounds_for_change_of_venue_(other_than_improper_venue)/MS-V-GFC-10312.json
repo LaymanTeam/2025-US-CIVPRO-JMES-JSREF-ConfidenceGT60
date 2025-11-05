@@ -1,0 +1,36 @@
+{
+  "snippet_id": "MS-V-GFC-10312",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "Upon a motion, if the court finds that in the interest of justice and for the convenience of the parties and witnesses an action would be more properly heard in a different forum, the court shall decline to adjudicate the matter under the doctrine of forum non conveniens and the actions shall be transferred to the appropriate county (Miss.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "would",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:40.252896",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:09.471114",
+  "summary": "Upon a motion, if the court finds that in the interest of justice and for the convenience of the parties and witnesses an action would be more properly heard in a different forum, the court shall decline to adjudicate the matter under the doctrine of forum non conveniens and the actions shall be transferred to the appropriate county (Miss.",
+  "summary_method": "sumy",
+  "summary_char_count": 341,
+  "original_char_count": 341,
+  "compression_ratio": 1.0
+}

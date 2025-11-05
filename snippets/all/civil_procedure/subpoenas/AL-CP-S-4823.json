@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-S-4823",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "CA CIV PRO \u00a7 1988\n \n\nJustice who are peaceamoun\nofficers or analyststhan $\nin technical fields, \npeace officers of theCA C\nDepartment of the \nCalifornia Highway\nPatrol, peace officer\nmembers of the State\nFire Marshal's Office,\nother state employees,\ntrial court employees,\nsheriffs, deputy\nsheriffs, marshals,\ndeputy marshals,\ndistrict attorney\ninspectors, probation\nofficers, building\ninspectors, firefighters,\nand city police officers.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:34.053298",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 11,
+      "offset_end": 12,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:52.609491",
+  "summary": "Justice who are peaceamoun officers or analyststhan $ in technical fields, peace officers of theCA C Department of the California Highway Patrol, peace officer members of the State Fire Marshal's Office, other state employees, trial court employees, sheriffs, deputy sheriffs, marshals, deputy marshals, district attorney inspectors, probation officers, building inspectors, firefighters, and city police officers.",
+  "summary_method": "sumy",
+  "summary_char_count": 414,
+  "original_char_count": 437,
+  "compression_ratio": 0.95
+}

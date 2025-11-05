@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-5165",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 52,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MS ST \u00a7 13-3-93\n \nEvery subpoena shall\nbe issued by the clerk\nunder the seal of the\ncourt, shall state the\nname of the court and\nthe title of the action,\nand shall command\neach person to whom\nit is directed to attend\nand give testimony,\nor to produce and\npermit inspection and\ncopying of designated\nbooks, documents,\nelectronically stored\ninformation, or\ntangible things in the\npossession, custody or\ncontrol of that person,\nor to permit inspection\nof premises, at a time\nand place therein\nspecified.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 86
+  },
+  "extracted_date": "2025-11-05T02:38:34.106056",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:59.244399",
+  "summary": "Every subpoena shall be issued by the clerk under the seal of the court, shall state the name of the court and the title of the action, and shall command each person to whom it is directed to attend and give testimony, or to produce and permit inspection and copying of designated books, documents, electronically stored information, or tangible things in the possession, custody or control of that person, or to permit inspection of premises, at a time and place therein specified.",
+  "summary_method": "sumy",
+  "summary_char_count": 482,
+  "original_char_count": 500,
+  "compression_ratio": 0.96
+}

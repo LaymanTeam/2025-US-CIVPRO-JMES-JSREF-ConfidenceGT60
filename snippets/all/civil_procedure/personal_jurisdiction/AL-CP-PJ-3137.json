@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-PJ-3137",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "ST POW &\n \u00a7 7-6.2\ns. The court\nxercise personal\nction over any\nomiciliary, or\nuciary, as to\natter within\nbject matter\nction of the court\n from any act or\nion of the non-\niliary within\nte, either in",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:31.405873",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:20.073961",
+  "summary": "\u00a7 7-6.2 s. The court xercise personal ction over any omiciliary, or uciary, as to atter within bject matter ction of the court from any act or ion of the non- iliary within te, either in",
+  "summary_method": "sumy",
+  "summary_char_count": 186,
+  "original_char_count": 197,
+  "compression_ratio": 0.94
+}

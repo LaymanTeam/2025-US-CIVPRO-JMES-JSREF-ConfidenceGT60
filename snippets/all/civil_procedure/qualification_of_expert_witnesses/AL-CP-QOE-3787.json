@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-QOE-3787",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/09 - Qualification of Expert Witnesses.pdf",
+  "source_page": 24,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Qualification of Expert Witnesses",
+  "text": "\u00a7 702\n \nNone\n \n.V,\nSNo; a witness\nqualified as expert\n 604by knowledge, skill,\nexperience, training, or\neducation may testify\n 702thereto in form of\nertopinion or otherwise if\nprinciples or methods\nare reliable, are based\non sufficient facts or\ndata, and are reliably\napplied to case\n \nVI ST R FRE Rule 702\n \n\nIn pre-trial conference\nof attorneys, parties\nexchange the name,\naddress, telephone\nnumber, and curriculum\nvitae of any expert\nconsulted or to be used\nuse at trial, including\noccurrence experts and\nprovide a summary\nof their opinions and\na brief statement of\nsupporting theories,\nfacts or arguments\non which they are\nbased, and the time\nfor presenting expert\nreports\n \n32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 111
+  },
+  "extracted_date": "2025-11-05T02:38:32.714828",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 702",
+      "type": "court_rule",
+      "offset_start": 298,
+      "offset_end": 306,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:32.122915",
+  "summary": "SNo; a witness qualified as expert 604by knowledge, skill, experience, training, or education may testify 702thereto in form of ertopinion or otherwise if principles or methods are reliable, are based on sufficient facts or data, and are reliably applied to case",
+  "summary_method": "sumy",
+  "summary_char_count": 262,
+  "original_char_count": 691,
+  "compression_ratio": 0.38
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-ED-419",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "R\nP. 26(f) Joint Repo\nof the Parties (Cla\nAction)\n \nPA R USDCTMD\nLR 26.1 Duty to\nInvestigate and\nDisclose\n \n\nNone\n \nngs\nrty\n other\nL\nNone\n \n of\nings.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 28
+  },
+  "extracted_date": "2025-11-05T02:38:29.401726",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:18.611649",
+  "summary": "P. 26(f) Joint Repo of the Parties (Cla Action)",
+  "summary_method": "sumy",
+  "summary_char_count": 47,
+  "original_char_count": 149,
+  "compression_ratio": 0.32
+}

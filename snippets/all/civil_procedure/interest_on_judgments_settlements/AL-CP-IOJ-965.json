@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-965",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Where the period for\nwhich prejudgment\ninterest is owed is not\nmore than one year,\nsuch interest shall\nbe calculated at an\nannual rate equal to\nthe weekly average\none-year constant\nmaturity treasury yield,\nas published by the\nBoard of Governors\nof the Federal\nReserve System, for\nthe calendar week\npreceding the date\non which the right\nto damages under\nthis chapter vested.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:29.775162",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:31.680050",
+  "summary": "Where the period for which prejudgment interest is owed is not more than one year, such interest shall be calculated at an annual rate equal to the weekly average one-year constant maturity treasury yield, as published by the Board of Governors of the Federal Reserve System, for the calendar week preceding the date on which the right to damages under this chapter vested.",
+  "summary_method": "sumy",
+  "summary_char_count": 373,
+  "original_char_count": 373,
+  "compression_ratio": 1.0
+}

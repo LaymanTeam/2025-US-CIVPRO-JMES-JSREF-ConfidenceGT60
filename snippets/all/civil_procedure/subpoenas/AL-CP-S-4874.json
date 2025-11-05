@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4874",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "t to the\ntion described\nsection (b),\n addition to the\ns conferred by\nn 402 of title 18,\n States Code,\nperior Court, or\ne thereof, may\n for disobedience\nrder or for\npt committed\npresence of the",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:34.063000",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.383068",
+  "summary": "t to the tion described section (b), addition to the s conferred by n 402 of title 18, States Code, perior Court, or e thereof, may for disobedience rder or for pt committed presence of the",
+  "summary_method": "sumy",
+  "summary_char_count": 189,
+  "original_char_count": 192,
+  "compression_ratio": 0.98
+}

@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-4871",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "DE R SUPER CT RCP\nRule 45\n \nA party or an attorney\nresponsible for the\nissuance and service\nof a subpoena shall\ntake reasonable steps to\navoid imposing undue\nburden or expense\non a person subject\nto that subpoena.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:34.062534",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 18,
+      "offset_end": 25,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:53.326866",
+  "summary": "A party or an attorney responsible for the issuance and service of a subpoena shall take reasonable steps to avoid imposing undue burden or expense on a person subject to that subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 185,
+  "original_char_count": 213,
+  "compression_ratio": 0.87
+}

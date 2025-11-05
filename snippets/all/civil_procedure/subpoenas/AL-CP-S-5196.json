@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5196",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MO S\n \nWitness fees areFailur\nas follows: (a) forwithou\nattending in any civilexcuse\naction or proceedingsubpo\nbefore any court ofthat pe\nrecord, for each day,deeme\n$10; (b) for mileage inthe co\ntraveling to the placethe su\nof trial or hearing, eachAn ad\nway, for each mile, afor fai\nmileage allowance asexists \nprovided in 2-18-503.purpo\n non-p\nMT ST 26-2-501or pro\n not wi\nWitnesses in courtsprovid\nnot of record in civilof sub\nactions and proceedings(A) of\nshall receive $10 \nfor each day's actualMT R\nattendance and mileage \nas provided in 2-18-Disob\n503 for each milesubpo\nactually traveledto be s\nin going from theiranswe\nresidences by the usualwhen \ntraveled route to thepunish\ncourt and return.by the\n subpo\nMT ST 26-2-502the wi\n sworn\nFees and compensationand if\nof a witness in allparty, \ncriminal and civilanswe\nactions must be paidout.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "must"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 135
+  },
+  "extracted_date": "2025-11-05T02:38:34.111043",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.714037",
+  "summary": "Witness fees areFailur as follows: (a) forwithou attending in any civilexcuse action or proceedingsubpo before any court ofthat pe record, for each day,deeme $10; (b) for mileage inthe co traveling to the placethe su of trial or hearing, eachAn ad way, for each mile, afor fai mileage allowance asexists provided in 2-18-503.purpo non-p MT ST 26-2-501or pro not wi Witnesses in courtsprovid not of record in civilof sub actions and proceedings(A) of shall receive $10 for each day's actualMT R attendance and mileage as provided in 2-18-Disob 503 for each milesubpo actually traveledto be s in going from theiranswe residences by the usualwhen traveled route to thepunish court and return.by the subpo MT ST 26-2-502the wi sworn Fees and compensationand if of a witness in allparty, criminal and civilanswe actions must be paidout.",
+  "summary_method": "sumy",
+  "summary_char_count": 831,
+  "original_char_count": 847,
+  "compression_ratio": 0.98
+}

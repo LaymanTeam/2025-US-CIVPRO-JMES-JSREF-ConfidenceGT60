@@ -1,0 +1,31 @@
+{
+  "snippet_id": "VA-N-SCF-9997",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "VA",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "Department of Planning and Budget must prepare an economic impact analysis of the proposed regulation with a description of any less intrusive or less costly alternative methods; within 45 days; prepare a regulatory flexibility analysis and consider utilizing alternative regulatory methods (Va. Code Ann.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:39.805308",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:25.055288",
+  "summary": "Department of Planning and Budget must prepare an economic impact analysis of the proposed regulation with a description of any less intrusive or less costly alternative methods; within 45 days; prepare a regulatory flexibility analysis and consider utilizing alternative regulatory methods (Va. Code Ann.",
+  "summary_method": "sumy",
+  "summary_char_count": 305,
+  "original_char_count": 305,
+  "compression_ratio": 1.0
+}

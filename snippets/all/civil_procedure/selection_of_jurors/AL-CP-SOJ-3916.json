@@ -1,0 +1,75 @@
+{
+  "snippet_id": "AL-CP-SOJ-3916",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "\u00a7 1870\n \n\nPeremptory challengesUp to \nshall be exercised onemay b\nat a time, alternately, \nbeginning with theWV S\nplaintiff \n WV R\nWV R RCP Rule 47 \n \nPeremptory challengesAdditi\nshall be exercisedbe imp\nalternately, the plaintiff \nbeginning; and whenWI ST\nany party declines to \nchallenge in turn, the\nchallenge shall be made\nby the clerk by lot\n \nWI ST 805.08\n \nNoneUp to \n may b\n \nWY R\n \nNoneNone\n  \n\n4 alternate jurors\ne impaneled\nT \u00a7 56-6-12a\n RCP Rule 47\nonal jurors may\naneled\n 805.08\n6 alternate jurors\ne impaneled\n RCP Rule 47",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 90
+  },
+  "extracted_date": "2025-11-05T02:38:32.902332",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 140,
+      "offset_end": 147,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 437,
+      "offset_end": 438,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 453,
+      "offset_end": 460,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 47",
+      "type": "court_rule",
+      "offset_start": 528,
+      "offset_end": 535,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:40:34.578664",
+  "summary": "Peremptory challengesUp to shall be exercised onemay b at a time, alternately, beginning with theWV S plaintiff",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 535,
+  "compression_ratio": 0.21
+}

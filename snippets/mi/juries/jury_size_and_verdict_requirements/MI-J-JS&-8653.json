@@ -1,0 +1,42 @@
+{
+  "snippet_id": "MI-J-JS&-8653",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MI",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "I, \u00a7 14)\nThe parties may stipulate that the jury consist of less than 6 and that a verdict of a stated majority be taken as the verdict of the jury (MCR 2.514)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 33
+  },
+  "extracted_date": "2025-11-05T02:38:38.173493",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 3,
+      "offset_end": 4,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:44.206154",
+  "summary": "The parties may stipulate that the jury consist of less than 6 and that a verdict of a stated majority be taken as the verdict of the jury (MCR 2.514)",
+  "summary_method": "sumy",
+  "summary_char_count": 150,
+  "original_char_count": 159,
+  "compression_ratio": 0.94
+}

@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-IOJ-1492",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 120,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "In any judgment\nrendered in a\ncondemnation\nproceeding for the\nacquisition of private\nproperty or of any\nright thereon for public\nuse or enjoyment\nfor the benefit of the\ncommunity, which\nis instituted by the\nCommonwealth of\nPuerto Rico or the\nCommonwealth\nGovernment directly\nor on its behalf by\nany agency, authority\nor instrumentality\nor official of the\nCommonwealth of\nPuerto Rico, in which\nthe amount determined\nby the court as fair\ncompensation for said\nproperty or rights\nthereon, the subject of\nsuch proceeding, in the\nevent of conveyance\nof title and in the\nmere taking without\nconveyance of title,\nis greater than the\namount fixed by said\nplaintiff and deposited\nin the court as fair\ncompensation for\nsuch property or the\nrights thereon subject\nto said proceeding,\nthe Commonwealth\nof Puerto Rico shall\npay the amount of the\ndifference between the\nsum thus fixed by said\nplaintiff and deposited\nby him/her in the court\nand the sum that for\nthe purpose has been\ndetermined by the court\nas fair compensation\nfor said property or the\nrights thereon subject\nto such proceedings,",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 182
+  },
+  "extracted_date": "2025-11-05T02:38:29.843453",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:46.247726",
+  "summary": "In any judgment rendered in a condemnation proceeding for the acquisition of private property or of any right thereon for public use or enjoyment for the benefit of the community, which is instituted by the Commonwealth of Puerto Rico or the Commonwealth Government directly or on its behalf by any agency, authority or instrumentality or official of the Commonwealth of Puerto Rico, in which the amount determined by the court as fair compensation for said property or rights thereon, the subject of such proceeding, in the event of conveyance of title and in the mere taking without conveyance of title, is greater than the amount fixed by said plaintiff and deposited in the court as fair compensation for such property or the rights thereon subject to said proceeding, the Commonwealth of Puerto Rico shall pay the amount of the difference between the sum thus fixed by said plaintiff and deposited by him/her in the court and the sum that for the purpose has been determined by the court as fair compensation for said property or the rights thereon subject to such proceedings,",
+  "summary_method": "sumy",
+  "summary_char_count": 1082,
+  "original_char_count": 1082,
+  "compression_ratio": 1.0
+}

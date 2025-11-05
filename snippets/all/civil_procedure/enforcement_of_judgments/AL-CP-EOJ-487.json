@@ -1,0 +1,83 @@
+{
+  "snippet_id": "AL-CP-EOJ-487",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "Costs, f\nand interest\n \nCT ST \u00a7 52-351 N\njudgment to includ\n\n9in such county, then\nrcelslike publication shall be\nmade in a newspaper\n0in an adjoining county,\nand the clerk of the\ncourt of record shall\nmail a copy of such\nnotice to the defendant\ndebtor directed to\nhim at his last-known\naddress, postage\nprepaid; such notice,\nwith proof of service\nthereof and, in case of\npublication, affidavit\nof publication and\naffidavit of mailing of\nnotice shall be filed\nwith the clerk of the\ncourt of record from\nwhich such writ of\nexecution, writ of\nattachment, or other\norder of court was\nissued\n \nCO ST \u00a7 13-55-102\n \nThe money judgment\nmay be enforced,\nby execution or by\nforeclosure of a real\nproperty lien, to the\namount of the money\njudgment with (1) all\nstatutory costs and\nRulesfees as provided by\nthe general statutes,\n(2) interest on the\nmoney judgment and\nerioron the costs incurred in\nobtaining the judgment,\nand (3) any attorney's\nfees allowed\n \nCT ST \u00a7 52-350f\n \noneyWhen a lien is placed\neeson any property or\nwhen any postjudgment\npaper, other than a\newwage execution or\neproperty execution\n\nOn application of a\njudgment creditor or\nhis attorney, stating that\na judgment remains\nunsatisfied and the\namount due thereon,\nand subject to the\nexpiration of any stay\nof enforcement and\nexpiration of any right\nof appeal, the clerk of\nthe court in which the\nmoney judgment was\nrendered shall issue\nan execution pursuant\nagainst the nonexempt\npersonal property of the\njudgment debtor other\nthan debts due from a\nbanking institution or\nearnings\n \nCT ST \u00a7 52-356a\n \n\nNo execution toThere\nenforce a judgmenttime l\nfor money damagesthe iss\nrendered in any courtexecu\nof this state mayinstitu\nbe issued after theaction\nexpiration of twentywas re\nyears from the date theaction\njudgment was entereddamag\nand no action basedinjury\nupon such a judgmentassaul\nmay be institutedlegally\nafter the expirationinjury\nof twenty-five yearsa viola\nfrom the date thedamag\njudgment was entered;to enf\nno execution to enforcewithin\na judgment for moneyjudgm\ndamages rendered in-- with\na small claims sessionsmall \nmay be issued aftermoney\nthe expiration of ten \nyears from the dateCT ST\nthe judgment was \nentered, and no action\n\n shall be no\nimitation on\nuance of such\ntion or the\ntion of such\n if the judgment\nndered in an\n to recover\nes for personal\n caused by sexual\nt where the party\n at fault for such\n was convicted of\ntion; for money\nes, party may act\norce judgment\n 25 years of date\nent was entered\nin 15 years for\nclaims session\n judgment\n \u00a7 52-598",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "party",
+      "attorney",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 428
+  },
+  "extracted_date": "2025-11-05T02:38:29.506289",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 30,
+      "offset_end": 31,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 596,
+      "offset_end": 597,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 955,
+      "offset_end": 956,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1550,
+      "offset_end": 1551,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2526,
+      "offset_end": 2527,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:20.103682",
+  "summary": "9in such county, then rcelslike publication shall be made in a newspaper 0in an adjoining county, and the clerk of the court of record shall mail a copy of such notice to the defendant debtor directed to him at his last-known address, postage prepaid; such notice, with proof of service thereof and, in case of publication, affidavit of publication and affidavit of mailing of notice shall be filed with the clerk of the court of record from which such writ of execution, writ of attachment, or other order of court was issued",
+  "summary_method": "sumy",
+  "summary_char_count": 526,
+  "original_char_count": 2534,
+  "compression_ratio": 0.21
+}

@@ -1,0 +1,123 @@
+{
+  "snippet_id": "AL-CP-RFS-3827",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "pleading or motion\nmotion for judgme\npleading\n \nNC ST RCP \u00a7 1A-\nRule 56 Summary\njudgment\n \nNORTH DAKOTA\n \nND R RCP Rule\n12 Defenses and\nObjections: When\nand How; Motion\nfor Judgment on\nthe Pleadings;\nConsolidation and\nWaiving Defenses\nPretrial Hearing\n \nND R RCP Rule 5\nSummary Judgme\n \nOHIO\n \nOH ST RCP Rule\n12 Defenses and\nobjections--when \nhow presented--by\npleading or motion\nmotion for judgme\nthe pleadings\n \n\n;summary judgment by\nnt onthe adverse party\n \nNC ST RCP \u00a7 1A-1,\n1,Rule 56\n \nAt any time after\nthe expiration of\n21 days from the\ncommencement of\nthe action or after\nservice of a motion for\nsummary judgment by\nthe adverse party\n \n;ND R RCP Rule 56\n \n6\nnt\nAt any time after the\nexpiration of the time\npermitted under these\nrules for a responsive\nandmotion or pleading\nby the adverse party,\n--or after service of a\nnt onmotion for summary\njudgment by the\nadverse party\n \n\nAt any time\n \nND R RCP Rule 56\n \nAt any time\n \nOH ST RCP Rule 56\n \n\nat least two daysRule 5\nbefore the hearing; \nif opposing affidavit\nis not served on the\nother parties at least\ntwo days before the\nhearing on the motion,\ncourt may continue the\nmatter for a reasonable\nperiod to allow the\nresponding party to\nprepare a response,\nproceed with the matter\nwithout considering\nthe untimely served\naffidavit, or take such\nother action as the ends\nof justice require\n \nNC ST RCP \u00a7 1A-1,\nRule 56\n \nThe motion andNo req\nsupporting documentsdocum\nmust be filed at leastadditio\n90 days before the \nday set for trial and 45ND R\ndays before the day set \nfor the hearing unless\notherwise ordered.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 276
+  },
+  "extracted_date": "2025-11-05T02:38:32.787923",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 58,
+      "offset_end": 59,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 64,
+      "offset_end": 71,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 115,
+      "offset_end": 122,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 5",
+      "type": "court_rule",
+      "offset_start": 263,
+      "offset_end": 269,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n12",
+      "type": "court_rule",
+      "offset_start": 304,
+      "offset_end": 311,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 471,
+      "offset_end": 472,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 481,
+      "offset_end": 488,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 654,
+      "offset_end": 661,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 907,
+      "offset_end": 914,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 941,
+      "offset_end": 948,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1357,
+      "offset_end": 1358,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 1365,
+      "offset_end": 1372,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:40:33.067601",
+  "summary": "at least two daysRule 5 before the hearing; if opposing affidavit is not served on the other parties at least two days before the hearing on the motion, court may continue the matter for a reasonable period to allow the responding party to prepare a response, proceed with the matter without considering the untimely served affidavit, or take such other action as the ends of justice require",
+  "summary_method": "sumy",
+  "summary_char_count": 391,
+  "original_char_count": 1567,
+  "compression_ratio": 0.25
+}

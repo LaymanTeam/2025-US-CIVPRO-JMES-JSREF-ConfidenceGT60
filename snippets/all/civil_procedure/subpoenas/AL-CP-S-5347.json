@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5347",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "(4) The clerk of court\nin which the action is\npending shall issue a\nsubpoena, signed but\notherwise blank, to a\nparty requesting it, who\nshall complete it before\nservice.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 30
+  },
+  "extracted_date": "2025-11-05T02:38:34.133398",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.665949",
+  "summary": "(4) The clerk of court in which the action is pending shall issue a subpoena, signed but otherwise blank, to a party requesting it, who shall complete it before service.",
+  "summary_method": "sumy",
+  "summary_char_count": 169,
+  "original_char_count": 169,
+  "compression_ratio": 1.0
+}

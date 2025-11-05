@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5321",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 68,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "NY CPLR \u00a7 2306\n \nCompliance with\na subpoena duces\ntecum may be made by\nproducing a full-sized\nlegible reproduction\nof the item or items\nrequired to be produced\ncertified as complete\nand accurate by the\nperson in charge\nof such library,\ndepartment or bureau,\nor a designee of such\nperson, and no personal\nappearance to certify\nsuch item or items shall\nbe required of such\nperson or designee,\nunless the court\nshall order otherwise\npursuant to subdivision\n(d) of rule 2214 of this\nchapter.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 84
+  },
+  "extracted_date": "2025-11-05T02:38:34.130133",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 8,
+      "offset_end": 9,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:02.222442",
+  "summary": "Compliance with a subpoena duces tecum may be made by producing a full-sized legible reproduction of the item or items required to be produced certified as complete and accurate by the person in charge of such library, department or bureau, or a designee of such person, and no personal appearance to certify such item or items shall be required of such person or designee, unless the court shall order otherwise pursuant to subdivision (d) of rule 2214 of this chapter.",
+  "summary_method": "sumy",
+  "summary_char_count": 470,
+  "original_char_count": 487,
+  "compression_ratio": 0.97
+}

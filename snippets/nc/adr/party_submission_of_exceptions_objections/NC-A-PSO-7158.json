@@ -1,0 +1,31 @@
+{
+  "snippet_id": "NC-A-PSO-7158",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NC",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "No final decision until an opportunity is afforded to each party to file exceptions\n(N.C. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:36.756963",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:38.291383",
+  "summary": "No final decision until an opportunity is afforded to each party to file exceptions (N.C. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 100,
+  "original_char_count": 100,
+  "compression_ratio": 1.0
+}

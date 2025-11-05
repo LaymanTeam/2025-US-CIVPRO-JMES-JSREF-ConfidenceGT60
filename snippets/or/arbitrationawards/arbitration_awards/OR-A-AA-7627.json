@@ -1,0 +1,54 @@
+{
+  "snippet_id": "OR-A-AA-7627",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "OR",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "An award must be made within the time specified by the agreement to arbitrate or, if not specified therein, within the time ordered by the court (ORS \u00a7 36.685)\nFor court mandated arbitration, the arbitrator must send the award to the parties within 28 days after the hearing (Ore. UTCR 13.210) and must file the award with the court within 42 days in all cases (Ore. UTCR 13.220)\nAn arbitrator may award punitive damages or other exemplary relief and may award reasonable attorney's fees and other reasonable expenses of arbitration (ORS \u00a7 36.695)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "must",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 93
+  },
+  "extracted_date": "2025-11-05T02:38:37.108535",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 150,
+      "offset_end": 151,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 538,
+      "offset_end": 539,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:12.141739",
+  "summary": "An award must be made within the time specified by the agreement to arbitrate or, if not specified therein, within the time ordered by the court (ORS \u00a7 36.685) For court mandated arbitration, the arbitrator must send the award to the parties within 28 days after the hearing (Ore. UTCR 13.210) and must file the award with the court within 42 days in all cases (Ore. UTCR 13.220) An arbitrator may award punitive damages or other exemplary relief and may award reasonable attorney's fees and other reasonable expenses of arbitration (ORS \u00a7 36.695)",
+  "summary_method": "sumy",
+  "summary_char_count": 547,
+  "original_char_count": 547,
+  "compression_ratio": 1.0
+}

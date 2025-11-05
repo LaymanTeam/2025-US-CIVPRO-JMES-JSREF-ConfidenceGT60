@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3129",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 101,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "As used in\nthis section, \"domicile\"\nmeans that the person\nto whom it applies: A.\nis physically present\nin this state and has\na place of residence\nin this state; B. has a\npresent intention in\ngood faith to reside in\nthis state permanently\nor indefinitely; C.\nprovided further,\npersons serving in\nany military branch\nof the United States\ngovernment who have\nbeen continuously\nstationed in any\nmilitary base or\ninstallation in New\nMexico for such\nperiod of six months\nshall, for the purposes\nhereof, be deemed to\nhave a domicile of\nthe state and county\nwhere such military\nbase or installation\nis located; and D.\nprovided further, any",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 109
+  },
+  "extracted_date": "2025-11-05T02:38:31.404252",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:19.915228",
+  "summary": "As used in this section, \"domicile\" means that the person to whom it applies: A. is physically present in this state and has a place of residence in this state; B. has a present intention in good faith to reside in this state permanently or indefinitely; C. provided further, persons serving in any military branch of the United States government who have been continuously stationed in any military base or installation in New Mexico for such period of six months shall, for the purposes hereof, be deemed to have a domicile of the state and county where such military base or installation is located; and D. provided further, any",
+  "summary_method": "sumy",
+  "summary_char_count": 631,
+  "original_char_count": 631,
+  "compression_ratio": 1.0
+}

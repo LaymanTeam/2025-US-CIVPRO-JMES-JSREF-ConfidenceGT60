@@ -1,0 +1,88 @@
+{
+  "snippet_id": "AL-CP-PJ-3576",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 155,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "WEST VIRGINIA\n \nWV ST \u00a7 11-21-7\nWithholding tax o\nWest Virginia sour\nincome of nonresi\npartners, nonreside\nS corporation\nshareholders,\nand nonresident\nbeneficiaries of es\nand trusts\n \nWV ST \u00a7 36-7-2 S\nand jurisdiction\n \nWV ST \u00a7 48-16-2\nBases for jurisdict\nover nonresident\n \nWV ST \u00a7 48-16-2\nDuration of person\njurisdiction\n \nWV ST \u00a7 48-16-3\nLimited immunity\npetitioner\n \nWV ST \u00a7 48-20-1\nAppearance and li\nimmunity\n \nWV ST \u00a7 48-20-2\nInitial child custod\njurisdiction\n \n\n(a) The engaging\nby a nonresident, or\n1aby his or her duly\nnauthorized agent, in\nceany one or more of\ndentthe acts specified\nntin subdivisions (1)\nthrough (7) of this\nsubsection shall be\ndeemed equivalent\ntatesto an appointment by\nsuch nonresident of the\nsecretary of state, or\ncopehis or her successor in\noffice, to be his or her\ntrue and lawful attorney\n01upon whom may\nionbe served all lawful\nprocess in any action or\nproceeding against him\n02or her, in any circuit\nalcourt in this state,\nincluding an action or\nproceeding brought by\n14a nonresident plaintiff\n ofor plaintiffs, for a\ncause of action arising\nfrom or growing out\n09of such act or acts,\nmitedand the engaging in\nsuch act or acts shall\nbe a signification of\n01such nonresident's\nyagreement that any\nsuch process against\nhim or her, which\n\nthis subsection.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "plaintiff",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 214
+  },
+  "extracted_date": "2025-11-05T02:38:31.494922",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 22,
+      "offset_end": 23,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 190,
+      "offset_end": 191,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 226,
+      "offset_end": 227,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 281,
+      "offset_end": 282,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 331,
+      "offset_end": 332,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 377,
+      "offset_end": 378,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 422,
+      "offset_end": 423,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:40:28.864056",
+  "summary": "(a) The engaging by a nonresident, or 1aby his or her duly nauthorized agent, in ceany one or more of dentthe acts specified ntin subdivisions (1) through (7) of this subsection shall be deemed equivalent tatesto an appointment by such nonresident of the secretary of state, or copehis or her successor in office, to be his or her true and lawful attorney 01upon whom may ionbe served all lawful process in any action or proceeding against him 02or her, in any circuit alcourt in this state, including an action or proceeding brought by 14a nonresident plaintiff ofor plaintiffs, for a cause of action arising from or growing out 09of such act or acts, mitedand the engaging in such act or acts shall be a signification of 01such nonresident's yagreement that any such process against him or her, which",
+  "summary_method": "sumy",
+  "summary_char_count": 802,
+  "original_char_count": 1290,
+  "compression_ratio": 0.62
+}

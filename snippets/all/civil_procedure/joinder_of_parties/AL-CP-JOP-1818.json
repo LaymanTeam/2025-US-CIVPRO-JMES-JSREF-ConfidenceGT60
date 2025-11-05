@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-1818",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "final i\nor cor\ndeclar\nrespec\na who\ncourt \nquesti\nfact co\nmemb\npredom\nquesti\nindivi\nand th\nis sup\navaila\nthe fai\nadjudi\ncontro\nmatter\nthese \n(a) Th\nmemb\nindivi\nthe pr\ndefens\naction\nand na\nlitigat\nthe co\ncomm\nagains\nof the\nThe d\nor und\nof con\nthe lit\nparticu\nThe d\nto be e\nin the \nof a cl\nThe p\nof ind\nmemb\ntheir c\nclass c\n(f) Th\nwhich\nplausi\non beh\nthe cla\nthe vin\nsuch p\nor leg\n\nnjunctive relief\nresponding\natory relief with\nt to the class as\nle; or (3) The\nfinds that the\nons of law or\nmmon to the\ners of the class\ninate over any\nons affecting only\ndual members,\nat a class action\nerior to other\nble methods for\nr and efficient\ncation of the\nversy.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 140
+  },
+  "extracted_date": "2025-11-05T02:38:30.542446",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:52.074594",
+  "summary": "final i or cor declar respec a who court questi fact co memb predom questi indivi and th is sup availa the fai adjudi contro matter these (a) Th memb indivi the pr defens action and na litigat the co comm agains of the The d or und of con the lit particu The d to be e in the of a cl The p of ind memb their c class c (f) Th which plausi on beh the cla the vin such p or leg",
+  "summary_method": "sumy",
+  "summary_char_count": 374,
+  "original_char_count": 649,
+  "compression_ratio": 0.58
+}

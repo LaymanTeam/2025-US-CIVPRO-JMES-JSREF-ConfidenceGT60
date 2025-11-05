@@ -1,0 +1,134 @@
+{
+  "snippet_id": "AL-CP-SOL-4216",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 48,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "TN ST \u00a7 28-3\nTorts; persons\n \nTN ST \u00a7 29-2\nDefendants in\ncare liability a\nstatute of limi\n \nTN ST \u00a7 29-2\nLimitation of \ncounterclaims\n \nTN ST \u00a7 29-2\nPlaintiffs dem\nadmissibility\n \nTEXAS\n \nTX CIV PRA\n\u00a7 16.072 Satu\nSunday, or Ho\n \nTX CIV PRA\n\u00a7 74.051 Noti\n \nTX CIV PRA\n\u00a7 74.052 Auth\nForm for Rele\nof Protected H\nInformation\n \nTX CIV PRA\n\u00a7 74.053 Plea\nnot to State D\nAmount; Spec\nException; Ex\nFrom Section\n \nTX CIV PRA\n\u00a7 74.251 Statu\nLimitations on\nCare Liability\n \n\n-104\n6-102\n health\nction;\ntations\n6-116\nactions;\n6-117\nands;\nWritten notic\ncare liability \nC & REMmust be give\nrday,certified mai\nlidayreceipt reque\neach defenda\nC & REM60 days prior\nceaction with c\nAuthorizatio\nC & REMrelease of pro\norizationhealth inform\nasebe included w\nealth \nTX CIV PRA\n\u00a7 74.051\nC & REM \ndingsForm of auth\namagerequired to b\nialwith notice is\nclusionand failure to\nauthorization\nall proceedin\nC & REMhealth care p\nte ofuntil 60 days\n Healthreceipt of aut\n Claimsby health car\n \nTX CIV PRA\n\u00a7 74.052\n \nPleadings in \nliability actio\nstate a specif\nof damages c\n \nTX CIV PRA\n\u00a7 74.053\n\nobject in pat\nbody, action\nbrought with\n(1) year afte\ninjury or wr\nis discovere\nhave been d\n \nTN ST \u00a7 29\n \ne of healthHealth care \nclaimclaim must b\nn bycommenced\nl returnyears from o\nsted toof breach or\nnt at leastfrom date th\n to filingor hospitaliz\nourt.which claim\nn form foris completed\ntectedof repose re\nation mustall health ca\nith notice.claims must\nwithin 10 ye\nC & REMof act or om\nwhich claim\n \norizationTX CIV PR\ne provided\u00a7 74.251\n specified \n include\n shall stop\ngs against\nrovider\n after\nhorization\ne provider.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 280
+  },
+  "extracted_date": "2025-11-05T02:38:33.035086",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 36,
+      "offset_end": 37,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 98,
+      "offset_end": 99,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 142,
+      "offset_end": 143,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 199,
+      "offset_end": 200,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 240,
+      "offset_end": 241,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 267,
+      "offset_end": 268,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 335,
+      "offset_end": 336,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 417,
+      "offset_end": 418,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 757,
+      "offset_end": 758,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 976,
+      "offset_end": 977,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1058,
+      "offset_end": 1059,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1168,
+      "offset_end": 1169,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('provided\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1494,
+      "offset_end": 1503,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:40:41.100218",
+  "summary": "-104 6-102 health ction; tations 6-116 actions; 6-117 ands; Written notic care liability C & REMmust be give rday,certified mai lidayreceipt reque each defenda C & REM60 days prior ceaction with c Authorizatio C & REMrelease of pro orizationhealth inform asebe included w ealth",
+  "summary_method": "sumy",
+  "summary_char_count": 277,
+  "original_char_count": 1592,
+  "compression_ratio": 0.17
+}

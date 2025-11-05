@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-EOJ-628",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 60,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "(f) The amount of\nthe debt, damages or\nother sum of money\nrecovered, with the\ncosts; if a judgment\nis against several\npersons, the clerk\nof circuit court shall\nenter the judgment, in\naccordance with the\nprocedure under sub.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 39
+  },
+  "extracted_date": "2025-11-05T02:38:29.557682",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:23.413771",
+  "summary": "(f) The amount of the debt, damages or other sum of money recovered, with the costs; if a judgment is against several persons, the clerk of circuit court shall enter the judgment, in accordance with the procedure under sub.",
+  "summary_method": "sumy",
+  "summary_char_count": 223,
+  "original_char_count": 223,
+  "compression_ratio": 1.0
+}

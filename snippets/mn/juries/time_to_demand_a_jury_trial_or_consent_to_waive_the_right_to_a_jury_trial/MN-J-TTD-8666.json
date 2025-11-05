@@ -1,0 +1,33 @@
+{
+  "snippet_id": "MN-J-TTD-8666",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MN",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "Neither the failure to file any document requesting a jury trial nor the failure to pay a jury fee shall be deemed a waiver of the right to a jury trial (Minn. R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:38.175409",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:39.445464",
+  "summary": "Neither the failure to file any document requesting a jury trial nor the failure to pay a jury fee shall be deemed a waiver of the right to a jury trial (Minn. R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 167,
+  "compression_ratio": 1.0
+}

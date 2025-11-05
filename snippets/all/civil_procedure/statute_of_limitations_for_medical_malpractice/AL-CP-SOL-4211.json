@@ -1,0 +1,122 @@
+{
+  "snippet_id": "AL-CP-SOL-4211",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 47,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "actions excep\n \nSD ST \u00a7 15-2\nRunning of st\nagainst enemy\nduring war\n \nSD ST \u00a7 15-2\nTolling of stat\ndisability--Ma\nperiod of exte\nActions excep\n \nSD ST \u00a7 15-2\nCoexisting dis\n \nSD ST \u00a7 15-2\nTolling of stat\ninjunction or s\nprohibition\n \nSD ST \u00a7 21-2\nInstitution of \nWritten statem\nreceipt--Conte\nstatement\n \nSD ST \u00a7 21-2\nTime for\ncommenceme\nclaims--Time \ncommenceme\naction in circu\n \nTENNESSEE\n \nTN ST \u00a7 28-1\nIncapacity\n \nTN ST \u00a7 28-1\nIncapacity; m\ndisabilities\n \nTN ST \u00a7 28-1\nTolling; injun\n \nTN ST \u00a7 28-1\nTolling; absen\nstate\n \nTN ST \u00a7 28-1\nDisaster; dead\nextensions\n\ntedas well as da\nclaimed inclu\n-21of wages and\natutefor medical c\n alien \nSD ST \u00a7 21-2\n \n-22\nute during\nximum\nnsion--\nted\n-24\nabilities\n-25\nute during\ntatutory\n5B-6\nclaim--\nent and\nnts of\n5B-8\nnt of\nfor\nnt of\nit court\nPleading file\nplaintiff in m\n-106malpractice a\nmay demand\namount for d\n-108but damage a\nultiplemust not be d\nto jury during\naction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 164
+  },
+  "extracted_date": "2025-11-05T02:38:33.033919",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 22,
+      "offset_end": 23,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 76,
+      "offset_end": 77,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 151,
+      "offset_end": 152,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 181,
+      "offset_end": 182,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 240,
+      "offset_end": 241,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 311,
+      "offset_end": 312,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 399,
+      "offset_end": 400,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 425,
+      "offset_end": 426,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 467,
+      "offset_end": 468,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 497,
+      "offset_end": 498,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 533,
+      "offset_end": 534,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 647,
+      "offset_end": 648,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:40:40.958033",
+  "summary": "Tolling of stat disability--Ma period of exte Actions excep",
+  "summary_method": "sumy",
+  "summary_char_count": 59,
+  "original_char_count": 916,
+  "compression_ratio": 0.06
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-996",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "(12)\nIf a civil action is\nbased on medical\nmalpractice and the\nplaintiff in the medical\nmalpractice action\nfailed to allow access\nto medical records as\nrequired under section\n2912b(5), the court",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 32
+  },
+  "extracted_date": "2025-11-05T02:38:29.778909",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:32.400295",
+  "summary": "(12) If a civil action is based on medical malpractice and the plaintiff in the medical malpractice action failed to allow access to medical records as required under section 2912b(5), the court",
+  "summary_method": "sumy",
+  "summary_char_count": 194,
+  "original_char_count": 194,
+  "compression_ratio": 1.0
+}

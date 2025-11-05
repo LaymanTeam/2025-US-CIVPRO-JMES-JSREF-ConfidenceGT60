@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-4898",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "But if any witness\nshould serve without\npayment in advance,\nat the completion of\nhis or her services the\nwitness may exhibit\nhis or her account\nfor compensation,\nand when the same\nshall have been taxed\nand approved by the\ncourt wherein the\nservices have been\nrendered, such bill",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "should",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:34.067651",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.809343",
+  "summary": "But if any witness should serve without payment in advance, at the completion of his or her services the witness may exhibit his or her account for compensation, and when the same shall have been taxed and approved by the court wherein the services have been rendered, such bill",
+  "summary_method": "sumy",
+  "summary_char_count": 278,
+  "original_char_count": 278,
+  "compression_ratio": 1.0
+}

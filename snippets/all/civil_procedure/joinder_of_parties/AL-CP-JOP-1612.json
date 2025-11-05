@@ -1,0 +1,45 @@
+{
+  "snippet_id": "AL-CP-JOP-1612",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "AR R RCP Rule 19\n \n(a) A person who is\nsubject to service of\n8process and whose\njoinder will not deprive\nthe court of jurisdiction\nover the subject matter\nof the action shall be\njoined as a party in\nthe action if (1) in his\non,absence complete relief\nofcannot be accorded\nnder;among those already\nparties or (2) he claims\nan interest relating\nto the subject of the\n\nor defendant need\nnot be interested in\nobtaining or defending\nagainst all the relief\ndemanded.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 82
+  },
+  "extracted_date": "2025-11-05T02:38:30.508301",
+  "citations": [
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:48.491625",
+  "summary": "(a) A person who is subject to service of 8process and whose joinder will not deprive the court of jurisdiction over the subject matter of the action shall be joined as a party in the action if (1) in his on,absence complete relief ofcannot be accorded nder;among those already parties or (2) he claims an interest relating to the subject of the",
+  "summary_method": "sumy",
+  "summary_char_count": 345,
+  "original_char_count": 460,
+  "compression_ratio": 0.75
+}

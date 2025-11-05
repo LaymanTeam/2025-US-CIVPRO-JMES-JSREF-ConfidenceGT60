@@ -1,0 +1,33 @@
+{
+  "snippet_id": "KS-CA-CMC-7868",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "KS",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "If actions involving a common question of law or fact are pending before the court in different counties, the court may join for hearing or trial any or all matters at issue in the actions, consolidate the actions, or issue any other orders to avoid unnecessary cost or delay (K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 50
+  },
+  "extracted_date": "2025-11-05T02:38:37.562486",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:34.738321",
+  "summary": "If actions involving a common question of law or fact are pending before the court in different counties, the court may join for hearing or trial any or all matters at issue in the actions, consolidate the actions, or issue any other orders to avoid unnecessary cost or delay (K.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 283,
+  "original_char_count": 283,
+  "compression_ratio": 1.0
+}

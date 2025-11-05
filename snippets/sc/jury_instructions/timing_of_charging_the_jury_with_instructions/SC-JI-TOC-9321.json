@@ -1,0 +1,42 @@
+{
+  "snippet_id": "SC-JI-TOC-9321",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "SC",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The court shall instruct the jury after the arguments are completed (Rule 51, SCRCP)",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:39.189206",
+  "citations": [
+    {
+      "text": "Rule 51",
+      "type": "court_rule",
+      "offset_start": 69,
+      "offset_end": 76,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:13.506963",
+  "summary": "The court shall instruct the jury after the arguments are completed (Rule 51, SCRCP)",
+  "summary_method": "sumy",
+  "summary_char_count": 84,
+  "original_char_count": 84,
+  "compression_ratio": 1.0
+}

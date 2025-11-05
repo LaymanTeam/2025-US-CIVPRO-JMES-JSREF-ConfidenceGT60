@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-SCF-129",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "The plaintiff\nmust submit enough\ncopies of the compliant\nor declaration for the\nfollowing: the court,\nthe plaintiff, and each\nnamed defendant.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 22
+  },
+  "extracted_date": "2025-11-05T02:38:29.067727",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:35.454879",
+  "summary": "The plaintiff must submit enough copies of the compliant or declaration for the following: the court, the plaintiff, and each named defendant.",
+  "summary_method": "sumy",
+  "summary_char_count": 142,
+  "original_char_count": 142,
+  "compression_ratio": 1.0
+}

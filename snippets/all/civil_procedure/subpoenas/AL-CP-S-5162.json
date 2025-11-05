@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-S-5162",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 51,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Itjudge \nshall not be necessarymay n\nto issue subpoenasor cau\nfor police officersissue, \nas witnesses in cityfor the\ncases of cities havingshall i\na population of moresubpo\nthan 10,000 accordingof the\nto the federal censusa fine \nof 1930; and officers,file it \n\nancery court,\n chancellor in\non, or judge\nng the writ, shall\nower to punish\nrson for breach\nnction, or any\norder, decree, or\ns of the court, by\nr imprisonment,\nh.\n \u00a7 9-5-87\n witness, duly\nenaed, shall fail\near in pursuance\n subpoena, he\norfeit the sum of\nr the use of the\nin whose behalf\ns subpoenaed,\nich the justice\njudge may enter\nent nisi, which\ne made final in\ne witness, on\nduly subpoenaed\near and show\n shall fail to\nr and show cause\nch default.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 128
+  },
+  "extracted_date": "2025-11-05T02:38:34.105467",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 426,
+      "offset_end": 427,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:59.202737",
+  "summary": "Itjudge shall not be necessarymay n to issue subpoenasor cau for police officersissue, as witnesses in cityfor the cases of cities havingshall i a population of moresubpo than 10,000 accordingof the to the federal censusa fine of 1930; and officers,file it",
+  "summary_method": "sumy",
+  "summary_char_count": 256,
+  "original_char_count": 714,
+  "compression_ratio": 0.36
+}

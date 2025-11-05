@@ -1,0 +1,119 @@
+{
+  "snippet_id": "AL-CP-EOJ-511",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "action for child su\narrearages; time to\ncommence action \nuntil obligations c\nas to last child on \n \nKY ST \u00a7 426.005\nPersonal judgmen\nin action to enforc\nmortgage or lien; w\nmortgage may be\nenforced\n \nKY ST \u00a7 426.006\nOther liens to be s\nin action to enforc\nlien; cross claim\n \nKY ST \u00a7 426.010\nExecution against\nproperty may issue\npersonal judgment\n \nKY ST \u00a7 426.020 \nof execution again\nproperty\n \nKY ST \u00a7 426.030\nExecution not to is\nfor ten days; excep\n \nKY ST \u00a7 426.035\nExecution may\nissue until barred b\nlimitation\n \nKY ST \u00a7 426.040\nReturn of executio\n \nKY ST \u00a7 426.050\nIssuance of second\njoint executions\n \nKY ST \u00a7 426.060\nOrder of property \nwhen joint executi\nissued against pers\nrepresentative, hei\ndevisee\n \nKY ST \u00a7 426.080\nCounties to which\nexecutions may iss\n\npportand cost, or for either,\nan execution against\ntolledproperty may issue\neasethereon\norder \nKY ST \u00a7 426.010\n \ntIf a judgment is\nerecovered for a specific\nhenthing, the plaintiff\nmay have an execution\nissued thereon,\ncommanding the proper\nofficer to seize the\ntatedproperty, and deliver\neit to the plaintiff; the\nplaintiff may, if he so\nelect, take an execution\nfor the assessed\nvalue of the property\n onrecovered.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 201
+  },
+  "extracted_date": "2025-11-05T02:38:29.518720",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 106,
+      "offset_end": 107,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 206,
+      "offset_end": 207,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 282,
+      "offset_end": 283,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 355,
+      "offset_end": 356,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 402,
+      "offset_end": 403,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 460,
+      "offset_end": 461,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 524,
+      "offset_end": 525,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 561,
+      "offset_end": 562,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 615,
+      "offset_end": 616,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 719,
+      "offset_end": 720,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 868,
+      "offset_end": 869,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:20.748567",
+  "summary": "Order of property when joint executi issued against pers representative, hei devisee",
+  "summary_method": "sumy",
+  "summary_char_count": 84,
+  "original_char_count": 1183,
+  "compression_ratio": 0.07
+}

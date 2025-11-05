@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-JOC-1552",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 21,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "App\n\u00a7 14.2 Joinder of\ncontingent claims\n \nVIRGIN ISLAND\n \nVI ST FRCP Rule\nJoinder Of Claims\n \nEnd of Document\n\nA party asserting a\nclaim may join as many\nclaims as the party has\nder ofagainst the opposing\niesparty\n \nGU ST SUPER CT\nRCP Rule 18\n \nA party asserting a\nclaim may join as many\nclaims as the party has\nagainst the opposing\nparty\n \nf32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:30.462980",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 4,
+      "offset_end": 5,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 235,
+      "offset_end": 242,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:47.667677",
+  "summary": "VI ST FRCP Rule Joinder Of Claims",
+  "summary_method": "sumy",
+  "summary_char_count": 33,
+  "original_char_count": 354,
+  "compression_ratio": 0.09
+}

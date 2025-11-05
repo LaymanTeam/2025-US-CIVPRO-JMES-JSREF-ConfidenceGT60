@@ -1,0 +1,16 @@
+{
+  "state": "CO",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/co/arbitrationawards/arbitration_awards/CO-A-AA-7344.json"
+    },
+    {
+      "$ref": "../../snippets/co/arbitrationawards/arbitration_awards/CO-A-AA-7345.json"
+    }
+  ]
+}

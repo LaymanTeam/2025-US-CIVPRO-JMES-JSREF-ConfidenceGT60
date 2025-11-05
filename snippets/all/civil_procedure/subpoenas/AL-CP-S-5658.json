@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5658",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 108,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "WY ST \u00a7 1-12-113\n \nParty or attorney shall\ntake reasonable steps to\navoid imposing undue\nburden or expense;\nperson need not appear\nunless commanded,\nand may make written\nobjection within 14\ndays after service or\nwithin time specified\nfor compliance in\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:34.181734",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:08.205624",
+  "summary": "Party or attorney shall take reasonable steps to avoid imposing undue burden or expense; person need not appear unless commanded, and may make written objection within 14 days after service or within time specified for compliance in subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 242,
+  "original_char_count": 261,
+  "compression_ratio": 0.93
+}

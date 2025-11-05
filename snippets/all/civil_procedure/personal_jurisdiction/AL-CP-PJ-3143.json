@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-PJ-3143",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 103,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Except as otherwise\nprovided in section\nseventy-six-c of this\ntitle, a court of this\nstate has jurisdiction\nto make an initial child\ncustody determination\nonly if: (a) this state\nis the home state of\nthe child on the date\nof the commencement\nof the proceeding, or\nwas the home state\nof the child within\nsix months before the\ncommencement of the\nproceeding and the\nchild is absent from\n\nagent \nmay e\njurisdi\nnon-d\nhis fid\nany m\nfrom a\nomiss\ndomic\nthe sta\nthe rea\nthis st\nin the \ndomic\nof an e\nproper\ndepos\na savi\nand lo\ncomm\nlendin\na brok\nstocks\nmarke\nregiste\nof the\ndeced\nanothe\nyear o\ndeath \ndeced\n \nNY SU\n210\n \n\nand the court\nxercise personal\nction over any\nomiciliary, or\nuciary, as to\natter arising\nny act or\nion of the non-\niliary without\nte affecting\nl property in\nate which was\nname of the\niliary decedent\nstate or personal\nty which was on\nit in this state in\nngs bank, savings\nan institution,\nercial bank,\ng institution or\nerage account,\n, bonds or other\ntable securities\nred in the name\n domiciliary\nent or with\nr within one\nf the date of\nof the domiciliary\nent.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 203
+  },
+  "extracted_date": "2025-11-05T02:38:31.407754",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:20.143697",
+  "summary": "and the court xercise personal ction over any omiciliary, or uciary, as to atter arising ny act or ion of the non- iliary without te affecting l property in ate which was name of the iliary decedent state or personal ty which was on it in this state in ngs bank, savings an institution, ercial bank, g institution or erage account, , bonds or other table securities red in the name domiciliary ent or with r within one f the date of of the domiciliary ent.",
+  "summary_method": "sumy",
+  "summary_char_count": 456,
+  "original_char_count": 1071,
+  "compression_ratio": 0.43
+}

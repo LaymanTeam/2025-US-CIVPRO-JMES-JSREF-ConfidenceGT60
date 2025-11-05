@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-JOP-1873",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "(2) In\nining whether\nintenance of the\n as a class action\ne superior to\navailable methods\nudication\nmoting\nnvenient\nistration of\n, the court shall\ner among other\ns the following\ns: (a) whether the\nution of separate\ns by or against\ndual members\n class would\n a risk of (i)\nistent or varying\ncations with\nt to individual\ners of the class\nould confront\nrty opposing the\nith incompatible\nrds of conduct;\n adjudications\nespect to\ndual members\n class that would\nactical matter\npositive of the\nts of other\ners not parties\nadjudications\nstantially\n or impede their\n to protect their\nts; (b) whether\nquitable or\natory relief might\nropriate with\nt to the class;\nether the action\ne manageable\nass action; (d)",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "would",
+      "would",
+      "might"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 121
+  },
+  "extracted_date": "2025-11-05T02:38:30.551814",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:52.685899",
+  "summary": "(2) In ining whether intenance of the as a class action e superior to available methods udication moting nvenient istration of , the court shall er among other s the following s: (a) whether the ution of separate s by or against dual members class would a risk of (i) istent or varying cations with t to individual ers of the class ould confront rty opposing the ith incompatible rds of conduct; adjudications espect to dual members class that would actical matter positive of the ts of other ers not parties adjudications stantially or impede their to protect their ts; (b) whether quitable or atory relief might ropriate with t to the class; ether the action e manageable ass action; (d)",
+  "summary_method": "sumy",
+  "summary_char_count": 689,
+  "original_char_count": 696,
+  "compression_ratio": 0.99
+}

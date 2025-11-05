@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5625",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 103,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "such process\ned shall, at the\npecified therein,\nce what is so\ned, or show to\ntisfaction of the\nthat he has not\nhis control such\nwriting or paper,\ness, from an\ntion or otherwise,\nurt is of opinion\ne character of the\nwriting or paper\n as should not\nd as evidence on\nal of the action,\nurt may attach\nd compel him\nduce the same.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "should",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 66
+  },
+  "extracted_date": "2025-11-05T02:38:34.176641",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.587953",
+  "summary": "such process ed shall, at the pecified therein, ce what is so ed, or show to tisfaction of the that he has not his control such writing or paper, ess, from an tion or otherwise, urt is of opinion e character of the writing or paper as should not d as evidence on al of the action, urt may attach d compel him duce the same.",
+  "summary_method": "sumy",
+  "summary_char_count": 323,
+  "original_char_count": 324,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,113 @@
+{
+  "snippet_id": "AL-T-TR-6918",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "other papers\n \nSC ST \u00a7 39-8-40\nRecovery of actua\ndamages; exempla\ndamages\n \nSOUTH DAKOTA\n \nSD ST \u00a7 15-8-15.1\nLiability of party\nallocated less than\npercent of total fau\n \nSD ST \u00a7 21-1-4.1\nDiscovery and tria\nof exemplary dam\nclaims\n \nSD ST \u00a7 21-3-11\nLimitation on dam\nfor medical malpra\n \nSD ST \u00a7 21-3-12\nEvidence of specia\ndamages insurance\nfrom certain collat\nsources admissible\nin personal injury\nactions for health c\nmalpractice\n \nSD ST \u00a7 21-3A-4\nEvidence and\ncalculation of futu\ndamages--Jury\ninstructions conce\nfuture damages\n \nSD ST \u00a7 21-3B-3\nTransfer effective\nonly upon order of\ncourt or administra\nauthority--Finding\nrequired\n \nTENNESSEE\n \nTN ST \u00a7 27-1-125\nDenial of class act\ncertification\n \n\nl\nry\nIn all trials under this\nchapter, evidence\nof future damages\nshall be expressed in\n fiftycurrent values and\nltthose damages shall be\ncalculated by the trier\nof fact without regard\nlto future changes in\nagethe earning power or\npurchasing power of\nthe dollar\n \nagesSD ST \u00a7 21-3A-4\nctice \nl\neral\nare\nre\nrning\ntive\ns\nThe calculation of\nall future medical\ncare and other costs\nionof health care and\nfuture noneconomic\nlosses must reflect\n\nPunitive damages shall\nnot be awarded unless\nthe plaintiff proves by\nclear and convincing\nevidence that the\ndefendant has acted\nwith willful, wanton or\nmalicious conduct\n \nSD ST \u00a7 21-1-4.1\n \nNone\n \n\nNoneNone\n  \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "must",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 218
+  },
+  "extracted_date": "2025-11-05T02:38:36.634089",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 21,
+      "offset_end": 22,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 97,
+      "offset_end": 98,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 177,
+      "offset_end": 178,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 239,
+      "offset_end": 240,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 294,
+      "offset_end": 295,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 440,
+      "offset_end": 441,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 539,
+      "offset_end": 540,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 655,
+      "offset_end": 656,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 977,
+      "offset_end": 978,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1320,
+      "offset_end": 1321,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:41:31.969091",
+  "summary": "Punitive damages shall not be awarded unless the plaintiff proves by clear and convincing evidence that the defendant has acted with willful, wanton or malicious conduct",
+  "summary_method": "sumy",
+  "summary_char_count": 169,
+  "original_char_count": 1361,
+  "compression_ratio": 0.12
+}

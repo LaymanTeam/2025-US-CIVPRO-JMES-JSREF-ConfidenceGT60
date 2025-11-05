@@ -1,0 +1,133 @@
+{
+  "snippet_id": "AL-CP-CAR-160",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "CONNECTICUT\n \nCT ST \u00a7 42-110h \nactions\n \nCT ST \u00a7 52-105\nNumerous parties \nbe represented by \n \nCT R SUPER CT \n\u00a7 9-7 Class Action\nPrerequisites to Cl\nActions\n \nCT R SUPER CT \n\u00a7 9-8 --Class Actio\nMaintainable\n \nCT R SUPER CT \n\u00a7 9-9 --Procedure \nClass Certification\nManagement of C\n \nCT R SUPER CT\nCIV \u00a7 9-10 --Orde\nto Ensure Adequat\nRepresentation\n \nDELAWARE\n \nDE R CH CT Rule\nJoinder Of Person\nNeeded For Just\nAdjudication\n \nDE R CH CT Rule\nClass Actions\n \n\n \nThe prerequisites for\na member or members\nClassto sue or be sued on\nbehalf of the class\nare: the class is so\nnumerous that joinder\nmayof all members is\noneimpracticable; there\nare questions of law\nCIVor fact common to\ns;the class; the claims\nassor defenses of the\nrepresentative parties\nare typical of the claims\nCIVor defenses of the class;\nnsand the representative\nparties will fairly and\nadequately protect the\nCIVinterests of the class\nfor \n andCT ST \u00a7 52-105\nlass \nCT R SUPER CT CIV\n\u00a7 9-7\nrs \ne\nThe prerequisites for\na member or members\n 19to sue or be sued on\nsbehalf of the class\nare: the class is so\nnumerous that joinder\nof all members is\n 23impracticable; there\nare questions of law\nor fact common to\nthe class; the claims\nor defenses of the\nrepresentative parties\nare typical of the claims\nor defenses of the class;\nand the representative\nparties will fairly and\nadequately protect the\ninterests of the class\n \nDE R CH CT Rule 23\n \n\nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nCT R SUPER CT CIV\n\u00a7 9-8\n \nA class action is\nmaintainable if the\ncourt finds that the\nquestions of law or\nfact common to the\nmembers of the class\npredominate over any\nquestions affecting only\nindividual members,\nand that a class action\nis superior to other\navailable methods for\nthe fair and efficient\nadjudication of the\ncontroversy\n \nDE R CH CT Rule 23\n \n\nNoneCourt \n settlem\nor com\nclaims\ndefens\nclass; \nrequir\nclass h\ncertifi\nmust d\na reas\nto all w\nbound\nsettlem\nor com\n \nCT R \n\u00a7 9-9\n \nIn any class actionA clas\nin which monetarynot be\nrelief is sought, thecompr\ncourt shall direct tothe ap\nthe members of theCourt\nclass the best notice \npracticable underDE R \nthe circumstances, \nincluding individual\nnotice to all members\nwho can be identified\nthrough reasonable\neffort\n \nDE R CH CT Rule 23\n \n\nmust approve\nent, withdrawal,\npromise of\n, issues, or\nes of certified\nno court approval\ned where\nas not been\ned.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "will",
+      "must",
+      "shall",
+      "can",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 459
+  },
+  "extracted_date": "2025-11-05T02:38:29.188995",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 20,
+      "offset_end": 21,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 47,
+      "offset_end": 48,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 110,
+      "offset_end": 111,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 174,
+      "offset_end": 175,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 224,
+      "offset_end": 225,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 299,
+      "offset_end": 300,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 914,
+      "offset_end": 915,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 947,
+      "offset_end": 948,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 1392,
+      "offset_end": 1399,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1730,
+      "offset_end": 1731,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2058,
+      "offset_end": 2065,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2193,
+      "offset_end": 2194,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 2500,
+      "offset_end": 2507,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 13,
+  "last_updated": "2025-11-05T02:41:37.164280",
+  "summary": "In any class actionA clas in which monetarynot be relief is sought, thecompr court shall direct tothe ap the members of theCourt class the best notice practicable underDE R the circumstances, including individual notice to all members who can be identified through reasonable effort",
+  "summary_method": "sumy",
+  "summary_char_count": 282,
+  "original_char_count": 2623,
+  "compression_ratio": 0.11
+}

@@ -1,0 +1,13 @@
+{
+  "state": "NJ",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nj/service_of_process/service_on_owners/NJ-SOP-SOO-10108.json"
+    }
+  ]
+}

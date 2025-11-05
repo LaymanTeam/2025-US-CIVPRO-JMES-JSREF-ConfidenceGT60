@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-3968",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Upon\nrmination\nons during\neriod,\nall have the\n0 days or\ner of the\neriod to file\n6.106\non to court\nnt of filing\ntic 90-day\nmitation\nl be allowed\n attorney\nrequired\ninvestigation\n-day period\nitional to\ng periods\n6.104",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:32.986063",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:35.608209",
+  "summary": "Upon rmination ons during eriod, all have the 0 days or er of the eriod to file 6.106 on to court nt of filing tic 90-day mitation l be allowed attorney required investigation -day period itional to g periods 6.104",
+  "summary_method": "sumy",
+  "summary_char_count": 214,
+  "original_char_count": 215,
+  "compression_ratio": 1.0
+}

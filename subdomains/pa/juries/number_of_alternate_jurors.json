@@ -1,0 +1,13 @@
+{
+  "state": "PA",
+  "domain": "Juries",
+  "subdomain": "Number of Alternate Jurors",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/pa/juries/number_of_alternate_jurors/PA-J-NOA-8839.json"
+    }
+  ]
+}

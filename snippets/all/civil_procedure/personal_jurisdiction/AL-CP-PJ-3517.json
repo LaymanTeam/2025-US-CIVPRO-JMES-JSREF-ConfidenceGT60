@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3517",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 148,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(7) The\nindividual asserted\nparentage of a child\nin the putative father\nregistry maintained\nin this State by the\nProbate Division of\nSuperior Court in the\nDistrict of Chittenden.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:31.485532",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:27.527612",
+  "summary": "(7) The individual asserted parentage of a child in the putative father registry maintained in this State by the Probate Division of Superior Court in the District of Chittenden.",
+  "summary_method": "sumy",
+  "summary_char_count": 178,
+  "original_char_count": 178,
+  "compression_ratio": 1.0
+}

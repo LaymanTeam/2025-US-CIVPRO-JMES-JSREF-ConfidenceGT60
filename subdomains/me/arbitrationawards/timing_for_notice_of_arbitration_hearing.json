@@ -1,0 +1,13 @@
+{
+  "state": "ME",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/me/arbitrationawards/timing_for_notice_of_arbitration_hearing/ME-A-TFN-7457.json"
+    }
+  ]
+}

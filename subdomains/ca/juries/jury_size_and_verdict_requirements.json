@@ -1,0 +1,16 @@
+{
+  "state": "CA",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ca/juries/jury_size_and_verdict_requirements/CA-J-JS&-8445.json"
+    },
+    {
+      "$ref": "../../snippets/ca/juries/jury_size_and_verdict_requirements/CA-J-JS&-8446.json"
+    }
+  ]
+}

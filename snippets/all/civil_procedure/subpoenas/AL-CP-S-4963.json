@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-4963",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "IA ST \u00a7 622.65\n \nWitnesses in civil cases\ncannot be compelled\nto attend the district or\nappellate court out of\nthe state where they are\nserved.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 26
+  },
+  "extracted_date": "2025-11-05T02:38:34.078074",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.812939",
+  "summary": "Witnesses in civil cases cannot be compelled to attend the district or appellate court out of the state where they are served.",
+  "summary_method": "sumy",
+  "summary_char_count": 126,
+  "original_char_count": 143,
+  "compression_ratio": 0.88
+}

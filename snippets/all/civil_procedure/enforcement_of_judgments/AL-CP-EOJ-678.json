@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-EOJ-678",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 64,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "App.V, \u00a7\n51.5\n \n\nParty may executeJudgm\njudgment within fiverevive\nyears after it becomesproper\nfinal \n 32A L\n32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 18
+  },
+  "extracted_date": "2025-11-05T02:38:29.563417",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:25.009925",
+  "summary": "Party may executeJudgm judgment within fiverevive years after it becomesproper final",
+  "summary_method": "sumy",
+  "summary_char_count": 84,
+  "original_char_count": 122,
+  "compression_ratio": 0.69
+}

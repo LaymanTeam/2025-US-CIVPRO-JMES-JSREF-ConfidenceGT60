@@ -1,0 +1,16 @@
+{
+  "state": "KS",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/ks/arbitrationawards/arbitration_awards/KS-A-AA-7440.json"
+    },
+    {
+      "$ref": "../../snippets/ks/arbitrationawards/arbitration_awards/KS-A-AA-7441.json"
+    }
+  ]
+}

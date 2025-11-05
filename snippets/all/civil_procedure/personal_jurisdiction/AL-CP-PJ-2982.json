@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-2982",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 79,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A court of this state\nmay exercise personal\njurisdiction, in the\nmanner provided\nby law, over any\nnonresident or the\nnonresident's executor\nor administrator as to\nan action or proceeding\nauthorized by this\nsection.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:31.374708",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:17.042439",
+  "summary": "A court of this state may exercise personal jurisdiction, in the manner provided by law, over any nonresident or the nonresident's executor or administrator as to an action or proceeding authorized by this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 214,
+  "original_char_count": 214,
+  "compression_ratio": 1.0
+}

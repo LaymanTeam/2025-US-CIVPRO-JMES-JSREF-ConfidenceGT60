@@ -1,0 +1,82 @@
+{
+  "snippet_id": "AL-CP-SOL-3990",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "more definite \nof the inquiry\n \nHI ST \u00a7 671-1\nCertificate of\nconsultation\n \nHI ST \u00a7 671-1\nof limitations \n \nIDAHO\n \nID ST \u00a7 5-219\nagainst office\npenalties, on b\nand for profes\nmalpractice o\npersonal injur\n \n\nstatement \nCertificate m\naccompany c\n2.5filed with me\nclaim concili\npanel which \nthat either cla\n8 Statuteclaimant\u2019s at\ntolledconsulted at \nlicensed phys\nis experience\nmedical spec\nhealth care p\nagainst whom\nbrought and \nattorney has \nthat reasonab\nmeritorious g\nexist for filin\nor that requir\nconsultation \nable to be ma\nstatute of lim\nimpairing cla\nin this case c\nmust be filed\nninety days a\nfiling claim; \nconsultation \nto be obtaine\ngood faith at\nconsult with \nbut physician\nwould not ag\nconsultation \ncase claim m\nwith certifica\nlack of respo\nphysician to \ngood faith at\n \nHI ST \u00a7 671-\n \nMedical malp\nclaim must b\n Actionswith hearing \nrs, forfor prelitigati\nonds,consideration\nsionalshall be infor\nr forand nonbindi\niesis compulsor\ncondition pre\nlitigation\n\ntenth birthda\nust \nlaimHI ST \u00a7 657\ndical \nation\nstates\nimant or\ntorney has\nleast one\nician who\nd in same\nialty as\nrofessional\n claim is\nclaimant or\nconcluded\nle and\nrounds\ng claim;\ned\nwas not\nde due to\nitations\nim and\nertificate\n within\nfter\nor that\nwas unable\nd after\ntempt to\nphysician,\n contacted\nree to\nand in this\nay be filed\nte stating\nnse by\nclaimant\u2019s\ntempt\n12.5\nracticeAction for in\ne filedperson or fo\npanelof person ca\nonby wrongful\n whichneglect of an\nmalmust be com\nng butwithin two (\ny as aof occurrenc\ncedent toomission giv\nto claim exc\n\ny.discovered\n \n-7.3HI ST \u00a7 65\n \nLimitation \nshall be tol\ndate of filin\nwith medic\nconciliation\napproved a\ndispute reso\nprovider un\ndays after d\nof panel or\nof completi\nalternative \nresolution p\nmailed or d\nto the parti\npanel does \na decision w\ntwelve mon\nalternative \nresolution p\nnot comple\ntwelve mon\nthe limitati\nshall begin\nand claima\nan action b\nclaim.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "must",
+      "would",
+      "must",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 321
+  },
+  "extracted_date": "2025-11-05T02:38:32.992628",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 38,
+      "offset_end": 39,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 82,
+      "offset_end": 83,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 122,
+      "offset_end": 123,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 792,
+      "offset_end": 793,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1001,
+      "offset_end": 1002,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1550,
+      "offset_end": 1551,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:36.032499",
+  "summary": "Medical malp claim must b Actionswith hearing rs, forfor prelitigati onds,consideration sionalshall be infor r forand nonbindi iesis compulsor condition pre litigation",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 1882,
+  "compression_ratio": 0.09
+}

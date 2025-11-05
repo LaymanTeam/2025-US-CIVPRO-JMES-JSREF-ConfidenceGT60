@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-4814",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "3 \nCA CIV PRO \u00a7 1987\nns; \nIf a witness is\nconcealed in a building\n7or vessel, so as to\nprevent the service of\ns;a subpoena upon him,\nceany Court or Judge, or\nnsany officer issuing the\nsubpoena, may, upon\n\nconsumer whose\npersonal records are\nsought by a subpoena\nduces tecum and who\nis a party to the civil\naction in which this\nsubpoena duces tecum\nis served may, prior to\nthe date for production,\nbring a motion under\nSection 1987.1 to\nquash or modify the\nsubpoena duces tecum.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 89
+  },
+  "extracted_date": "2025-11-05T02:38:34.051271",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 14,
+      "offset_end": 15,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:52.497714",
+  "summary": "consumer whose personal records are sought by a subpoena duces tecum and who is a party to the civil action in which this subpoena duces tecum is served may, prior to the date for production, bring a motion under Section 1987.1 to quash or modify the subpoena duces tecum.",
+  "summary_method": "sumy",
+  "summary_char_count": 272,
+  "original_char_count": 477,
+  "compression_ratio": 0.57
+}

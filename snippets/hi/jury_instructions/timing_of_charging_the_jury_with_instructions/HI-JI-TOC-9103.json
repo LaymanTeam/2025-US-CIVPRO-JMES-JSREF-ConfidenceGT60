@@ -1,0 +1,36 @@
+{
+  "snippet_id": "HI-JI-TOC-9103",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "HI",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "Prior to the presentation of evidence, the court may pre-instruct the jury on the elements of the pleaded causes of action and claimed defenses; except upon good cause, the court shall instruct the jury before arguments begin and may give additional instructions after arguments are concluded and before the jury retires \n(Haw.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:39.167669",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:00.539248",
+  "summary": "Prior to the presentation of evidence, the court may pre-instruct the jury on the elements of the pleaded causes of action and claimed defenses; except upon good cause, the court shall instruct the jury before arguments begin and may give additional instructions after arguments are concluded and before the jury retires (Haw.",
+  "summary_method": "sumy",
+  "summary_char_count": 326,
+  "original_char_count": 327,
+  "compression_ratio": 1.0
+}

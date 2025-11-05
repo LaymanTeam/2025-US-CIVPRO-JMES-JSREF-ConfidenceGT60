@@ -1,0 +1,76 @@
+{
+  "snippet_id": "AL-CP-S-4809",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 10,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "1985.4 Applicatio\nprocedures in \u00a7 19\nsubpoena duces te\nfor records exemp\nfrom public disclo\nunder Public Reco\nAct and maintaine\nstate or local agen\n \nCA CIV PRO \u00a7 19\nSubpena for attend\nbefore officer or\ncommissioner out\nof court; alternativ\nrequirement\n \nCA CIV PRO \u00a7 19\nEmployment recor\nsubpoena duces\ntecum or productio\nof records; notice\nand service; motio\nto quash or modify\nsubpoena\n \nCA CIV PRO \u00a7 19\nMedical records; f\nto produce; order t\nshow cause\n \nCA CIV PRO \u00a7 19\nElectronically stor\ninformation; form\nproduction; object\nto form of product\nundue burden or\nexpense; limits on\ndiscovery\n \nCA CIV PRO \u00a7 19\nSubpoena; obtaina\nEt seq.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 110
+  },
+  "extracted_date": "2025-11-05T02:38:34.050448",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 32,
+      "offset_end": 33,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 266,
+      "offset_end": 267,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 401,
+      "offset_end": 402,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 469,
+      "offset_end": 470,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 608,
+      "offset_end": 609,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:40:52.423306",
+  "summary": "Subpena for attend before officer or commissioner out of court; alternativ requirement",
+  "summary_method": "sumy",
+  "summary_char_count": 86,
+  "original_char_count": 638,
+  "compression_ratio": 0.13
+}

@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-4760",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AK R RCP Rule 45\n \nA subpoena for the\nattendance of a witness\nor for production\nof documentary\nevidence issued in a\ncivil proceeding and\ndirected to a person\nengaged in gathering,\nentreporting, writing,\nr orediting, publishing\nor broadcasting news\nto the public, and\nwhich relates to\nst;matters within these\nnews activities, shall\nhave attached to it an\naffidavit of a person\nwith a direct interest\nin the matters sought\nwhich states all of the\nfollowing: 1.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:34.041217",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:51.625505",
+  "summary": "A subpoena for the attendance of a witness or for production of documentary evidence issued in a civil proceeding and directed to a person engaged in gathering, entreporting, writing, r orediting, publishing or broadcasting news to the public, and which relates to st;matters within these news activities, shall have attached to it an affidavit of a person with a direct interest in the matters sought which states all of the following: 1.",
+  "summary_method": "sumy",
+  "summary_char_count": 439,
+  "original_char_count": 458,
+  "compression_ratio": 0.96
+}

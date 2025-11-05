@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5105",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 45,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Rule 1\n \nThe court, upon motion\nmade promptly and in\nany event at or before\nthe time specified\nin the subpoena for\ncompliance therewith,\nmay (1) quash or\nmodify the subpoena\nif it is unreasonable\nand oppressive or (2)\ncondition denial of\nthe motion upon the\nadvancement by the\nperson in whose behalf\nthe subpoena is issued\nof the reasonable cost\nof producing the books,\npapers, documents, or\ntangible things.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 70
+  },
+  "extracted_date": "2025-11-05T02:38:34.096779",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 6,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:58.293469",
+  "summary": "The court, upon motion made promptly and in any event at or before the time specified in the subpoena for compliance therewith, may (1) quash or modify the subpoena if it is unreasonable and oppressive or (2) condition denial of the motion upon the advancement by the person in whose behalf the subpoena is issued of the reasonable cost of producing the books, papers, documents, or tangible things.",
+  "summary_method": "sumy",
+  "summary_char_count": 399,
+  "original_char_count": 408,
+  "compression_ratio": 0.98
+}

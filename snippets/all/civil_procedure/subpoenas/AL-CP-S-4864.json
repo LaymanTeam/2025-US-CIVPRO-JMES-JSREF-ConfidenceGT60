@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-4864",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "DE R \nRule 4\n \n\ne by any person\nt adequate\n to obey a\nena served upon\nrson may be\nd a contempt of\nSUPER CT RCP\n5",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 27
+  },
+  "extracted_date": "2025-11-05T02:38:34.060883",
+  "citations": [
+    {
+      "text": "Rule 4",
+      "type": "court_rule",
+      "offset_start": 6,
+      "offset_end": 12,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:53.245242",
+  "summary": "e by any person t adequate to obey a ena served upon rson may be d a contempt of",
+  "summary_method": "sumy",
+  "summary_char_count": 80,
+  "original_char_count": 112,
+  "compression_ratio": 0.71
+}

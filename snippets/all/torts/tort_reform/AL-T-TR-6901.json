@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-T-TR-6901",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 26,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Punitive damages-\nwhen allowed--\nlimitation\n \nMT ST 27-1-221\nPunitive damages-\nliability--proof--aw\n \nMT ST 27-1-308\nAllowed recovery \npermissible eviden\n--reasonable value\nmedical or health c\nservices or treatme\nactions arising fro\nbodily injury or de\nsubrogation rights\n \nMT ST 27-1-703\nMultiple defendan\ndetermination of\nliability\n \nMT ST 27-1-710 C\nliability for injurie\ninvolving alcohol\nconsumption\n \nMT ST 33-20-140\nTransfer of structu\nsettlement paymen\nright--conditions\n \nNEBRASKA\n \nNE ST \u00a7 25-3104\nTransfer of payme\nrights; court order\nrequirements\n \nNE ST \u00a7 25-21,18\nCivil actions to wh\ncontributory negli\nis a defense; multi\ndefendants; joint a\nseveral liability; w\nallocation of liabil\n \nNE ST \u00a7 44-2825\nAction for injury\nor death; maximum\namount recoverabl\nsettlement; manne\n\n-\n-\nard\nand\nce\n of\nare\nnt--\nm\nath--\nts--\nivil\ns\n4\nred\nt\nNone\n \nnt\n;\n5.10\nich\ngence\nple\nnd\nhen;\nity\ne;\nr\n\nNone\n \n\nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 142
+  },
+  "extracted_date": "2025-11-05T02:38:36.626691",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 498,
+      "offset_end": 499,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 567,
+      "offset_end": 568,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 707,
+      "offset_end": 708,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:41:31.572764",
+  "summary": "Allowed recovery permissible eviden --reasonable value medical or health c services or treatme actions arising fro bodily injury or de subrogation rights",
+  "summary_method": "sumy",
+  "summary_char_count": 153,
+  "original_char_count": 911,
+  "compression_ratio": 0.17
+}

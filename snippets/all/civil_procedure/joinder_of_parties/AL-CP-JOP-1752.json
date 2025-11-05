@@ -1,0 +1,63 @@
+{
+  "snippet_id": "AL-CP-JOP-1752",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "IOWA\n \nIA ST \u00a7 455G.13 \nrecovery enforcem\n \nIA ST \u00a7 598B.205\nNotice--opportuni\nbe heard--joinder\n \nIA ST \u00a7 631.7 Par\npleadings, and mo\n \nIA ST \u00a7 633.312\nJoinder of parties\n \nIA R 1.201 Real p\nin interest\n \nIA R 1.203\nPartnerships\n \nIA R 1.208 Marrie\npersons\n\nExcept as provided in\nthis rule, all persons\nCosthaving a joint interest\nentin any action shall\nbe joined on the\nsame side, but such\nty topersons failing to join\nas plaintiffs may be\nmade defendants.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:30.533155",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 50,
+      "offset_end": 51,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 105,
+      "offset_end": 106,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 143,
+      "offset_end": 144,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:51.028931",
+  "summary": "Except as provided in this rule, all persons Costhaving a joint interest entin any action shall be joined on the same side, but such ty topersons failing to join as plaintiffs may be made defendants.",
+  "summary_method": "sumy",
+  "summary_char_count": 199,
+  "original_char_count": 458,
+  "compression_ratio": 0.43
+}

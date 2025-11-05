@@ -1,0 +1,37 @@
+{
+  "state": "AR",
+  "state_code": "AR",
+  "domain_count": 9,
+  "subdomain_count": 19,
+  "total_snippets": 20,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/ar/adr.json"
+    },
+    {
+      "$ref": "../domains/ar/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/ar/class_action.json"
+    },
+    {
+      "$ref": "../domains/ar/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/ar/juries.json"
+    },
+    {
+      "$ref": "../domains/ar/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/ar/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/ar/notice.json"
+    },
+    {
+      "$ref": "../domains/ar/venue.json"
+    }
+  ]
+}

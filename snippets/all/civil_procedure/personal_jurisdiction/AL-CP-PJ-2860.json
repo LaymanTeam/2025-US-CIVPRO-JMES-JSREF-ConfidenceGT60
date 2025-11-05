@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2860",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 66,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "A persondesign\nwho applies for aunder \nlicense or permit undersubjec\nthis act which is forjurisdi\nother than a domesticwith r\ncorporation shall filematter\nwith the commission,custod\nin a form the \ncommission prescribes,MI ST\n\ndians.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:31.350972",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:14.546985",
+  "summary": "A persondesign who applies for aunder license or permit undersubjec this act which is forjurisdi other than a domesticwith r corporation shall filematter with the commission,custod in a form the commission prescribes,MI ST",
+  "summary_method": "sumy",
+  "summary_char_count": 222,
+  "original_char_count": 232,
+  "compression_ratio": 0.96
+}

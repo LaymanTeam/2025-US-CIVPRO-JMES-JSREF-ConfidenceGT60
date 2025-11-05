@@ -1,0 +1,42 @@
+{
+  "snippet_id": "VT-A-AA-7724",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "VT",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "text": "\u00a7 5663)\nAn arbitration award may direct the payment of attorney fees if the parties have explicitly authorized the arbitrator to make such an award or if the award is based in whole or in part upon state or federal law which permits recovery of attorney fees (12 V.S.A.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:37.117050",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:59.533377",
+  "summary": "\u00a7 5663) An arbitration award may direct the payment of attorney fees if the parties have explicitly authorized the arbitrator to make such an award or if the award is based in whole or in part upon state or federal law which permits recovery of attorney fees (12 V.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 269,
+  "original_char_count": 269,
+  "compression_ratio": 1.0
+}

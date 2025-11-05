@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-PJ-3722",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 174,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 4902\nct \n(a) A court may\nexercise personal\njurisdiction over a\nperson, who acts\ndirectly or by an\nagent, as to a claim for\nrelief arising from the\nperson's (1) transacting\nany business in\nthis territory; (2)\nmitedcontracting to supply\nservices or things\nin this territory; (3)\ncausing tortious injury\nyby an act or omission\nin this territory; (4)\ncausing tortious injury\nsesin this territory by\neran act or omission\noutside this territory\nif he regularly does\nor solicits business,\nalor engages in any\nother persistent\ncourse of conduct, or\nmitedderives substantial\nonerrevenue from goods\nused or consumed\nor services rendered,\nin this territory; (5)\nhaving an interest in,\nusing, or possessing\nreal property in\nthis territory; or (6)\ncontracting to insure\nany person, property,\nor risk located within\nthis territory at the\n\n8 L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 136
+  },
+  "extracted_date": "2025-11-05T02:38:31.519718",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:30.956375",
+  "summary": "\u00a7 4902 ct (a) A court may exercise personal jurisdiction over a person, who acts directly or by an agent, as to a claim for relief arising from the person's (1) transacting any business in this territory; (2) mitedcontracting to supply services or things in this territory; (3) causing tortious injury yby an act or omission in this territory; (4) causing tortious injury sesin this territory by eran act or omission outside this territory if he regularly does or solicits business, alor engages in any other persistent course of conduct, or mitedderives substantial onerrevenue from goods used or consumed or services rendered, in this territory; (5) having an interest in, using, or possessing real property in this territory; or (6) contracting to insure any person, property, or risk located within this territory at the",
+  "summary_method": "sumy",
+  "summary_char_count": 824,
+  "original_char_count": 837,
+  "compression_ratio": 0.98
+}

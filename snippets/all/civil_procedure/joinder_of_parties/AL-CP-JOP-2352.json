@@ -1,0 +1,70 @@
+{
+  "snippet_id": "AL-CP-JOP-2352",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 104,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "\u00a7 650 Jo\nof parties\n \nVI ST FRCP Rule\n13 Counterclaim a\nCrossclaim\n \nVI ST FRCP Rule\n17 Plaintiff and\nDefendant; Capaci\nPublic Officers\n \nVI ST FRCP Rule\nRequired Joinder o\nParties\n \nVI ST FRCP Rule\nPermissive Joinde\nParties\n \nVI ST FRCP Rule\n21 Misjoinder and\nNonjoinder of Par\n \nVI ST FRCP Rule\nClass Actions\n \n\nSA person who is\nsubject to service of\nlassprocess and whose\ntsjoinder will not deprive\nthe court of jurisdiction\ntice;over the subject matter\nof the action shall be\njoined as a party in\nthe action if (1) in\ninderthe person's absence\ncomplete relief cannot\nbe accorded among\nthose already parties,\nndor (2) the person claims\nan interest relating to\nthe subject of the action\nand is so situated that\nthe disposition of the\nty;action in the person's\nabsence may (i) as a\npractical matter impair\n 19or impede the person's\nfability to protect that\ninterest or (ii) leave\nany of the persons\n 20already parties subject\nr ofto a substantial risk\nof incurring double,\nmultiple, or otherwise\ninconsistent obligations\nby reason of the\ntiesclaimed interest.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "will",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 178
+  },
+  "extracted_date": "2025-11-05T02:38:30.626258",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule\n13",
+      "type": "court_rule",
+      "offset_start": 33,
+      "offset_end": 40,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n17",
+      "type": "court_rule",
+      "offset_start": 80,
+      "offset_end": 87,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 238,
+      "offset_end": 245,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:40:03.493334",
+  "summary": "VI ST FRCP Rule 17 Plaintiff and Defendant; Capaci Public Officers",
+  "summary_method": "sumy",
+  "summary_char_count": 66,
+  "original_char_count": 1060,
+  "compression_ratio": 0.06
+}

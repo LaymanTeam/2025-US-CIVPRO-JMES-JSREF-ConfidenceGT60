@@ -1,0 +1,13 @@
+{
+  "state": "MN",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/mn/juries/conduct_of_voir_dire/MN-J-COV-8665.json"
+    }
+  ]
+}

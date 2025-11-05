@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-ED-347",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 6,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "utes\n\ntape, audio tape or\nany other digital or\nelectronic means, of\nthe requesting party\nand of any recording\nof any other party\nconcerning the action\nor the subject matter,\nthereof, including\nany transcript of such\nrecording\n \nCT R SUPER CT CIV\n\u00a7 13-3\n \nIn federal court,\nscheduling order may\naddress discovery of\nelectronically stored\ninformation\n \nCT R USDCT L.Civ.R.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 60
+  },
+  "extracted_date": "2025-11-05T02:38:29.384343",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 246,
+      "offset_end": 247,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:11.065606",
+  "summary": "In federal court, scheduling order may address discovery of electronically stored information",
+  "summary_method": "sumy",
+  "summary_char_count": 93,
+  "original_char_count": 370,
+  "compression_ratio": 0.25
+}

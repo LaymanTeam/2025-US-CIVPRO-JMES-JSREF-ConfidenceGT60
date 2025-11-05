@@ -1,0 +1,68 @@
+{
+  "snippet_id": "AL-CP-CAR-213",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "under \nof a pr\nor com\ngiven \nof the\nmanne\ndirects\n \nNC ST\nRule 2\n \nFollowing certification,Unles\nthe court by order, afterhas be\nhearing, shall direct theclass a\ngiving of notice to thethe ap\nclasscourt \n may n\nND R RCP Rule 23volunt\n involu\nadjudi\nmerits\n \nND R\n \n\ns action shall\n dismissed or\nomised without\nproval of the\n In an action\nthis rule, notice\noposed dismissal\npromise shall be\nto all members\n class in such\nr as the judge\n RCP \u00a7 1A-1,\n3\ns certification\nen refused, a\nction, without\nproval of the\nafter hearing,\not be dismissed\narily, dismissed\nntarily without\ncation on the\n, or compromised\n RCP Rule 23",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 110
+  },
+  "extracted_date": "2025-11-05T02:38:29.211870",
+  "citations": [
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 58,
+      "offset_end": 64,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23v",
+      "type": "court_rule",
+      "offset_start": 220,
+      "offset_end": 228,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 440,
+      "offset_end": 441,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 609,
+      "offset_end": 616,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:13.856027",
+  "summary": "Following certification,Unles the court by order, afterhas be hearing, shall direct theclass a giving of notice to thethe ap classcourt may n ND R RCP Rule 23volunt involu adjudi merits",
+  "summary_method": "sumy",
+  "summary_char_count": 185,
+  "original_char_count": 616,
+  "compression_ratio": 0.3
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-1415",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 109,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The rate of interest\nfor a judgment shall\nbe the judgment rate\nof interest in effect at\nthe time of entry of\nthe judgment and shall\nnot be affected by any\nsubsequent changes\nto the rate of interest\nstated in this section.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 42
+  },
+  "extracted_date": "2025-11-05T02:38:29.832757",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.029574",
+  "summary": "The rate of interest for a judgment shall be the judgment rate of interest in effect at the time of entry of the judgment and shall not be affected by any subsequent changes to the rate of interest stated in this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 221,
+  "original_char_count": 221,
+  "compression_ratio": 1.0
+}

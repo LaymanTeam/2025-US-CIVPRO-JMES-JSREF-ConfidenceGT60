@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-774",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "in the mails of the\nUnited States a written\nnotice addressed to\nthe defendants, who\nhave filed answers or\nappeared in court in the\nproceedings, or to their\nattorneys of record in\nthe proceedings, if so\nrepresented, at their\nlast known address,\nthat the payment has\nbeen made, and the\nclerk of the court shall\ndistribute the payment\nto those entitled thereto\nin accordance with the\norder of the court.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 70
+  },
+  "extracted_date": "2025-11-05T02:38:29.753613",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:27.237718",
+  "summary": "in the mails of the United States a written notice addressed to the defendants, who have filed answers or appeared in court in the proceedings, or to their attorneys of record in the proceedings, if so represented, at their last known address, that the payment has been made, and the clerk of the court shall distribute the payment to those entitled thereto in accordance with the order of the court.",
+  "summary_method": "sumy",
+  "summary_char_count": 400,
+  "original_char_count": 400,
+  "compression_ratio": 1.0
+}

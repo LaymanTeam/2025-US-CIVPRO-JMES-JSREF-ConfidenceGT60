@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-CP-JOP-1894",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 48,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Permissive Joinde\nParties\n \nMS R RCP Rule\n21 Misjoinder and\nNonjoinder of Par\n \nMISSOURI\n \nMO ST 452.760\nNotice--opportuni\nbe heard--joinder\n \nMO ST 452.782\nJoinder of a party\n \nMO ST 473.340\nDiscovery of asset\nprocedure for\n \nMO ST 507.030\nPersons having a j\ninterest shall be m\nplaintiffs--defenda\nwhen\n \nMO ST 507.040\nPermissive joinder\nparties--separate tr\n \nMO ST 507.050\nMisjoinder of part\n \nMO ST 507.070\nClass actions--\nrepresentatives--\nsecondary actions \nstockholders--dism\nor compromise\n \nMO R RCP Rule\n52.04 Joinder of\n\nr ofjoined, the court shall\norder that he be made a\nparty.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 91
+  },
+  "extracted_date": "2025-11-05T02:38:30.555736",
+  "citations": [
+    {
+      "text": "Rule\n21",
+      "type": "court_rule",
+      "offset_start": 37,
+      "offset_end": 44,
+      "method": "regex"
+    },
+    {
+      "text": "Rule\n52",
+      "type": "court_rule",
+      "offset_start": 509,
+      "offset_end": 516,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:53.586034",
+  "summary": "MS R RCP Rule 21 Misjoinder and Nonjoinder of Par",
+  "summary_method": "sumy",
+  "summary_char_count": 49,
+  "original_char_count": 590,
+  "compression_ratio": 0.08
+}

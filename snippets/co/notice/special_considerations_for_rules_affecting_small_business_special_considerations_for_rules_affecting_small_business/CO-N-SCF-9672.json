@@ -1,0 +1,33 @@
+{
+  "snippet_id": "CO-N-SCF-9672",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Notice_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "CO",
+  "domain": "Notice",
+  "subdomain": "Special Considerations for Rules Affecting Small Business Special Considerations for Rules Affecting Small Business",
+  "text": "At the discretion of the Executive Director in the Department of Regulatory Agencies, agency shall conduct a cost-benefit analysis where the rule has potential adverse effect on small businesses(C.R.S.",
+  "confidence_scores": {
+    "actionable": 0.91,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:39.779354",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:17.515039",
+  "summary": "At the discretion of the Executive Director in the Department of Regulatory Agencies, agency shall conduct a cost-benefit analysis where the rule has potential adverse effect on small businesses(C.R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 201,
+  "original_char_count": 201,
+  "compression_ratio": 1.0
+}

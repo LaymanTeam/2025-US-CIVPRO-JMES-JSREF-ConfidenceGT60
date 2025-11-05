@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-3670",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 167,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "not have jurisdiction\nunder a provision of\nlaw from that state\nthat is in substantial\nconformity with\nparagraph (i) of this\nsubsection, or a court\nof the home state of the\nchild has declined to\nexercise jurisdiction\non the ground that\nthis state is the more\nappropriate forum\nunder a provision of\nlaw from that state\nthat is in substantial\nconformity with W.S.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 63
+  },
+  "extracted_date": "2025-11-05T02:38:31.508305",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:30.219211",
+  "summary": "not have jurisdiction under a provision of law from that state that is in substantial conformity with paragraph (i) of this subsection, or a court of the home state of the child has declined to exercise jurisdiction on the ground that this state is the more appropriate forum under a provision of law from that state that is in substantial conformity with W.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 360,
+  "original_char_count": 360,
+  "compression_ratio": 1.0
+}

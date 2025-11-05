@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-PJ-3357",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 126,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "\u00a7 5301\n \n(a) General rule.--\nA tribunal of this\n\nwas the home state\nof the child within\nsix months before the\ncommencement of the\nproceeding and the\nchild is absent from\nthis Commonwealth\nbut a parent or person\nacting as a parent\ncontinues to live in\nthis Commonwealth;\n(2) a court of another\nstate does not have\njurisdiction under\nparagraph (1) or a court\nof the home state of the\nchild has declined to\nexercise jurisdiction\non the ground that\nthis Commonwealth is\nthe more appropriate\nforum under section\n5427 (relating to\ninconvenient forum)\nor 5428 (relating to\njurisdiction declined\nby reason of conduct)\nand: (i) the child and\nthe child's parents, or\nthe child and at least\none parent or a person\nacting as a parent,\nhave a significant\nconnection with this\nCommonwealth other\nthan mere physical\npresence; and (ii)\nsubstantial evidence\nis available in this\nCommonwealth\nconcerning the child's\ncare, protection,\ntraining and personal\nrelationships; (3)\nall courts having\njurisdiction under\nparagraph (1) or (2)\nhave declined to\nexercise jurisdiction on\nthe ground that a court\nof this Commonwealth\nis the more appropriate\nforum to determine the\ncustody of the child\n\nsubchapter.over t\n By ac\n15 Pa.C.S.A.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 199
+  },
+  "extracted_date": "2025-11-05T02:38:31.444543",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:25.132578",
+  "summary": "was the home state of the child within six months before the commencement of the proceeding and the child is absent from this Commonwealth but a parent or person acting as a parent continues to live in this Commonwealth; (2) a court of another state does not have jurisdiction under paragraph (1) or a court of the home state of the child has declined to exercise jurisdiction on the ground that this Commonwealth is the more appropriate forum under section 5427 (relating to inconvenient forum) or 5428 (relating to jurisdiction declined by reason of conduct) and: (i) the child and the child's parents, or the child and at least one parent or a person acting as a parent, have a significant connection with this Commonwealth other than mere physical presence; and (ii) substantial evidence is available in this Commonwealth concerning the child's care, protection, training and personal relationships; (3) all courts having jurisdiction under paragraph (1) or (2) have declined to exercise jurisdiction on the ground that a court of this Commonwealth is the more appropriate forum to determine the custody of the child",
+  "summary_method": "sumy",
+  "summary_char_count": 1120,
+  "original_char_count": 1208,
+  "compression_ratio": 0.93
+}

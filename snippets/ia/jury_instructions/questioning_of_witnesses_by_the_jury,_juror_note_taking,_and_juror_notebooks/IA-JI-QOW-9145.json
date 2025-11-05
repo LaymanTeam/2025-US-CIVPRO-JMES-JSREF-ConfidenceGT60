@@ -1,0 +1,32 @@
+{
+  "snippet_id": "IA-JI-QOW-9145",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Jury Instructions",
+  "subdomain": "Questioning of Witnesses by the Jury, Juror Note Taking, and Juror Notebooks",
+  "text": "Jurors may take notes during the trial and may take their notes into deliberation (Iowa R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:39.171841",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.353830",
+  "summary": "Jurors may take notes during the trial and may take their notes into deliberation (Iowa R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 95,
+  "original_char_count": 95,
+  "compression_ratio": 1.0
+}

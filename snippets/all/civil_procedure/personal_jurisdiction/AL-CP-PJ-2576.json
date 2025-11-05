@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-PJ-2576",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "FL ST \u00a7 48.193\n \nA court of this state\nmay exercise personal\njurisdiction over\nrany nonresident\nor his executor or\nadministrator, as to a\ncause of action arising\ninedfrom any of the acts,\nomissions, ownership,\nuse, or possession\nonenumerated in this\nofCode section, in the\nsame manner as if he\nwere a resident of the\nstate, if in person or\ncethrough an agent, he\nor she: (1) Transacts\nany business within this\nstate; (2) Commits a\ntortious act or omission\nwithin this state, except\nas to a cause of action\nyfor defamation of\ncharacter arising from\nthe act; (3) Commits a\n0tortious injury in this\nionstate caused by an act\nor omission outside\nthis state if the tort-\nfeasor regularly does\n\nappropriate agency; or\n(8) There is any other\nbasis consistent with\nthe constitutions of this\nstate and the United\nStates for the exercise\nof personal jurisdiction.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 147
+  },
+  "extracted_date": "2025-11-05T02:38:31.298717",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:10.129314",
+  "summary": "A court of this state may exercise personal jurisdiction over rany nonresident or his executor or administrator, as to a cause of action arising inedfrom any of the acts, omissions, ownership, use, or possession onenumerated in this ofCode section, in the same manner as if he were a resident of the state, if in person or cethrough an agent, he or she: (1) Transacts any business within this state; (2) Commits a tortious act or omission within this state, except as to a cause of action yfor defamation of character arising from the act; (3) Commits a 0tortious injury in this ionstate caused by an act or omission outside this state if the tort- feasor regularly does",
+  "summary_method": "sumy",
+  "summary_char_count": 670,
+  "original_char_count": 853,
+  "compression_ratio": 0.79
+}

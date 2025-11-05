@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-5350",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 70,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "The court\nmay order that the\nperson to whom the\nsubpoena is addressed\nwill be reasonably\ncompensated for the\ncost of producing the\n\naction is pending by\nregistered or certified\nmail or by personal\ndelivery, on or before\nthe time specified in\nthe subpoena, certified\ncopies of the records\nrequested together with\na copy of the subpoena\nand an affidavit by the\ncustodian testifying\nthat the copies are true\nand correct copies\nand that the records\nwere made and kept\nin the regular course\nof business, or if no\nsuch records are in the\ncustodian's custody, an\naffidavit to that effect.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "will"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 101
+  },
+  "extracted_date": "2025-11-05T02:38:34.133817",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:02.704880",
+  "summary": "The court may order that the person to whom the subpoena is addressed will be reasonably compensated for the cost of producing the",
+  "summary_method": "sumy",
+  "summary_char_count": 130,
+  "original_char_count": 581,
+  "compression_ratio": 0.22
+}

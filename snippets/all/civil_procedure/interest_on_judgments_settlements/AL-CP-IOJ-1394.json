@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-IOJ-1394",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 106,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "TX FIN \u00a7 304.201\n \n(1) With respect to\na foreign-money\nclaim, recovery of\nprejudgment interest\nand the rate of interest\nto be applied in the\naction or distribution\nproceeding are matters\nof the substantive law\ngoverning the right\nto recovery under the\n\nin the \nand pr\ninteres\npostju\nat the \nunder \nOn the\nmonth\ncredit \nshall d\npostju\nrate to\na mon\nrender\nsuccee\nmonth\npostju\nrate is\nrate as\nBoard\nof the\nSystem\nof com\nfive p\nif the \npublis\nBoard\nof the\nSystem\nSubdi\nless th\nor (3) \nyear if\nas pub\nBoard\nof the\nSystem\nSubdi\nthan 1\n \nTX FI\n \nNoneNone\n  \n\njudgment\nejudgment\nt, if any, earns\ndgment interest\nrate determined\nthis section.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 116
+  },
+  "extracted_date": "2025-11-05T02:38:29.830010",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:43.458588",
+  "summary": "judgment ejudgment t, if any, earns dgment interest rate determined this section.",
+  "summary_method": "sumy",
+  "summary_char_count": 81,
+  "original_char_count": 634,
+  "compression_ratio": 0.13
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-1369",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "In all such\nal malpractice\ns in which a\nt is rendered or\nsion made for\niary damages,\nhall be added by\nrk of the court to\nount of damages\nt at the rate of\n percent (12%)\nnum thereon\nhe date of written\n of the claim\n claimant or his\n representative\nmalpractice\nty insurer, or to\ndical or dental\n care provider or\ning of the civil\n, whichever first\n.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 69
+  },
+  "extracted_date": "2025-11-05T02:38:29.826476",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:43.078396",
+  "summary": "In all such al malpractice s in which a t is rendered or sion made for iary damages, hall be added by rk of the court to ount of damages t at the rate of percent (12%) num thereon he date of written of the claim claimant or his representative malpractice ty insurer, or to dical or dental care provider or ing of the civil , whichever first .",
+  "summary_method": "sumy",
+  "summary_char_count": 342,
+  "original_char_count": 347,
+  "compression_ratio": 0.99
+}

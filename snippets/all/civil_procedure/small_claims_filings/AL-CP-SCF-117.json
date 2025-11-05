@@ -1,0 +1,64 @@
+{
+  "snippet_id": "AL-CP-SCF-117",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "806.30 to\n806.44, the dollar\namount of damages,\nif any, the last-known\naddress of the parties\nand the name, state\nbar number, if any,\naddress and telephone\nnumber of plaintiff's\nattorney, if any;\ncaption shall include\nthe standardized\ndescription of the case\nclassification type and\nassociated code number\n\nsmall \nappea\nautom\nwith a\ncase f\nthis se\nproced\nRCW \nnot ap\n \nWA S\n \nA defendant in aAppea\ncivil action may filecourt \na counterclaim andcircuit\nif such counterclaim \narises from theWV S\nsame transaction or \noccurrence that is the\nsubject matter of the\ninitial claim they shall\nbe tried together\n \nWV ST \u00a7 50-4-9\n \nAll pleadings exceptAn ap\nthe initial complaintjudgm\nmay be oral; anyunder \ncircuit court may byshall b\nrule require writtenappea\npleadings and any \njudge or circuitWI ST\ncourt commissioner \nmay require written\npleadings in a\nparticular case\n \nWI ST 799.06\n \nOn the return date\nof the summons or\nany adjourned date\nthereof the defendant\nmay answer, move\nto dismiss under\ns. 802.06(2) or\notherwise respond\n\nclaims case is\nled, it shall be\natically joined\nny superior court\niled pursuant to\nction, and the\nures set forth in\n12.36.055 shall\nply\nT 12.40.027\nl from magistrate\nmay be taken to\n court\nT \u00a7 50-5-12\npeal of a\nent or order\nthis chapter\ne to the court of\nls\n 799.30",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "may",
+      "may",
+      "may",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "judge",
+      "plaintiff",
+      "defendant",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 220
+  },
+  "extracted_date": "2025-11-05T02:38:29.065291",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 611,
+      "offset_end": 612,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1219,
+      "offset_end": 1220,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:39:12.757151",
+  "summary": "claims case is led, it shall be atically joined ny superior court iled pursuant to ction, and the ures set forth in 12.36.055 shall ply",
+  "summary_method": "sumy",
+  "summary_char_count": 135,
+  "original_char_count": 1293,
+  "compression_ratio": 0.1
+}

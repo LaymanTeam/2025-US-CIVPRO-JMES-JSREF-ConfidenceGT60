@@ -1,0 +1,37 @@
+{
+  "state": "LA",
+  "state_code": "LA",
+  "domain_count": 9,
+  "subdomain_count": 20,
+  "total_snippets": 23,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/la/adr.json"
+    },
+    {
+      "$ref": "../domains/la/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/la/class_action.json"
+    },
+    {
+      "$ref": "../domains/la/damages_civil.json"
+    },
+    {
+      "$ref": "../domains/la/juries.json"
+    },
+    {
+      "$ref": "../domains/la/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/la/notice.json"
+    },
+    {
+      "$ref": "../domains/la/service_of_process.json"
+    },
+    {
+      "$ref": "../domains/la/venue.json"
+    }
+  ]
+}

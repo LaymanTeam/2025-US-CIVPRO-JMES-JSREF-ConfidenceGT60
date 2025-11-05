@@ -1,0 +1,59 @@
+{
+  "snippet_id": "AL-CP-SOJ-3904",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/11 - Selection of Jurors.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Selection of Jurors",
+  "text": "of\nury\n\nchallenges per side;\nif there are multiple\nparties and their\ninterests are diverse,\nthe court may allow\nadditional peremptory\nchallenges, but not\nmore than 4\n \nNV ST 16.040\n \n3 peremptory\nchallenges per party\n \nNH ST \u00a7 519:19\n \n6 peremptory\nchallenges per party\n \nNJ ST 2B:23-13\n \nParties represented\nby the same attorney\nshall be deemed 1\nparty; where, however,\nmultiple parties having\na substantial identity of\ninterest in one or more\nissues are represented\nby different attorneys,\nthe trial court may\naccord the adverse\nparty such additional\nnumber of peremptory\nchallenges as it deems\nappropriate in order to\navoid unfairness to the\nadverse party\n \n\nexercise its peremptoryimpan\nchallenges out of the \nhearing of the panelNV ST\nby alternately striking \nnames from the list of\npersons on the panel\n \nNV ST 16.030\n \nThe peremptoryNone\nchallenges shall be \nexercised alternately,\nbeginning with the\nplaintiff\n \nNH ST \u00a7 519:19\n \nPeremptory challengesAdditi\nshall alternate with thebe imp\nplaintiff exercising the \nfirst challengeNJ ST\n  \nNJ R GENNJ R G\nAPPLICATION R.APPL\n1:8-31:8-2\n  \n\neled\n RCP RULE 47\nonal jurors may\naneled\n 2B:23-3\nEN\nICATION R.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "may",
+      "shall",
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "party",
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 180
+  },
+  "extracted_date": "2025-11-05T02:38:32.895000",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 225,
+      "offset_end": 226,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 926,
+      "offset_end": 927,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:34.384859",
+  "summary": "exercise its peremptoryimpan challenges out of the hearing of the panelNV ST by alternately striking names from the list of persons on the panel",
+  "summary_method": "sumy",
+  "summary_char_count": 144,
+  "original_char_count": 1158,
+  "compression_ratio": 0.12
+}

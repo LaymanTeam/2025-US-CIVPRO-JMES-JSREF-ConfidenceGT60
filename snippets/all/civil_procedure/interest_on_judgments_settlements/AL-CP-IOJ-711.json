@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-IOJ-711",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 3,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "A\njudgment given on\nan agreement bearing\na higher rate not in\nexcess of the maximum\npermitted by law\nshall bear the rate of\ninterest provided in\nthe agreement, and it\nshall be specified in the\njudgment.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 37
+  },
+  "extracted_date": "2025-11-05T02:38:29.744914",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:46.883809",
+  "summary": "judgment given on an agreement bearing a higher rate not in excess of the maximum permitted by law shall bear the rate of interest provided in the agreement, and it shall be specified in the judgment.",
+  "summary_method": "sumy",
+  "summary_char_count": 200,
+  "original_char_count": 202,
+  "compression_ratio": 0.99
+}

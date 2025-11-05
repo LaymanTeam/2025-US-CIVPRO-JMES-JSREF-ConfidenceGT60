@@ -1,0 +1,118 @@
+{
+  "snippet_id": "AL-CP-JOP-1627",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 11,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "benefit plans\n \nCA FAM \u00a7 3425\nNotice and opport\nto be heard\n \nCA HLTH & S \u00a7 1\nJoinder of parties\n \nCA HLTH & S \u00a7 2\nParties; joinder of\npersons liable\n \nCA LABOR \u00a7 371\nParties; substantia\nshareholders and\nparents of corpora\njoinder; service of\nprocess\n \nCA LABOR \u00a7 530\nTrustees and guard\njoinder of parties\n \nCA PUB CONT \u00a7\n10240.9 Joinder o\nparties\n \nCA PUB RES \u00a7 79\nJoinder of parties\n \nCA PUB UTIL \u00a7 2\nProcedure; hearing\npetition; temporary\nrestraining order;\njoinder of parties; \njudgment; appeal\n \nCA WATER \u00a7 615\nJoinder of parties\n \nCOLORADO\n \nCO ST \u00a7 14-13-20\nNotice--opportuni\nbe heard--joinder\n \nCO ST \u00a7 38-22-11\nJoinder of parties-\nconsolidation of ac\n \n\nunity\n1709\n5362\n7.1\nl\ntion;\n7.5\nians;\nf\n58\n103\n on\nfinal\n6\nA person who is\nproperly subject to\n5service of process in\nty tothe action shall be\njoined as a party in\nthe action if: (1) In his\n1absence complete relief\n-cannot be accorded\ntionsamong those already\nparties, or (2) he claims\nan interest relating\nto the subject of the\n\nAll persons may join in\none action as plaintiffs\nif they assert any\nright to relief jointly,\nseverally, or in the\nalternative in respect\nof or arising out of\nthe same transaction,\noccurrence, or series\nof transactions or\noccurrences and if any\nquestion of law or fact\n\nMisjoinder of parties(a) Pre\nis not ground forClass \ndismissal of an action.more \nParties may be droppedclass m\nor added by order ofsued a\nthe court on motion ofparties\nany party or of its ownonly i\ninitiative at any stageis so n\nof the action and onjoinde\nsuch terms as are just.is imp\nAny claim against athere a\nparty may be severedlaw or\n\nrequisites to\nAction.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 289
+  },
+  "extracted_date": "2025-11-05T02:38:30.510685",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 23,
+      "offset_end": 24,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 74,
+      "offset_end": 75,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 111,
+      "offset_end": 112,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 262,
+      "offset_end": 263,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 320,
+      "offset_end": 321,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 361,
+      "offset_end": 362,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 399,
+      "offset_end": 400,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 510,
+      "offset_end": 511,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 554,
+      "offset_end": 555,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 609,
+      "offset_end": 610,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:39:48.768729",
+  "summary": "Procedure; hearing petition; temporary restraining order; joinder of parties; judgment; appeal",
+  "summary_method": "sumy",
+  "summary_char_count": 94,
+  "original_char_count": 1625,
+  "compression_ratio": 0.06
+}

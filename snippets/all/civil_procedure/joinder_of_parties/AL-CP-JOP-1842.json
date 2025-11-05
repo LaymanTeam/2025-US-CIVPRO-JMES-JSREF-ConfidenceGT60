@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-1842",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 40,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Any claimthe rep\nagainst a party may beparties\nsevered and proceededadequ\nwith separately.the int\n class.",
+  "confidence_scores": {
+    "actionable": 0.88,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:30.546610",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:52.782147",
+  "summary": "Any claimthe rep against a party may beparties severed and proceededadequ with separately.the int class.",
+  "summary_method": "sumy",
+  "summary_char_count": 104,
+  "original_char_count": 105,
+  "compression_ratio": 0.99
+}

@@ -1,0 +1,66 @@
+{
+  "snippet_id": "AL-CP-S-5422",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 78,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OREGON\n \nOR ST \u00a7 44.090\nProtection of witn\nfrom arrest\n \nOR ST \u00a7 44.415\nFees and mileage o\nwitnesses\n \nOR ST \u00a7 44.520 M\npersonnel, compul\nof testimony or\nproduction of evid\nsearch of media\npersons' papers, ef\nor work premises\n \nOR ST \u00a7 44.554\nPayment of subpo\n\nIn any case, where a\nsubpoena commands\nproduction of books,\nesspapers, documents\nor tangible things the\ncourt, upon motion\nmade promptly and in\nfany event at or before\nthe time specified\nin the subpoena for\nediacompliance therewith,\nsionmay (1) quash or\nmodify the subpoena\nence;if it is unreasonable\nand oppressive or\nfects(2) condition denial\nof the motion upon\nthe advancement by\nthe person in whose\nenaedbehalf the subpoena is\n\nA subpoena is a writ\nor order directed to\na person and may\nrequire the attendance\nof such person at a\nparticular time and\nplace to testify as a\nwitness on behalf of a\nparticular party therein\nmentioned or may\nrequire such person\nto produce books,\npapers, documents,\nor tangible things\nand permit inspection\nthereof at a particular\ntime and place.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 178
+  },
+  "extracted_date": "2025-11-05T02:38:34.144928",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 63,
+      "offset_end": 64,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 109,
+      "offset_end": 110,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 234,
+      "offset_end": 235,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:03.920368",
+  "summary": "personnel, compul of testimony or production of evid search of media persons' papers, ef or work premises",
+  "summary_method": "sumy",
+  "summary_char_count": 105,
+  "original_char_count": 1039,
+  "compression_ratio": 0.1
+}

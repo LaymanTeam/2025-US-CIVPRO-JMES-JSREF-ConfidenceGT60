@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5366",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 71,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When\ninformation subject to\na subpoena is withheld\non the objection that it\nis subject to protection\nas trial preparation\nmaterials, or that it is\notherwise privileged,\nthe objection shall be\nmade with specificity\nand shall be supported\nby a description of\nthe nature of the\ncommunications,\nrecords, books, papers,\ndocuments, or other\n\nsection.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:34.135803",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:03.023482",
+  "summary": "When information subject to a subpoena is withheld on the objection that it is subject to protection as trial preparation materials, or that it is otherwise privileged, the objection shall be made with specificity and shall be supported by a description of the nature of the communications, records, books, papers, documents, or other",
+  "summary_method": "sumy",
+  "summary_char_count": 334,
+  "original_char_count": 344,
+  "compression_ratio": 0.97
+}

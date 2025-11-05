@@ -1,0 +1,123 @@
+{
+  "snippet_id": "AL-T-TR-6876",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Actions brought jo\nagainst several per\nrecovery\n \nGA ST \u00a7 51-12-33\nApportionment of\ndamages in action\nagainst more than \nperson according t\npercentage of faul\neach person\n \nGA ST \u00a7 51-12-77\nApproval of transf\nof structured settle\npayment rights\n \nGA ST \u00a7 51-13-1\nNoneconomic dam\nlimitations on amo\nrecoverable; future\ndamages, periodic\npayments\n \nHAWAII\n \nHI ST \u00a7 662-12\nAttorney's fees\n \nHI ST \u00a7 663-8.7\nLimitation on pain\nsuffering\n \nHI ST \u00a7 663-10\nCollateral sources;\nprotection for lien\nrights of subrogati\n \nHI ST \u00a7 663-10.9\nAbolition of joint\nand several liabilit\nexceptions\n \nHI ST \u00a7 676-3\nApproval of transf\nof structured settle\npayment rights\n \nIDAHO\n \nID ST \u00a7 6-803\nContribution amon\n\nintly\nsons;\ns\none\no the\nt of\ners\nment\nages,\nunt\nNone\n \n and\ns and\non\ny;\ners\nment\nUnless otherwise\nagreed to by the\nclaimant, periodic\ngpayments shall not be\n\nGA ST \u00a7 51-12-5.1\n \nNone\n \nIn any action seeking\nrecovery of punitive\ndamages, the claimant\nmust prove, by clear\n\nnon-p\nany ki\n \nGA ST\n \nIn any civil action inNone\ntort, the court shall \ndetermine the validity\nof any claim of a lien\nagainst the amount\nof the judgment or\nsettlement\n \nHI ST \u00a7 663-10\n \nIn any action forIn no \npersonal injury ordamag\nproperty damage,injury\na judgment mayshall a\n\necuniary losses of\nnd or nature\n \u00a7 51-13-1\naction seeking\nes for personal\n, including death,\n judgment",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "must",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 227
+  },
+  "extracted_date": "2025-11-05T02:38:36.617535",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 56,
+      "offset_end": 57,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 179,
+      "offset_end": 180,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 253,
+      "offset_end": 254,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 362,
+      "offset_end": 363,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 395,
+      "offset_end": 396,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 442,
+      "offset_end": 443,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 519,
+      "offset_end": 520,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 589,
+      "offset_end": 590,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 668,
+      "offset_end": 669,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 859,
+      "offset_end": 860,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1143,
+      "offset_end": 1144,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1281,
+      "offset_end": 1282,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 12,
+  "last_updated": "2025-11-05T02:41:31.150032",
+  "summary": "In any civil action inNone tort, the court shall determine the validity of any claim of a lien against the amount of the judgment or settlement",
+  "summary_method": "sumy",
+  "summary_char_count": 143,
+  "original_char_count": 1350,
+  "compression_ratio": 0.11
+}

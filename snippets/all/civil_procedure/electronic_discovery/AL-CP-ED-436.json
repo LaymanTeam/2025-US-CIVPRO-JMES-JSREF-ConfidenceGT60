@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-ED-436",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "The circuit\ncourt clerk may require\neach person whom\nthe clerk authorizes\nto file documents\nelectronically to\nprovide proof of\nidentity to the clerk\nand to enter into an\nagreement specifying\nthe electronic filing\nprocedures to be\nfollowed, including,\nbut not limited to,\nsecurity procedures, as\ndefined in the Uniform\nElectronic Transactions\nAct (\u00a7 59.1-479 et\nseq.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 57
+  },
+  "extracted_date": "2025-11-05T02:38:29.408401",
+  "citations": [
+    {
+      "text": "UnknownCitation('(\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 346,
+      "offset_end": 348,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:18.982622",
+  "summary": "The circuit court clerk may require each person whom the clerk authorizes to file documents electronically to provide proof of identity to the clerk and to enter into an agreement specifying the electronic filing procedures to be followed, including, but not limited to, security procedures, as defined in the Uniform Electronic Transactions Act (\u00a7 59.1-479 et seq.",
+  "summary_method": "sumy",
+  "summary_char_count": 365,
+  "original_char_count": 365,
+  "compression_ratio": 1.0
+}

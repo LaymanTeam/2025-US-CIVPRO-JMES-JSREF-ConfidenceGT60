@@ -1,0 +1,35 @@
+{
+  "snippet_id": "VI-J-COV-8959",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VI",
+  "domain": "Juries",
+  "subdomain": "Conduct of Voir Dire",
+  "text": "The examination may be conducted by the parties or their attorneys or the court, court may ask additional questions (V.I.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:38.199143",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:52.506982",
+  "summary": "The examination may be conducted by the parties or their attorneys or the court, court may ask additional questions (V.I.",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 121,
+  "compression_ratio": 1.0
+}

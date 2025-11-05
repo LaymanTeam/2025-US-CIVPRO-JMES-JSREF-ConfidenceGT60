@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-PJ-2558",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 31,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "The defendant\n\nor person acting as a\nparent continues to live\nin this state; (b) A court\nof another state does\nnot have jurisdiction\nunder paragraph (a),\nor a court of the home\nstate of the child has\ndeclined to exercise\njurisdiction on the\ngrounds that this state\nis the more appropriate\nforum under s. 61.520\nor s. 61.521, and: 1.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:31.296170",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:10.101542",
+  "summary": "or person acting as a parent continues to live in this state; (b) A court of another state does not have jurisdiction under paragraph (a), or a court of the home state of the child has declined to exercise jurisdiction on the grounds that this state is the more appropriate forum under s. 61.520 or s. 61.521, and: 1.",
+  "summary_method": "sumy",
+  "summary_char_count": 317,
+  "original_char_count": 332,
+  "compression_ratio": 0.95
+}

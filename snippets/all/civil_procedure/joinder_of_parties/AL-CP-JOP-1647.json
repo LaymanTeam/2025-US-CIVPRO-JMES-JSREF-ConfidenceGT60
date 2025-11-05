@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-JOP-1647",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 14,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "All persons\nmay be joined in one\naction as plaintiffs in\nwhom any right of\nrelief in respect to or\narising out of the same\ntransaction or series of\ntransactions is alleged\nto exist either jointly\nor severally when, if\nsuch persons brought\nseparate actions, any\ncommon question\nof law or fact would\narise; provided, if,\nupon the motion of\nany party, it would\nappear that the joinder\nmight embarrass or\ndelay the trial of the\naction, the court may\norder separate trials, or\nmake such other order\nas may be expedient,\nand judgment may be\ngiven for such one or\nmore of the plaintiffs\nas may be found to be\nentitled to relief, for the\nrelief to which he or\nthey may be entitled.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "would",
+      "would",
+      "might",
+      "may",
+      "may",
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 125
+  },
+  "extracted_date": "2025-11-05T02:38:30.514858",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:49.133621",
+  "summary": "All persons may be joined in one action as plaintiffs in whom any right of relief in respect to or arising out of the same transaction or series of transactions is alleged to exist either jointly or severally when, if such persons brought separate actions, any common question of law or fact would arise; provided, if, upon the motion of any party, it would appear that the joinder might embarrass or delay the trial of the action, the court may order separate trials, or make such other order as may be expedient, and judgment may be given for such one or more of the plaintiffs as may be found to be entitled to relief, for the relief to which he or they may be entitled.",
+  "summary_method": "sumy",
+  "summary_char_count": 673,
+  "original_char_count": 673,
+  "compression_ratio": 1.0
+}

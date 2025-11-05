@@ -1,0 +1,13 @@
+{
+  "state": "WI",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wi/adr/alternative_dispute_resolution/WI-A-ADR-7280.json"
+    }
+  ]
+}

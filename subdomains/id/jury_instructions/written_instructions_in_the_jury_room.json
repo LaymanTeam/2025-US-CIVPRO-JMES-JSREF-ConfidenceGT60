@@ -1,0 +1,13 @@
+{
+  "state": "ID",
+  "domain": "Jury Instructions",
+  "subdomain": "Written Instructions in the Jury room",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/id/jury_instructions/written_instructions_in_the_jury_room/ID-JI-WII-9111.json"
+    }
+  ]
+}

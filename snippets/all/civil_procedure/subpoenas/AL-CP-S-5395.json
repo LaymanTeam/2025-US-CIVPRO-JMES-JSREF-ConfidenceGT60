@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-S-5395",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 74,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "\u00a7 1907.37\n a witness\nd under section\n7 of the Revised\nis brought before\nge of the county\n or when a person\nndance refuses\nify as a witness,\n valid excuse is\n, the judge may\n the person as\nntempt, and, if\ns so, the judge\nnter any fine or\nonment imposed\n docket.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:34.140502",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:03.483803",
+  "summary": "\u00a7 1907.37 a witness d under section 7 of the Revised is brought before ge of the county or when a person ndance refuses ify as a witness, valid excuse is , the judge may the person as ntempt, and, if s so, the judge nter any fine or onment imposed docket.",
+  "summary_method": "sumy",
+  "summary_char_count": 255,
+  "original_char_count": 260,
+  "compression_ratio": 0.98
+}

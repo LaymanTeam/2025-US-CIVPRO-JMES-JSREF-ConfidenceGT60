@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2978",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 79,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "(2)\nPersonal jurisdiction\nover the individuals\ndescribed in subsection\n(1) may be acquired\nby personal service or\nby service of notice by\ncertified mail.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:31.374063",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:16.581725",
+  "summary": "(2) Personal jurisdiction over the individuals described in subsection (1) may be acquired by personal service or by service of notice by certified mail.",
+  "summary_method": "sumy",
+  "summary_char_count": 153,
+  "original_char_count": 153,
+  "compression_ratio": 1.0
+}

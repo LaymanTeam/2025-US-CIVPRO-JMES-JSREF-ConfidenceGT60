@@ -1,0 +1,43 @@
+{
+  "snippet_id": "IA-SOP-RFD-10073",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Service of Process",
+  "subdomain": "Release Following Dismissal/Failure to Serve Complaint",
+  "text": "After determination of the underlying action, the final order must be entered in the property records within 2 months\n Iowa Code \u00a7 617.15",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:40.113239",
+  "citations": [
+    {
+      "text": "FullLawCitation('Iowa Code \u00a7 617.15', groups={'reporter': 'Iowa Code', 'section': '617.15'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 119,
+      "offset_end": 137,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "Iowa Code",
+        "section": "617.15"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:01.632140",
+  "summary": "After determination of the underlying action, the final order must be entered in the property records within 2 months Iowa Code \u00a7 617.15",
+  "summary_method": "sumy",
+  "summary_char_count": 136,
+  "original_char_count": 137,
+  "compression_ratio": 0.99
+}

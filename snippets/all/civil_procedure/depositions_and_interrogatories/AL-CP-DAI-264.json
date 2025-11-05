@@ -1,0 +1,86 @@
+{
+  "snippet_id": "AL-CP-DAI-264",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/02 - Depositions and Interrogatories.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Depositions and Interrogatories",
+  "text": "inspection and cop\n \nCA CIV PRO \u00a7\n2025.290 Time lim\nof depositions, Et \n \nCA CIV PRO \u00a7\n2028.010 Procedu\napplicable\n \nCA CIV PRO \u00a7\n2030.010 Scope o\ndiscovery; restricti\n \nCOLORADO\n \nCO ST RCP Rule \nDepositions Upon\nExamination\n \nCO ST RCP Rule \nDepositions Upon\nWritten Questions\n \nCO ST RCP Rule \nUse Of Deposition\nCourt Proceedings\n \nCO ST RCP Rule \nInterrogatories To\nParties\n \nCONNECTICUT\n \nCT ST \u00a7 52-148a\nTaking of depositi\nWhen court order\nnecessary\n \nCT ST \u00a7 52-148b\nNotice of taking o\ndeposition\n \nCT ST \u00a7 52-148c\nBefore whom\ndepositions may b\ntaken\n \nCT ST \u00a7 52-148d\nRequirements for\ntaking of depositio\n\nying\nits\nseq.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 104
+  },
+  "extracted_date": "2025-11-05T02:38:29.297616",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 32,
+      "offset_end": 33,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 85,
+      "offset_end": 86,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 128,
+      "offset_end": 129,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 400,
+      "offset_end": 401,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 464,
+      "offset_end": 465,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 512,
+      "offset_end": 513,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 566,
+      "offset_end": 567,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 7,
+  "last_updated": "2025-11-05T02:39:15.098598",
+  "summary": "CT ST \u00a7 52-148a Taking of depositi When court order necessary",
+  "summary_method": "sumy",
+  "summary_char_count": 61,
+  "original_char_count": 627,
+  "compression_ratio": 0.1
+}

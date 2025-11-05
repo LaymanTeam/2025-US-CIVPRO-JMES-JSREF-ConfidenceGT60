@@ -1,0 +1,36 @@
+{
+  "snippet_id": "RI-J-JS&-8846",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "RI",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "Unless the parties otherwise stipulate and the court approves, the court shall seat a jury of 6 and the verdict shall be unanimous (R.I. Super.",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:38.190034",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:12.930213",
+  "summary": "Unless the parties otherwise stipulate and the court approves, the court shall seat a jury of 6 and the verdict shall be unanimous (R.I. Super.",
+  "summary_method": "sumy",
+  "summary_char_count": 143,
+  "original_char_count": 143,
+  "compression_ratio": 1.0
+}

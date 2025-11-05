@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-R-PD-6584",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 33,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "MISSOURI\n \nMO ST 417.4\nDamages for\nmisappropriat\npunitive dama\nawarded, whe\n \nMO ST 509.2\nClaims of item\nspecial damag\nspecifically st\n \nMO ST 510.2\nBifurcated tria\nprocedure--po\nmotion for cre\npunitive dama\nprocedure--cr\nnot allowed, w\ndoctrine of rem\nand additur ap\nawards--disco\n \nMO ST 510.2\nLimitations on\ndamages in ce\ncases\n \nMO ST 510.2\nshall assess am\nof money of r\nwhen\n \nMO ST 537.0\nand several lia\nof defendants\nactions, alloca\nof responsibil\njudgment--def\nseveral liabili\npunitive dama\n \nMO R RCP R\nSpecial and P\nDamages\n \nMO R RCP R\nJury Shall Ass\n\nNot specified\n \n57MO ST 510.2\n \nion--\nges\nn\n00\ns of\ne shall be\nated\n63\nl, when,\nst-trial\ndit on\nges,\nedit\nhen--\nittitur\nplied to\nvery\n65\n punitive\nrtain\n70 Jury\nount\necovery,\n67 Joint\nbility\n in tort\ntion\nity for\nendants\nty for\nges\nule 55.19\nunitive\nule 71.06\ness\n\nNot specifie\n \n63MO ST 510\n \nOutrageous\nmisappropri\ntrade secret \nthe misappr\nevil motive \nindifference\nrights of oth\n \nMO ST 417\n \n\nprescription\n \nMS ST \u00a7 1\n \ndShall not ex\ngreater of: \n.263hundred tho\ndollars; or \ntimes the n\nation ofthe judgme\nbecause ofto the plain\nopriator'sthe defenda\nor recklesslimitations \n to theapply if the\nersMissouri is\nrequesting \n.457of punitive\nor the defen\nguilty to or\nof a felony\nof the acts \npled by the\nexceptions \n \nMO ST 510\n \n\n1-1-65\nceed the\n(1) five\nusand\n(2) five\net amount of\nnt awarded\ntiff against\nnt; such\nshall not\n State of\n the plaintiff\nthe award\n damages,\ndant pleads\n is convicted\n arising out\nor omissions\n plaintiff; see\nin statute\n.265",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "jury",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(see|see also|cf\\.|compare|but see)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern",
+      "very_long"
+    ],
+    "word_count": 263
+  },
+  "extracted_date": "2025-11-05T02:38:36.095819",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 982,
+      "offset_end": 983,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:25.167375",
+  "summary": "dShall not ex greater of: .263hundred tho dollars; or times the n ation ofthe judgme because ofto the plain opriator'sthe defenda or recklesslimitations to theapply if the ersMissouri is requesting .457of punitive or the defen guilty to or of a felony of the acts pled by the exceptions",
+  "summary_method": "sumy",
+  "summary_char_count": 286,
+  "original_char_count": 1521,
+  "compression_ratio": 0.19
+}

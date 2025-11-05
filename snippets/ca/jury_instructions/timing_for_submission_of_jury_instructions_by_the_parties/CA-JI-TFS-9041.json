@@ -1,0 +1,41 @@
+{
+  "snippet_id": "CA-JI-TFS-9041",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing for Submission of Jury Instructions by the Parties",
+  "text": "Before the first witness is sworn with some; however, before commencement of arguments, counsel may deliver additional proposed instructions \n(Cal Code Civ Proc \u00a7 607a)",
+  "confidence_scores": {
+    "actionable": 0.85,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:39.161198",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:55.180706",
+  "summary": "Before the first witness is sworn with some; however, before commencement of arguments, counsel may deliver additional proposed instructions (Cal Code Civ Proc \u00a7 607a)",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 168,
+  "compression_ratio": 0.99
+}

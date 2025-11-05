@@ -1,0 +1,49 @@
+{
+  "snippet_id": "AL-CP-JOP-2338",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 102,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "App.V, \u00a7\ninder16.1\n \n.V, \u00a7\nto a\n.V,\ns\n\nThe court may order\nthe appearance of\npersons subject\nto its jurisdiction\nwho, although not\nindispensable, ought to\nbe joined if complete\nrelief is to be accorded\nto those already parties.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:30.624289",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 7,
+      "offset_end": 8,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 25,
+      "offset_end": 26,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:03.259799",
+  "summary": "The court may order the appearance of persons subject to its jurisdiction who, although not indispensable, ought to be joined if complete relief is to be accorded to those already parties.",
+  "summary_method": "sumy",
+  "summary_char_count": 188,
+  "original_char_count": 227,
+  "compression_ratio": 0.83
+}

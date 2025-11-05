@@ -1,0 +1,44 @@
+{
+  "snippet_id": "DC-A-IOM-7373",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "DC",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Immunity of Mediators, Arbitrators & ADR Neutrals",
+  "text": "An arbitrator is immune from civil liability to the same extent as a D.C. court judge (D.C. Code \u00a7 16-4414)",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 20
+  },
+  "extracted_date": "2025-11-05T02:38:37.082547",
+  "citations": [
+    {
+      "text": "FullLawCitation('D.C. Code \u00a7 16-4414', groups={'reporter': 'D.C. Code', 'section': '16-4414'}, metadata=FullLawCitation.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None, year=None, month=None, day=None, publisher=None))",
+      "type": "fulllawcitation",
+      "offset_start": 87,
+      "offset_end": 106,
+      "method": "eyecite",
+      "metadata": {
+        "reporter": "D.C. Code",
+        "section": "16-4414"
+      }
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:06.789848",
+  "summary": "An arbitrator is immune from civil liability to the same extent as a D.C. court judge (D.C. Code \u00a7 16-4414)",
+  "summary_method": "sumy",
+  "summary_char_count": 107,
+  "original_char_count": 107,
+  "compression_ratio": 1.0
+}

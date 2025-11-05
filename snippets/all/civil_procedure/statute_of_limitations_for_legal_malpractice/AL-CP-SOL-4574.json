@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-SOL-4574",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/16 - Statute Of Limitations For Legal Malpractice.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Legal Malpractice",
+  "text": "-80-102\nmple orNone\ntract or on \n\n disability\nicts the\nbility\nce legal\nso, the\nperiod shall\n run for an\nd upon a\nrument, \u201cthe\nte of which\non some act\n the future,\u201d\nccurrence of\n event.\u201d\nO \u00a7 340.6",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:33.844752",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 188,
+      "offset_end": 189,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:47.855286",
+  "summary": "disability icts the bility ce legal so, the period shall run for an d upon a rument, \u201cthe te of which on some act the future,\u201d ccurrence of event.\u201d",
+  "summary_method": "sumy",
+  "summary_char_count": 147,
+  "original_char_count": 195,
+  "compression_ratio": 0.75
+}

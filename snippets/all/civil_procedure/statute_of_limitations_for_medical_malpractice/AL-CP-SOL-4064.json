@@ -1,0 +1,58 @@
+{
+  "snippet_id": "AL-CP-SOL-4064",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "leaving a \nct in bodyMA ST 231\n \n \u00a7 4\nay be\n more than\nafter act\n occurred\ndly caused\ncept\n of injury\n a foreign\nimant\u2019s\n \u00a7 60D\neriodClaim base\nlegingmalpractice\nis 2 yearsor entity w\novided inhimself or \nte.to be a lice\ncare profes\n805licensed he\nor agency o\nedicalor agent of\nmay beagency who\n by thein or otherw\npplicablein medical \nprescribedtreatment r\n05 orof nature o\n1 to 5856entity of pe\nonths afterentity accru\novers orof act or om\n discoveredwhich claim\nedicalmalpractice\nclaim maywithout reg\nfter 6 yearsplaintiff dis\n act oror otherwis\n whichknowledge\ned except in \nraudulentMI ST 600\n\ne shall have\n her ninth\n commence\n \u00a7 60D\nd on medical\n of person\nho holds\nherself out\nnsed health\nsional,\nalth facility\nr employee\n facility or\n engages\nise assists\ncare and\negardless\nf business\nrson or\nes at time\nission on\n of medical\n is based\nard to time\ncovers\ne has\n of claim.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 152
+  },
+  "extracted_date": "2025-11-05T02:38:33.007386",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 34,
+      "offset_end": 35,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 122,
+      "offset_end": 123,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 634,
+      "offset_end": 635,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:40:37.233985",
+  "summary": "eriodClaim base legingmalpractice is 2 yearsor entity w ovided inhimself or te.to be a lice care profes 805licensed he or agency o edicalor agent of may beagency who by thein or otherw pplicablein medical prescribedtreatment r 05 orof nature o 1 to 5856entity of pe onths afterentity accru overs orof act or om discoveredwhich claim edicalmalpractice claim maywithout reg fter 6 yearsplaintiff dis act oror otherwis whichknowledge ed except in raudulentMI ST 600",
+  "summary_method": "sumy",
+  "summary_char_count": 462,
+  "original_char_count": 880,
+  "compression_ratio": 0.53
+}

@@ -1,0 +1,13 @@
+{
+  "state": "VT",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/vt/adr/alternative_dispute_resolution/VT-A-ADR-7257.json"
+    }
+  ]
+}

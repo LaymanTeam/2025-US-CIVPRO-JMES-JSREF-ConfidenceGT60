@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3114",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 98,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "d. A\ncourt of this State may\nassume temporary\nemergency jurisdiction\nin accordance with\nsection 16 of this act.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:31.400715",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:19.646731",
+  "summary": "d. A court of this State may assume temporary emergency jurisdiction in accordance with section 16 of this act.",
+  "summary_method": "sumy",
+  "summary_char_count": 111,
+  "original_char_count": 111,
+  "compression_ratio": 1.0
+}

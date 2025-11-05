@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-JOP-1862",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 43,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Adjudication\n \nMA ST RCP Rule\nPermissive Joinde\nParties\n \nMA ST RCP Rule\nMisjoinder and No\nJoinder of Parties\n \nMA ST RCP Rule\nClass Actions\n \nMICHIGAN\n \nMI ST 125.1448m\nJoinder of third pa\nobligors\n \nMI ST 418.931\nDispute as to paym\nof compensation;\nnotice to employer\nhearing; notice to \nobjection; order\n \nMI ST 722.1205 N\nand opportunity to\nbe heard; joinder a\nintervention\n \nMI R RCP MCR 2\nJoinder of Claims,\nCounterclaims, an\nCross-Claims\n \nMI R RCP MCR 2\nNecessary Joinder\nParties\n \n\n 20\nr of\n 21\nn-\n 23\nSubject to the\nprovisions of subrule\n(B) and MCR 3.501,\nrtypersons having such\ninterests in the subject\nmatter of an action\nthat their presence in\nentthe action is essential\nto permit the court to\n;render complete relief\nfund;must be made parties\nand aligned as plaintiffs\nor defendants in\noticeaccordance with their\nrespective interests.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 140
+  },
+  "extracted_date": "2025-11-05T02:38:30.549713",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:53.132194",
+  "summary": "20 r of 21 n- 23 Subject to the provisions of subrule (B) and MCR 3.501, rtypersons having such interests in the subject matter of an action that their presence in entthe action is essential to permit the court to ;render complete relief fund;must be made parties and aligned as plaintiffs or defendants in oticeaccordance with their respective interests.",
+  "summary_method": "sumy",
+  "summary_char_count": 355,
+  "original_char_count": 849,
+  "compression_ratio": 0.42
+}

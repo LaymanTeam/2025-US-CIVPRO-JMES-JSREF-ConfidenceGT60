@@ -1,0 +1,13 @@
+{
+  "state": "WV",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Arbitration Awards",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wv/arbitrationawards/arbitration_awards/WV-A-AA-7756.json"
+    }
+  ]
+}

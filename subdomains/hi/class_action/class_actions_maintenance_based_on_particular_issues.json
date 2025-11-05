@@ -1,0 +1,13 @@
+{
+  "state": "HI",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/hi/class_action/class_actions_maintenance_based_on_particular_issues/HI-CA-CAM-7832.json"
+    }
+  ]
+}

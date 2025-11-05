@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-S-5206",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "MT R RCP Rule 45\n \nA person responding\nto a subpoena to\nproduce documents\nshall produce them\nas they are kept in\nthe usual course of\nbusiness or shall\norganize and label them\nto correspond with\nthe categories in the\ndemand.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:34.112565",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 9,
+      "offset_end": 16,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:59.871910",
+  "summary": "A person responding to a subpoena to produce documents shall produce them as they are kept in the usual course of business or shall organize and label them to correspond with the categories in the demand.",
+  "summary_method": "sumy",
+  "summary_char_count": 204,
+  "original_char_count": 223,
+  "compression_ratio": 0.91
+}

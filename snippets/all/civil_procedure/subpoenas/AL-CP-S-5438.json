@@ -1,0 +1,42 @@
+{
+  "snippet_id": "AL-CP-S-5438",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 79,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OR ST \u00a7 44.415\n \nAny police officer\nwho is obliged by\na subpoena issued\npursuant to ORS\n44.552 (2) to attend\nas an expert witness\nshall receive the salary\nor other compensation\nto which the officer is\nnormally entitled from\nthe law enforcement\nunit by which the\nofficer is employed\nduring the time that\nthe officer travels to\nand from the place\nwhere the court or\nother tribunal is located\nand while the officer\nis required to remain\nat that place pursuant\nto such subpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:34.147078",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:04.172087",
+  "summary": "Any police officer who is obliged by a subpoena issued pursuant to ORS 44.552 (2) to attend as an expert witness shall receive the salary or other compensation to which the officer is normally entitled from the law enforcement unit by which the officer is employed during the time that the officer travels to and from the place where the court or other tribunal is located and while the officer is required to remain at that place pursuant to such subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 457,
+  "original_char_count": 474,
+  "compression_ratio": 0.96
+}

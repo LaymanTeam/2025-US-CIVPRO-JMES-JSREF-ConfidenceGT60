@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-IOJ-877",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "1, 1995, and for the\nentire year of 1995, the\nrate shall be eight and\nthree-quarters percent\nper annum.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:29.766256",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:36.635632",
+  "summary": "1, 1995, and for the entire year of 1995, the rate shall be eight and three-quarters percent per annum.",
+  "summary_method": "sumy",
+  "summary_char_count": 103,
+  "original_char_count": 103,
+  "compression_ratio": 1.0
+}

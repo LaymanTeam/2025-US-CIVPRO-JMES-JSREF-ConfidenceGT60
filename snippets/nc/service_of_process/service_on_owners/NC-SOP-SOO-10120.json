@@ -1,0 +1,32 @@
+{
+  "snippet_id": "NC-SOP-SOO-10120",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Service of Process_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NC",
+  "domain": "Service of Process",
+  "subdomain": "Service on Owners",
+  "text": "A notice of lis pendens is not effective unless followed by publication or service on defendant(s) within 60 days of indexing the notice with the court\nN.C. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 29
+  },
+  "extracted_date": "2025-11-05T02:38:40.118472",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:11.063805",
+  "summary": "A notice of lis pendens is not effective unless followed by publication or service on defendant(s) within 60 days of indexing the notice with the court N.C. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 167,
+  "original_char_count": 167,
+  "compression_ratio": 1.0
+}

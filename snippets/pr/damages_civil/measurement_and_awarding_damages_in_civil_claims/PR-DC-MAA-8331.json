@@ -1,0 +1,31 @@
+{
+  "snippet_id": "PR-DC-MAA-8331",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "PR",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "When items of special damage are claimed, they shall be specifically stated (32A L.P.R.A.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 14
+  },
+  "extracted_date": "2025-11-05T02:38:37.884760",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:12.883915",
+  "summary": "When items of special damage are claimed, they shall be specifically stated (32A L.P.R.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 89,
+  "original_char_count": 89,
+  "compression_ratio": 1.0
+}

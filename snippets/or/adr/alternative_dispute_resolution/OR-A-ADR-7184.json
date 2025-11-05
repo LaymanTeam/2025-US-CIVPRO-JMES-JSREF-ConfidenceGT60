@@ -1,0 +1,46 @@
+{
+  "snippet_id": "OR-A-ADR-7184",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OR",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "Agencies may use alternative means of dispute resolution in rulemaking, contested case and/or judicial proceedings \n(ORS \u00a7 183.502; OAR 137-003-0002; OAR 137-003-0510; ORS \u00a7 183.675)",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:36.759729",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 121,
+      "offset_end": 122,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 172,
+      "offset_end": 173,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:12.169028",
+  "summary": "Agencies may use alternative means of dispute resolution in rulemaking, contested case and/or judicial proceedings",
+  "summary_method": "sumy",
+  "summary_char_count": 114,
+  "original_char_count": 182,
+  "compression_ratio": 0.63
+}

@@ -1,0 +1,167 @@
+{
+  "snippet_id": "AL-R-PD-6590",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 39,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "NY LABOR \u00a7\n215-b Childre\nadverse inform\nnotification\n \nNY PUB HEA\n\u00a7 2801-d Priv\nactions by pat\nresidential hea\nfacilities\n \nNY PUB SER\nRates\n \nNY REAL PR\n235-a Tenant \noffset paymen\nentitlement to\nin certain case\n \nNY SOC SER\no Personal all\naccounts\n \nNY TAX \u00a7 30\nCivil damages\nunauthorized \nof returns and\ninformation\n \nNORTH CAR\n \nNC ST \u00a7 1-56\nRemedies; fee\nexpenses of ar\nproceeding\n \nNC ST RCP \u00a7\nRule 8 Genera\npleadings\n \nNC ST RCP \u00a7\nRule 9 Pleadin\nmatters\n \nNC ST \u00a7 1D-1\nof punitive da\n \nNC ST \u00a7 1D-5\nDefinitions\n \nNC ST \u00a7 1D-1\nof the Chapter\n\nn;\nation;\nLTH\nate\nients of\nlth care\nV \u00a7 225\nOP \u00a7\nright to\nts and\n damages\ns\nV \u00a7 131-\nowances\n38\n for\ndisclosure\n return\nOLINAClear and co\nevidence\n9.21 \ns andNC ST \u00a7 1D-\nbitration \n 1A-1,\nl rules of\n 1A-1,\ng special\n Purpose\nmages\n0 Scope\n\ncontrol over\nallowance a\npublic assist\n \nNY SOC SE\n \nUnauthorize\nnegligent or\ndisclosure o\nand return in\n \nNY TAX \u00a7 3\n \nnvincingFraud, malic\nor wanton c\n \n15NC ST \u00a7 1D\n \n\n personal\nccount from\nance\nRV \u00a7 131-o\nd, grossly\n willful\nf tax returns\nformation\n038\ne, willfulShall not ex\nonducttimes the a\ncompensato\n-15or two hun\nthousand d\n($250,000)\nis greater; i\nfact returns\nfor punitive\nexcess of th\namount spe\nunder this s\nthe trial cou\nreduce the \nenter judgm\npunitive da\nmaximum a\n \nNC ST \u00a7 1D\n \nLimitation \napply to a c\npunitive da\n\nceed three\nmount of\nry damages\ndred fifty\nollars\n, whichever\nf a trier of\n a verdict\n damages in\ne maximum\ncified\nubsection,\nrt shall\naward and\nent for\nmages in the\nmount\n-25\ndoes not\nlaim for\nmages for",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 286
+  },
+  "extracted_date": "2025-11-05T02:38:36.100163",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 9,
+      "offset_end": 10,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 66,
+      "offset_end": 67,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 259,
+      "offset_end": 260,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 339,
+      "offset_end": 340,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 398,
+      "offset_end": 399,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 8",
+      "type": "court_rule",
+      "offset_start": 400,
+      "offset_end": 406,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 436,
+      "offset_end": 437,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 9",
+      "type": "court_rule",
+      "offset_start": 438,
+      "offset_end": 444,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 469,
+      "offset_end": 470,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 499,
+      "offset_end": 500,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 526,
+      "offset_end": 527,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 587,
+      "offset_end": 588,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 596,
+      "offset_end": 597,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 627,
+      "offset_end": 628,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 713,
+      "offset_end": 714,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 903,
+      "offset_end": 904,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 952,
+      "offset_end": 953,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 990,
+      "offset_end": 991,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1279,
+      "offset_end": 1280,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 19,
+  "last_updated": "2025-11-05T02:41:25.395817",
+  "summary": "personal ccount from ance RV \u00a7 131-o d, grossly willful f tax returns formation 038 e, willfulShall not ex onducttimes the a compensato -15or two hun thousand d ($250,000) is greater; i fact returns for punitive excess of th amount spe under this s the trial cou reduce the enter judgm punitive da maximum a",
+  "summary_method": "sumy",
+  "summary_char_count": 307,
+  "original_char_count": 1526,
+  "compression_ratio": 0.2
+}

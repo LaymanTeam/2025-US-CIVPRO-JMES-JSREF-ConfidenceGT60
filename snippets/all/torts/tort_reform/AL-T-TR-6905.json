@@ -1,0 +1,137 @@
+{
+  "snippet_id": "AL-T-TR-6905",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 30,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "payment rights\n \nNM ST \u00a7 41-3A-1\nSeveral liability\n \nNM ST \u00a7 41-5-6\nLimitation of reco\n \nNEW YORK\n \nNY CPLR \u00a7 1601\nLimited liability o\npersons jointly liab\n \nNY CPLR \u00a7 4545\nAdmissibility of\ncollateral source o\npayment\n \nNY CPLR \u00a7 5041\nBasis for determin\njudgment to be en\n \nNY CPLR \u00a7 5045\nEffect of death of\njudgment creditor\n \nNY CPLR \u00a7 5046\nAdjustment of\npayments\n \nNY CPLR \u00a7 5047\nSettlements\n \nNY CPLR \u00a7 5048\nAssignment of per\ninstallments\n \nNY CPLR \u00a7\n5049 Duties of\nsuperintendent of\nfinancial services\n \nNY GEN OBLIG \n5-1706 Approval o\ntransfers of structu\nsettlement paymen\nrights\n \nNORTH CAROLI\n \n\nNM ST \u00a7 39-1A-4\n \nvery\nAn assignment or\nagreement to assign\nany right to periodic\nfinstallments for future\nledamages contained\nin a judgment is\nenforceable only as to\namounts: a) to secure\nfpayment of alimony,\nmaintenance, or child\nsupport; b) for cost\nof products, services,\ningor accommodations\nteredprovided or to be\nprovided for medical,\ndental, or other\nhealth care; and c)\nfor attorney\u2019s fees\nand other expenses of\nlitigation\n \nNY CPLR \u00a7 5048\n \niodic\n\u00a7\nf\nred\nt\nNANone\n \n\nNone\n \nPunitive damages may\nbe awarded only of\nclaimant proves by\n\nIn any action forNone\nmedical, dental, or \npodiatric malpractice\nwhere plaintiff seeks\nto recover for the cost\nof medical care, dental\ncare, or podiatric care,\nrehabilitations services,\nor loss of earnings\nevidence or collateral\nsource of payment is\nadmissible and court\nmay reduce amount of\naward accordingly\n \nNY CPLR \u00a7 4545\n \nNoneNone",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 244
+  },
+  "extracted_date": "2025-11-05T02:38:36.628880",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 23,
+      "offset_end": 24,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 59,
+      "offset_end": 60,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 108,
+      "offset_end": 109,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 166,
+      "offset_end": 167,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 228,
+      "offset_end": 229,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 282,
+      "offset_end": 283,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 336,
+      "offset_end": 337,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 376,
+      "offset_end": 377,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 405,
+      "offset_end": 406,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 453,
+      "offset_end": 454,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 611,
+      "offset_end": 612,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1047,
+      "offset_end": 1048,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1062,
+      "offset_end": 1063,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 1469,
+      "offset_end": 1470,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 14,
+  "last_updated": "2025-11-05T02:41:31.660084",
+  "summary": "very An assignment or agreement to assign any right to periodic finstallments for future ledamages contained in a judgment is enforceable only as to amounts: a) to secure fpayment of alimony, maintenance, or child support; b) for cost of products, services, ingor accommodations teredprovided or to be provided for medical, dental, or other health care; and c) for attorney\u2019s fees and other expenses of litigation",
+  "summary_method": "sumy",
+  "summary_char_count": 413,
+  "original_char_count": 1486,
+  "compression_ratio": 0.28
+}

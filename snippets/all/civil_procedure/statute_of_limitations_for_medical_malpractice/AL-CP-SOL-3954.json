@@ -1,0 +1,40 @@
+{
+  "snippet_id": "AL-CP-SOL-3954",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Court ma\nerit,one 60-day e\nlfor filing affi\nmerit based o\nmotion of pla\n\u00a7 6856and for good\ntionsincluding ina\nobtain medic\nfor review by\nIf extension i\nthen defenda\nneed to take \nin regard to c\nuntil 20 days\nplaintiff files\nof merit.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:32.982172",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 72,
+      "offset_end": 73,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:35.180417",
+  "summary": "Court ma erit,one 60-day e lfor filing affi merit based o motion of pla \u00a7 6856and for good tionsincluding ina obtain medic for review by If extension i then defenda need to take in regard to c until 20 days plaintiff files of merit.",
+  "summary_method": "sumy",
+  "summary_char_count": 232,
+  "original_char_count": 233,
+  "compression_ratio": 1.0
+}

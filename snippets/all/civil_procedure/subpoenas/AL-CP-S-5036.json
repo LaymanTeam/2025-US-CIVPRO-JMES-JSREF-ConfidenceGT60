@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5036",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "13:3672 C\nshall not require n\nto produce origina\nact, unless signatu\nthereon at issue\n \nLA C.C.P.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 17
+  },
+  "extracted_date": "2025-11-05T02:38:34.088820",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.472085",
+  "summary": "shall not require n to produce origina act, unless signatu thereon at issue",
+  "summary_method": "sumy",
+  "summary_char_count": 75,
+  "original_char_count": 97,
+  "compression_ratio": 0.77
+}

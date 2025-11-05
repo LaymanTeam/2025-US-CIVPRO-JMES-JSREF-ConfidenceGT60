@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-V-GFC-10177",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AL",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "Either party may move the court to change the venue on the grounds that a fair and impartial trial cannot be had (Code of Ala. \u00a7 6-3-20)\nA civil action may be transferred by the court for the convenience of parties and witnesses or in the interest of justice (Code of Ala. \u00a7 6-3-21.1)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:40.239885",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 127,
+      "offset_end": 128,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 273,
+      "offset_end": 274,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:32.614952",
+  "summary": "Either party may move the court to change the venue on the grounds that a fair and impartial trial cannot be had (Code of Ala. \u00a7 6-3-20) A civil action may be transferred by the court for the convenience of parties and witnesses or in the interest of justice (Code of Ala. \u00a7 6-3-21.1)",
+  "summary_method": "sumy",
+  "summary_char_count": 284,
+  "original_char_count": 284,
+  "compression_ratio": 1.0
+}

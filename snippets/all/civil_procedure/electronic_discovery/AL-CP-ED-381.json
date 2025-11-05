@@ -1,0 +1,58 @@
+{
+  "snippet_id": "AL-CP-ED-381",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "MA ST RCP Rule 26\n \nIn patent cases, parties\nmust address, in joint\nstatement, preservation\nand discovery of\nelectronically stored\ninformation\n\nRule 2\n \nA party may objectNone\nto the discovery \nof inaccessible\nelectronically stored\ninformation, and any\nsuch objection shall\nspecify the reason\nthat such discovery is\ninaccessible\n \nMA ST RCP Rule 26\n \n\n-433",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "must",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:29.392403",
+  "citations": [
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 144,
+      "offset_end": 150,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 26",
+      "type": "court_rule",
+      "offset_start": 341,
+      "offset_end": 348,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:11.129647",
+  "summary": "In patent cases, parties must address, in joint statement, preservation and discovery of electronically stored information",
+  "summary_method": "sumy",
+  "summary_char_count": 122,
+  "original_char_count": 356,
+  "compression_ratio": 0.34
+}

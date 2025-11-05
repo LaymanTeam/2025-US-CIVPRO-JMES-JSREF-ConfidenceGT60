@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-4972",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 29,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "IA ST \u00a7 622.71A\n \nWitnesses, except\nparties to the action, are\nentitled to receive in\nadvance, if demanded\nwhen subpoenaed,\ntheir traveling fees to",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 24
+  },
+  "extracted_date": "2025-11-05T02:38:34.079626",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:54.936072",
+  "summary": "Witnesses, except parties to the action, are entitled to receive in advance, if demanded when subpoenaed, their traveling fees to",
+  "summary_method": "sumy",
+  "summary_char_count": 129,
+  "original_char_count": 147,
+  "compression_ratio": 0.88
+}

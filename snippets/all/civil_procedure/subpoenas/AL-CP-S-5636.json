@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5636",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 105,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If separate from a\nsubpoena commanding\nthe attendance of a\nperson, a subpoena\nfor production or\ninspection shall issue\nfrom the court for\nthe circuit in which\nthe production or\ninspection is to be\nmade.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 35
+  },
+  "extracted_date": "2025-11-05T02:38:34.178012",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.785533",
+  "summary": "If separate from a subpoena commanding the attendance of a person, a subpoena for production or inspection shall issue from the court for the circuit in which the production or inspection is to be made.",
+  "summary_method": "sumy",
+  "summary_char_count": 202,
+  "original_char_count": 202,
+  "compression_ratio": 1.0
+}

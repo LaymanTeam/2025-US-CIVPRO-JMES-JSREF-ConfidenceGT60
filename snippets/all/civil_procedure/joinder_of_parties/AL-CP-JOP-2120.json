@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-JOP-2120",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 75,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "If\nthe joining party fails\nto file the complaint\nwithin the required\ntime, the plaintiff\nor the additional\ndefendant joined may\nseek a rule to file the\ncomplaint and an\neventual judgment\nof non pros in the\nmanner provided by\nRule 1037(a) for failure\nto file a complaint.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 48
+  },
+  "extracted_date": "2025-11-05T02:38:30.590177",
+  "citations": [
+    {
+      "text": "Rule 1037(a)",
+      "type": "court_rule",
+      "offset_start": 225,
+      "offset_end": 237,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:58.968229",
+  "summary": "If the joining party fails to file the complaint within the required time, the plaintiff or the additional defendant joined may seek a rule to file the complaint and an eventual judgment of non pros in the manner provided by Rule 1037(a) for failure to file a complaint.",
+  "summary_method": "sumy",
+  "summary_char_count": 270,
+  "original_char_count": 270,
+  "compression_ratio": 1.0
+}

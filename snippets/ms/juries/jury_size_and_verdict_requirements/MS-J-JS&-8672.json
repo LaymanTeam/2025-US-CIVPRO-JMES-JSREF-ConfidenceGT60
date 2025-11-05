@@ -1,0 +1,37 @@
+{
+  "snippet_id": "MS-J-JS&-8672",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "MS",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "Juries in the circuit and chancery courts shall consist of 12 persons and a verdict of 9 or more of the jurors shall be taken as the verdict of the jury;\nJuries in the county court shall consist of 6 persons and a verdict of 5 or more of the jurors shall be taken as the verdict of the jury\n(M.R.C.P.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 61
+  },
+  "extracted_date": "2025-11-05T02:38:38.176042",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:39.660961",
+  "summary": "Juries in the circuit and chancery courts shall consist of 12 persons and a verdict of 9 or more of the jurors shall be taken as the verdict of the jury; Juries in the county court shall consist of 6 persons and a verdict of 5 or more of the jurors shall be taken as the verdict of the jury",
+  "summary_method": "sumy",
+  "summary_char_count": 290,
+  "original_char_count": 300,
+  "compression_ratio": 0.97
+}

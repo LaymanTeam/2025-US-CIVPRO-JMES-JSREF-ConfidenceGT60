@@ -1,0 +1,31 @@
+{
+  "state": "WV",
+  "state_code": "WV",
+  "domain_count": 7,
+  "subdomain_count": 14,
+  "total_snippets": 16,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/wv/adr.json"
+    },
+    {
+      "$ref": "../domains/wv/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/wv/class_action.json"
+    },
+    {
+      "$ref": "../domains/wv/juries.json"
+    },
+    {
+      "$ref": "../domains/wv/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/wv/limitations_of_actions.json"
+    },
+    {
+      "$ref": "../domains/wv/venue.json"
+    }
+  ]
+}

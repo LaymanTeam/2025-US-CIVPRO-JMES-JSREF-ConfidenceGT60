@@ -1,0 +1,55 @@
+{
+  "snippet_id": "AL-CP-CAR-152",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "Rule 23 of the Federal Rules of\nally applicable to class actions\nNoticeDismi\nComp\nIn any class actionA clas\nmaintained undernot be\nsubdivision, thecompr\ncourt shall direct tothe ap\nthe members of thecourt,\nclass the best noticepropo\npracticable undercompr\nthe circumstances,given \nincluding individualof the\nnotice to all membersmanne\nwho can be identifieddirects\nthrough reasonable \neffort; notice shallAL R \nadvise each member \nthat the court will\nexclude the member\nfrom the class if the\nmember so requests\nby a specified date;\nthe judgment will\ninclude all members\nwho do not request\nexclusion; and any\nmember who does not\nrequest exclusion may\nenter an appearance\nthrough his counsel\n \nAL R RCP Rule 23\n \n\ncourt.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "can",
+      "will",
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 112
+  },
+  "extracted_date": "2025-11-05T02:38:29.183973",
+  "citations": [
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 7,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 700,
+      "offset_end": 707,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:05.844459",
+  "summary": "Rule 23 of the Federal Rules of ally applicable to class actions NoticeDismi Comp In any class actionA clas maintained undernot be subdivision, thecompr court shall direct tothe ap the members of thecourt, class the best noticepropo practicable undercompr the circumstances,given including individualof the notice to all membersmanne who can be identifieddirects through reasonable effort; notice shallAL R advise each member that the court will exclude the member from the class if the member so requests by a specified date; the judgment will include all members who do not request exclusion; and any member who does not request exclusion may enter an appearance through his counsel",
+  "summary_method": "sumy",
+  "summary_char_count": 684,
+  "original_char_count": 717,
+  "compression_ratio": 0.95
+}

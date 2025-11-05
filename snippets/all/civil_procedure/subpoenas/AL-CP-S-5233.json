@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AL-CP-S-5233",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "pt \nNE ST \u00a7 25-1224\n \nWhen the discovery\nrules promulgated by\nthe Supreme Court\noauthorize discovery\nfrom a nonparty\nwithout a deposition,\na subpoena shall be\nissued by the clerk of\nsalthe court before whom\nthe action is pending\nmentupon request of a party.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:34.116806",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 10,
+      "offset_end": 11,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:00.277477",
+  "summary": "When the discovery rules promulgated by the Supreme Court oauthorize discovery from a nonparty without a deposition, a subpoena shall be issued by the clerk of salthe court before whom the action is pending mentupon request of a party.",
+  "summary_method": "sumy",
+  "summary_char_count": 235,
+  "original_char_count": 257,
+  "compression_ratio": 0.91
+}

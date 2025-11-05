@@ -1,0 +1,110 @@
+{
+  "snippet_id": "AL-CP-PJ-2392",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 5,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "ALASKA\n \nAK ST \u00a7 09.05.01\nPersonal jurisdicti\n \nAK ST \u00a7 13.36.02\nEffect of failure to\nregister\n \nAK ST \u00a7 13.46.01\nScope and jurisdic\n \nAK ST \u00a7 13.60.03\nForm and effect of\nreceipt and accept\nby custodial truste\njurisdiction\n \nAK ST \u00a7 25.25.20\nBases for jurisdict\nover nonresident\n \nAK ST \u00a7 25.25.20\nDuration of person\njurisdiction\n \nAK ST \u00a7 25.25.31\nLimited immunity\npetitioner\n \nAK ST \u00a7 25.30.30\nInitial child custod\njurisdiction\n \nAK ST \u00a7 25.30.85\nAppearance and li\nimmunity\n \n\n(a) A court of this state\nhaving jurisdiction\n5over the subject matter\nonhas jurisdiction over\na person served in\n0an action according\nto the rules of civil\nprocedure (1) in an\naction, whether arising\n0in or out of this state,\ntionagainst a defendant\nwho, when the action\n0is commenced, (A) is a\nnatural person present\nancein this state when\ne;served; (B) is a natural\nperson domiciled in\nthis state; (C) is a\n1domestic corporation;\nionor (D) is engaged in\nsubstantial and not\nisolated activities in\n2this state, whether the\nalactivities are wholly\ninterstate, intrastate,\nor otherwise; (2) in\n4an action that may\n ofbe brought under\nstatutes of this state\nthat specifically confer\n0grounds for personal\nyjurisdiction over the\ndefendant; (3) in an\naction claiming injury\n0to person or property\nmitedin or out of this state\narising out of an act or\nomission in this state\nby the defendant; (4)\nin an action claiming\ninjury to person or\nproperty in this state\narising out of an act\nor omission out of this\nstate by the defendant,\nprovided, in addition,\nthat at the time of\nthe injury either (A)\nsolicitation or service\nactivities were carried\non in this state by or on\nbehalf of the defendant;\n\n \nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal of\nthis state may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator if (1) the\nindividual is personally\nserved with a citation,\nsummons, or notice\nwithin this state; (2)\nthe individual submits\nto the jurisdiction of\nthis state by consent,\nby entering a general\nappearance, or by filing\na responsive document\nhaving the effect of\nwaiving any contest to\npersonal jurisdiction;\n(3) the individual\nresided with the child\nin this state; (4) the\nindividual resided in\nthis state and provided\nprenatal expenses or\nsupport for the child;\n(5) the child resides in\nthis state as a result of\nthe acts or directives\nof the individual; (6)\nthe individual engaged\nin sexual intercourse\nin this state and the\nchild may have been\nconceived by that\nact of intercourse;\n(7) the individual\nacknowledged\nparentage in a writing\ndeposited with the\nBureau of Vital\nStatistics under AK\nST \u00a7 25.20.050; or (8)\nthere is another basis\nconsistent with the\nconstitutions of this\nstate and the United\n\nNoneTruste\n who f\na trust\nplace \nAK ST\n- AK S\nfor pu\nprocee\nby a b\ntrust b\nis sub\nperson\nany co\ntrust c\nregiste\n \nAK ST\n \nCusto\ndesign\nunder \nsubjec\njurisdi\nstate w\nmatter\ncustod\n \nAK ST\n \n\nes.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "defendant",
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 508
+  },
+  "extracted_date": "2025-11-05T02:38:31.264384",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 15,
+      "offset_end": 16,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 54,
+      "offset_end": 55,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 103,
+      "offset_end": 104,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 141,
+      "offset_end": 142,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 231,
+      "offset_end": 232,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 287,
+      "offset_end": 288,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 338,
+      "offset_end": 339,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 385,
+      "offset_end": 386,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 438,
+      "offset_end": 439,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 2697,
+      "offset_end": 2698,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:40:04.254284",
+  "summary": "Custo design under subjec jurisdi state w matter custod",
+  "summary_method": "sumy",
+  "summary_char_count": 55,
+  "original_char_count": 2997,
+  "compression_ratio": 0.02
+}

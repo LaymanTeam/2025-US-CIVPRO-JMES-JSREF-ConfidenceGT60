@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-JOP-2104",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 73,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "After noticeare typ\nto all other parties, aor def\nparty may be dropped(4) the\nby order of the courtparties\nwhenever the partyadequ\nhas been misjoined orprotec\nno claim for relief isof the\nasserted against thecriteri\nparty in the action by1709; \nany other party.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:30.587462",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:58.335935",
+  "summary": "After noticeare typ to all other parties, aor def party may be dropped(4) the by order of the courtparties whenever the partyadequ has been misjoined orprotec no claim for relief isof the asserted against thecriteri party in the action by1709; any other party.",
+  "summary_method": "sumy",
+  "summary_char_count": 260,
+  "original_char_count": 261,
+  "compression_ratio": 1.0
+}

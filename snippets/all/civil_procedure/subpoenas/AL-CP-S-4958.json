@@ -1,0 +1,115 @@
+{
+  "snippet_id": "AL-CP-S-4958",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "IOWA\n \nIA ST \u00a7 622.63\nSubpoenas\n \nIA ST \u00a7 622.65 To\nwhom directed--du\ntecum\n \nIA ST \u00a7 622.66 H\nfar compelled to a\n \nIA ST \u00a7 622.67\nDeposit--effect\n \nIA ST \u00a7 622.69\nWitness fees\n \nIA ST \u00a7 622.71 Ce\nwitness fees prohi\n \nIA ST \u00a7 622.71A\nVolunteer fire figh\nwitness compensa\n \nIA ST \u00a7 622.74 Fe\nadvance\n \nIA ST \u00a7 622.75\nReimbursement to\nparty, county, or ci\n \nIA ST \u00a7 622.76 Fa\nto attend or testify\nliability\n \nIA ST \u00a7 622.79 W\nparty fails to obey\nsubpoena\n \nIA R 1.1701 Subp\n \n\nThe clerks of the\nseveral courts shall,\non application of any\nperson having a cause\nor matter pending\nin court, issue a\ncessubpoena for witnesses\nunder the seal of the\ncourt, inserting all\nowthe names required\nttendby the applicant in\none subpoena, if\npracticable, which may\nbe served by the sheriff\nof the county, or by\nthe party or any other\nperson.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 153
+  },
+  "extracted_date": "2025-11-05T02:38:34.077491",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 13,
+      "offset_end": 14,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 40,
+      "offset_end": 41,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 84,
+      "offset_end": 85,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 122,
+      "offset_end": 123,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 155,
+      "offset_end": 156,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 185,
+      "offset_end": 186,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 224,
+      "offset_end": 225,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 279,
+      "offset_end": 280,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 307,
+      "offset_end": 308,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 362,
+      "offset_end": 363,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 413,
+      "offset_end": 414,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 11,
+  "last_updated": "2025-11-05T02:40:54.744705",
+  "summary": "The clerks of the several courts shall, on application of any person having a cause or matter pending in court, issue a cessubpoena for witnesses under the seal of the court, inserting all owthe names required ttendby the applicant in one subpoena, if practicable, which may be served by the sheriff of the county, or by the party or any other person.",
+  "summary_method": "sumy",
+  "summary_char_count": 351,
+  "original_char_count": 826,
+  "compression_ratio": 0.42
+}

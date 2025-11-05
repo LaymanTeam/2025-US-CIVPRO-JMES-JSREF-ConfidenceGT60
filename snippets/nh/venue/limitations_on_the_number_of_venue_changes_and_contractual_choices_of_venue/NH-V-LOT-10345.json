@@ -1,0 +1,35 @@
+{
+  "snippet_id": "NH-V-LOT-10345",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NH",
+  "domain": "Venue",
+  "subdomain": "Limitations on the Number of Venue Changes and Contractual Choices of Venue",
+  "text": "Where the parties have an agreement that an action may be brought in the state, which provides the only basis for jurisdiction, the court may only entertain the action if certain conditions are met (RSA 508-A:2)",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 36
+  },
+  "extracted_date": "2025-11-05T02:38:40.256089",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:47.641484",
+  "summary": "Where the parties have an agreement that an action may be brought in the state, which provides the only basis for jurisdiction, the court may only entertain the action if certain conditions are met (RSA 508-A:2)",
+  "summary_method": "sumy",
+  "summary_char_count": 211,
+  "original_char_count": 211,
+  "compression_ratio": 1.0
+}

@@ -1,0 +1,43 @@
+{
+  "snippet_id": "AR-JI-TOC-9037",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AR",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "The judge shall instruct the jury prior to the arguments of counsel (ARCP Rule 51)",
+  "confidence_scores": {
+    "actionable": 1.0,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "judge",
+      "jury",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:39.160605",
+  "citations": [
+    {
+      "text": "Rule 51",
+      "type": "court_rule",
+      "offset_start": 74,
+      "offset_end": 81,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:00.049430",
+  "summary": "The judge shall instruct the jury prior to the arguments of counsel (ARCP Rule 51)",
+  "summary_method": "sumy",
+  "summary_char_count": 82,
+  "original_char_count": 82,
+  "compression_ratio": 1.0
+}

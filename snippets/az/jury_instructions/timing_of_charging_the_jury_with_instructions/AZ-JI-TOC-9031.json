@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AZ-JI-TOC-9031",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Jury_Instructions_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "AZ",
+  "domain": "Jury Instructions",
+  "subdomain": "Timing of Charging the Jury with Instructions",
+  "text": "After the jury is sworn, the court shall instruct the jury concerning duties, conduct, order of proceedings, and procedure for question submission; the court shall instruct the jury on the law, procedures and reporting methods prior to deliberation\n(Ariz. R Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:39.159642",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:34.312603",
+  "summary": "After the jury is sworn, the court shall instruct the jury concerning duties, conduct, order of proceedings, and procedure for question submission; the court shall instruct the jury on the law, procedures and reporting methods prior to deliberation (Ariz. R Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 262,
+  "original_char_count": 262,
+  "compression_ratio": 1.0
+}

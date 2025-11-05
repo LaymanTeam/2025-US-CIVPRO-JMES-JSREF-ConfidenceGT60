@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-SOL-3999",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 17,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "written repor\naffidavit are \nfor each defe\ndefendants w\nindividuals, h\nprofessional \nreport must b\nin same profe\nand with sam\nlicense as de\nFor defendan\nnot individua\nreport must b\na physician l\nto practice m\n\nviewedclaimant kn\nandinjury or rea\nth a healthshould have\nthat affiantof or receive\nelieves \u201c(i)notice of inj\nable in theon which cla\ns involvedIn no event,\nlar action;be commenc\nor hasthan 4 years\nhin theof occurrenc\nr teachesor omission\n withinhave caused\nrs in thedeath\n health \nineIL ST CH 7\ne in the5/13-212\nion; and \ne expert\nards set\nraphs (a)\nf Section\n reviewing\nsional\n medical\nther\nerial\nlaim\n a\nt that\nere exists\nand\nasis for\n and that\niew of\nt affiant\nthere\nnable and\nasis for\n A separate\nt and\nrequired\nndant.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 130
+  },
+  "extracted_date": "2025-11-05T02:38:32.995366",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:36.193130",
+  "summary": "viewedclaimant kn andinjury or rea th a healthshould have that affiantof or receive elieves \u201c(i)notice of inj able in theon which cla s involvedIn no event, lar action;be commenc or hasthan 4 years hin theof occurrenc r teachesor omission withinhave caused rs in thedeath health ineIL ST CH 7 e in the5/13-212 ion; and e expert ards set raphs (a) f Section reviewing sional medical ther erial laim a t that ere exists and asis for and that iew of t affiant there nable and asis for A separate t and required ndant.",
+  "summary_method": "sumy",
+  "summary_char_count": 514,
+  "original_char_count": 733,
+  "compression_ratio": 0.7
+}

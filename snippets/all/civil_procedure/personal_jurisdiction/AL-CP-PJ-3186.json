@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-PJ-3186",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 107,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "NC ST \u00a7 50A-201\n \nIn a proceeding to\nestablish, enforce,\nor modify a support\norder or to determine\nparentage, a tribunal of\nthis State may exercise\npersonal jurisdiction\nover a nonresident\nindividual or the\nindividual's guardian or\nconservator if: (1) The\nindividual is personally\n\nshareholder withthe co\nrespect to the incomeregard\nof the S Corporation,involv\nand (ii) to be subject toWith r\npersonal jurisdiction ininteres\nthis State for purposesbenefi\nof the collection ofhaving\nany unpaid incomeplace \ntax, together within this\nrelated interest andto the \npenalties, owedof the\nby the nonresidentState r\nshareholder.matter\n trust.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "tribunal"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 93
+  },
+  "extracted_date": "2025-11-05T02:38:31.416259",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:20.893844",
+  "summary": "shareholder withthe co respect to the incomeregard of the S Corporation,involv and (ii) to be subject toWith r personal jurisdiction ininteres this State for purposesbenefi of the collection ofhaving any unpaid incomeplace tax, together within this related interest andto the penalties, owedof the by the nonresidentState r shareholder.matter trust.",
+  "summary_method": "sumy",
+  "summary_char_count": 349,
+  "original_char_count": 634,
+  "compression_ratio": 0.55
+}

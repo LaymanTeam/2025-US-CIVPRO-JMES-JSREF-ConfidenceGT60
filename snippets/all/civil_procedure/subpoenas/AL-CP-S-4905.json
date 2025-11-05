@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-S-4905",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 22,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Any witness who shall\ncharge and receive\nmore than is really due\nshall forfeit and pay\nto the party injured 4\ntimes the amount so\nunjustly claimed; and\nif the witness shall\nwillfully make out the\naccount for more than\nis lawfully due, the\nwitness shall forfeit the\ncompensation.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:34.068714",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:53.947327",
+  "summary": "Any witness who shall charge and receive more than is really due shall forfeit and pay to the party injured 4 times the amount so unjustly claimed; and if the witness shall willfully make out the account for more than is lawfully due, the witness shall forfeit the compensation.",
+  "summary_method": "sumy",
+  "summary_char_count": 278,
+  "original_char_count": 278,
+  "compression_ratio": 1.0
+}

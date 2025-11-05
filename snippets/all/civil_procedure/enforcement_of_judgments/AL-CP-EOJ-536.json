@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-EOJ-536",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 27,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "TSThe warrant or\nexecution issued on\ntrya judgment for the\ntrictpayment of money\nshall specify the day\nupon which judgment\nis entered, and shall\nrequire the collection\nor satisfaction thereof\nwith interest from the\nday of its entry.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 38
+  },
+  "extracted_date": "2025-11-05T02:38:29.524643",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:21.347913",
+  "summary": "TSThe warrant or execution issued on trya judgment for the trictpayment of money shall specify the day upon which judgment is entered, and shall require the collection or satisfaction thereof with interest from the day of its entry.",
+  "summary_method": "sumy",
+  "summary_char_count": 232,
+  "original_char_count": 232,
+  "compression_ratio": 1.0
+}

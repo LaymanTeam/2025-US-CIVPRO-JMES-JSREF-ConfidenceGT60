@@ -1,0 +1,46 @@
+{
+  "snippet_id": "AL-CP-S-5097",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 44,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "No person is requiredFailur\nto attend unless legalwithou\nfees for one day'sexcuse\nattendance and forsubpo\ntravel are paid andhim m\ntenderedcontem\n in whi\nMA ST 233 \u00a7 3pendin\n  \nWitness from anotherMA S\nstate gets $5 per day \nand $0.10 per mile\n\ne by any person\nt adequate\n to obey a\nena served upon\nay be deemed a\npt of the court\nch the action is\ng.\nT RCP Rule 45",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 70
+  },
+  "extracted_date": "2025-11-05T02:38:34.095816",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 164,
+      "offset_end": 165,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 356,
+      "offset_end": 363,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:58.069190",
+  "summary": "e by any person t adequate to obey a ena served upon ay be deemed a pt of the court ch the action is g. T RCP Rule 45",
+  "summary_method": "sumy",
+  "summary_char_count": 117,
+  "original_char_count": 363,
+  "compression_ratio": 0.32
+}

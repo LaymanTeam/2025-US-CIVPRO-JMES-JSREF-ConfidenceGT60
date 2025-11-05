@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-PJ-3417",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 133,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "SC ST \u00a7 63-17-3010\n \nAny person who has\nsexual intercourse\nin this State thereby\nsubmits to the\njurisdiction of the\n\nexercise concurrentappoin\njurisdiction over anyrepres\nlandlord with respectperson\nto any conduct in thisjurisdi\nState governed by thisin any\nchapter or with respectrelatin\nto any claim arisingthat m\nfrom a transactionby any\nsubject to this chapter.person\nIn addition to anyany pr\nother method providedbe del\nby rule or by statute,person\npersonal jurisdictionor ma\nover a landlord mayby ord\nbe acquired in a civilclass m\naction or proceedingaddres\ninstituted in the courtapplic\nof common pleas orfor ap\nmagistrate court by thetherea\nservice of process inthe co\nthe manner provided byaddres\nthis section.to the \n  \nSC ST \u00a7 27-40-130SC ST\n  \nCreditors.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 117
+  },
+  "extracted_date": "2025-11-05T02:38:31.455669",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 736,
+      "offset_end": 737,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:26.071275",
+  "summary": "exercise concurrentappoin jurisdiction over anyrepres landlord with respectperson to any conduct in thisjurisdi State governed by thisin any chapter or with respectrelatin to any claim arisingthat m from a transactionby any subject to this chapter.person In addition to anyany pr other method providedbe del by rule or by statute,person personal jurisdictionor ma over a landlord mayby ord be acquired in a civilclass m action or proceedingaddres instituted in the courtapplic of common pleas orfor ap magistrate court by thetherea service of process inthe co the manner provided byaddres this section.to the",
+  "summary_method": "sumy",
+  "summary_char_count": 608,
+  "original_char_count": 766,
+  "compression_ratio": 0.79
+}

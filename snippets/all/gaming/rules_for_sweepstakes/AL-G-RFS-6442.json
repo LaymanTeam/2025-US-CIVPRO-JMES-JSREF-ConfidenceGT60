@@ -1,0 +1,78 @@
+{
+  "snippet_id": "AL-G-RFS-6442",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Gaming/19 - Rules for Sweepstakes.pdf",
+  "source_page": 28,
+  "state": "ALL",
+  "domain": "Gaming",
+  "subdomain": "Rules for Sweepstakes",
+  "text": "775A.4 Unlawful\ntelemarketing\npractices\n \nOK ST T. 15 \u00a7\n775A.5 Bond--\nSureties\n \nOREGON\n \nOR ST \u00a7 124.005\nDefinitions\n \nOR ST \u00a7 124.020\nEx parte hearing\n \nOR ST \u00a7\n124.100 Relief;\nqualifications\nfor bringing\naction; service on\nAttorney General\n \nOR ST \u00a7 124.110\nFinancial abuse\n \n\nan \ntele\npra\nin t\nany\ntele\nsol\nthe\nmis\nany\nthe\nwo\nsw\nor d\ntha\nwil\ngoo\nor p\nto g\ndis\nor e\noth\nenu\nsta\nare\nact\npro\nVio\nals\nof C\nPro\n \nOK\n775\n \nRequest to beNo\nexcluded from \nsweepstakes\nmust be honored\nby originator\nof sweepstakes\npromotion\n \nOR ST \u00a7\n646A.362\n \nAbuse of elderly\nor disabled\npersons: it is\nabuse to cause\nany sweepstakes\npromotion to\nbe mailed to an\n\nunlawful\nmarketing\nctice when,\nhe course of\n commercial\nphone\nicitation,\n seller\nrepresents to\n person that\n person has\nn a contest,\neepstakes\nrawing, or\nt the person\nl receive free\nds, services\nroperty, fails\nive required\nclosures,\nngages in\ner practices\nmerated in\ntute; actions\n in addition to\nions otherwise\nvided by law.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.7,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 172
+  },
+  "extracted_date": "2025-11-05T02:38:35.969341",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 54,
+      "offset_end": 55,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 96,
+      "offset_end": 97,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 126,
+      "offset_end": 127,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 251,
+      "offset_end": 252,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 527,
+      "offset_end": 528,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 6,
+  "last_updated": "2025-11-05T02:41:22.530196",
+  "summary": "unlawful marketing ctice when, he course of commercial phone icitation, seller represents to person that person has n a contest, eepstakes rawing, or t the person l receive free ds, services roperty, fails ive required closures, ngages in er practices merated in tute; actions in addition to ions otherwise vided by law.",
+  "summary_method": "sumy",
+  "summary_char_count": 320,
+  "original_char_count": 970,
+  "compression_ratio": 0.33
+}

@@ -1,0 +1,38 @@
+{
+  "snippet_id": "AL-CP-JOP-1774",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "An action\ne maintained\nass action if\nerequisites\ndivision (a)\ntisfied, and in\nn: (1) The\nution of separate\ns by or against\ndual members\n class would\n a risk of (A)\nistent or varying\ncations with\nt to individual\ners of the class\n would establish\npatible standards\nduct for the party\ning the class, or\njudications with\nt to individual\ners of the class\n would as a\nal matter be\nitive of the\nts of the other\ners not parties\nadjudications or\nntially impair or\ne their ability to\nt their interests;\nthe party\ning the class\nted or refused\non grounds\nlly applicable\nclass, thereby\ng appropriate\nnjunctive relief\nresponding\natory relief with\nt to the class\nhole; or (3) the\nfinds that the\nons of law or\nmmon to the",
+  "confidence_scores": {
+    "actionable": 0.66,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "would",
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 132
+  },
+  "extracted_date": "2025-11-05T02:38:30.536601",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:51.409619",
+  "summary": "An action e maintained ass action if erequisites division (a) tisfied, and in n: (1) The ution of separate s by or against dual members class would a risk of (A) istent or varying cations with t to individual ers of the class would establish patible standards duct for the party ing the class, or judications with t to individual ers of the class would as a al matter be itive of the ts of the other ers not parties adjudications or ntially impair or e their ability to t their interests; the party ing the class ted or refused on grounds lly applicable class, thereby g appropriate njunctive relief responding atory relief with t to the class hole; or (3) the finds that the ons of law or mmon to the",
+  "summary_method": "sumy",
+  "summary_char_count": 701,
+  "original_char_count": 705,
+  "compression_ratio": 0.99
+}

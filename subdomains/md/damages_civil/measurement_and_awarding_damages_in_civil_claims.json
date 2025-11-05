@@ -1,0 +1,19 @@
+{
+  "state": "MD",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "snippet_count": 3,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/md/damages_civil/measurement_and_awarding_damages_in_civil_claims/MD-DC-MAA-8209.json"
+    },
+    {
+      "$ref": "../../snippets/md/damages_civil/measurement_and_awarding_damages_in_civil_claims/MD-DC-MAA-8211.json"
+    },
+    {
+      "$ref": "../../snippets/md/damages_civil/measurement_and_awarding_damages_in_civil_claims/MD-DC-MAA-8213.json"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-S-5446",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 80,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "OR R RCP ORCP 55\n \nEvery person who has\nbeen, in good faith,\nserved with a subpoena\nto attend as a witness\nbefore a court or judge\nis exonerated from\narrest, in a civil case,\nwhile going to the\nplace of attendance,\nnecessarily remaining\nthere and returning.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "judge"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 47
+  },
+  "extracted_date": "2025-11-05T02:38:34.148096",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:04.314019",
+  "summary": "Every person who has been, in good faith, served with a subpoena to attend as a witness before a court or judge is exonerated from arrest, in a civil case, while going to the place of attendance, necessarily remaining there and returning.",
+  "summary_method": "sumy",
+  "summary_char_count": 238,
+  "original_char_count": 257,
+  "compression_ratio": 0.93
+}

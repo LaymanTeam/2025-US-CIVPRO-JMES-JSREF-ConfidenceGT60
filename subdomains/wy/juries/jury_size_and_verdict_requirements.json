@@ -1,0 +1,13 @@
+{
+  "state": "WY",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/wy/juries/jury_size_and_verdict_requirements/WY-J-JS&-9008.json"
+    }
+  ]
+}

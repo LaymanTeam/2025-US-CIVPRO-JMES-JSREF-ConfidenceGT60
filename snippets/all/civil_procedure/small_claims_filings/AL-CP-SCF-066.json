@@ -1,0 +1,62 @@
+{
+  "snippet_id": "AL-CP-SCF-066",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 19,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "13:5209\nWaiver of right to\nappeal\n \nMAINE\n \nME ST T. 14 \u00a7 74\nProcedures\n \nME R ADMIN\nORDERS Order\nJB-05-26 Revised\nCourt Fees Schedu\nand Document\nManagement\nProcedures\n \nMARYLAND\n \nMD CTS & JUD P\n\u00a7 4-405 Jurisdictio\nover small claims\nactions\n \nMD CTS & JUD P\n\u00a7 7-201 Payment o\nfees and waiver of\nfor indigent petitio\n\nThe plaintiff, upon\nfiling a claim, shall\npay as court costs a\ntalfee of $35 for each\nd;party made defendant;\nfcourt may require a\nfee of not more than\n$20 for each additional\nservice; additionally,\n;the court may require\ne;a fee of not more than\n$20 for each subpoena\nissued; in accordance\nwith the provisions\neesof R.S.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "may",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "plaintiff",
+      "defendant",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 114
+  },
+  "extracted_date": "2025-11-05T02:38:29.033291",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 56,
+      "offset_end": 57,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 196,
+      "offset_end": 197,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 259,
+      "offset_end": 260,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:11.422322",
+  "summary": "The plaintiff, upon filing a claim, shall pay as court costs a talfee of $35 for each d;party made defendant; fcourt may require a fee of not more than $20 for each additional service; additionally, ;the court may require e;a fee of not more than $20 for each subpoena issued; in accordance with the provisions eesof R.S.",
+  "summary_method": "sumy",
+  "summary_char_count": 321,
+  "original_char_count": 639,
+  "compression_ratio": 0.5
+}

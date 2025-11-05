@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5612",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 101,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "T 5.56.070\never it shall\nr to the\nction of the\n, by proof made\n him or her,\ny person, duly\nenaed to appear\n him or her in\nion, shall have\n without a just\n to attend as a\ns, in conformity\nh subpoena, and\nrty in whose\n such subpoena\nsued, or his or\nent, shall make\nat the testimony\nh witness is\nal, the justice\nave the power to\nn attachment to\nl the attendance\nh witness.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 77
+  },
+  "extracted_date": "2025-11-05T02:38:34.174011",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.416331",
+  "summary": "ever it shall r to the ction of the , by proof made him or her, y person, duly enaed to appear him or her in ion, shall have without a just to attend as a s, in conformity h subpoena, and rty in whose such subpoena sued, or his or ent, shall make at the testimony h witness is al, the justice ave the power to n attachment to l the attendance h witness.",
+  "summary_method": "sumy",
+  "summary_char_count": 353,
+  "original_char_count": 369,
+  "compression_ratio": 0.96
+}

@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-PJ-2838",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "As\nition to his\ntment, a personal\nentative shall\n) a statement of\nance of the duties\n office, (b) any\ned bond, and (c)\nten consent to\nal jurisdiction in\ntion brought in\nate against him as\nal representative\ning out of\nties, where\ne of process is\nd pursuant to\naryland Rules\naddress shown\nproceedings.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:31.345394",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:14.104991",
+  "summary": "As ition to his tment, a personal entative shall ) a statement of ance of the duties office, (b) any ed bond, and (c) ten consent to al jurisdiction in tion brought in ate against him as al representative ing out of ties, where e of process is d pursuant to aryland Rules address shown proceedings.",
+  "summary_method": "sumy",
+  "summary_char_count": 298,
+  "original_char_count": 299,
+  "compression_ratio": 1.0
+}

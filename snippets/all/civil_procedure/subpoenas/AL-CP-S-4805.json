@@ -1,0 +1,39 @@
+{
+  "snippet_id": "AL-CP-S-4805",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AR ST \u00a7 16-43-806\n \nThe subpoena must\nbe accompanied by\na tender of a witness\nfee calculated at the\nrate of $30 per day for\nattendance and $0.25\nper mile for travel from\nthe witness' residence\nto the place of the trial\nor hearing.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:34.049068",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:52.344995",
+  "summary": "The subpoena must be accompanied by a tender of a witness fee calculated at the rate of $30 per day for attendance and $0.25 per mile for travel from the witness' residence to the place of the trial or hearing.",
+  "summary_method": "sumy",
+  "summary_char_count": 210,
+  "original_char_count": 230,
+  "compression_ratio": 0.91
+}

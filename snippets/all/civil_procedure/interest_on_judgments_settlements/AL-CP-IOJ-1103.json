@@ -1,0 +1,36 @@
+{
+  "snippet_id": "AL-CP-IOJ-1103",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 61,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "The district\ncourt shall enter an\norder concerning: (a)\nThe date on which the\ncomputation of interest\nwill commence; (b)\nThe rate of interest to\nbe used to compute\nthe award of interest,\nwhich must not be\nless than the prime\nrate of interest plus\n2 percent; and (c)\nWhether the interest\nwill be compounded\nannually.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "will",
+      "must",
+      "will"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 56
+  },
+  "extracted_date": "2025-11-05T02:38:29.792313",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:34.350276",
+  "summary": "The district court shall enter an order concerning: (a) The date on which the computation of interest will commence; (b) The rate of interest to be used to compute the award of interest, which must not be less than the prime rate of interest plus 2 percent; and (c) Whether the interest will be compounded annually.",
+  "summary_method": "sumy",
+  "summary_char_count": 315,
+  "original_char_count": 315,
+  "compression_ratio": 1.0
+}

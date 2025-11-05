@@ -1,0 +1,32 @@
+{
+  "snippet_id": "AL-CP-SOL-4107",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "period\ngin to run\n30 days\nrlier of an\nmissal by\nman or\nrector by\nparties to\ne panel\u2019s\non served\nlainant or\nt\u2019s attorney.",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0,
+    "subject_strength": 0.8,
+    "modal_verbs": [],
+    "subjects": [
+      "parties",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 25
+  },
+  "extracted_date": "2025-11-05T02:38:33.015816",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:38.580741",
+  "summary": "period gin to run 30 days rlier of an missal by man or rector by parties to e panel\u2019s on served lainant or t\u2019s attorney.",
+  "summary_method": "sumy",
+  "summary_char_count": 120,
+  "original_char_count": 120,
+  "compression_ratio": 1.0
+}

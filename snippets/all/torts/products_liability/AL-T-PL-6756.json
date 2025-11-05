@@ -1,0 +1,104 @@
+{
+  "snippet_id": "AL-T-PL-6756",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 13,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "State-of-the-art de\nfor products liabili\n \nFL ST \u00a7 768.36\nAlcohol or drug\ndefense\n \nFL ST \u00a7 768.37\nLimitation on civi\nliability arising\nfrom long-term\nconsumption of fo\nand nonalcoholic\nbeverages\n \nFL ST \u00a7 768.734\nCapacity to sue\n \nFL ST \u00a7 768.81\nComparative fault\n \nFL ST \u00a7 774.001\nLegislative finding\nand intent\n \nFL ST \u00a7 774.004\nLimitations on\nsuccessor asbestos\nrelated liabilities\n \nFL ST \u00a7 774.208\nLiability rules\napplicable to prote\nsellers, renters, an\nlessors\n \nFL ST \u00a7 790.065\nSale and delivery o\nfirearms\n \nFL ST \u00a7 790.331\nProhibition of civi\nactions against fire\nor ammunition\nmanufacturers, fire\ntrade associations,\nfirearms or ammun\ndistributors, or fire\nor ammunition dea\n \nGEORGIA\n \n\nfense\nty\nl\nod\ns\n-\nct\nd\nf\nl\narms\narms\nition\narms\nlers\nThe authority to\nbring suit and right to\nrecover against any\n\nNone\n \n\nFL ST\n \nNoneIn no \n donor\nincur \n\n \u00a7 765.517\nevent shall any\n or donor\u2019s estate\nany liability for",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 153
+  },
+  "extracted_date": "2025-11-05T02:38:36.364794",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 49,
+      "offset_end": 50,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 90,
+      "offset_end": 91,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 204,
+      "offset_end": 205,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 238,
+      "offset_end": 239,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 273,
+      "offset_end": 274,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 322,
+      "offset_end": 323,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 394,
+      "offset_end": 395,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 477,
+      "offset_end": 478,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 524,
+      "offset_end": 525,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 858,
+      "offset_end": 859,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 10,
+  "last_updated": "2025-11-05T02:41:28.655260",
+  "summary": "Limitation on civi liability arising from long-term consumption of fo and nonalcoholic beverages",
+  "summary_method": "sumy",
+  "summary_char_count": 96,
+  "original_char_count": 920,
+  "compression_ratio": 0.1
+}

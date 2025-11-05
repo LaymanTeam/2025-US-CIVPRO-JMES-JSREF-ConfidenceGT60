@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-PJ-3118",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/08 - Personal Jurisdiction.pdf",
+  "source_page": 99,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Personal Jurisdiction",
+  "text": "Service of process\nmay be made upon\nany person subject\nto the jurisdiction of\nthe courts of this state\nunder this section by\npersonally serving the\nsummons upon the\ndefendant outside this\nstate and such service\nhas the same force and\neffect as though service\nhad been personally\nmade within this state.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 52
+  },
+  "extracted_date": "2025-11-05T02:38:31.401821",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:19.729516",
+  "summary": "Service of process may be made upon any person subject to the jurisdiction of the courts of this state under this section by personally serving the summons upon the defendant outside this state and such service has the same force and effect as though service had been personally made within this state.",
+  "summary_method": "sumy",
+  "summary_char_count": 302,
+  "original_char_count": 302,
+  "compression_ratio": 1.0
+}

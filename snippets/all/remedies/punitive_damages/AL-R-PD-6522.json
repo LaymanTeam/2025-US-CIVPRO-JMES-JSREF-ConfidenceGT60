@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-R-PD-6522",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "iving RiseLimitation\nDamagesPunitive D\n orIn all civil \n engagedshall not ex\nn, fraud,times the c\n or malicedamages of\nto theclaiming pu\ndamages or\nhundred tho\n1-20dollars ($50\nwhichever \nin all civil a\nagainst a de\nwho is a sm\nshall not ex\nthousand d\n($50,000) o\nof the busin\nworth, whi\ngreater; in \nactions for \ninjury, shal\nexceed thre\ncompensato\nof the party\npunitive da\nor one mill\nhundred tho\n\ns are insufficient\n.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:36.072141",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:54.259190",
+  "summary": "iving RiseLimitation DamagesPunitive D orIn all civil engagedshall not ex n, fraud,times the c or malicedamages of to theclaiming pu damages or hundred tho 1-20dollars ($50 whichever in all civil a against a de who is a sm shall not ex thousand d ($50,000) o of the busin worth, whi greater; in actions for injury, shal exceed thre compensato of the party punitive da or one mill hundred tho",
+  "summary_method": "sumy",
+  "summary_char_count": 391,
+  "original_char_count": 420,
+  "compression_ratio": 0.93
+}

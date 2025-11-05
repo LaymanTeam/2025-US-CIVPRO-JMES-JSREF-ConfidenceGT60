@@ -1,0 +1,13 @@
+{
+  "state": "NJ",
+  "domain": "Jury Instructions",
+  "subdomain": "Statutes & Regulations",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nj/jury_instructions/statutes_and_regulations/NJ-JI-S&R-9244.json"
+    }
+  ]
+}

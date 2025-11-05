@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-SOL-4268",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 55,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "bject has\n patient\u2019s\naction must\nced within,\n, one year\natient is\n reasonably\ne been aware\n of foreign\nandard\neriod for\nlpractice\n.55",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "must"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:33.044633",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:42.094661",
+  "summary": "bject has patient\u2019s action must ced within, , one year atient is reasonably e been aware of foreign andard eriod for lpractice .55",
+  "summary_method": "sumy",
+  "summary_char_count": 130,
+  "original_char_count": 133,
+  "compression_ratio": 0.98
+}

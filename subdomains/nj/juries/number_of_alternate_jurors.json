@@ -1,0 +1,16 @@
+{
+  "state": "NJ",
+  "domain": "Juries",
+  "subdomain": "Number of Alternate Jurors",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/nj/juries/number_of_alternate_jurors/NJ-J-NOA-8748.json"
+    },
+    {
+      "$ref": "../../snippets/nj/juries/number_of_alternate_jurors/NJ-J-NOA-8749.json"
+    }
+  ]
+}

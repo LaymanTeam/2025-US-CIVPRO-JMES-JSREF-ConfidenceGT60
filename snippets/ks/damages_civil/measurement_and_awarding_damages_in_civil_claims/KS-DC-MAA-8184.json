@@ -1,0 +1,34 @@
+{
+  "snippet_id": "KS-DC-MAA-8184",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Damages_Civil_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "KS",
+  "domain": "Damages Civil",
+  "subdomain": "Measurement and Awarding Damages in Civil Claims",
+  "text": "Any wrongful death action, the court or jury may award such damages as are found to be fair and just under all the facts and circumstances, but the damages, other than pecuniary loss sustained by an heir at law, cannot exceed in the aggregate the sum of $250,000 and costs (K.S.A.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 51
+  },
+  "extracted_date": "2025-11-05T02:38:37.868504",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:34.789025",
+  "summary": "Any wrongful death action, the court or jury may award such damages as are found to be fair and just under all the facts and circumstances, but the damages, other than pecuniary loss sustained by an heir at law, cannot exceed in the aggregate the sum of $250,000 and costs (K.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 280,
+  "original_char_count": 280,
+  "compression_ratio": 1.0
+}

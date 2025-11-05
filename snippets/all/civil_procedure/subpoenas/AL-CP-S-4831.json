@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-4831",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "If\nthe actual expenses\nshould later prove\nto be more than the",
+  "confidence_scores": {
+    "actionable": 0.64,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:34.054591",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.748475",
+  "summary": "If the actual expenses should later prove to be more than the",
+  "summary_method": "sumy",
+  "summary_char_count": 61,
+  "original_char_count": 61,
+  "compression_ratio": 1.0
+}

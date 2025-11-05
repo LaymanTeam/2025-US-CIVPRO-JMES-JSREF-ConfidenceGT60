@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5575",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 96,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "When an\n1action is pending in\ncourt against a person\nas cashier, director\n3or other officer of a\ns forbank, for a violation of\nthe provisions of the\ngeneral banking laws of\n5this state or on a bond\nfor the performance of\nhis duties as cashier,\ndirector or other\nofficer of a bank, such\n\nA party or an attorney\nresponsible for the\nissuance and service\nof a subpoena shall\ntake reasonable steps to\navoid imposing undue\nburden or expense\non a person subject\nto that subpoena.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 86
+  },
+  "extracted_date": "2025-11-05T02:38:34.168014",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.864795",
+  "summary": "When an 1action is pending in court against a person as cashier, director 3or other officer of a s forbank, for a violation of the provisions of the general banking laws of 5this state or on a bond for the performance of his duties as cashier, director or other officer of a bank, such",
+  "summary_method": "sumy",
+  "summary_char_count": 285,
+  "original_char_count": 472,
+  "compression_ratio": 0.6
+}

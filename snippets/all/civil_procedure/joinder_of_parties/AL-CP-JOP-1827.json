@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-JOP-1827",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 38,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Anyis imp\nclaim against a partythere a\nmay be severed andlaw or\npresented separately.to the \n claims\nME R RCP Rule 21of the\n parties\nthe cla\nof the\nthe rep\nparties\nadequ\nthe int\nclass.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 34
+  },
+  "extracted_date": "2025-11-05T02:38:30.544125",
+  "citations": [
+    {
+      "text": "Rule 21o",
+      "type": "court_rule",
+      "offset_start": 110,
+      "offset_end": 118,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:52.229747",
+  "summary": "Anyis imp claim against a partythere a may be severed andlaw or presented separately.to the claims ME R RCP Rule 21of the parties the cla of the the rep parties adequ the int class.",
+  "summary_method": "sumy",
+  "summary_char_count": 181,
+  "original_char_count": 184,
+  "compression_ratio": 0.98
+}

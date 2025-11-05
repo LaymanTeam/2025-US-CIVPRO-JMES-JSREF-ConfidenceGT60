@@ -1,0 +1,50 @@
+{
+  "snippet_id": "AL-CP-EOJ-692",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/04 - Enforcement of Judgments.pdf",
+  "source_page": 65,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Enforcement of Judgments",
+  "text": "\u00a7 472\n \nthe\ngth\nth of\nr\ny on\n\nThe writ of execution\nshall be issued by the\nclerk and directed\nto the marshal; it\nshall contain the\nname of the court, the\nnames of the parties\nto the action, and the\ntitle thereof; it shall\nsubstantially describe\nthe judgment, and if it\nis for money, shall state\nthe amount actually due\nthereon; if it is against\nthe property of the\njudgment debtor and\nthe judgment directs\nparticular property to\nbe sold, it shall require\nthe marshal to sell such\nproperty and apply the\nproceeds as directed\nby the judgment;\notherwise it shall\nrequire the marshal to\nsatisfy the judgment,\nwith interest, out of\nthe personal property\nof such debtor, and\nif sufficient personal\nproperty cannot be\nfound, then out of the\nreal property belonging\nto him on which the\njudgment has become\na lien\n \n5 V.I.C.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "parties",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 147
+  },
+  "extracted_date": "2025-11-05T02:38:29.564815",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:39:25.296635",
+  "summary": "The writ of execution shall be issued by the clerk and directed to the marshal; it shall contain the name of the court, the names of the parties to the action, and the title thereof; it shall substantially describe the judgment, and if it is for money, shall state the amount actually due thereon; if it is against the property of the judgment debtor and the judgment directs particular property to be sold, it shall require the marshal to sell such property and apply the proceeds as directed by the judgment; otherwise it shall require the marshal to satisfy the judgment, with interest, out of the personal property of such debtor, and if sufficient personal property cannot be found, then out of the real property belonging to him on which the judgment has become a lien",
+  "summary_method": "sumy",
+  "summary_char_count": 774,
+  "original_char_count": 815,
+  "compression_ratio": 0.95
+}

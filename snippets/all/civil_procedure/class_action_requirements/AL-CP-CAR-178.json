@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-CAR-178",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 12,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "60-223\nction brought\nass action shall\n compromised\nissed except\nhe approval of\nurt and, unless\nd for good cause",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 19
+  },
+  "extracted_date": "2025-11-05T02:38:29.197480",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:13.001772",
+  "summary": "60-223 ction brought ass action shall compromised issed except he approval of urt and, unless d for good cause",
+  "summary_method": "sumy",
+  "summary_char_count": 110,
+  "original_char_count": 111,
+  "compression_ratio": 0.99
+}

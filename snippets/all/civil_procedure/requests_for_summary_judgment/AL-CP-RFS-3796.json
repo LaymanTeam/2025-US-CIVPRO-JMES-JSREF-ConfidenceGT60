@@ -1,0 +1,48 @@
+{
+  "snippet_id": "AL-CP-RFS-3796",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/10 - Requests For Summary Judgment.pdf",
+  "source_page": 2,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Requests For Summary Judgment",
+  "text": "Rule 12(c) pro\nve for judgment on the pleadin\ndings are presented to and not\n\"\naking and disposition of moti\nble excludes local (county and\nOther PrescribedDocum\nTime PeriodsAddit\nif Req\nTime for service ofA narr\nmotion: At least 10of wh\ndays before the timeconten\nfixed for the hearing,undisp\nexcept that a courtfacts\nmay conduct a hearing \non less than 10 days'AL R \nnotice with the consent \nof the parties\n \nAL R RCP Rule 56\n \n\n shows that there\n state rules based\nd disputing facts.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:32.768059",
+  "citations": [
+    {
+      "text": "Rule 12(c)",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 10,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 56",
+      "type": "court_rule",
+      "offset_start": 420,
+      "offset_end": 427,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:40:32.244034",
+  "summary": "Rule 12(c) pro ve for judgment on the pleadin dings are presented to and not \" aking and disposition of moti ble excludes local (county and Other PrescribedDocum Time PeriodsAddit if Req Time for service ofA narr motion: At least 10of wh days before the timeconten fixed for the hearing,undisp except that a courtfacts may conduct a hearing on less than 10 days'AL R notice with the consent of the parties",
+  "summary_method": "sumy",
+  "summary_char_count": 405,
+  "original_char_count": 486,
+  "compression_ratio": 0.83
+}

@@ -1,0 +1,21 @@
+{
+  "state": "NJ",
+  "domain": "ArbitrationAwards",
+  "subdomain_count": 4,
+  "total_snippets": 5,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nj/arbitrationawards/arbitration_awards.json"
+    },
+    {
+      "$ref": "../../subdomains/nj/arbitrationawards/immunity_of_mediators,_arbitrators_and_adr_neutrals.json"
+    },
+    {
+      "$ref": "../../subdomains/nj/arbitrationawards/statutes_and_regulations.json"
+    },
+    {
+      "$ref": "../../subdomains/nj/arbitrationawards/timing_for_notice_of_arbitration_hearing.json"
+    }
+  ]
+}

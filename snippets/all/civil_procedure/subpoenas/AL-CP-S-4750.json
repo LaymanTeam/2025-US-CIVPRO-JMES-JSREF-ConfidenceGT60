@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-4750",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 4,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "AL ST RCP Rule 45\n \nEvery subpoena shall\nbe issued by the clerk\n0under the seal of the\ncourt, shall state the\nname of the court and\nthe title of the action,\n0and shall command\neach person to whom\nivilit is directed to attend\nand give testimony,\nor to produce and\n5permit inspection and\ncopying of designated\nbooks, documents or\nle 7tangible things in the\npossession, custody or\ncontrol of that person,\nor to permit inspection\nof premises, at a time\nand place therein\nspecified.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 85
+  },
+  "extracted_date": "2025-11-05T02:38:34.039474",
+  "citations": [
+    {
+      "text": "Rule 45",
+      "type": "court_rule",
+      "offset_start": 10,
+      "offset_end": 17,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:51.394990",
+  "summary": "Every subpoena shall be issued by the clerk 0under the seal of the court, shall state the name of the court and the title of the action, 0and shall command each person to whom ivilit is directed to attend and give testimony, or to produce and 5permit inspection and copying of designated books, documents or le 7tangible things in the possession, custody or control of that person, or to permit inspection of premises, at a time and place therein specified.",
+  "summary_method": "sumy",
+  "summary_char_count": 457,
+  "original_char_count": 477,
+  "compression_ratio": 0.96
+}

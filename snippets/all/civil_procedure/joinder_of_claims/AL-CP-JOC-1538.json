@@ -1,0 +1,54 @@
+{
+  "snippet_id": "AL-CP-JOC-1538",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/06 - Joinder of Claims.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Claims",
+  "text": "Hearing \nCourt\n \nRHODE ISLAND\n \nRI ST \u00a7 9-1-23 Ef\nof joinder of coun\nlimitation\n \nRI R RCP Rule 18\nJoinder of Claims \nRemedies\n \nRI R DIST CT CIV\nRule 18 Joinder of\nClaims and Remed\n \n\nin the complaint more\n020than one cause of\nanaction against the same\non.defendant\nng.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 49
+  },
+  "extracted_date": "2025-11-05T02:38:30.458981",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 38,
+      "offset_end": 39,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 91,
+      "offset_end": 98,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 18",
+      "type": "court_rule",
+      "offset_start": 146,
+      "offset_end": 153,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 3,
+  "last_updated": "2025-11-05T02:39:47.420802",
+  "summary": "RI R RCP Rule 18 Joinder of Claims Remedies",
+  "summary_method": "sumy",
+  "summary_char_count": 43,
+  "original_char_count": 270,
+  "compression_ratio": 0.16
+}

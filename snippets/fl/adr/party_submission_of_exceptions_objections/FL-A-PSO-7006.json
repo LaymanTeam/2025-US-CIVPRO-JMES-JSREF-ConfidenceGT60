@@ -1,0 +1,33 @@
+{
+  "snippet_id": "FL-A-PSO-7006",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "FL",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "text": "All parties shall be given the opportunity to file exceptions\n(28-106.217, F.A.C.)",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 12
+  },
+  "extracted_date": "2025-11-05T02:38:36.742610",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:33.278003",
+  "summary": "All parties shall be given the opportunity to file exceptions",
+  "summary_method": "sumy",
+  "summary_char_count": 61,
+  "original_char_count": 82,
+  "compression_ratio": 0.74
+}

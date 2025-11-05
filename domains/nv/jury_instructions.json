@@ -1,0 +1,15 @@
+{
+  "state": "NV",
+  "domain": "Jury Instructions",
+  "subdomain_count": 2,
+  "total_snippets": 2,
+  "confidence_threshold": 0.6,
+  "subdomains": [
+    {
+      "$ref": "../../subdomains/nv/jury_instructions/questioning_of_witnesses_by_the_jury,_juror_note_taking,_and_juror_notebooks.json"
+    },
+    {
+      "$ref": "../../subdomains/nv/jury_instructions/timing_of_charging_the_jury_with_instructions.json"
+    }
+  ]
+}

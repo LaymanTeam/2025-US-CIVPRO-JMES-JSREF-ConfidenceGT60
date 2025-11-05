@@ -1,0 +1,70 @@
+{
+  "snippet_id": "AL-R-PD-6546",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Remedies/22 - Punitive Damages.pdf",
+  "source_page": 18,
+  "state": "ALL",
+  "domain": "Remedies",
+  "subdomain": "Punitive Damages",
+  "text": "HI ST \u00a7 128\n \nFair Credit E\nAct violatio\n \nHI ST \u00a7 477\n \nNo person m\ndamages, in\npunitive dam\nin tort for a \n\nact while u\ninfluence o\ndrugs other\nlawfully pr\ndrugs admi\nin accordan\nprescription\nintentionall\nglue, aeros\nother toxic \nthat degree\nor her judg\nsubstantiall\nthere shall \nlimitation r\namount wh\nawarded as\ndamages ag\nactive tort-\nsuch damag\nbe the liabi\ndefendant o\nan active to\n(c) for any \nnot provide\nsubsection \nabove in w\nof fact has \nthat punitiv\nare to be aw\namount wh\nbe awarded\ncase shall b\nto a maxim\n$250,000.0\n \nGA ST \u00a7 5\n \nailure toState shall \nmediatefor punitive\nubstance \nHI ST \u00a7 66\nD-8 \nPunitive da\nxtensionbe reasonab\nns \nHI R CIV J\nE-48.12\n \nay recover\ncluding\nages,\nbreach\n\nnder the\nf alcohol,\n than\nescribed\nnistered\nce with\n, or any\ny consumed\nol, or\nvapor to\n that his\nment is\ny impaired,\nbe no\negarding the\nich may be\n punitive\nainst an\nfeasor but\nes shall not\nlity of any\nther than\nrt-feasor;\ntort action\nd for by\n(a) or (b)\nhich the trier\ndetermined\ne damages\narded, the\nich may\n in the\ne limited\num of\n0\n1-12-5.1\nnot be liable\n damages\n2-2\nmages must\nle\nURY Instr.",
+  "confidence_scores": {
+    "actionable": 0.87,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "may",
+      "must"
+    ],
+    "subjects": [
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 211
+  },
+  "extracted_date": "2025-11-05T02:38:36.083601",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 6,
+      "offset_end": 7,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 49,
+      "offset_end": 50,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 540,
+      "offset_end": 541,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 604,
+      "offset_end": 605,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:41:24.375771",
+  "summary": "act while u influence o drugs other lawfully pr drugs admi in accordan prescription intentionall glue, aeros other toxic that degree or her judg substantiall there shall limitation r amount wh awarded as damages ag active tort- such damag be the liabi defendant o an active to (c) for any not provide subsection above in w of fact has that punitiv are to be aw amount wh be awarded case shall b to a maxim $250,000.0",
+  "summary_method": "sumy",
+  "summary_char_count": 416,
+  "original_char_count": 1101,
+  "compression_ratio": 0.38
+}

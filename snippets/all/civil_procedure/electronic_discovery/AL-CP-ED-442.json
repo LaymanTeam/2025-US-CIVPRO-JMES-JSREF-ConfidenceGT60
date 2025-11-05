@@ -1,0 +1,68 @@
+{
+  "snippet_id": "AL-CP-ED-442",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/03 - Electronic Discovery.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Electronic Discovery",
+  "text": "WI ST 802.10 Cal\npractice\n \nWI ST 804.01 Gen\nprovisions govern\ndiscovery\n \nWI ST 804.09\nProduction of\ndocuments and thi\nand entry upon lan\ninspection and oth\npurposes\n \nWI ST 804.12 Fai\nto make discovery\nsanctions\n \nWYOMING\n \nWY R RCP Rule 1\nPretrial Conferenc\nScheduling;\nManagement\n \nWY R RCP Rule 2\nDuty to Disclose;\nGeneral Provision\nGoverning Discov\n \nWY R RCP Rule 3\nProducing Docum\nElectronically Stor\nInformation, and\nTangible Things, o\nEntering onto Lan\nInspection and oth\nPurposes\n \n\n \nendar\neral\ning\nngs\nd for\ner\nlure\n;\n\"Electronically\nstored information\"\n6includes writings,\nes;drawings, graphs,\ncharts, photographs,\nsound recordings,\nimages, and other data\n6that can be translated\ninto reasonably usable\nsform\nery \nWY R RCP Rule 34\n4 \nents,\ned\nr\nd for\ner\n\non any other party\na request within the\nscope of s. 804.01(2)\nto produce and permit\nthe requesting party\nor its representative to\ninspect, copy, test or\nsample the following\nitems in the responding\nparty's possession,\ncustody, or control: any\ndesignated documents\nor electronically\nstored information,\nincluding writings,\ndrawings, graphs,\ncharts, photographs,\nsound recordings,\nimages, and other data\nor data compilations\nstored in any other\nmedium from which\ninformation can be\nobtained either directly\nor, if necessary, after\ntranslation by the\nresponding party into a\nreasonably usable form\n \nWI ST 804.09\n \nIn U.S. District Court,\ncounsel shall attempt\nto agree on scope of e-\nmail discovery and e-\nmail search protocol\n \nWY R USDCT Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "can",
+      "can",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 239
+  },
+  "extracted_date": "2025-11-05T02:38:29.410673",
+  "citations": [
+    {
+      "text": "Rule 1",
+      "type": "court_rule",
+      "offset_start": 235,
+      "offset_end": 241,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 2",
+      "type": "court_rule",
+      "offset_start": 295,
+      "offset_end": 301,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 3",
+      "type": "court_rule",
+      "offset_start": 366,
+      "offset_end": 372,
+      "method": "regex"
+    },
+    {
+      "text": "Rule 34",
+      "type": "court_rule",
+      "offset_start": 737,
+      "offset_end": 744,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 4,
+  "last_updated": "2025-11-05T02:39:19.106944",
+  "summary": "WY R RCP Rule 3 Producing Docum Electronically Stor Information, and Tangible Things, o Entering onto Lan Inspection and oth Purposes",
+  "summary_method": "sumy",
+  "summary_char_count": 133,
+  "original_char_count": 1511,
+  "compression_ratio": 0.09
+}

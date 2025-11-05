@@ -1,0 +1,13 @@
+{
+  "state": "VA",
+  "domain": "Juries",
+  "subdomain": "Number of Alternate Jurors",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/va/juries/number_of_alternate_jurors/VA-J-NOA-8949.json"
+    }
+  ]
+}

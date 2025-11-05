@@ -1,0 +1,33 @@
+{
+  "snippet_id": "VT-V-GFC-10439",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "VT",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "A change of venue may occur when the parties have agreed otherwise or when a change of venue is necessary to ensure access to justice for the parties or required for the fair and efficient administration of justice (4 V.S.A.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 40
+  },
+  "extracted_date": "2025-11-05T02:38:40.265634",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:52.195140",
+  "summary": "A change of venue may occur when the parties have agreed otherwise or when a change of venue is necessary to ensure access to justice for the parties or required for the fair and efficient administration of justice (4 V.S.A.",
+  "summary_method": "sumy",
+  "summary_char_count": 224,
+  "original_char_count": 224,
+  "compression_ratio": 1.0
+}

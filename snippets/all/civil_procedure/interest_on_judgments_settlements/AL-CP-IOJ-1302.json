@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-IOJ-1302",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/05 - Interest on Judgments Settlements.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Interest on Judgments Settlements",
+  "text": "Judgments, including\ncosts and attorney\nfees authorized by\nstatute or otherwise and\nallowed by the court,\nagainst this state or its\npolitical subdivisions,\nincluding counties,\nmunicipalities, school\ndistricts, and public\ntrusts of which this\nstate or a political\nsubdivision of this state\nis a beneficiary, shall\nbear interest during the\nterm of judgment at a\nrate prescribed pursuant\nto this section, but not\nto exceed ten percent\n(10%), from the date of\nrendition.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 73
+  },
+  "extracted_date": "2025-11-05T02:38:29.817453",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:44.694377",
+  "summary": "Judgments, including costs and attorney fees authorized by statute or otherwise and allowed by the court, against this state or its political subdivisions, including counties, municipalities, school districts, and public trusts of which this state or a political subdivision of this state is a beneficiary, shall bear interest during the term of judgment at a rate prescribed pursuant to this section, but not to exceed ten percent (10%), from the date of rendition.",
+  "summary_method": "sumy",
+  "summary_char_count": 466,
+  "original_char_count": 466,
+  "compression_ratio": 1.0
+}

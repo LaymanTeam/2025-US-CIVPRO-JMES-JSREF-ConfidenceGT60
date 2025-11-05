@@ -1,0 +1,36 @@
+{
+  "snippet_id": "OH-J-JS&-8806",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "OH",
+  "domain": "Juries",
+  "subdomain": "Jury Size & Verdict Requirements",
+  "text": "R. 38)\nThe parties may stipulate that the jury consist of less than the maximum number; a jury shall render a verdict upon the concurrence of 3/4 or more, except for juries with less than 4 members, the verdict must be unanimous \n(Ohio Civ.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may",
+      "shall",
+      "must"
+    ],
+    "subjects": [
+      "jury",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 44
+  },
+  "extracted_date": "2025-11-05T02:38:38.186717",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:36.026333",
+  "summary": "The parties may stipulate that the jury consist of less than the maximum number; a jury shall render a verdict upon the concurrence of 3/4 or more, except for juries with less than 4 members, the verdict must be unanimous (Ohio Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 232,
+  "original_char_count": 240,
+  "compression_ratio": 0.97
+}

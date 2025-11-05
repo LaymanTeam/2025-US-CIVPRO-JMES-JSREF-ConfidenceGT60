@@ -1,0 +1,44 @@
+{
+  "snippet_id": "AL-CP-S-5029",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 36,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "13:3661\n \n\ncourt \nshall b\nthe wi\nbond, \nhis ap\nno sum\ncourt \nbe $10\n \nKY ST\n \nEvasio\nprohib\n \nKY ST\n \nDisob\nsubpo\nbe sw\nas a w\npunish\nof the\nthe ac\n \nKY ST\n45.06\n \nAny witness who mayWhen\nhave been summonedsubpo\nto attend any of theadvers\ncourts of this state, toparty \ntestify in a civil case,subpo\nand shall have attended,may a\nclaimed and receivedreques\na certificate therefor,statem\nshall not again beas to w\ncompelled to obey anybeliev\nsummons for attendingpapers\nsaid court in the case,electro\nat a subsequent term,inform\nuntil he be paid by thethings\nparty by whom he wascopy o\nsummoned; provided,must b\nthe witness shall havethe su\nmade a demand forparty \npayment in writingto com\nupon the party whosubpo\nhad him summoned,set for\nor his attorney, whenstatem\nhe resides out of thetaken \nparish, not less thanin add\nthirty days beforesubpo\nthe first day of thesubjec\n\nor officer, a sum\ne fixed in which\ntness may give\nwith surety, for\npearance; and if\n be fixed by the\nor officer, it shall\n0.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall",
+      "may",
+      "shall",
+      "must",
+      "shall",
+      "may",
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "party",
+      "attorney"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 174
+  },
+  "extracted_date": "2025-11-05T02:38:34.087805",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:56.311424",
+  "summary": "Any witness who mayWhen have been summonedsubpo to attend any of theadvers courts of this state, toparty testify in a civil case,subpo and shall have attended,may a claimed and receivedreques a certificate therefor,statem shall not again beas to w compelled to obey anybeliev summons for attendingpapers said court in the case,electro at a subsequent term,inform until he be paid by thethings party by whom he wascopy o summoned; provided,must b the witness shall havethe su made a demand forparty payment in writingto com upon the party whosubpo had him summoned,set for or his attorney, whenstatem he resides out of thetaken parish, not less thanin add thirty days beforesubpo the first day of thesubjec",
+  "summary_method": "sumy",
+  "summary_char_count": 705,
+  "original_char_count": 998,
+  "compression_ratio": 0.71
+}

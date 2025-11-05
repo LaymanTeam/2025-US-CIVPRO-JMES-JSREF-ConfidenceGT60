@@ -1,0 +1,31 @@
+{
+  "state": "MT",
+  "state_code": "MT",
+  "domain_count": 7,
+  "subdomain_count": 16,
+  "total_snippets": 18,
+  "confidence_threshold": 0.6,
+  "domains": [
+    {
+      "$ref": "../domains/mt/adr.json"
+    },
+    {
+      "$ref": "../domains/mt/arbitrationawards.json"
+    },
+    {
+      "$ref": "../domains/mt/class_action.json"
+    },
+    {
+      "$ref": "../domains/mt/juries.json"
+    },
+    {
+      "$ref": "../domains/mt/jury_instructions.json"
+    },
+    {
+      "$ref": "../domains/mt/notice.json"
+    },
+    {
+      "$ref": "../domains/mt/venue.json"
+    }
+  ]
+}

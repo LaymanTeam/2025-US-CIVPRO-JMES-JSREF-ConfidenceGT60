@@ -1,0 +1,42 @@
+{
+  "snippet_id": "NC-V-GFC-10363",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NC",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "\u00a7 1-83)\nIn actions in the superior and district courts, when it is suggested by either party that there are probable grounds to believe that a fair and impartial trial cannot be obtained, the judge may order the action removed (N.C. Gen. Stat.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:40.258197",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:11.107432",
+  "summary": "\u00a7 1-83) In actions in the superior and district courts, when it is suggested by either party that there are probable grounds to believe that a fair and impartial trial cannot be obtained, the judge may order the action removed (N.C. Gen. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 243,
+  "original_char_count": 243,
+  "compression_ratio": 1.0
+}

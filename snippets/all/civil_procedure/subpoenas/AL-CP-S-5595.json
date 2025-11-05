@@ -1,0 +1,35 @@
+{
+  "snippet_id": "AL-CP-S-5595",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 98,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "On timely\nmotion, the court for\nwhich a subpoena\nwas issued shall\nquash or modify the\nsubpoena if it (i) fails\nto allow reasonable\ntime for compliance;\n(ii) requires a resident\nof this state to travel\nto attend a deposition\nmore than 50 miles\none way unless the\ncourt otherwise orders;\nrequires a nonresident\nof this state to travel\nto attend a deposition\nat a place more than\n50 miles from the\nplace of service unless\nanother convenient\nplace is fixed by\norder of court, or (iii)\nrequires disclosure\nof privileged or other\nprotected matter and\nno exception or waiver\napplies, or (iv) subjects\na person to undue\nburden.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 109
+  },
+  "extracted_date": "2025-11-05T02:38:34.170891",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:07.167040",
+  "summary": "On timely motion, the court for which a subpoena was issued shall quash or modify the subpoena if it (i) fails to allow reasonable time for compliance; (ii) requires a resident of this state to travel to attend a deposition more than 50 miles one way unless the court otherwise orders; requires a nonresident of this state to travel to attend a deposition at a place more than 50 miles from the place of service unless another convenient place is fixed by order of court, or (iii) requires disclosure of privileged or other protected matter and no exception or waiver applies, or (iv) subjects a person to undue burden.",
+  "summary_method": "sumy",
+  "summary_char_count": 619,
+  "original_char_count": 619,
+  "compression_ratio": 1.0
+}

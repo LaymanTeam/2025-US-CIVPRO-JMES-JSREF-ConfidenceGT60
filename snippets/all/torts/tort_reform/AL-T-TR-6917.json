@@ -1,0 +1,97 @@
+{
+  "snippet_id": "AL-T-TR-6917",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/24 - Tort Reform.pdf",
+  "source_page": 37,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Tort Reform",
+  "text": "Liability of defend\nresponsible for\nless than fifty per\ncent of total fault;\napportionment of\npercentages; willfu\nwanton, or grossly\nnegligent defendan\nalcoholic beverage\ndrug exceptions\n \nSC ST \u00a7 15-38-20\nRight of contributi\n \nSC ST \u00a7 15-38-30\nFactors determinin\npro rata liability of\ntortfeasors\n \nSC ST \u00a7 15-38-40\nAction for contrib\n \nSC ST \u00a7 15-38-50\nEffect of release,\ncovenant not to su\nnot to enforce judg\n \nSC ST \u00a7 15-38-60\nConstruction of ch\n \nSC ST \u00a7 15-38-65\nUniform Contribu\nAmong Tortfeasor\nAct not applicable\ngovernmental enti\n \nSC ST \u00a7 15-38-70\nRepeal of inconsis\nacts\n \nSC ST \u00a7 15-50-40\nDirect or indirect\ntransfer of paymen\nrights; approval by\nfinal court order\n \nSC ST \u00a7 15-78-12\nLimitation on liab\nprohibition agains\nrecovery of punitiv\nexemplary damage\nprejudgment intere\nsignature of attorn\n\nant\nl,\nt and\n or\non\ng\nution\ne, or\nment\napter\ntion\ns\n to\nties\ntent\nt\n0\nility;\nt\ne or\ns or\nst;\ney on",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 157
+  },
+  "extracted_date": "2025-11-05T02:38:36.633564",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 195,
+      "offset_end": 196,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 234,
+      "offset_end": 235,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 306,
+      "offset_end": 307,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 344,
+      "offset_end": 345,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 421,
+      "offset_end": 422,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 459,
+      "offset_end": 460,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 549,
+      "offset_end": 550,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 592,
+      "offset_end": 593,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 687,
+      "offset_end": 688,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:41:31.942386",
+  "summary": "Liability of defend responsible for less than fifty per cent of total fault; apportionment of percentages; willfu wanton, or grossly negligent defendan alcoholic beverage drug exceptions",
+  "summary_method": "sumy",
+  "summary_char_count": 186,
+  "original_char_count": 911,
+  "compression_ratio": 0.2
+}

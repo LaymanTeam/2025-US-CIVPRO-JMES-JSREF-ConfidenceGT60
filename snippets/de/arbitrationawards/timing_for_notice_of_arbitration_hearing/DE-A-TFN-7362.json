@@ -1,0 +1,33 @@
+{
+  "snippet_id": "DE-A-TFN-7362",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ArbitrationAwards_LNAdvance.xlsx",
+  "source_page": null,
+  "state": "DE",
+  "domain": "ArbitrationAwards",
+  "subdomain": "Timing for Notice of Arbitration Hearing",
+  "text": "The arbitrator shall serve the parties with not less than 5 days\u2019 notice (10 Del.",
+  "confidence_scores": {
+    "actionable": 0.94,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 15
+  },
+  "extracted_date": "2025-11-05T02:38:37.080994",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:56.970333",
+  "summary": "The arbitrator shall serve the parties with not less than 5 days\u2019 notice (10 Del.",
+  "summary_method": "sumy",
+  "summary_char_count": 81,
+  "original_char_count": 81,
+  "compression_ratio": 1.0
+}

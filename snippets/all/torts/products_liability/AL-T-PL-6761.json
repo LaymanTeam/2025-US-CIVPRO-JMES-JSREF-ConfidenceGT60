@@ -1,0 +1,51 @@
+{
+  "snippet_id": "AL-T-PL-6761",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Torts/23 - Products Liability.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Torts",
+  "subdomain": "Products Liability",
+  "text": "It\nshall not be negligence\n\nJury instructions onA pers\nstrict products liabilityin acc\n this pa\nHI R CIV JURY Instr.applic\n11.1gift la\n state o\ngood f\nis not \nact in \ncrimin\nor adm\nprocee\n \nHI ST\n \nNo ph\nblood \nor oth\ntransp\ntransfu\nperson\nbe liab\nof any\nexcep\nor wil\n \nHI ST\n \nNoneA pers\n accord\nchapte\napplic\ngift la\nstate, \ngood f\nis not \n\non that acts\nordance with\nrt or with the\nable anatomical\nw of another\nr attempts in\naith to do so\nliable for the\na civil action,\nal prosecution,\ninistrative\nding\n \u00a7 327-18\nysician, hospital,\nbank, tissue bank\ner who donates,\nlants, injects,\nses from one\n to another shall\nle as a result\n such activity\nt for negligence\nlful misconduct\n \u00a7 327-51\non that acts in\nance with this\nr or with the\nable anatomical\nw of another\nor attempts in\naith to do so,\nliable for the",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "jury"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 153
+  },
+  "extracted_date": "2025-11-05T02:38:36.366318",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 506,
+      "offset_end": 507,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 679,
+      "offset_end": 680,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:41:28.786428",
+  "summary": "on that acts ordance with rt or with the able anatomical w of another r attempts in aith to do so liable for the a civil action, al prosecution, inistrative ding \u00a7 327-18 ysician, hospital, bank, tissue bank er who donates, lants, injects, ses from one to another shall le as a result such activity t for negligence lful misconduct \u00a7 327-51 on that acts in ance with this r or with the able anatomical w of another or attempts in aith to do so, liable for the",
+  "summary_method": "sumy",
+  "summary_char_count": 459,
+  "original_char_count": 806,
+  "compression_ratio": 0.57
+}

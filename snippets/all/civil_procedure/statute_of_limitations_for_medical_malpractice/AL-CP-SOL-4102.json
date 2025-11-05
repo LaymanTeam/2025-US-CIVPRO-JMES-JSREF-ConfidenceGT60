@@ -1,0 +1,34 @@
+{
+  "snippet_id": "AL-CP-SOL-4102",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 32,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "qualified heal\nprovider, defi\ncontent filed, \nfailure to file,\ncamera review\n \nMONTANA\n \nMT ST 27-2-1\naction comme\n \nMT ST 27-2-2\nActions for m\nmalpractice\n \nMT ST 27-2-4\nperson entitle\nbring action is\ndisability\n \nMT ST 27-2-4\ndefendant is o\n \nMT ST 27-2-4\nActions invol\naliens in time \n \nMT ST 27-2-4\ncontroversy su\nto arbitration\n \nMT ST 27-2-4\nWhen action s\nby injunction \norder or statut\nprohibition\n \nMT ST 27-6-3\ncases submitte\n \nMT ST 27-6-7\ncourt action b\napplication to\ndecision by pa\n \nMT ST 27-6-7\nTolling of stat\nlimitations\n \n\nth care \nned--\nwhen--\n effect--in\n, when\nClaimant mu\ncase to Mont\n02 WhenMedical Leg\nncedPanel before \ncomplaint in \n05court.",
+  "confidence_scores": {
+    "actionable": 0.6,
+    "modal_verb_strength": 0,
+    "subject_strength": 1.0,
+    "modal_verbs": [],
+    "subjects": [
+      "court",
+      "defendant"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 109
+  },
+  "extracted_date": "2025-11-05T02:38:33.014951",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:38.414611",
+  "summary": "th care ned-- when-- effect--in , when Claimant mu case to Mont 02 WhenMedical Leg ncedPanel before complaint in 05court.",
+  "summary_method": "sumy",
+  "summary_char_count": 121,
+  "original_char_count": 666,
+  "compression_ratio": 0.18
+}

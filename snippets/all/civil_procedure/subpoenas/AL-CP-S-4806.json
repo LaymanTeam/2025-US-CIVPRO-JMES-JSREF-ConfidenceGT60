@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-4806",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 9,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "In the event\nof telephone service of\na subpoena by a sheriff\nor his deputy, the party\nwho caused the witness\nto be subpoenaed shall\ntender the fee prior to\nor at the time of the\nwitness' appearance at\nthe trial or hearing.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 43
+  },
+  "extracted_date": "2025-11-05T02:38:34.049214",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:52.363028",
+  "summary": "In the event of telephone service of a subpoena by a sheriff or his deputy, the party who caused the witness to be subpoenaed shall tender the fee prior to or at the time of the witness' appearance at the trial or hearing.",
+  "summary_method": "sumy",
+  "summary_char_count": 222,
+  "original_char_count": 222,
+  "compression_ratio": 1.0
+}

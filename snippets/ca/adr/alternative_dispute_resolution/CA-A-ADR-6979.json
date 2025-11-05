@@ -1,0 +1,49 @@
+{
+  "snippet_id": "CA-A-ADR-6979",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/ADR_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "CA",
+  "domain": "ADR",
+  "subdomain": "Alternative Dispute Resolution",
+  "text": "An agency, with the consent of all the parties, may refer a dispute that is the subject of an adjudicative proceeding for resolution by mediation or arbitration\n(Cal Gov Code \u00a7 11420.10; 1 CCR 1214; 1 CCR 1206; 1 CCR 1234; Cal Gov Code \u00a7 11511.5)",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "parties",
+      "agency"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 46
+  },
+  "extracted_date": "2025-11-05T02:38:36.738096",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 175,
+      "offset_end": 176,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 236,
+      "offset_end": 237,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 2,
+  "last_updated": "2025-11-05T02:42:06.142822",
+  "summary": "An agency, with the consent of all the parties, may refer a dispute that is the subject of an adjudicative proceeding for resolution by mediation or arbitration (Cal Gov Code \u00a7 11420.10; 1 CCR 1214; 1 CCR 1206; 1 CCR 1234; Cal Gov Code \u00a7 11511.5)",
+  "summary_method": "sumy",
+  "summary_char_count": 246,
+  "original_char_count": 246,
+  "compression_ratio": 1.0
+}

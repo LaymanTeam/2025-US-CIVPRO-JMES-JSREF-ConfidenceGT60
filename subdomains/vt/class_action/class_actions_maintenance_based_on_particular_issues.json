@@ -1,0 +1,13 @@
+{
+  "state": "VT",
+  "domain": "Class Action",
+  "subdomain": "Class Actions Maintenance Based on Particular Issues",
+  "snippet_count": 1,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/vt/class_action/class_actions_maintenance_based_on_particular_issues/VT-CA-CAM-8061.json"
+    }
+  ]
+}

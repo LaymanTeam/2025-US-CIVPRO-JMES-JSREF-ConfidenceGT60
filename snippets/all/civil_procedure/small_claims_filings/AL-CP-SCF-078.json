@@ -1,0 +1,76 @@
+{
+  "snippet_id": "AL-CP-SCF-078",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/12 - Small Claims Filings.pdf",
+  "source_page": 25,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Small Claims Filings",
+  "text": "MT ST 25-35-605\nRemoval to justice\ncourt--effect of fai\nto remove\n \nMT ST 25-35-606\nDefendant\u2019s\ncounterclaim\n \nMT ST 25-35-607\nfurther pleadings\n \nMT ST 25-35-608\n \nMT ST 25-35-803\nAppeal to district\ncourt--commencem\nand scope\n \nNEBRASKA\n \nNE ST \u00a7 25-2804\nActions; how\ncommenced; fee;\nhearing; notice; se\nor counterclaim;\nlimitations; defaul\njudgment; actions\nauthorized\n \nNE ST \u00a7 25-2805 \nwithout jury; trans\ncounty court; fee; \ndemand; timefram\n \nNE ST \u00a7 25-2806\nPleadings required\ninformal dispositio\njudgment\n \nNE ST \u00a7 25-2807\nAppeals\n \n\nupon his appearance\n'sand contesting of the\nlurecomplaint or execution\nof a counterclaim; laws\nrelating to paupers'\naffidavits apply to\nactions before the small\nclaims court\n \n NoMT ST 25-35-608\n \n Fees\nent\nAt the time of the\nfiling of the claim, the\nplaintiff shall pay a fee\nof $6.25 to the clerk\n \ntoffNE ST \u00a7 25-2804\n \ntThe party causing the\ntransfer of a case from\nthe Small Claims Court\nto the regular docket\nTrialshall pay as a fee the\nfer todifference between the\njuryfee for filing a claim\nein Small Claims Court\nand the fee for filing\na claim on the regular\n;docket.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "plaintiff",
+      "defendant",
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 180
+  },
+  "extracted_date": "2025-11-05T02:38:29.042759",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 246,
+      "offset_end": 247,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 379,
+      "offset_end": 380,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 455,
+      "offset_end": 456,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 521,
+      "offset_end": 522,
+      "method": "eyecite"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 853,
+      "offset_end": 854,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 5,
+  "last_updated": "2025-11-05T02:39:11.721786",
+  "summary": "upon his appearance 'sand contesting of the lurecomplaint or execution of a counterclaim; laws relating to paupers' affidavits apply to actions before the small claims court",
+  "summary_method": "sumy",
+  "summary_char_count": 173,
+  "original_char_count": 1118,
+  "compression_ratio": 0.15
+}

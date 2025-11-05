@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-CAR-200",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/01 - Class Action Requirements.pdf",
+  "source_page": 15,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Class Action Requirements",
+  "text": "The notice\nshall advise that (1) the\ncourt will exclude from\nthe class any member\nwho so requests by\na specified date, (2)\nthe judgment, whether\nfavorable or not, will\ninclude all members\nwho do not request\nexclusion, and (3) any\nmember who does not\nrequest exclusion and\nwho desires to enter\nan appearance through\ncounsel may do so.",
+  "confidence_scores": {
+    "actionable": 0.9,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "shall",
+      "will",
+      "will",
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "counsel"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 59
+  },
+  "extracted_date": "2025-11-05T02:38:29.201745",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:13.541853",
+  "summary": "The notice shall advise that (1) the court will exclude from the class any member who so requests by a specified date, (2) the judgment, whether favorable or not, will include all members who do not request exclusion, and (3) any member who does not request exclusion and who desires to enter an appearance through counsel may do so.",
+  "summary_method": "sumy",
+  "summary_char_count": 333,
+  "original_char_count": 333,
+  "compression_ratio": 1.0
+}

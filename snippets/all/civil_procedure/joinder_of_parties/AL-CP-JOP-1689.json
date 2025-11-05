@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-JOP-1689",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 20,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "create\n(A) in\nvaryin\nconce\nmemb\nwhich\nincom\nof con\noppos\nor (B)\nconce\nmemb\nwhich\npractic\ndispos\ninteres\nmemb\nwho a\nthe ad\nsubsta\nor imp\nof oth\nof the\nnot pa\nadjudi\ntheir i\nthe pa\nthe cla\nor refu\ngroun\napplic\nmemb\nthereb\ninjunc\ndeclar\nconce\na who\nor (3) \nor def\nmainta\neither \n(1) or \nquesti\nfact co\nclaim \nrepres\nthe cla\nof eac\nclass p\nany qu\nor fac\nindivi\nof the\nclass r\n\n a risk of either:\nconsistent or\ng adjudications\nrning individual\ners of the class\n would establish\npatible standards\nduct for the party\ning the class;\n adjudications\nrning individual\ners of the class\n would, as a\nal matter, be\nitive of the\nts of other\ners of the class\nre not parties to\njudications, or\nntially impair\nede the ability\ner members\n class who are\nrties to the\ncations to protect\nnterests; or (2)\nrty opposing\nss has acted\nsed to act on\nds generally\nable to all the\ners of the class,\ny making final\ntive relief or\natory relief\nrning the class as\nle appropriate;\nthe claim\nense is not\ninable under\nsubdivision (b)\n(b)(2), but the\nons of law or\nmmon to the\nor defense of the\nentative party and\nim or defense\nh member of the\nredominate over\nestion of law\nt affecting only\ndual members\n class, and\nepresentation",
+  "confidence_scores": {
+    "actionable": 0.66,
+    "modal_verb_strength": 0.4,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "would",
+      "would"
+    ],
+    "subjects": [
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 231
+  },
+  "extracted_date": "2025-11-05T02:38:30.521719",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:49.927076",
+  "summary": "create (A) in varyin conce memb which incom of con oppos or (B) conce memb which practic dispos interes memb who a the ad substa or imp of oth of the not pa adjudi their i the pa the cla or refu groun applic memb thereb injunc declar conce a who or (3) or def mainta either (1) or questi fact co claim repres the cla of eac class p any qu or fac indivi of the class r",
+  "summary_method": "sumy",
+  "summary_char_count": 367,
+  "original_char_count": 1193,
+  "compression_ratio": 0.31
+}

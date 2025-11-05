@@ -1,0 +1,37 @@
+{
+  "snippet_id": "AL-CP-S-5209",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 56,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "Thea witn\nfees of witnesses paidcourt \nmay be taxed as coststhe su\nagainst the losing party.proof \n thereo\nMT ST 26-2-507failure\n may is\nThe clerk of any courtthe sh\nbefore which anyto arre\nwitness shall haveand br\nattended on behalf ofthe co\nthe state or county inwhere\nany civil action mustwas re\ngive to such witness a \ncertificate under seal ofMT S\ntravel and attendance, \nwhich shall entitle him\nto receive the amount\ntherein stated from\nthe state or county\ntreasurer.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may",
+      "may",
+      "shall",
+      "shall"
+    ],
+    "subjects": [
+      "party",
+      "clerk"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 80
+  },
+  "extracted_date": "2025-11-05T02:38:34.113040",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:40:59.912641",
+  "summary": "Thea witn fees of witnesses paidcourt may be taxed as coststhe su against the losing party.proof thereo MT ST 26-2-507failure may is The clerk of any courtthe sh before which anyto arre witness shall haveand br attended on behalf ofthe co the state or county inwhere any civil action mustwas re give to such witness a certificate under seal ofMT S travel and attendance, which shall entitle him to receive the amount therein stated from the state or county treasurer.",
+  "summary_method": "sumy",
+  "summary_char_count": 467,
+  "original_char_count": 473,
+  "compression_ratio": 0.99
+}

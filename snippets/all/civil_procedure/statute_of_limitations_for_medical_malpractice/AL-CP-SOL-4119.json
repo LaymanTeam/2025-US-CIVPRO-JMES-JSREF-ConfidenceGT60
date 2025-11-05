@@ -1,0 +1,41 @@
+{
+  "snippet_id": "AL-CP-SOL-4119",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/13 - Statute Of Limitations For Medical Malpractice.pdf",
+  "source_page": 34,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Statute Of Limitations For Medical Malpractice",
+  "text": "Notic\nC:6signed under\nf Adcontain a des\nfacts and circ\ncausing alleg\n4and damages\nons \nNH ST \u00a7 507\n \n\nrea similarwithout con\ncticefrom error o\nt time ofin practice b\nractice.care provide\nbe brought w\n071years after d\ninjury or wi\nafter the ear\nplaintiff\u2019s d\nof injury or \nplaintiff reas\nshould have\ninjury.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "should"
+    ],
+    "subjects": [
+      "plaintiff"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 54
+  },
+  "extracted_date": "2025-11-05T02:38:33.017990",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 93,
+      "offset_end": 94,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:40:38.869796",
+  "summary": "Notic C:6signed under f Adcontain a des facts and circ causing alleg 4and damages ons",
+  "summary_method": "sumy",
+  "summary_char_count": 85,
+  "original_char_count": 306,
+  "compression_ratio": 0.28
+}

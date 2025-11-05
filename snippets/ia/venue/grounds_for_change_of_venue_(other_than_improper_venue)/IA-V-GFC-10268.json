@@ -1,0 +1,38 @@
+{
+  "snippet_id": "IA-V-GFC-10268",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Venue_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "IA",
+  "domain": "Venue",
+  "subdomain": "Grounds for Change of Venue (other than Improper Venue)",
+  "text": "On motion, the place of trial may be changed: (1) where the county is a party, the motion is by an adverse party, the issue is triable by a jury, and a jury has been demanded; (2) where the trial judge is directly interested in the action, or related to any party; (3) if the trial judge or inhabitants of the county are so prejudiced against the moving party, or if an adverse party has such undue influence over the county's inhabitants that the movant cannot obtain a fair trial; (4) pursuant to written agreement of the parties; or (5) based on fraud in contract (Iowa R. Civ.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "judge",
+      "jury",
+      "party",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [
+      "very_long"
+    ],
+    "word_count": 108
+  },
+  "extracted_date": "2025-11-05T02:38:40.248615",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:42:01.687224",
+  "summary": "On motion, the place of trial may be changed: (1) where the county is a party, the motion is by an adverse party, the issue is triable by a jury, and a jury has been demanded; (2) where the trial judge is directly interested in the action, or related to any party; (3) if the trial judge or inhabitants of the county are so prejudiced against the moving party, or if an adverse party has such undue influence over the county's inhabitants that the movant cannot obtain a fair trial; (4) pursuant to written agreement of the parties; or (5) based on fraud in contract (Iowa R. Civ.",
+  "summary_method": "sumy",
+  "summary_char_count": 580,
+  "original_char_count": 580,
+  "compression_ratio": 1.0
+}

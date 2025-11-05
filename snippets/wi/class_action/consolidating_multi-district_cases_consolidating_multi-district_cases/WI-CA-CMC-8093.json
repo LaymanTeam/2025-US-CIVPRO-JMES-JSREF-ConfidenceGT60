@@ -1,0 +1,42 @@
+{
+  "snippet_id": "WI-CA-CMC-8093",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Class_Action_LNAdvanceTable.xls",
+  "source_page": null,
+  "state": "WI",
+  "domain": "Class Action",
+  "subdomain": "Consolidating Multi-District Cases Consolidating Multi-District Cases",
+  "text": "\u00a7 803.04 that are pending before different courts may be transferred upon motion of any party or of the court to another court where the related action is pending (Wis. Stat.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "court",
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 31
+  },
+  "extracted_date": "2025-11-05T02:38:37.586407",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 0,
+      "offset_end": 1,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:42:16.252123",
+  "summary": "\u00a7 803.04 that are pending before different courts may be transferred upon motion of any party or of the court to another court where the related action is pending (Wis. Stat.",
+  "summary_method": "sumy",
+  "summary_char_count": 174,
+  "original_char_count": 174,
+  "compression_ratio": 1.0
+}

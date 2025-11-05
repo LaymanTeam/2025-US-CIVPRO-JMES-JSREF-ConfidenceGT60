@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-JOP-1664",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 16,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "improper, that party\nshall be dismissed from\nthe action.",
+  "confidence_scores": {
+    "actionable": 0.84,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 9
+  },
+  "extracted_date": "2025-11-05T02:38:30.517187",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:39:49.420991",
+  "summary": "improper, that party shall be dismissed from the action.",
+  "summary_method": "sumy",
+  "summary_char_count": 56,
+  "original_char_count": 56,
+  "compression_ratio": 1.0
+}

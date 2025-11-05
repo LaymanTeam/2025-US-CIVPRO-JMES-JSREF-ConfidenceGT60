@@ -1,0 +1,33 @@
+{
+  "snippet_id": "AL-CP-S-5555",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 93,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "A\nperson commanded\nto produce and\npermit inspection or\ncopying of designated\ndocuments and things\nmay serve on the party\nrequesting issuance of\nthe subpoena--before\nthe time specified\nfor compliance--\nwritten objections\nto producing any or\nall of the designated\nmaterials.",
+  "confidence_scores": {
+    "actionable": 0.78,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.8,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "party"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 41
+  },
+  "extracted_date": "2025-11-05T02:38:34.164654",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:06.039742",
+  "summary": "person commanded to produce and permit inspection or copying of designated documents and things may serve on the party requesting issuance of the subpoena--before the time specified for compliance-- written objections to producing any or all of the designated materials.",
+  "summary_method": "sumy",
+  "summary_char_count": 270,
+  "original_char_count": 272,
+  "compression_ratio": 0.99
+}

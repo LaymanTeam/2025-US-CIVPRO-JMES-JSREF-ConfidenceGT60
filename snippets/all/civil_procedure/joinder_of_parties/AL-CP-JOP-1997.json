@@ -1,0 +1,98 @@
+{
+  "snippet_id": "AL-CP-JOP-1997",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/07 - Joinder of Parties.pdf",
+  "source_page": 62,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Joinder of Parties",
+  "text": "Rule 17 Parties pla\nand defendant; cap\n \nNC ST RCP \u00a7 1A-\nRule 19 Necessary\njoinder of parties\n \nNC ST RCP \u00a7 1A-\nRule 20 Permissiv\njoinder of parties\n \nNC ST RCP \u00a7 1A-\nRule 21 Procedure\nupon misjoinder a\nnonjoinder\n \nNC ST RCP \u00a7 1A-\nRule 23 Class acti\n \nNORTH DAKOTA\n \nND ST 14-14.1-16\nNotice--Opportuni\nbe heard--Joinder\n\nintifftherefor being stated\nacityin the complaint;\nprovided, however,\n1,in all cases of joint\ncontracts, a claim may\nbe asserted against all\nor any number of the\n1,persons making such\necontracts.",
+  "confidence_scores": {
+    "actionable": 0.81,
+    "modal_verb_strength": 0.8,
+    "subject_strength": 0.9,
+    "modal_verbs": [
+      "may"
+    ],
+    "subjects": [
+      "defendant",
+      "parties"
+    ],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 88
+  },
+  "extracted_date": "2025-11-05T02:38:30.573236",
+  "citations": [
+    {
+      "text": "Rule 17",
+      "type": "court_rule",
+      "offset_start": 0,
+      "offset_end": 7,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 51,
+      "offset_end": 52,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 19",
+      "type": "court_rule",
+      "offset_start": 57,
+      "offset_end": 64,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 106,
+      "offset_end": 107,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 20",
+      "type": "court_rule",
+      "offset_start": 112,
+      "offset_end": 119,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 161,
+      "offset_end": 162,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 21",
+      "type": "court_rule",
+      "offset_start": 167,
+      "offset_end": 174,
+      "method": "regex"
+    },
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 226,
+      "offset_end": 227,
+      "method": "eyecite"
+    },
+    {
+      "text": "Rule 23",
+      "type": "court_rule",
+      "offset_start": 232,
+      "offset_end": 239,
+      "method": "regex"
+    }
+  ],
+  "citation_count": 9,
+  "last_updated": "2025-11-05T02:39:56.247920",
+  "summary": "intifftherefor being stated acityin the complaint; provided, however, 1,in all cases of joint contracts, a claim may be asserted against all or any number of the 1,persons making such econtracts.",
+  "summary_method": "sumy",
+  "summary_char_count": 195,
+  "original_char_count": 517,
+  "compression_ratio": 0.38
+}

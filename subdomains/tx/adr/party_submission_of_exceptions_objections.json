@@ -1,0 +1,16 @@
+{
+  "state": "TX",
+  "domain": "ADR",
+  "subdomain": "Party Submission of Exceptions/Objections",
+  "snippet_count": 2,
+  "source": "LexisNexis",
+  "confidence_threshold": 0.6,
+  "snippets": [
+    {
+      "$ref": "../../snippets/tx/adr/party_submission_of_exceptions_objections/TX-A-PSO-7239.json"
+    },
+    {
+      "$ref": "../../snippets/tx/adr/party_submission_of_exceptions_objections/TX-A-PSO-7240.json"
+    }
+  ]
+}

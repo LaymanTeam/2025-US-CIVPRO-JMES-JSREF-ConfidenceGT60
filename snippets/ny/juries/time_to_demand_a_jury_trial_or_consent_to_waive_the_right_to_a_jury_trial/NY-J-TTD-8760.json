@@ -1,0 +1,48 @@
+{
+  "snippet_id": "NY-J-TTD-8760",
+  "source": "LexisNexis",
+  "source_file": "LexisNexis 50 State Surveys/Juries_LNAdvanceTable.xlsx",
+  "source_page": null,
+  "state": "NY",
+  "domain": "Juries",
+  "subdomain": "Time to Demand a Jury Trial or Consent to Waive the Right to a Jury Trial",
+  "text": "A jury trial must be demanded by filing a note of issue, and a party served with a note of issue not containing a jury trial demand must demand a jury trial within 15 days after service of the note of issue; failure of party to appear at the trial, by filing a written or oral waiver in open court (NY CLS CPLR \u00a7 4102)",
+  "confidence_scores": {
+    "actionable": 0.75,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 1.0,
+    "modal_verbs": [
+      "must",
+      "must"
+    ],
+    "subjects": [
+      "court",
+      "jury",
+      "party"
+    ],
+    "exclusion_patterns_matched": [
+      "\\b(note|comment|annotation)\\b"
+    ],
+    "flags": [
+      "matches_exclusion_pattern"
+    ],
+    "word_count": 65
+  },
+  "extracted_date": "2025-11-05T02:38:38.183064",
+  "citations": [
+    {
+      "text": "UnknownCitation('\u00a7', metadata=CitationBase.Metadata(parenthetical=None, pin_cite=None, pin_cite_span_start=None, pin_cite_span_end=None))",
+      "type": "unknowncitation",
+      "offset_start": 311,
+      "offset_end": 312,
+      "method": "eyecite"
+    }
+  ],
+  "citation_count": 1,
+  "last_updated": "2025-11-05T02:41:58.635413",
+  "summary": "A jury trial must be demanded by filing a note of issue, and a party served with a note of issue not containing a jury trial demand must demand a jury trial within 15 days after service of the note of issue; failure of party to appear at the trial, by filing a written or oral waiver in open court (NY CLS CPLR \u00a7 4102)",
+  "summary_method": "sumy",
+  "summary_char_count": 318,
+  "original_char_count": 318,
+  "compression_ratio": 1.0
+}

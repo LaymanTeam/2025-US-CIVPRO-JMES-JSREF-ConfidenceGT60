@@ -1,0 +1,31 @@
+{
+  "snippet_id": "AL-CP-S-5239",
+  "source": "Westlaw",
+  "source_file": "Westlaw Fifty State Surveys/Civil Procedure/17 - Subpoenas.pdf",
+  "source_page": 59,
+  "state": "ALL",
+  "domain": "Civil Procedure",
+  "subdomain": "Subpoenas",
+  "text": "upon him, and if thenot pe\nsame be not paid thethe co\nwitness shall not berule, o\nobliged to obey theto sho\nsubpoena.",
+  "confidence_scores": {
+    "actionable": 0.7,
+    "modal_verb_strength": 1.0,
+    "subject_strength": 0,
+    "modal_verbs": [
+      "shall"
+    ],
+    "subjects": [],
+    "exclusion_patterns_matched": [],
+    "flags": [],
+    "word_count": 23
+  },
+  "extracted_date": "2025-11-05T02:38:34.117524",
+  "citations": [],
+  "citation_count": 0,
+  "last_updated": "2025-11-05T02:41:00.393408",
+  "summary": "upon him, and if thenot pe same be not paid thethe co witness shall not berule, o obliged to obey theto sho subpoena.",
+  "summary_method": "sumy",
+  "summary_char_count": 117,
+  "original_char_count": 117,
+  "compression_ratio": 1.0
+}
